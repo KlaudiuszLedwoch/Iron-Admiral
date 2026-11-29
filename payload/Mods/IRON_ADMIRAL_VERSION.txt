@@ -1,4 +1,4 @@
-1.2.78-beta.712
-DIP_GG_Fixes 1.11.1939
-2026-11-29 06:19
-Carrier support strikes fly in full
+1.2.78-beta.713
+DIP_GG_Fixes 1.11.1940
+2026-11-29 08:27
+Damage resistance by class
