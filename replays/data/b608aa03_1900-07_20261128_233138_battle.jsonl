@@ -1,0 +1,19 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"TB Lince (Ariel) [italy]","type":"tb","nation":"italy","player":false,"tons":275},{"id":1,"name":"TB Andromeda (Ariel) [italy]","type":"tb","nation":"italy","player":false,"tons":275},{"id":2,"name":"TB Venezia (Ariel) [italy]","type":"tb","nation":"italy","player":false,"tons":275},{"id":3,"name":"CL Melbourne (Black Prince) [britain]","type":"cl","nation":"britain","player":true,"tons":4000}]}
+{"t":0.0,"s":[[0,8009,4018,258,0.0,0,"a"],[1,7567,3886,253,0.0,0,"a"],[2,8461,4113,257,0.0,0,"a"],[3,-7726,-2211,73,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for italy: enemy combat tonnage 4000 t vs own 825 t, 3 torpedo craft vs 1 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":0.0,"ev":"ai","k":"withdraw","msg":"italy: own salvo 6.1 range 6416 m torpedoes 670 m speed 11.9 (3 ships, 825 t) vs enemy salvo 18.1 range 12236 m torpedoes 6000 m speed 9.3 (1 ships, 4000 t) - enemy better in guns True, torpedoes True, speed False -> wit"}
+{"t":0.0,"ev":"ai","k":"withdraw","msg":"TB Andromeda (Ariel) [italy]: withdrawing with loaded tubes - 3 ship(s) fire torpedoes at the pursuer at the edge of range (torpedoes 0.7 km)"}
+{"t":0.0,"ev":"ai","k":"withdraw","msg":"TB Andromeda (Ariel) [italy]: withdrawing - no chance against this enemy"}
+{"t":5.0,"ev":"withdraw","id":0}
+{"t":5.0,"ev":"withdraw","id":1}
+{"t":5.0,"ev":"withdraw","id":2}
+{"t":5.0,"s":[[0,-6436,-1699,256,5.2,0,"r"],[1,-7041,-1846,258,7.4,0,"r"],[2,-5874,-1561,256,7.2,0,"r"],[3,-7686,-2199,73,6.4,0,"a"]]}
+{"t":10.0,"s":[[0,-6483,-1710,256,6.0,0,"r"],[1,-7101,-1856,263,7.5,0,"r"],[2,-5930,-1575,256,6.9,0,"r"],[3,-7612,-2177,74,10.1,0,"a"]]}
+{"t":15.0,"s":[[0,-6531,-1721,257,6.0,0,"r"],[1,-7162,-1859,273,7.5,0,"r"],[2,-5985,-1588,256,6.9,0,"r"],[3,-7532,-2156,76,10.1,0,"a"]]}
+{"t":20.0,"s":[[0,-6578,-1732,259,6.0,0,"r"],[1,-7223,-1850,284,7.5,0,"r"],[2,-6039,-1601,256,6.8,0,"r"],[3,-7452,-2139,81,10.0,0,"a"]]}
+{"t":25.0,"s":[[0,-6626,-1741,261,6.0,0,"r"],[1,-7280,-1829,295,7.5,0,"r"],[2,-6090,-1614,257,6.4,0,"r"],[3,-7375,-2130,86,9.4,0,"a"]],"tp":[[-7263,-1946,0],[-7267,-1968,0],[-7264,-1987,0],[-7276,-1986,0]]}
+{"t":30.0,"ev":"sunk","id":3}
+{"t":30.0,"s":[[0,-6675,-1747,264,6.0,0,"r"],[1,-7332,-1798,306,7.5,0,"r"],[2,-6139,-1625,257,6.0,0,"r"],[3,-7301,-2128,91,9.0,0,"x"]]}
+{"t":32.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for italy: enemy combat tonnage 0 t vs own 825 t, 3 torpedo craft vs 0 targets (needed 4 per target by day)"}
+{"t":35.0,"s":[[0,-6723,-1751,267,5.9,0,"r"],[1,-7379,-1758,314,7.4,0,"r"],[2,-6186,-1636,258,5.8,0,"r"],[3,-7230,-2129,91,8.6,0,"x"]]}
+{"t":39.5,"ev":"end"}
