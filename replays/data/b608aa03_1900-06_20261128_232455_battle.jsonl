@@ -1,0 +1,16 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"TB Handy (Vulture) [britain]","type":"tb","nation":"britain","player":true,"tons":291},{"id":1,"name":"TB Hellevoetsluis (Ariel) [netherlands]","type":"tb","nation":"netherlands","player":false,"tons":275}]}
+{"t":0.0,"s":[[0,4093,-512,307,1.7,0,"a"],[1,-6202,1296,97,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for netherlands: enemy combat tonnage 291 t vs own 275 t, 1 torpedo craft vs 0 targets (needed 4 per target by day)"}
+{"t":0.0,"ev":"ai","k":"target","msg":"TB Hellevoetsluis (Ariel) [netherlands]: no visible capital target"}
+{"t":5.0,"s":[[0,-309,282,307,6.2,0,"a"],[1,-773,348,97,5.8,0,"a"]]}
+{"t":10.0,"s":[[0,-347,311,307,5.8,0,"a"],[1,-728,343,97,5.5,0,"a"]]}
+{"t":15.0,"s":[[0,-383,338,307,5.5,0,"a"],[1,-685,337,97,5.3,0,"a"]],"tp":[[-385,330,1]]}
+{"t":20.0,"s":[[0,-440,381,307,12.2,0,"a"],[1,-622,329,98,9.9,0,"a"]]}
+{"t":24.1,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for netherlands: enemy combat tonnage 291 t vs own 0 t, 0 torpedo craft vs 0 targets (needed 3 per target at night) - too few to get through, ships faster than the enemy withdraw"}
+{"t":25.0,"ev":"sunk","id":1}
+{"t":25.0,"s":[[0,-537,459,311,15.2,0,"a"],[1,-515,315,101,13.3,0,"x"]],"tp":[[-576,404,1],[-567,407,1],[-568,422,1]]}
+{"t":30.0,"ev":"sunk","id":0}
+{"t":30.0,"s":[[0,-626,539,312,14.7,0,"x"],[1,-415,296,101,12.5,0,"x"]]}
+{"t":32.1,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for netherlands: enemy combat tonnage 0 t vs own 0 t, 0 torpedo craft vs 0 targets (needed 3 per target at night)"}
+{"t":35.0,"s":[[0,-711,616,312,14.0,0,"x"],[1,-320,278,101,11.9,0,"x"]]}
+{"t":36.6,"ev":"end"}
