@@ -1,0 +1,27 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Racoon (Pioneer) [britain]","type":"cl","nation":"britain","player":true,"tons":4000},{"id":1,"name":"CL Agano (Medusa) [japan]","type":"cl","nation":"japan","player":false,"tons":3500}]}
+{"t":0.0,"s":[[0,2690,-4879,319,0.3,0,"a"],[1,-2552,6898,143,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for japan: enemy combat tonnage 4000 t vs own 3500 t, 1 torpedo craft vs 0 targets (needed 4 per target by day)"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Agano (Medusa) [japan]: no visible capital target"}
+{"t":5.0,"s":[[0,2644,-4826,319,10.7,0,"a"],[1,2385,-4175,143,8.4,0,"a"]]}
+{"t":10.0,"s":[[0,2585,-4759,319,10.9,0,"a"],[1,2428,-4229,141,8.3,0,"a"]]}
+{"t":15.0,"s":[[0,2527,-4693,319,10.9,0,"a"],[1,2473,-4280,136,8.4,0,"a"]]}
+{"t":20.0,"s":[[0,2466,-4625,317,10.6,0,"a"],[1,2530,-4333,130,9.9,0,"a"]],"tp":[[2481,-4420,0],[2524,-4448,0]]}
+{"t":25.0,"s":[[0,2403,-4561,313,11.1,0,"a"],[1,2605,-4386,121,11.4,0,"a"]]}
+{"t":30.0,"s":[[0,2336,-4502,309,10.6,0,"a"],[1,2686,-4428,113,11.0,0,"a"]]}
+{"t":35.0,"s":[[0,2266,-4448,307,10.8,0,"a"],[1,2772,-4457,104,10.9,0,"a"]]}
+{"t":40.1,"s":[[0,2194,-4394,307,10.7,0,"a"],[1,2859,-4473,96,10.6,0,"a"]]}
+{"t":45.1,"s":[[0,2125,-4339,310,10.7,0,"a"],[1,2946,-4420,89,13.3,0,"a"]]}
+{"t":50.1,"s":[[0,2060,-4281,314,10.6,0,"a"],[1,3024,-4340,83,14.4,0,"a"]]}
+{"t":55.1,"s":[[0,2002,-4218,321,10.4,0,"a"],[1,3090,-4247,77,13.6,0,"a"]]}
+{"t":60.1,"ev":"ai","k":"withdraw","msg":"CL Agano (Medusa) [japan] (cl): every ship badly damaged (CL Agano (Medusa) [japan] 38%) - the division withdraws"}
+{"t":60.1,"ev":"ai","k":"withdraw","msg":"CL Agano (Medusa) [japan]: withdrawing - badly damaged"}
+{"t":60.1,"ev":"ai","k":"smoke","msg":"CL Agano (Medusa) [japan]: 1 ship(s) lay a smoke screen"}
+{"t":60.1,"ev":"withdraw","id":1}
+{"t":60.1,"s":[[0,1955,-4148,330,10.3,0,"a"],[1,3145,-4152,72,14.3,0,"r"]]}
+{"t":65.1,"s":[[0,1918,-4073,338,10.2,0,"a"],[1,3184,-4044,68,13.9,0,"a"]]}
+{"t":68.1,"ev":"ai","k":"charge","msg":"CL Agano (Medusa) [japan]: damaged beyond the charge limit - escapes on its own bearing (+20 deg off straight away) under smoke"}
+{"t":68.1,"ev":"ai","k":"smoke","msg":"CL Agano (Medusa) [japan]: too damaged - escaping under smoke"}
+{"t":70.2,"s":[[0,1891,-3995,344,9.3,0,"a"],[1,3220,-3948,63,10.8,0,"a"]]}
+{"t":75.2,"ev":"sunk","id":1}
+{"t":75.2,"s":[[0,1870,-3917,347,9.7,0,"a"],[1,3264,-3884,61,8.4,0,"x"]]}
+{"t":77.5,"ev":"end"}
