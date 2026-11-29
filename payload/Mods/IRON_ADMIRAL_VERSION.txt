@@ -1,4 +1,4 @@
-1.2.78-beta.713
-DIP_GG_Fixes 1.11.1940
-2026-11-29 08:27
-Damage resistance by class
+1.2.78-beta.714
+DIP_GG_Fixes 1.11.1941
+2026-11-29 08:46
+Shared design check
