@@ -1,4 +1,4 @@
-1.2.78-beta.709
-DIP_GG_Fixes 1.11.1936
-2026-11-29 03:24
-Ship rocking fix
+1.2.78-beta.710
+DIP_GG_Fixes 1.11.1937
+2026-11-29 04:21
+Aerial torpedo damage log
