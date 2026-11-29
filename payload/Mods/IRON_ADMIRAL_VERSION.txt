@@ -1,4 +1,4 @@
-1.2.78-beta.706
-DIP_GG_Fixes 1.11.1933
-2026-11-29 00:18
-Battle log - division leader hand-over reason
+1.2.78-beta.707
+DIP_GG_Fixes 1.11.1934
+2026-11-29 01:21
+Battle log - AI battle line speed check
