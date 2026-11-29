@@ -1,4 +1,4 @@
-1.2.78-beta.715
-DIP_GG_Fixes 1.11.1942
-2026-11-29 22:20
-Lone carrier escort
+1.2.78-beta.716
+DIP_GG_Fixes 1.11.1943
+2026-11-29 23:18
+Wreck citadel boundary
