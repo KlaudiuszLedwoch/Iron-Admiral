@@ -1,4 +1,4 @@
-1.2.78-beta.707
-DIP_GG_Fixes 1.11.1934
-2026-11-29 01:21
-Battle log - AI battle line speed check
+1.2.78-beta.708
+DIP_GG_Fixes 1.11.1935
+2026-11-29 02:19
+Torpedo order side turn
