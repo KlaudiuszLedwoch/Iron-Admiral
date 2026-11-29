@@ -1,4 +1,4 @@
-1.2.78-beta.708
-DIP_GG_Fixes 1.11.1935
-2026-11-29 02:19
-Torpedo order side turn
+1.2.78-beta.709
+DIP_GG_Fixes 1.11.1936
+2026-11-29 03:24
+Ship rocking fix
