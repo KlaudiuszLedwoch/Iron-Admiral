@@ -1,5 +1,12 @@
 [
     {
+        "file":  "1909d19c_1892-11_20261129_104844_battle.jsonl",
+        "who":  "Anonymous tester 1909d1",
+        "title":  "1892 USA vs Italy - 13 sunk",
+        "date":  "2026-11-29",
+        "ver":  "1.2.78-beta.690 (Thicker battle lines from the start)"
+    },
+    {
         "file":  "8a9dafb3_1930-10_20261129_123138_battle.jsonl",
         "who":  "Anonymous tester 8a9daf",
         "title":  "1930 China vs Japan - 29 sunk",
