@@ -556,3 +556,5 @@ Thank you to everyone who shared their designs.
 2026-11-29 - 370d70ce3cd44ab1: 1 design(s): 1904 greece San Diego [cded1679]
 2026-11-29 - 370d70ce3cd44ab1: 1 design(s): 1904 china ML-1 [7069b13b]
 2026-11-29 - 73d903e060964b57: 1 design(s): 1890 netherlands Geier [ac6caff1]
+2026-11-29 - 5235c5f0b2fd4fe6: 1 design(s): 1930 china St Charles [e9a6eda1]
+2026-11-29 - 0d2377a4e44944c8: 1 design(s): 1910 japan Yanagi [cd676614]
