@@ -304,7 +304,7 @@ e871e457-8f65-47da-96df-0b94893d0ab8,Kuma,bulgaria,cl,21,7,8,6,14,2,38363,5289,2
 c08ceefc-30c7-4194-8e94-c6f242fa9fc3,La Galissonnière,netherlands,cl,20,0,12,8,19,2,11029,7600,20
 b3524d8c-dd26-4314-9286-0a04545ab754,Liverpool,greece,cl,7,0,2,5,5,1,2150,8500,7
 83c225c3-d1ef-4ffc-9c71-eeab0fb5fc3a,Lübeck,russia,cl,6,5,1,0,0,1,1587,2454,6
-67fa0792-2005-4292-825f-058290125239,Lübeck,russia,cl,6,1,4,1,2,0,0,2454,2
+67fa0792-2005-4292-825f-058290125239,Lübeck,russia,cl,10,1,4,5,6,0,0,2454,6
 2e466c9a-4495-4272-a7b2-aea1e27770b5,Lübeck,russia,cl,9,2,1,6,7,3,3213,2454,9
 ca0cde17-3b33-4e3b-a1e4-c22924cb599c,Lübeck,russia,cl,7,0,7,0,0,0,0,2454,7
 deb633d4-bd9d-4f11-aa3f-892999817bc9,Lübeck,russia,cl,50,0,39,11,13,1,244,2454,50
@@ -483,7 +483,7 @@ ba719c09-2c48-4bd5-8313-93188f3d8643,S-2,austria,tb,3,0,3,0,1,0,0,273,3
 b265e8b2-2621-4921-9bad-f956c18f80b2,Seta,britain,tb,15,0,15,0,9,1,3000,275,15
 f223b4e7-ab44-411c-a361-7bd4f43043e3,Seta,britain,tb,71,7,61,3,4,1,6000,275,71
 3be1cabe-4571-459f-b8ae-6f5e5655852c,Seta,france,tb,5,0,0,5,5,0,0,275,5
-e46a1fce-837e-438c-8daf-19e4e0fe3bae,Seta,britain,tb,16,0,16,0,4,1,2000,275,16
+e46a1fce-837e-438c-8daf-19e4e0fe3bae,Seta,britain,tb,28,0,25,3,4,1,2000,275,28
 b81e876e-fa16-4482-878b-3129d00abeea,Seta,usa,tb,1,0,0,1,1,0,0,275,1
 f0353d0e-54d9-4080-a100-7390eac984a5,Shuanglong,russia,tb,4,0,3,1,4,0,0,500,4
 f30b0b65-5903-4b1a-9fec-4706055aa66a,Sokuten,netherlands,tb,5,0,0,5,5,0,0,275,5
