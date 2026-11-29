@@ -1,4 +1,4 @@
-1.2.78-beta.710
-DIP_GG_Fixes 1.11.1937
-2026-11-29 04:21
-Aerial torpedo damage log
+1.2.78-beta.711
+DIP_GG_Fixes 1.11.1938
+2026-11-29 05:18
+Series order stable on reload
