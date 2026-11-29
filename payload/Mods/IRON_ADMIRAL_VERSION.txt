@@ -1,4 +1,4 @@
-1.2.78-beta.711
-DIP_GG_Fixes 1.11.1938
-2026-11-29 05:18
-Series order stable on reload
+1.2.78-beta.712
+DIP_GG_Fixes 1.11.1939
+2026-11-29 06:19
+Carrier support strikes fly in full
