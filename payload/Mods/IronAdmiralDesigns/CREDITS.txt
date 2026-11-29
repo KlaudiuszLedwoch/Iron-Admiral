@@ -563,3 +563,15 @@ Thank you to everyone who shared their designs.
 2026-11-29 - cfce47a4684c4311: 1 design(s): (DIP GG 1.3.5) 1938 British Empire CA Endymion
 2026-11-29 - 5235c5f0b2fd4fe6: 1 design(s): 1930 china Newport News [e75048a8]
 2026-11-29 - 5235c5f0b2fd4fe6: 1 design(s): 1930 usa Cabot [7fb0f75a]
+2026-11-29 - Gronus: 1 design(s): 1899 greece Shiziping [86f75379]
+2026-11-29 - a889328d15d44fe1: 1 design(s): (DIP GG 1.3.5) 1949 Austria-Hungary BB Árpád
+2026-11-29 - a889328d15d44fe1: 1 design(s): (DIP GG 1.3.5) 1955 Austria-Hungary BB Prinz Eugen
+2026-11-29 - 96180e0c97ab41a9: 1 design(s): 1918 netherlands Admiral Istomin [d81c6217]
+2026-11-29 - 99e0d339a53a4a7c: 1 design(s): 1890 netherlands Alert [48889686]
+2026-11-29 - 81384b17ba034203: 1 design(s): 1910 japan Sagiri [a88ed2ae]
+2026-11-29 - 99e0d339a53a4a7c: 1 design(s): 1920 austria Z-20 [bc4f5e74]
+2026-11-29 - 84d8647e3d044489: 1 design(s): 1920 germany Vlaardingen [49567cba]
+2026-11-29 - 7a3d6cbfb60b4444: 1 design(s): 1920 japan Nagatsuki [e54a61d7]
+2026-11-29 - 4b5a360ffc194501: 1 design(s): 1907 china Amstetten [5b7fecf8]
+2026-11-29 - Bariett: 1 design(s): 1923 china Trento [5093d341]
+2026-11-29 - 4b5a360ffc194501: 1 design(s): 1909 portugal Tátra [5e37b5bb]
