@@ -1,4 +1,4 @@
-1.2.78-beta.720
-DIP_GG_Fixes 1.11.1947
-2026-11-30 05:20
-Fewer end of turn errors
+1.2.78-beta.721
+DIP_GG_Fixes 1.11.1948
+2026-11-30 09:01
+Ship resistance recalibrated
