@@ -20,3 +20,15 @@ russia,6.0,1,1892,41.4,792.5,7,navweaps WNRussian_6-45_m1892,Canet licence (Obuk
 russia,4.7,1,1892,20.47,823,13.5,navweaps WNRussian_47-45_m1892,Canet licence (OSZ Perm); AP old model 20.47 kg 823 m/s; page 12-15 rpm; middle
 italy,6.0,1,1892,45.3,670,6,navweaps WNBR_6-40_mk1,Armstrong/EOC Patterns Y and Z (Umberto; Garibaldi-class secondaries) - supplier GB; mv with Cord; page 5-7 rpm; middle
 italy,12.0,3,1913,418.8,861.2,2,navweaps WNIT_12-46_m1909,A 1909 (Armstrong/EOC Pattern T) and V 1909 (Vickers Mk G) - Dante Cesare Cavour Doria; APC as commissioned
+germany,12.0,3,1911,405,855,2.5,navweaps WNGER_12-50_skc12,SK L/50 (Helgoland Kaiser Koenig Derfflinger); page 2-3 rpm; middle
+germany,15.0,3,1916,750,800,2.5,navweaps WNGER_15-45_skc13,SK L/45 (Baden)
+japan,16.0,4,1921,1000,790,2,navweaps WNJAP_161-45_3ns,3rd Year Type (Nagato); APC Type 5 1000 kg; page 1.5-2.5 rpm; middle
+japan,18.0,5,1941,1460,780,1.75,navweaps WNJAP_18-45_t94,Type 94 (Yamato); APC Type 1 1460 kg; page 1.5-2 rpm; middle
+germany,15.0,5,1940,800,820,2.65,navweaps WNGER_15-52_skc34,SK C/34 (Bismarck); page 2.3-3 rpm; middle
+germany,16.0,5,1942,1030,810,2,navweaps WNGER_16-52_skc34,SK C/34 for the H class (not completed); in service only as coastal guns
+germany,11.0,5,1938,330,890,3.5,navweaps WNGER_11-545_skc34,SK C/34 (Scharnhorst Gneisenau)
+germany,11.0,4,1930,300,910,2.5,navweaps WNGER_11-52_skc28,SK C/28 (Deutschland class)
+germany,11.0,3,1911,302,880,3,navweaps WNGER_11-50_skc09,SK L/50 (Moltke Seydlitz Goeben)
+germany,11.0,2,1904,240.7,820,2,navweaps WNGER_11-40_skc04,SK L/40 (Braunschweig Deutschland 1904)
+germany,11.0,1,1893,240.7,820,0.5,navweaps WNGER_11-40_skc90,MRK L/40 (Kurfuerst Friedrich Wilhelm)
+japan,12.0,2,1900,386,732,1,navweaps WNJAP_12-40_EOC,EOC Pattern G/G1 - supplier GB; Shikishima Asahi about 1 rpm optimum (Fuji 0.5-0.75; Mikasa 0.2-1.5; in combat lower)
