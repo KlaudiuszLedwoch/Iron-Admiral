@@ -1,4 +1,4 @@
-1.2.78-beta.752
-DIP_GG_Fixes 1.11.1991
-2026-12-01 02:21
-Pre-war fleet count only when the war starts
+1.2.78-beta.753
+DIP_GG_Fixes 1.11.1992
+2026-12-01 03:18
+Finances window cost by part in the log
