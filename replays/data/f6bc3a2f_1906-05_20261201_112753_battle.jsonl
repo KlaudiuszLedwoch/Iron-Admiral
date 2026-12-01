@@ -1,0 +1,112 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"BB BB-9 (Nghia) [china]","type":"bb","nation":"china","player":true,"tons":27025},{"id":1,"name":"CL Frundsberg (Jiujiang) [austria]","type":"cl","nation":"austria","player":false,"tons":4236},{"id":2,"name":"CL Schwechat (Elbing) [austria]","type":"cl","nation":"austria","player":false,"tons":3500},{"id":3,"name":"CL Hallein (Elbing) [austria]","type":"cl","nation":"austria","player":false,"tons":3500}]}
+{"t":0.0,"s":[[0,-8004,9133,139,0.0,0,"a"],[1,7026,-8018,316,0.0,0,"a"],[2,6674,-7643,317,0.0,0,"a"],[3,6333,-7259,318,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for austria: enemy combat tonnage 27025 t vs own 11236 t, 3 torpedo craft vs 1 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":4.1,"ev":"ai","k":"target","msg":"CL Hallein (Elbing) [austria]: no visible capital target"}
+{"t":4.1,"ev":"ai","k":"target","msg":"CL Frundsberg (Jiujiang) [austria]: no visible capital target"}
+{"t":5.0,"s":[[0,2438,-2798,139,10.8,0,"a"],[1,3564,-4068,315,7.4,0,"a"],[2,3188,-3665,318,10.5,0,"a"],[3,2848,-3279,317,10.5,0,"a"]]}
+{"t":13.6,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for austria: enemy combat tonnage 27025 t vs own 11236 t, 3 torpedo craft vs 1 targets (needed 3 per target at night)"}
+{"t":13.6,"s":[[0,2546,-2928,141,0.3,0,"a"],[1,3461,-3983,308,0.2,0,"a"],[2,3083,-3553,316,0.2,0,"a"],[3,2738,-3172,314,0.2,0,"a"]],"tp":[[2769,-3202,0]]}
+{"t":27.6,"ev":"ai","k":"massattack","msg":"CL Hallein (Elbing) [austria] (cl): massed torpedo attack - charges BB BB-9 (Nghia) [china] from 42 m (torpedoes 670 m, night); alone it would not get through, part of the attack will"}
+{"t":27.6,"ev":"ai","k":"charge","msg":"CL Hallein (Elbing) [austria]: speed check at the charge - SpeedMax(fff) 12,1, (ttt) 31,9, (tff) 31,9, (ftf) 12,1, (fft) 12,1, moving 17,6; target 9,6"}
+{"t":27.6,"ev":"ai","k":"charge","msg":"CL Hallein (Elbing) [austria] (cl) charges BB BB-9 (Nghia) [china] (bb) at 42 m, torpedo range 670 m, massed attack"}
+{"t":27.6,"ev":"ai","k":"charge","msg":"CL Frundsberg (Jiujiang) [austria]: group losses 0% since the charge began - launch at 0,8 km (75% of 1,0 km)"}
+{"t":27.6,"ev":"ai","k":"massattack","msg":"CL Frundsberg (Jiujiang) [austria] (cl): massed torpedo attack - charges BB BB-9 (Nghia) [china] from 1123 m (torpedoes 1006 m, night); alone it would not get through, part of the attack will"}
+{"t":27.6,"ev":"ai","k":"charge","msg":"CL Frundsberg (Jiujiang) [austria]: speed check at the charge - SpeedMax(fff) 9,4, (ttt) 19,3, (tff) 19,3, (ftf) 9,4, (fft) 9,4, moving 16,3; target 9,6"}
+{"t":27.6,"ev":"ai","k":"charge","msg":"CL Frundsberg (Jiujiang) [austria] (cl) charges BB BB-9 (Nghia) [china] (bb) at 1123 m, torpedo range 1006 m, massed attack"}
+{"t":27.6,"ev":"ai","k":"target","msg":"CL Frundsberg (Jiujiang) [austria]: sector starboard bow of BB BB-9 (Nghia) [china] (division 1 on this target)"}
+{"t":27.6,"ev":"ai","k":"target","msg":"CL Frundsberg (Jiujiang) [austria]: torpedo run-in to a bow launch station (0,7 km from BB BB-9 (Nghia) [china]), own speed 19,1 vs target 19,5, 23 s to the launch point"}
+{"t":27.6,"s":[[0,2728,-3132,138,5.4,0,"a"],[1,3258,-3908,290,4.4,0,"a"],[2,2957,-3349,328,4.8,0,"a"],[3,2605,-2946,330,4.8,0,"a"]],"tp":[[3035,-3506,0],[2414,-2786,0]]}
+{"t":32.7,"ev":"ai","k":"smoke","msg":"CL Hallein (Elbing) [austria]: 1 ship(s) lay a smoke screen"}
+{"t":32.7,"ev":"ai","k":"target","msg":"CL Hallein (Elbing) [austria]: sector starboard bow of BB BB-9 (Nghia) [china] (division 2 on this target)"}
+{"t":32.7,"ev":"ai","k":"smoke","msg":"CL Frundsberg (Jiujiang) [austria]: 1 ship(s) lay a smoke screen"}
+{"t":32.7,"s":[[0,2793,-3205,138,33.2,0,"a"],[1,3186,-3890,284,26.3,0,"a"],[2,2916,-3276,330,29.1,0,"a"],[3,2563,-2864,333,31.9,0,"a"]],"tp":[[2923,-3364,0]]}
+{"t":43.4,"ev":"ai","k":"target","msg":"CL Hallein (Elbing) [austria]: torpedo run-in to a bow launch station (0,5 km from BB BB-9 (Nghia) [china]), own speed 27,2 vs target 19,4, 119 s to the launch point"}
+{"t":43.4,"s":[[0,2935,-3357,136,8.2,0,"a"],[1,3041,-3871,276,5.9,0,"a"],[2,2827,-3131,327,6.8,0,"a"],[3,2482,-2679,339,7.8,0,"a"]]}
+{"t":48.7,"s":[[0,3005,-3428,135,14.4,0,"a"],[1,2964,-3864,275,11.2,0,"a"],[2,2781,-3066,324,11.4,0,"a"],[3,2453,-2584,345,14.3,0,"a"]],"tp":[[3040,-3784,0],[2898,-3232,0]]}
+{"t":56.6,"s":[[0,3114,-3534,134,6.5,0,"a"],[1,2836,-3850,277,5.3,0,"a"],[2,2703,-2964,323,5.3,0,"a"],[3,2439,-2432,360,6.5,0,"a"]],"tp":[[3075,-3470,0],[3070,-3462,0]]}
+{"t":60.8,"ev":"ai","k":"charge","msg":"CL Frundsberg (Jiujiang) [austria]: group losses 0% since the charge began - launch at 0,8 km (75% of 1,0 km)"}
+{"t":63.9,"s":[[0,3216,-3626,132,15.2,0,"a"],[1,2714,-3827,282,13.8,0,"a"],[2,2630,-2860,325,13.9,0,"a"],[3,2467,-2295,15,15.5,0,"a"]],"tp":[[3111,-3156,0]]}
+{"t":71.6,"s":[[0,3329,-3717,128,9.3,0,"a"],[1,2589,-3789,289,8.4,0,"a"],[2,2553,-2747,326,8.7,0,"a"],[3,2534,-2163,31,9.5,0,"a"]]}
+{"t":76.7,"s":[[0,3406,-3772,125,49.0,0,"a"],[1,2512,-3754,296,43.8,0,"a"],[2,2507,-2672,330,46.0,0,"a"],[3,2595,-2087,41,50.3,0,"a"]]}
+{"t":78.3,"ev":"ai","k":"target","msg":"BB BB-9 (Nghia) [china] main guns (356 mm): target CL Frundsberg (Jiujiang) [austria] (cl, dmg 0,00) instead of CL Hallein (Elbing) [austria] [1 changes]"}
+{"t":78.3,"ev":"ai","k":"target","msg":"BB BB-9 (Nghia) [china] main guns (356 mm): target CL Frundsberg (Jiujiang) [austria] (cl, dmg 0,00) instead of CL Hallein (Elbing) [austria] [2 changes]"}
+{"t":79.7,"ev":"ai","k":"charge","msg":"CL Hallein (Elbing) [austria]: group losses 0% since the charge began - launch at 0,6 km (90% of 0,7 km)"}
+{"t":81.7,"s":[[0,3486,-3823,122,11.7,0,"a"],[1,2438,-3714,301,10.3,0,"a"],[2,2465,-2593,334,10.9,0,"a"],[3,2665,-2020,51,12.0,0,"a"]]}
+{"t":86.7,"s":[[0,3568,-3868,118,11.6,0,"a"],[1,2371,-3669,305,9.9,0,"a"],[2,2432,-2513,341,10.7,0,"a"],[3,2743,-1965,59,11.8,0,"a"]]}
+{"t":87.7,"ev":"ai","k":"target","msg":"CL Frundsberg (Jiujiang) [austria]: torpedo run-in to the nearest launch point (0,7 km from BB BB-9 (Nghia) [china]), own speed 20,9 vs target 18,6, 256 s to the launch point"}
+{"t":87.7,"ev":"ai","k":"target","msg":"BB BB-9 (Nghia) [china] secondary guns (76 mm): target CL Frundsberg (Jiujiang) [austria] (cl, dmg 0,00) instead of CL Hallein (Elbing) [austria] [3 changes]"}
+{"t":87.7,"ev":"ai","k":"target","msg":"BB BB-9 (Nghia) [china] secondary guns (152 mm): target CL Frundsberg (Jiujiang) [austria] (cl, dmg 0,00) instead of CL Hallein (Elbing) [austria] [4 changes]"}
+{"t":87.7,"ev":"ai","k":"target","msg":"BB BB-9 (Nghia) [china] secondary guns (102 mm): target CL Frundsberg (Jiujiang) [austria] (cl, dmg 0,00) instead of CL Hallein (Elbing) [austria] [5 changes]"}
+{"t":87.7,"ev":"ai","k":"target","msg":"BB BB-9 (Nghia) [china] secondary guns (102 mm): target CL Frundsberg (Jiujiang) [austria] (cl, dmg 0,00) instead of CL Hallein (Elbing) [austria] [6 changes]"}
+{"t":91.7,"ev":"ai","k":"charge","msg":"CL Frundsberg (Jiujiang) [austria]: group losses 0% since the charge began - launch at 0,8 km (75% of 1,0 km)"}
+{"t":91.8,"s":[[0,3651,-3906,113,11.3,0,"a"],[1,2307,-3622,308,9.9,0,"a"],[2,2411,-2432,349,10.3,0,"a"],[3,2826,-1923,67,11.4,0,"a"]]}
+{"t":96.9,"s":[[0,3738,-3937,109,11.0,0,"a"],[1,2244,-3570,311,9.7,0,"a"],[2,2400,-2347,358,10.4,0,"a"],[3,2914,-1894,77,11.1,0,"a"]]}
+{"t":101.9,"s":[[0,3825,-3961,104,10.9,0,"a"],[1,2186,-3517,315,9.5,0,"a"],[2,2404,-2258,7,10.8,0,"a"],[3,3004,-1881,87,11.1,0,"a"]]}
+{"t":103.8,"ev":"ai","k":"target","msg":"CL Schwechat (Elbing) [austria]: torpedo run-in to the nearest launch point (0,5 km from BB BB-9 (Nghia) [china]), own speed 23,4 vs target 17,9, 316 s to the launch point"}
+{"t":106.9,"s":[[0,3912,-3978,100,10.3,0,"a"],[1,2135,-3462,320,8.7,0,"a"],[2,2423,-2170,17,10.5,0,"a"],[3,3094,-1885,98,10.4,0,"a"]]}
+{"t":111.9,"s":[[0,3999,-3989,96,10.8,0,"a"],[1,2092,-3404,326,8.8,0,"a"],[2,2456,-2086,26,11.2,0,"a"],[3,3180,-1904,108,10.9,0,"a"]]}
+{"t":117.0,"s":[[0,4086,-3994,92,10.2,0,"a"],[1,2057,-3343,334,8.2,0,"a"],[2,2502,-2009,35,10.6,0,"a"],[3,3260,-1939,119,10.2,0,"a"]]}
+{"t":117.6,"ev":"ai","k":"target","msg":"player order: BB BB-9 (Nghia) [china] all guns fire at CL Hallein (Elbing) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":122.0,"s":[[0,4171,-3993,88,10.4,0,"a"],[1,2031,-3280,342,8.2,0,"a"],[2,2558,-1938,42,11.0,0,"a"],[3,3331,-1986,129,10.4,0,"a"]]}
+{"t":124.0,"ev":"ai","k":"smoke","msg":"CL Schwechat (Elbing) [austria]: hit during the approach to BB BB-9 (Nghia) [china] at 2636 m (division damage 0,00 -> 0,08) - smoke"}
+{"t":124.0,"ev":"ai","k":"charge","msg":"CL Frundsberg (Jiujiang) [austria]: group losses 0% since the charge began - launch at 0,8 km (75% of 1,0 km)"}
+{"t":127.0,"s":[[0,4255,-3985,84,10.2,0,"a"],[1,2015,-3218,349,7.6,0,"a"],[2,2622,-1875,49,11.0,0,"a"],[3,3391,-2043,140,10.0,0,"a"]]}
+{"t":132.1,"s":[[0,4337,-3970,80,10.1,0,"a"],[1,2008,-3157,357,7.4,0,"a"],[2,2695,-1820,56,11.0,0,"a"],[3,3439,-2109,150,9.8,0,"a"]]}
+{"t":137.1,"s":[[0,4418,-3951,76,10.2,0,"a"],[1,2009,-3096,5,7.5,0,"a"],[2,2774,-1775,64,11.2,0,"a"],[3,3473,-2181,161,9.9,0,"a"]]}
+{"t":142.2,"s":[[0,4496,-3927,72,9.8,0,"a"],[1,2018,-3038,12,6.9,0,"a"],[2,2858,-1740,71,11.0,0,"a"],[3,3493,-2258,171,9.4,0,"a"]]}
+{"t":147.2,"s":[[0,4570,-3898,69,9.8,0,"a"],[1,2033,-2985,19,7.1,0,"a"],[2,2945,-1714,75,11.3,0,"a"],[3,3498,-2332,182,9.3,0,"a"]]}
+{"t":148.2,"ev":"ai","k":"target","msg":"CL Frundsberg (Jiujiang) [austria]: torpedo run-in to the nearest launch point (0,7 km from BB BB-9 (Nghia) [china]), own speed 18,6 vs target 15,9, 493 s to the launch point"}
+{"t":152.2,"s":[[0,4641,-3866,66,9.5,0,"a"],[1,2055,-2930,25,7.1,0,"a"],[2,3033,-1693,79,11.0,0,"a"],[3,3490,-2405,192,8.9,0,"a"]]}
+{"t":156.3,"ev":"ai","k":"charge","msg":"CL Frundsberg (Jiujiang) [austria]: group losses 0% since the charge began - launch at 0,8 km (75% of 1,0 km)"}
+{"t":157.2,"s":[[0,4710,-3831,63,9.4,0,"a"],[1,2083,-2879,33,7.0,0,"a"],[2,3123,-1677,81,11.1,0,"a"],[3,3470,-2474,202,8.8,0,"a"]]}
+{"t":162.3,"s":[[0,4776,-3793,60,9.2,0,"a"],[1,2115,-2835,40,6.5,0,"a"],[2,3213,-1666,84,11.1,0,"a"],[3,3437,-2537,213,8.5,0,"a"]]}
+{"t":164.4,"ev":"ai","k":"target","msg":"CL Schwechat (Elbing) [austria]: torpedo run-in to the nearest launch point (0,5 km from BB BB-9 (Nghia) [china]), own speed 20,4 vs target 15,1, 248 s to the launch point"}
+{"t":165.2,"ev":"ai","k":"target","msg":"player order: BB BB-9 (Nghia) [china] - CL Hallein (Elbing) [austria] is out of the fight, the mod picks targets again"}
+{"t":165.2,"ev":"ai","k":"target","msg":"BB BB-9 (Nghia) [china] secondary guns (152 mm): target CL Schwechat (Elbing) [austria] (cl, dmg 0,00) instead of CL Frundsberg (Jiujiang) [austria] [7 changes]"}
+{"t":165.2,"ev":"ai","k":"target","msg":"BB BB-9 (Nghia) [china] secondary guns (102 mm): target CL Schwechat (Elbing) [austria] (cl, dmg 0,00) instead of CL Frundsberg (Jiujiang) [austria] [8 changes]"}
+{"t":165.2,"ev":"ai","k":"target","msg":"BB BB-9 (Nghia) [china] secondary guns (102 mm): target CL Schwechat (Elbing) [austria] (cl, dmg 0,00) instead of CL Frundsberg (Jiujiang) [austria] [9 changes]"}
+{"t":166.9,"ev":"ai","k":"target","msg":"player order: BB BB-9 (Nghia) [china] all guns fire at CL Schwechat (Elbing) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":167.3,"ev":"sunk","id":3}
+{"t":167.3,"s":[[0,4838,-3753,57,9.0,0,"a"],[1,2154,-2794,46,7.3,0,"a"],[2,3305,-1657,86,11.3,0,"a"],[3,3399,-2590,215,8.1,0,"x"]]}
+{"t":172.3,"s":[[0,4897,-3710,55,9.0,0,"a"],[1,2201,-2754,52,8.1,0,"a"],[2,3396,-1652,87,11.4,0,"a"],[3,3366,-2638,215,7.1,0,"x"]]}
+{"t":177.4,"s":[[0,4954,-3666,52,8.7,0,"a"],[1,2256,-2714,57,8.5,0,"a"],[2,3488,-1649,89,11.2,0,"a"],[3,3335,-2682,215,6.5,0,"x"]]}
+{"t":182.4,"s":[[0,5007,-3621,50,8.4,0,"a"],[1,2319,-2676,60,9.0,0,"a"],[2,3580,-1648,90,11.1,0,"a"],[3,3307,-2722,215,6.0,0,"x"]]}
+{"t":187.4,"s":[[0,5057,-3574,48,8.2,0,"a"],[1,2385,-2639,62,9.2,0,"a"],[2,3672,-1648,90,11.1,0,"a"],[3,3280,-2760,215,5.6,0,"x"]]}
+{"t":188.6,"ev":"ai","k":"charge","msg":"CL Frundsberg (Jiujiang) [austria]: group losses 33% since the charge began - launch at 0,8 km (80% of 1,0 km)"}
+{"t":192.4,"s":[[0,5105,-3527,45,8.0,0,"a"],[1,2454,-2606,66,9.0,0,"a"],[2,3764,-1650,92,10.8,0,"a"],[3,3256,-2794,215,5.1,0,"x"]]}
+{"t":197.5,"s":[[0,5151,-3479,43,7.6,0,"a"],[1,2523,-2578,70,8.7,0,"a"],[2,3855,-1654,94,10.5,0,"a"],[3,3236,-2823,215,4.4,0,"x"]]}
+{"t":202.5,"s":[[0,5193,-3431,42,7.6,0,"a"],[1,2595,-2554,73,9.4,0,"a"],[2,3943,-1661,96,10.7,0,"a"],[3,3218,-2848,215,3.6,0,"x"]]}
+{"t":207.6,"s":[[0,5233,-3383,40,7.7,0,"a"],[1,2673,-2532,76,10.0,0,"a"],[2,4031,-1672,98,10.8,0,"a"],[3,3204,-2868,215,3.0,0,"x"]]}
+{"t":208.7,"ev":"ai","k":"target","msg":"CL Frundsberg (Jiujiang) [austria]: torpedo run-in to the nearest launch point (0,7 km from BB BB-9 (Nghia) [china]), own speed 14,9 vs target 12,6, 392 s to the launch point"}
+{"t":212.6,"s":[[0,5271,-3334,38,7.1,0,"a"],[1,2757,-2512,77,10.0,0,"a"],[2,4117,-1686,101,10.0,0,"a"],[3,3192,-2885,215,2.5,0,"x"]]}
+{"t":217.6,"s":[[0,5306,-3285,37,7.3,0,"a"],[1,2845,-2493,78,11.2,0,"a"],[2,4202,-1704,104,10.5,0,"a"],[3,3183,-2898,215,2.0,0,"x"]]}
+{"t":220.9,"ev":"ai","k":"charge","msg":"CL Frundsberg (Jiujiang) [austria]: group losses 33% since the charge began - launch at 0,8 km (80% of 1,0 km)"}
+{"t":222.6,"s":[[0,5339,-3236,35,7.4,0,"a"],[1,2932,-2476,80,11.0,0,"a"],[2,4284,-1725,105,10.5,0,"a"],[3,3176,-2907,215,1.4,0,"x"]]}
+{"t":227.6,"ev":"withdraw","id":2}
+{"t":227.6,"s":[[0,5371,-3186,34,7.2,0,"a"],[1,3018,-2463,82,10.5,0,"a"],[2,4365,-1746,105,10.2,0,"r"],[3,3173,-2913,215,0.8,0,"x"]]}
+{"t":232.7,"s":[[0,5402,-3134,33,7.3,0,"a"],[1,3106,-2452,83,10.9,0,"a"],[2,4446,-1766,103,10.1,0,"r"],[3,3172,-2914,215,0.2,0,"x"]]}
+{"t":237.8,"s":[[0,5432,-3082,32,6.7,0,"a"],[1,3197,-2442,84,10.1,0,"a"],[2,4526,-1784,102,8.9,0,"r"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":238.4,"ev":"ai","k":"target","msg":"player order: BB BB-9 (Nghia) [china] - CL Schwechat (Elbing) [austria] is out of the fight, the mod picks targets again"}
+{"t":242.8,"ev":"sunk","id":2}
+{"t":242.8,"s":[[0,5460,-3029,30,7.2,0,"a"],[1,3287,-2432,84,10.8,0,"a"],[2,4598,-1799,102,9.2,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":247.9,"s":[[0,5487,-2976,29,7.0,0,"a"],[1,3377,-2422,84,10.6,0,"a"],[2,4666,-1813,102,8.4,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":248.1,"ev":"ai","k":"target","msg":"player order: BB BB-9 (Nghia) [china] all guns fire at CL Frundsberg (Jiujiang) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":253.0,"s":[[0,5514,-2921,28,7.8,0,"a"],[1,3470,-2412,83,12.0,0,"a"],[2,4727,-1826,102,7.4,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":258.1,"s":[[0,5540,-2868,26,6.9,0,"a"],[1,3557,-2399,81,10.2,0,"a"],[2,4787,-1838,102,7.4,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":263.1,"s":[[0,5563,-2815,25,7.1,0,"a"],[1,3641,-2383,77,10.4,0,"a"],[2,4841,-1850,102,6.7,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":268.2,"s":[[0,5586,-2761,23,7.0,0,"a"],[1,3724,-2360,72,10.3,0,"a"],[2,4890,-1860,102,6.1,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":269.2,"ev":"ai","k":"charge","msg":"CL Frundsberg (Jiujiang) [austria]: group losses 67% since the charge began - launch at 0,9 km (90% of 1,0 km)"}
+{"t":269.2,"ev":"ai","k":"target","msg":"CL Frundsberg (Jiujiang) [austria]: torpedo run-in to the nearest launch point (0,8 km from BB BB-9 (Nghia) [china]), own speed 12,2 vs target 11,5, 283 s to the launch point"}
+{"t":273.3,"s":[[0,5606,-2707,22,6.9,0,"a"],[1,3801,-2331,67,9.8,0,"a"],[2,4935,-1870,103,5.5,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":278.3,"s":[[0,5623,-2653,20,6.8,0,"a"],[1,3873,-2296,62,9.5,0,"a"],[2,4974,-1878,103,4.8,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":283.3,"ev":"withdraw","id":1}
+{"t":283.3,"s":[[0,5639,-2600,18,6.7,0,"a"],[1,3940,-2258,58,9.4,0,"r"],[2,5008,-1885,103,4.2,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":288.3,"s":[[0,5652,-2546,16,6.8,0,"a"],[1,4003,-2215,55,9.3,0,"r"],[2,5037,-1891,104,3.7,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":292.6,"ev":"ai","k":"target","msg":"player order: BB BB-9 (Nghia) [china] - CL Frundsberg (Jiujiang) [austria] is out of the fight, the mod picks targets again"}
+{"t":293.4,"ev":"sunk","id":1}
+{"t":293.4,"s":[[0,5664,-2491,14,6.8,0,"a"],[1,4060,-2174,55,8.3,0,"x"],[2,5061,-1896,105,3.0,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":298.4,"s":[[0,5675,-2436,13,6.8,0,"a"],[1,4114,-2136,55,8.0,0,"x"],[2,5081,-1900,105,2.4,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":303.4,"s":[[0,5684,-2381,11,6.8,0,"a"],[1,4164,-2101,55,7.4,0,"x"],[2,5095,-1903,106,1.8,0,"x"],[3,3172,-2914,215,0.0,0,"x"]]}
+{"t":308.5,"s":[[0,5691,-2325,9,6.9,0,"a"],[1,4210,-2068,55,6.9,0,"x"],[2,5105,-1905,107,1.2,0,"x"],[3,3172,-2914,216,0.0,0,"x"]]}
+{"t":313.5,"s":[[0,5697,-2269,8,6.9,0,"a"],[1,4252,-2038,55,6.3,0,"x"],[2,5110,-1906,109,0.6,0,"x"],[3,3172,-2914,216,0.0,0,"x"]]}
+{"t":316.6,"ev":"end"}
