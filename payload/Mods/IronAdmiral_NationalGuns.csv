@@ -16,3 +16,6 @@ france,6.5,1,1894,54.9,770,3,navweaps WNFR_65-45_m1893,Models 1891/1893 (cruiser
 france,6.5,2,1900,54.9,865,3,navweaps WNFR_65-45_m1893,Models 1893-1896 and 1893-1896M (Iena Suffren Republique); APC 54.9 kg
 italy,6.0,4,1928,49.6,850,4,navweaps WNIT_6-53_m1926,Ansaldo 1926 (Da Barbiano); APC 49.6 kg; mv 1000 designed reduced to 850; OTO 1929 (1930) 5-8 rpm not used for this row
 italy,6.0,5,1940,49.6,910,4.5,navweaps WNIT_6-55_m1936,Ansaldo 1934 (Littorio) and OTO 1936 (Garibaldi); page 4-5 rpm; middle
+russia,6.0,1,1892,41.4,792.5,7,navweaps WNRussian_6-45_m1892,Canet licence (Obukhov); 7 rpm Bayan casemates (page N/A for other mounts); mv of HE mod 1907 (no AP mv given)
+russia,4.7,1,1892,20.47,823,13.5,navweaps WNRussian_47-45_m1892,Canet licence (OSZ Perm); AP old model 20.47 kg 823 m/s; page 12-15 rpm; middle
+italy,6.0,1,1892,45.3,670,6,navweaps WNBR_6-40_mk1,Armstrong/EOC Patterns Y and Z (Umberto; Garibaldi-class secondaries) - supplier GB; mv with Cord; page 5-7 rpm; middle
