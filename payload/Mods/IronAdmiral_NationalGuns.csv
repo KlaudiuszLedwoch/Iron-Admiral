@@ -36,3 +36,6 @@ britain,15.0,3,1915,871,752,2,navweaps WNBR_15-42_mk1,Mark I (Queen Elizabeth Ro
 usa,16.0,5,1941,1225,701,2,navweaps WNUS_16-45_mk6,Mark 6 (North Carolina South Dakota); AP Mk 8 super-heavy
 britain,16.0,4,1927,929,788,1.5,navweaps WNBR_16-45_mk1,Mark I (Nelson Rodney); APC Mk IB
 britain,14.0,5,1940,721.2,757,2,navweaps WNBR_14-45_mk7,Mark VII (King George V); new gun mv
+britain,12.0,3,1910,389.8,869,1.5,navweaps WNBR_12-50_mk11,Marks XI XI* XII (St Vincent Neptune Colossus); APC Mk VIa
+britain,12.0,1,1895,386,716,0.86,navweaps WNBR_12-35_mk8,Mark VIII (Majestic); Canopus 1.33 rpm while ready rounds last
+usa,12.0,1,1896,394.6,640,0.3,navweaps WNUS_12-35_mk1,Mark 1/2 (Texas Iowa); 0.2-0.4 rpm in 1890s (midpoint); ~2 rpm in 1900s
