@@ -1,0 +1,13 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"DD McCormick (Filler-B) [usa]","type":"dd","nation":"usa","player":true,"tons":1681},{"id":1,"name":"DD Babbitt (Filler-B) [usa]","type":"dd","nation":"usa","player":true,"tons":1681},{"id":2,"name":"CL Satellit (Vöcklabruck) [austria]","type":"cl","nation":"austria","player":false,"tons":2904}]}
+{"t":0.0,"s":[[0,-7144,986,74,0.0,0,"a"],[1,-7630,845,76,0.0,0,"a"],[2,3816,-3977,358,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for austria: enemy combat tonnage 3362 t vs own 2904 t, 1 torpedo craft vs 0 targets (needed 4 per target by day)"}
+{"t":0.0,"ev":"ai","k":"scatter","msg":"austria: own salvo 11.3 range 5663 m torpedoes 670 m speed 10.6 (1 ships, 2904 t) vs enemy salvo 20.5 range 12032 m torpedoes 17001 m speed 15.4 (2 ships, 3362 t) - enemy better in guns True, torpedoes True, speed True -"}
+{"t":0.0,"ev":"ai","k":"scatter","msg":"austria: lost 0% of its force without an answer - 1 division(s) scatter on separate bearings"}
+{"t":0.0,"ev":"ai","k":"withdraw","msg":"CL Satellit (Vöcklabruck) [austria]: withdrawing with loaded tubes - 1 ship(s) fire torpedoes at the pursuer at the edge of range (torpedoes 0.7 km)"}
+{"t":0.0,"ev":"ai","k":"scatter","msg":"CL Satellit (Vöcklabruck) [austria]: scattering - no chance against this enemy"}
+{"t":5.0,"s":[[0,-6952,1042,74,28.1,0,"a"],[1,-7477,885,75,22.5,0,"a"],[2,-6468,562,359,6.1,0,"a"]]}
+{"t":10.0,"s":[[0,-6731,1107,74,33.0,0,"a"],[1,-7299,933,75,26.4,0,"a"],[2,-6468,626,1,9.7,0,"a"]],"tp":[[-6671,844,1],[-6662,855,1],[-6639,861,1],[-6662,860,1]]}
+{"t":15.0,"ev":"sunk","id":2}
+{"t":15.0,"s":[[0,-6511,1171,74,28.1,0,"a"],[1,-7122,983,74,22.4,0,"a"],[2,-6466,695,3,8.5,0,"x"]]}
+{"t":20.0,"s":[[0,-6290,1236,74,27.9,0,"a"],[1,-6945,1034,74,22.3,0,"a"],[2,-6462,761,3,8.0,0,"x"]]}
+{"t":22.9,"ev":"end"}
