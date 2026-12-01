@@ -38,7 +38,8 @@ prize = 戦闘終了後: {text}。
 
 sighted = 檣楼見張: 「水平線に煤煙――距離{km}キロ! {cls}艦、まだ識別できず!」
 sighted = 見張所: 「艦影見ゆ、{km}キロ――{cls}艦、旗は見えず!」
-sighted = 哨戒線より信号: 「{cls}の不明艦、{km}キロ、接近中。」
+sighted = 哨戒線より信号: 「{cls}の不明艦、{km}キロ、接近中。」
+sighted.air = 航空機より報告: 「艦種{cls}の不明艦、我が艦隊より{km} km - 国籍未確認。」
 id.wrong = 測距儀: 「見えた――{rep}ではない、{type}{s}だ! {km}キロ。」
 id.wrong = 艦橋: 「報告訂正――{rep}と思われたのは{s}、{type}なり!」
 id.ok = 見張員: 「識別完了――{type}{s}、{km}キロ!」

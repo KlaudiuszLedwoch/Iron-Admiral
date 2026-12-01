@@ -38,7 +38,8 @@ prize = Na het gevecht: {text}.
 
 sighted = Uitkijk in de mast: "Rook aan de horizon - {km} km! Een {cls} schip, nog niet te herkennen!"
 sighted = Kraaiennest: "Schip in zicht, {km} km - een {cls} schip, geen vlag te zien!"
-sighted = Sein van de verkenningslinie: "Onbekend {cls} schip, {km} km, komt naderbij."
+sighted = Sein van de verkenningslinie: "Onbekend {cls} schip, {km} km, komt naderbij."
+sighted.air = Luchtmelding: "Onbekend {cls} schip, {km} km van onze schepen - vlag nog niet zichtbaar."
 id.wrong = Afstandsmeter: "Nu hebben we haar - dat is geen {rep}, dat is {s}, een {type}! {km} km."
 id.wrong = Brug: "Correctie op de melding - wat we voor een {rep} hielden, is in werkelijkheid {s}, een {type}!"
 id.ok = Uitkijk: "Herkend - {type} {s}, {km} km!"

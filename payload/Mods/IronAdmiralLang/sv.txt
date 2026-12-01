@@ -38,7 +38,8 @@ prize = Efter striden: {text}.
 
 sighted = Utkik i masten: "Rök vid horisonten - {km} km! Ett {cls} fartyg, kan inte urskilja henne än!"
 sighted = Mastkorgen: "Fartyg i sikte, {km} km - ett {cls} fartyg, ingen flagga synlig!"
-sighted = Signal från spaningslinjen: "Okänt {cls} fartyg, {km} km, närmar sig."
+sighted = Signal från spaningslinjen: "Okänt {cls} fartyg, {km} km, närmar sig."
+sighted.air = Flygrapport: "Okänt {cls} fartyg, {km} km från våra fartyg - ingen flagga synlig ännu."
 id.wrong = Avståndsmätaren: "Nu har vi henne - hon är inte av typen {rep}, det är {s}, av typen {type}! {km} km."
 id.wrong = Bryggan: "Rättelse till rapporten - det som rapporterades som {rep} är i själva verket {s}, av typen {type}!"
 id.ok = Utkik: "Identifierad - {s}, {type}, {km} km!"

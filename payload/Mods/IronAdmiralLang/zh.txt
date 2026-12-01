@@ -38,7 +38,8 @@ prize = 战后：{text}。
 
 sighted = 桅顶瞭望：“海平线上有煤烟——{km}公里！一艘{cls}舰，还看不清！”
 sighted = 桅盘瞭望：“发现舰船，{km}公里——{cls}舰，看不见旗号！”
-sighted = 侦察线发来信号：“不明{cls}舰，{km}公里，正在接近。”
+sighted = 侦察线发来信号：“不明{cls}舰，{km}公里，正在接近。”
+sighted.air = 航空报告："不明{cls}舰船，距我舰{km}公里——尚未看清旗号。"
 id.wrong = 测距仪：“看清了——不是{rep}，是{type}{s}！{km}公里。”
 id.wrong = 舰桥：“更正报告——那艘{rep}其实是{s}，一艘{type}！”
 id.ok = 瞭望兵：“已识别——{type}{s}，{km}公里！”

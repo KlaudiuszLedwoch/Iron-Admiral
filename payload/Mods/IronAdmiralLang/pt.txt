@@ -38,7 +38,8 @@ prize = Depois da batalha: {text}.
 
 sighted = Vigia do cesto da gávea: "Fumo no horizonte - {km} km! Um navio de {cls} tonelagem, ainda não se distingue!"
 sighted = Cesto da gávea: "Navio à vista, {km} km - {cls} tonelagem, sem bandeira visível!"
-sighted = Sinal da linha de exploração: "Navio desconhecido de {cls} tonelagem, {km} km, a aproximar-se."
+sighted = Sinal da linha de exploração: "Navio desconhecido de {cls} tonelagem, {km} km, a aproximar-se."
+sighted.air = Relatório aéreo: "Navio {cls} desconhecido a {km} km dos nossos navios - bandeira ainda não visível."
 id.wrong = Telémetro: "Já o temos - não é um {rep}, é o {type} {s}! {km} km."
 id.wrong = Ponte: "Correção ao relatório - o {rep} é na verdade {s}, um {type}!"
 id.ok = Vigia: "Identificado - {type} {s}, {km} km!"

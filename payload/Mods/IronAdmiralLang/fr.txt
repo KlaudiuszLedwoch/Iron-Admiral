@@ -38,7 +38,8 @@ prize = Après le combat : {text}.
 
 sighted = Vigie de la hune : "Fumée à l'horizon - {km} km ! Un bâtiment de {cls} tonnage, impossible de l'identifier encore !"
 sighted = Nid-de-pie : "Navire en vue, {km} km - {cls} tonnage, aucun pavillon visible !"
-sighted = Signal de la ligne d'éclairage : "Bâtiment inconnu de {cls} tonnage, {km} km, en rapprochement."
+sighted = Signal de la ligne d'éclairage : "Bâtiment inconnu de {cls} tonnage, {km} km, en rapprochement."
+sighted.air = Rapport aérien : "Navire {cls} inconnu, à {km} km de nos bâtiments - pavillon encore invisible."
 id.wrong = Télémètre : "On le tient - ce n'est pas un {rep}, c'est le {type} {s} ! {km} km."
 id.wrong = Passerelle : "Rectificatif - le {rep} est en réalité {s}, un {type} !"
 id.ok = Vigie : "Identifié - {type} {s}, {km} km !"

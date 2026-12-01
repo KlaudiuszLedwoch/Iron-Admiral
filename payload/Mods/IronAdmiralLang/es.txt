@@ -38,7 +38,8 @@ prize = Tras la batalla: {text}.
 
 sighted = Vigía de la cofa: "¡Humo en el horizonte - {km} km! ¡Un buque de {cls} tonelaje, aún no se distingue!"
 sighted = Cofa: "¡Buque a la vista, {km} km - {cls} tonelaje, sin pabellón visible!"
-sighted = Señal de la línea de exploración: "Buque desconocido de {cls} tonelaje, {km} km, acercándose."
+sighted = Señal de la línea de exploración: "Buque desconocido de {cls} tonelaje, {km} km, acercándose."
+sighted.air = Informe aéreo: "Buque {cls} desconocido a {km} km de nuestros buques - aún sin pabellón visible."
 id.wrong = Telémetro: "¡Ya lo tenemos - no es un {rep}, es el {type} {s}! {km} km."
 id.wrong = Puente: "¡Corrección al parte - el {rep} es en realidad {s}, un {type}!"
 id.ok = Vigía: "¡Identificado - {type} {s}, {km} km!"

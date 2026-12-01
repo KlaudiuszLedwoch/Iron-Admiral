@@ -38,7 +38,8 @@ prize = Dopo la battaglia: {text}.
 
 sighted = Vedetta in coffa: "Fumo all'orizzonte - {km} km! Una nave di {cls} tonnellaggio, non si riconosce ancora!"
 sighted = Nido di corvo: "Nave in vista, {km} km - {cls} tonnellaggio, nessuna bandiera visibile!"
-sighted = Segnale dalla linea esplorante: "Nave sconosciuta di {cls} tonnellaggio, {km} km, in avvicinamento."
+sighted = Segnale dalla linea esplorante: "Nave sconosciuta di {cls} tonnellaggio, {km} km, in avvicinamento."
+sighted.air = Rapporto aereo: "Nave {cls} sconosciuta, a {km} km dalle nostre navi - bandiera non ancora visibile."
 id.wrong = Telemetro: "Ora la vediamo bene - altro che {rep}, è {s}, tipo {type}! {km} km."
 id.wrong = Plancia: "Rettifica - il bersaglio segnalato come {rep} è in realtà {s}, tipo {type}!"
 id.ok = Vedetta: "Identificata - {type} {s}, {km} km!"

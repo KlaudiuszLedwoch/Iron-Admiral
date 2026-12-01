@@ -38,7 +38,8 @@ prize = After the battle: {text}.
 
 sighted = Masthead lookout: "Smoke on the horizon - {km} km! A {cls} ship, can't make her out yet!"
 sighted = Crow's nest: "Ship in sight, {km} km - {cls}, no colours visible!"
-sighted = Signal from the scouting line: "Unknown {cls} ship, {km} km, closing."
+sighted = Signal from the scouting line: "Unknown {cls} ship, {km} km, closing."
+sighted.air = Air report: "Unknown {cls} ship, {km} km from our ships - no colours visible yet."
 id.wrong = Range-finder: "Got her now - she's no {rep}, she's the {type} {s}! {km} km."
 id.wrong = Bridge: "Correction to the report - the {rep} is in fact {s}, a {type}!"
 id.ok = Lookout: "Identified - {type} {s}, {km} km!"

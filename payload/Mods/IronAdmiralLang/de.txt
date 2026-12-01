@@ -37,7 +37,8 @@ prize = Nach dem Gefecht: {text}.
 
 sighted = Ausguck im Mars: "Rauch am Horizont - {km} km! Ein {cls} Schiff, noch nicht auszumachen!"
 sighted = Krähennest: "Schiff in Sicht, {km} km - {cls} Schiff, keine Flagge zu erkennen!"
-sighted = Meldung der Aufklärungslinie: "Unbekanntes {cls} Schiff, {km} km, kommt näher."
+sighted = Meldung der Aufklärungslinie: "Unbekanntes {cls} Schiff, {km} km, kommt näher."
+sighted.air = Meldung der Flieger: "Unbekanntes {cls} Schiff, {km} km von unseren Schiffen - Flagge noch nicht erkennbar."
 id.wrong = Entfernungsmesser: "Jetzt haben wir sie - das ist kein {rep}, das ist {s}, {type}! {km} km."
 id.wrong = Brücke: "Berichtigung zur Meldung - der {rep} ist in Wahrheit {s}, ein {type}!"
 id.ok = Ausguck: "Erkannt - {type} {s}, {km} km!"
