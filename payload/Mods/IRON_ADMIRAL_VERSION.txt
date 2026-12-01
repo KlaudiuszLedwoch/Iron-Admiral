@@ -1,4 +1,4 @@
-1.2.78-beta.785
-DIP_GG_Fixes 1.11.2028
-2026-12-01 22:25
-FIX: AI SHIPBUILDING EXPENSES ERROR
+1.2.78-beta.786
+DIP_GG_Fixes 1.11.2029
+2026-12-01 22:26
+Finances window diagnostics 2
