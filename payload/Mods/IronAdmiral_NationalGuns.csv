@@ -32,3 +32,6 @@ germany,11.0,3,1911,302,880,3,navweaps WNGER_11-50_skc09,SK L/50 (Moltke Seydlit
 germany,11.0,2,1904,240.7,820,2,navweaps WNGER_11-40_skc04,SK L/40 (Braunschweig Deutschland 1904)
 germany,11.0,1,1893,240.7,820,0.5,navweaps WNGER_11-40_skc90,MRK L/40 (Kurfuerst Friedrich Wilhelm)
 japan,12.0,2,1900,386,732,1,navweaps WNJAP_12-40_EOC,EOC Pattern G/G1 - supplier GB; Shikishima Asahi about 1 rpm optimum (Fuji 0.5-0.75; Mikasa 0.2-1.5; in combat lower)
+britain,15.0,3,1915,871,752,2,navweaps WNBR_15-42_mk1,Mark I (Queen Elizabeth Royal Sovereign Hood); WWI 4crh APC
+usa,16.0,5,1941,1225,701,2,navweaps WNUS_16-45_mk6,Mark 6 (North Carolina South Dakota); AP Mk 8 super-heavy
+britain,16.0,4,1927,929,788,1.5,navweaps WNBR_16-45_mk1,Mark I (Nelson Rodney); APC Mk IB
