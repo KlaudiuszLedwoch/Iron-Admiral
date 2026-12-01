@@ -11,3 +11,8 @@ austria,9.45,3,1909,215,800,2.5,navweaps WNAust_945-45,Skoda (Radetzky)
 austria,12.0,3,1910,450,800,1.5,navweaps WNAust_12-45,Skoda; 3 in the first minute then 1-2; middle of 1-2
 austria,5.9,3,1912,45.5,880,6,navweaps WNAust_59-50_Skoda,Skoda K10 (Tegetthoff)
 russia,12.0,3,1910,470.9,762,1.8,navweaps WNRussian_12-52_m1907,Gangut 1.8 (Imperatritsa Maria 3)
+france,5.46,3,1913,36.5,830,5.5,navweaps WNFR_55-55_m1910,Courbet Bretagne; page 5-6 rpm; middle; SAP mv page 830 m/s vs 2923 fps (891 m/s) - inconsistent
+france,6.5,1,1894,54.9,770,3,navweaps WNFR_65-45_m1893,Models 1891/1893 (cruisers); APC 54.9 kg
+france,6.5,2,1900,54.9,865,3,navweaps WNFR_65-45_m1893,Models 1893-1896 and 1893-1896M (Iena Suffren Republique); APC 54.9 kg
+italy,6.0,4,1928,49.6,850,4,navweaps WNIT_6-53_m1926,Ansaldo 1926 (Da Barbiano); APC 49.6 kg; mv 1000 designed reduced to 850; OTO 1929 (1930) 5-8 rpm not used for this row
+italy,6.0,5,1940,49.6,910,4.5,navweaps WNIT_6-55_m1936,Ansaldo 1934 (Littorio) and OTO 1936 (Garibaldi); page 4-5 rpm; middle
