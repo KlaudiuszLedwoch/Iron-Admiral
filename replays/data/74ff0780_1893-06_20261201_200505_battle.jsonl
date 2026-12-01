@@ -1,0 +1,410 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL CL-2309 (Emden) [germany]","type":"cl","nation":"germany","player":true,"tons":5000},{"id":1,"name":"CL CL-1318 (Emden) [germany]","type":"cl","nation":"germany","player":true,"tons":5000},{"id":2,"name":"BB Languedoc (Shinano) [france]","type":"bb","nation":"france","player":false,"tons":8235}]}
+{"t":0.0,"s":[[0,5802,-3244,305,0.0,0,"a"],[1,5361,-2932,305,0.0,0,"a"],[2,-2787,5473,148,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france]: no visible capital target"}
+{"t":5.1,"s":[[0,5734,-3195,305,12.5,0,"a"],[1,5220,-2833,306,15.6,0,"a"],[2,-2768,5442,147,3.4,0,"a"]]}
+{"t":10.1,"s":[[0,5621,-3116,305,16.6,0,"a"],[1,5083,-2729,310,20.8,0,"a"],[2,-2746,5410,145,4.8,0,"a"]]}
+{"t":15.2,"s":[[0,5508,-3036,306,16.9,0,"a"],[1,4957,-2610,317,21.1,0,"a"],[2,-2722,5376,142,5.1,0,"a"]]}
+{"t":20.3,"s":[[0,5399,-2956,307,16.3,0,"a"],[1,4846,-2482,321,20.4,0,"a"],[2,-2695,5344,139,5.1,0,"a"]]}
+{"t":25.3,"s":[[0,5293,-2875,308,15.9,0,"a"],[1,4741,-2353,320,19.9,0,"a"],[2,-2667,5312,137,5.1,0,"a"]]}
+{"t":30.4,"s":[[0,5190,-2791,310,14.2,0,"a"],[1,4631,-2229,316,17.7,0,"a"],[2,-2637,5281,136,4.6,0,"a"]]}
+{"t":35.4,"s":[[0,5092,-2706,311,8.7,0,"a"],[1,4520,-2110,316,10.8,0,"a"],[2,-2608,5250,136,2.8,0,"a"]]}
+{"t":38.1,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,00) instead of none [1 changes]"}
+{"t":38.1,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,00) instead of none [2 changes]"}
+{"t":38.1,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,00) instead of none [3 changes]"}
+{"t":38.1,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,00) instead of none [4 changes]"}
+{"t":40.4,"s":[[0,4996,-2620,313,27.4,0,"a"],[1,4415,-1989,316,34.1,0,"a"],[2,-2578,5219,138,9.3,0,"a"]]}
+{"t":45.5,"s":[[0,4905,-2532,314,15.4,0,"a"],[1,4313,-1867,316,19.2,0,"a"],[2,-2549,5185,140,5.4,0,"a"]]}
+{"t":50.5,"s":[[0,4815,-2442,316,15.2,0,"a"],[1,4212,-1746,316,19.0,0,"a"],[2,-2521,5149,143,5.6,0,"a"]]}
+{"t":55.6,"s":[[0,4731,-2353,317,14.1,0,"a"],[1,4124,-1617,316,17.9,0,"a"],[2,-2493,5110,146,5.5,0,"a"]]}
+{"t":60.0,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,00) instead of none [5 changes]"}
+{"t":60.0,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,00) instead of none [6 changes]"}
+{"t":60.0,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,00) instead of none [7 changes]"}
+{"t":60.0,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,00) instead of none [8 changes]"}
+{"t":60.6,"s":[[0,4649,-2264,318,15.0,0,"a"],[1,4038,-1492,316,19.0,0,"a"],[2,-2466,5069,148,6.2,0,"a"]]}
+{"t":65.7,"s":[[0,4571,-2173,320,8.7,0,"a"],[1,3952,-1368,316,11.0,0,"a"],[2,-2439,5025,150,3.8,0,"a"]]}
+{"t":70.7,"s":[[0,4498,-2080,322,6.1,0,"a"],[1,3862,-1254,316,7.5,0,"a"],[2,-2414,4980,151,2.7,0,"a"]]}
+{"t":75.7,"s":[[0,4428,-1989,323,4.6,0,"a"],[1,3780,-1139,316,5.7,0,"a"],[2,-2389,4934,152,2.1,0,"a"]]}
+{"t":80.8,"s":[[0,4359,-1899,323,13.8,0,"a"],[1,3702,-1023,316,16.9,0,"a"],[2,-2364,4887,152,6.4,0,"a"]]}
+{"t":85.9,"s":[[0,4291,-1808,323,14.4,0,"a"],[1,3620,-912,316,17.7,0,"a"],[2,-2340,4840,153,6.8,0,"a"]]}
+{"t":90.9,"s":[[0,4224,-1719,323,13.4,0,"a"],[1,3543,-798,316,16.5,0,"a"],[2,-2316,4792,154,6.4,0,"a"]]}
+{"t":95.1,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france]: no visible capital target"}
+{"t":96.0,"s":[[0,4158,-1630,323,12.9,0,"a"],[1,3459,-689,316,16.1,0,"a"],[2,-2293,4743,155,6.3,0,"a"]]}
+{"t":101.0,"s":[[0,4092,-1541,323,13.4,0,"a"],[1,3378,-581,316,16.4,0,"a"],[2,-2271,4693,157,6.6,0,"a"]]}
+{"t":106.4,"s":[[0,4019,-1443,323,8.1,0,"a"],[1,3288,-466,316,9.7,0,"a"],[2,-2248,4637,158,4.0,0,"a"]]}
+{"t":111.5,"s":[[0,3948,-1348,323,14.4,0,"a"],[1,3205,-357,316,16.5,0,"a"],[2,-2228,4583,160,7.1,0,"a"]]}
+{"t":116.5,"s":[[0,3875,-1250,323,15.0,0,"a"],[1,3123,-248,316,16.6,0,"a"],[2,-2208,4527,161,7.3,0,"a"]]}
+{"t":121.6,"s":[[0,3801,-1152,323,14.9,0,"a"],[1,3038,-146,314,15.8,0,"a"],[2,-2189,4469,162,7.3,0,"a"]]}
+{"t":126.6,"s":[[0,3726,-1054,322,14.1,0,"a"],[1,2949,-59,308,14.1,0,"a"],[2,-2171,4412,163,6.9,0,"a"]]}
+{"t":131.7,"s":[[0,3650,-957,321,15.0,0,"a"],[1,2854,19,304,14.9,0,"a"],[2,-2154,4354,164,7.4,0,"a"]]}
+{"t":136.8,"s":[[0,3572,-862,320,21.0,0,"a"],[1,2753,87,299,20.8,0,"a"],[2,-2138,4295,165,10.4,0,"a"]]}
+{"t":141.8,"s":[[0,3492,-770,318,13.4,0,"a"],[1,2650,153,296,13.4,0,"a"],[2,-2124,4236,166,6.7,0,"a"]]}
+{"t":146.9,"s":[[0,3407,-679,316,35.9,0,"a"],[1,2540,209,292,35.6,0,"a"],[2,-2109,4176,167,17.7,0,"a"]]}
+{"t":152.6,"s":[[0,3307,-578,314,8.1,0,"a"],[1,2413,263,287,7.9,0,"a"],[2,-2094,4107,168,4.0,0,"a"]]}
+{"t":157.6,"s":[[0,3212,-491,312,16.0,0,"a"],[1,2296,301,284,15.1,0,"a"],[2,-2081,4046,168,7.8,0,"a"]]}
+{"t":162.6,"s":[[0,3111,-404,309,19.1,0,"a"],[1,2176,335,281,17.7,0,"a"],[2,-2068,3983,169,9.2,0,"a"]]}
+{"t":167.7,"s":[[0,3004,-321,307,16.6,0,"a"],[1,2054,361,279,15.2,0,"a"],[2,-2057,3918,170,8.0,0,"a"]]}
+{"t":172.7,"s":[[0,2890,-240,304,16.9,0,"a"],[1,1929,383,276,15.2,0,"a"],[2,-2046,3852,171,8.0,0,"a"]]}
+{"t":177.8,"s":[[0,2771,-165,301,18.2,0,"a"],[1,1804,401,275,16.5,0,"a"],[2,-2036,3786,172,8.7,0,"a"]]}
+{"t":183.6,"s":[[0,2632,-85,298,17.3,0,"a"],[1,1660,422,277,15.8,0,"a"],[2,-2026,3711,173,8.2,0,"a"]]}
+{"t":188.6,"s":[[0,2510,-22,296,22.9,0,"a"],[1,1538,452,284,20.7,0,"a"],[2,-2019,3646,175,10.8,0,"a"]]}
+{"t":193.6,"s":[[0,2388,37,296,16.3,0,"a"],[1,1426,495,291,14.3,0,"a"],[2,-2014,3582,176,7.7,0,"a"]]}
+{"t":198.7,"s":[[0,2268,94,296,15.9,0,"a"],[1,1324,548,297,13.7,0,"a"],[2,-2010,3518,177,7.7,0,"a"]]}
+{"t":203.8,"s":[[0,2148,152,296,15.5,0,"a"],[1,1224,611,302,13.8,0,"a"],[2,-2008,3454,179,7.5,0,"a"]]}
+{"t":208.8,"s":[[0,2032,210,297,16.0,0,"a"],[1,1130,683,307,14.9,0,"a"],[2,-2008,3391,180,7.8,0,"a"]]}
+{"t":213.8,"s":[[0,1919,270,298,15.0,0,"a"],[1,1038,765,311,14.6,0,"a"],[2,-2009,3328,182,7.4,0,"a"]]}
+{"t":218.9,"s":[[0,1809,331,300,15.0,0,"a"],[1,949,852,314,15.0,0,"a"],[2,-2012,3265,184,7.5,0,"a"]]}
+{"t":224.5,"s":[[0,1691,401,302,7.3,0,"a"],[1,855,953,317,7.3,0,"a"],[2,-2020,3198,188,3.5,0,"a"]]}
+{"t":229.5,"s":[[0,1588,467,303,15.6,0,"a"],[1,777,1050,319,15.9,0,"a"],[2,-2030,3140,192,7.4,0,"a"]]}
+{"t":234.6,"s":[[0,1486,535,305,14.3,0,"a"],[1,704,1152,321,14.8,0,"a"],[2,-2043,3085,195,6.7,0,"a"]]}
+{"t":239.6,"s":[[0,1389,604,306,14.5,0,"a"],[1,634,1257,323,15.5,0,"a"],[2,-2059,3032,198,6.7,0,"a"]]}
+{"t":246.3,"s":[[0,1271,701,312,4.6,0,"a"],[1,538,1393,324,5.0,0,"a"],[2,-2083,2963,200,2.2,0,"a"]]}
+{"t":251.4,"s":[[0,1190,779,315,14.3,0,"a"],[1,465,1497,321,16.2,0,"a"],[2,-2102,2909,200,7.4,0,"a"]]}
+{"t":256.4,"s":[[0,1113,855,315,12.7,0,"a"],[1,388,1590,316,14.2,0,"a"],[2,-2122,2855,199,6.9,0,"a"]]}
+{"t":262.0,"s":[[0,1030,940,316,7.1,0,"a"],[1,297,1687,311,8.1,0,"a"],[2,-2141,2793,196,3.9,0,"a"]]}
+{"t":267.0,"s":[[0,956,1015,315,13.4,0,"a"],[1,208,1772,308,15.6,0,"a"],[2,-2155,2740,193,6.9,0,"a"]]}
+{"t":272.5,"s":[[0,877,1094,314,1.2,0,"a"],[1,106,1848,302,1.3,0,"a"],[2,-2167,2682,190,0.6,0,"a"]]}
+{"t":277.5,"s":[[0,803,1164,313,12.1,0,"a"],[1,6,1909,297,14.1,0,"a"],[2,-2175,2628,187,6.5,0,"a"]]}
+{"t":282.5,"s":[[0,731,1231,312,11.4,0,"a"],[1,-99,1966,292,13.6,0,"a"],[2,-2181,2573,185,6.5,0,"a"]]}
+{"t":287.6,"s":[[0,657,1296,310,11.6,0,"a"],[1,-207,2012,286,14.2,0,"a"],[2,-2184,2517,182,6.8,0,"a"]]}
+{"t":292.6,"s":[[0,583,1356,308,25.1,0,"a"],[1,-319,2046,282,31.1,0,"a"],[2,-2184,2461,179,14.7,0,"a"]]}
+{"t":297.7,"s":[[0,507,1413,306,10.7,0,"a"],[1,-435,2073,278,13.4,0,"a"],[2,-2182,2405,176,6.3,0,"a"]]}
+{"t":302.7,"s":[[0,428,1468,303,11.6,0,"a"],[1,-554,2088,274,14.4,0,"a"],[2,-2177,2349,174,6.8,0,"a"]]}
+{"t":307.8,"s":[[0,344,1520,300,6.6,0,"a"],[1,-677,2098,272,8.2,0,"a"],[2,-2170,2293,171,3.7,0,"a"]]}
+{"t":312.8,"s":[[0,254,1569,298,12.6,0,"a"],[1,-801,2104,267,15.2,0,"a"],[2,-2160,2237,169,6.9,0,"a"]]}
+{"t":317.8,"s":[[0,162,1615,295,13.2,0,"a"],[1,-924,2100,262,15.5,0,"a"],[2,-2148,2181,167,7.3,0,"a"]]}
+{"t":322.8,"s":[[0,66,1656,292,22.5,0,"a"],[1,-1043,2085,258,26.2,0,"a"],[2,-2133,2125,164,12.5,0,"a"]]}
+{"t":327.9,"s":[[0,-31,1693,289,11.6,0,"a"],[1,-1164,2065,255,13.6,0,"a"],[2,-2117,2071,163,6.1,0,"a"]]}
+{"t":332.9,"s":[[0,-130,1725,286,11.9,0,"a"],[1,-1279,2037,249,13.2,0,"a"],[2,-2102,2021,163,5.7,0,"a"]]}
+{"t":338.0,"s":[[0,-232,1752,283,17.4,0,"a"],[1,-1391,2003,244,19.4,0,"a"],[2,-2089,1975,165,7.9,0,"a"]]}
+{"t":343.0,"s":[[0,-339,1774,280,13.3,0,"a"],[1,-1498,1955,236,14.3,0,"a"],[2,-2077,1927,167,6.0,0,"a"]]}
+{"t":348.1,"s":[[0,-449,1790,277,14.0,0,"a"],[1,-1594,1894,228,13.8,0,"a"],[2,-2068,1878,171,6.0,0,"a"]]}
+{"t":353.1,"s":[[0,-560,1799,273,13.9,0,"a"],[1,-1678,1821,221,13.9,0,"a"],[2,-2062,1833,176,5.6,0,"a"]]}
+{"t":358.2,"s":[[0,-672,1800,268,13.6,0,"a"],[1,-1754,1736,215,14.0,0,"a"],[2,-2061,1789,181,5.3,0,"a"]],"tp":[[-1875,1783,1]]}
+{"t":363.2,"s":[[0,-782,1792,264,13.6,0,"a"],[1,-1823,1641,210,14.6,0,"a"],[2,-2064,1748,187,4.8,0,"a"]]}
+{"t":368.3,"s":[[0,-888,1775,258,13.3,0,"a"],[1,-1883,1538,205,14.9,0,"a"],[2,-2067,1713,193,4.3,0,"a"]]}
+{"t":373.4,"s":[[0,-991,1750,255,12.6,0,"a"],[1,-1937,1431,202,14.4,0,"a"],[2,-2070,1680,198,3.9,0,"a"]]}
+{"t":379.0,"s":[[0,-1103,1718,253,3.9,0,"a"],[1,-1987,1308,198,4.5,0,"a"],[2,-2078,1649,205,1.1,0,"a"]]}
+{"t":384.1,"s":[[0,-1203,1684,250,13.1,0,"a"],[1,-2028,1190,195,15.6,0,"a"],[2,-2086,1624,210,3.1,0,"a"]]}
+{"t":387.5,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france]: no visible capital target"}
+{"t":389.1,"s":[[0,-1297,1648,247,12.3,0,"a"],[1,-2064,1071,192,15.2,0,"a"],[2,-2093,1602,214,2.8,0,"a"]]}
+{"t":394.2,"s":[[0,-1391,1605,244,12.3,0,"a"],[1,-2095,948,189,15.2,0,"a"],[2,-2103,1582,219,2.5,0,"a"]]}
+{"t":397.5,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] secondary guns (152 mm): target CL CL-2309 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-1318 (Emden) [germany] [9 changes]"}
+{"t":397.5,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] secondary guns (76 mm): target CL CL-2309 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-1318 (Emden) [germany] [10 changes]"}
+{"t":397.5,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] secondary guns (152 mm): target CL CL-2309 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-1318 (Emden) [germany] [11 changes]"}
+{"t":397.5,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] secondary guns (127 mm): target CL CL-2309 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-1318 (Emden) [germany] [12 changes]"}
+{"t":399.3,"s":[[0,-1481,1557,240,12.2,0,"a"],[1,-2121,823,187,15.1,0,"a"],[2,-2115,1566,223,2.4,0,"a"]]}
+{"t":404.3,"s":[[0,-1568,1504,236,12.2,0,"a"],[1,-2140,699,185,15.3,0,"a"],[2,-2127,1551,227,2.4,0,"a"]]}
+{"t":409.4,"s":[[0,-1650,1444,231,22.0,0,"a"],[1,-2156,573,184,27.5,0,"a"],[2,-2141,1537,231,4.3,0,"a"]]}
+{"t":414.4,"s":[[0,-1725,1375,224,11.6,0,"a"],[1,-2169,445,183,14.5,0,"a"],[2,-2156,1524,235,2.3,0,"a"]],"tp":[[-1833,1454,1]]}
+{"t":416.5,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] main guns (229 mm): target CL CL-2309 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-1318 (Emden) [germany] [13 changes]"}
+{"t":419.5,"s":[[0,-1789,1297,215,10.9,0,"a"],[1,-2179,320,178,13.4,0,"a"],[2,-2170,1512,238,1.7,0,"a"]],"tp":[[-2031,1473,1]]}
+{"t":424.6,"s":[[0,-1838,1212,206,10.9,0,"a"],[1,-2174,201,170,13.2,0,"a"],[2,-2182,1504,240,1.6,0,"a"]]}
+{"t":429.7,"s":[[0,-1874,1122,198,11.8,0,"a"],[1,-2148,88,156,14.1,0,"a"],[2,-2190,1497,242,1.3,0,"a"]]}
+{"t":434.8,"s":[[0,-1898,1030,192,11.3,0,"a"],[1,-2095,-12,141,13.3,0,"a"],[2,-2200,1492,244,1.3,0,"a"]]}
+{"t":439.8,"s":[[0,-1914,940,188,10.9,0,"a"],[1,-2024,-89,125,12.6,0,"a"],[2,-2210,1489,245,1.3,0,"a"]]}
+{"t":444.6,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france]: no visible capital target"}
+{"t":444.9,"s":[[0,-1922,851,183,11.0,0,"a"],[1,-1937,-142,112,12.5,0,"a"],[2,-2219,1485,247,1.2,0,"a"]]}
+{"t":449.9,"s":[[0,-1925,762,181,10.4,0,"a"],[1,-1842,-175,100,11.8,0,"a"],[2,-2230,1486,248,1.5,0,"a"]]}
+{"t":455.0,"s":[[0,-1926,673,179,10.2,0,"a"],[1,-1744,-190,89,11.4,0,"a"],[2,-2240,1487,250,1.0,0,"a"]]}
+{"t":456.8,"ev":"ai","k":"withdraw","msg":"BB Languedoc (Shinano) [france] (bb): every ship badly damaged (BB Languedoc (Shinano) [france] 42%) - the division withdraws"}
+{"t":456.8,"ev":"ai","k":"withdraw","msg":"BB Languedoc (Shinano) [france]: withdrawing - badly damaged"}
+{"t":460.1,"ev":"withdraw","id":2}
+{"t":460.1,"s":[[0,-1922,586,176,9.6,0,"a"],[1,-1647,-188,78,10.9,0,"a"],[2,-2245,1489,250,0.7,0,"r"]]}
+{"t":465.2,"s":[[0,-1914,503,172,10.0,0,"a"],[1,-1551,-167,69,12.0,0,"a"],[2,-2248,1494,251,0.9,0,"r"]]}
+{"t":470.3,"s":[[0,-1900,422,168,10.2,0,"a"],[1,-1454,-133,61,12.8,0,"a"],[2,-2252,1498,251,0.8,0,"r"]]}
+{"t":475.3,"s":[[0,-1879,344,162,10.1,0,"a"],[1,-1369,-82,49,12.3,0,"a"],[2,-2258,1500,252,0.7,0,"r"]]}
+{"t":480.4,"s":[[0,-1850,270,156,9.6,0,"a"],[1,-1296,-17,39,12.1,0,"a"],[2,-2262,1502,253,0.6,0,"r"]]}
+{"t":485.5,"s":[[0,-1811,197,148,9.3,0,"a"],[1,-1232,65,30,11.6,0,"a"],[2,-2267,1503,253,0.5,0,"r"]]}
+{"t":490.5,"s":[[0,-1761,130,139,10.6,0,"a"],[1,-1181,157,22,13.4,0,"a"],[2,-2272,1506,254,0.9,0,"r"]]}
+{"t":495.6,"s":[[0,-1698,71,129,1.7,0,"a"],[1,-1145,260,16,2.1,0,"a"],[2,-2275,1507,255,0.1,0,"r"]]}
+{"t":500.7,"s":[[0,-1624,21,119,11.0,0,"a"],[1,-1113,368,10,13.9,0,"a"],[2,-2279,1508,256,0.6,0,"r"]]}
+{"t":503.6,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] secondary guns (152 mm): target CL CL-1318 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-2309 (Emden) [germany] [14 changes]"}
+{"t":505.7,"s":[[0,-1537,-15,107,11.8,0,"a"],[1,-1093,484,5,14.8,0,"a"],[2,-2283,1510,256,0.7,0,"r"]]}
+{"t":511.3,"s":[[0,-1434,-34,95,7.5,0,"a"],[1,-1082,614,359,9.4,0,"a"],[2,-2288,1511,257,0.4,0,"r"]]}
+{"t":516.3,"s":[[0,-1343,-32,83,10.9,0,"a"],[1,-1085,729,351,13.6,0,"a"],[2,-2292,1513,258,0.6,0,"r"]]}
+{"t":520.3,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] secondary guns fire at TR Isly (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":520.3,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] secondary guns fire at TR Isly (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":521.4,"s":[[0,-1255,-12,72,6.6,0,"a"],[1,-1106,839,343,8.3,0,"a"],[2,-2296,1513,259,0.3,0,"r"]]}
+{"t":521.6,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] - TR Isly (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":522.0,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] - TR Isly (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":526.5,"s":[[0,-1170,25,61,10.7,0,"a"],[1,-1133,952,340,13.5,0,"a"],[2,-2301,1515,259,0.7,0,"r"]]}
+{"t":531.4,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] main guns (229 mm): target CL CL-1318 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-2309 (Emden) [germany] [15 changes]"}
+{"t":531.5,"s":[[0,-1091,78,51,11.8,0,"a"],[1,-1173,1064,333,14.8,0,"a"],[2,-2306,1519,260,0.8,0,"r"]]}
+{"t":536.5,"s":[[0,-1026,142,40,22.5,0,"a"],[1,-1229,1163,323,28.0,0,"a"],[2,-2310,1519,261,1.1,0,"r"]]}
+{"t":541.6,"s":[[0,-975,218,28,11.1,0,"a"],[1,-1301,1253,312,13.9,0,"a"],[2,-2315,1520,261,0.6,0,"r"]]}
+{"t":546.7,"s":[[0,-941,301,17,10.8,0,"a"],[1,-1386,1326,303,13.6,0,"a"],[2,-2320,1522,262,0.7,0,"r"]]}
+{"t":551.8,"s":[[0,-924,387,6,10.2,0,"a"],[1,-1477,1388,294,12.7,0,"a"],[2,-2325,1525,262,0.6,0,"r"]]}
+{"t":553.5,"ev":"ai","k":"scatter","msg":"TR Isly (Ernest Renan) [france] (tr) cannot outrun CL CL-2309 (Emden) [germany] (12,6 vs own 2,6 speed units, 2990 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":553.5,"ev":"ai","k":"charge","msg":"TR Isly (Ernest Renan) [france]: damaged beyond the charge limit - escapes on its own bearing (+20 deg off straight away) under smoke"}
+{"t":553.5,"ev":"ai","k":"scatter","msg":"TR Isly (Ernest Renan) [france]: transport - runs, scattering"}
+{"t":556.9,"s":[[0,-924,480,355,22.9,0,"a"],[1,-1578,1430,287,26.0,0,"a"],[2,-2330,1525,263,1.2,0,"r"]]}
+{"t":561.9,"s":[[0,-940,572,345,11.5,0,"a"],[1,-1683,1465,284,13.8,0,"a"],[2,-2335,1526,264,0.7,0,"r"]]}
+{"t":567.0,"s":[[0,-975,667,336,12.8,0,"a"],[1,-1795,1501,285,14.5,0,"a"],[2,-2341,1528,264,0.7,0,"r"]]}
+{"t":572.0,"s":[[0,-1026,759,326,13.1,0,"a"],[1,-1908,1542,289,15.0,0,"a"],[2,-2347,1529,265,0.7,0,"r"]]}
+{"t":577.1,"s":[[0,-1095,846,318,14.0,0,"a"],[1,-2026,1590,289,15.9,0,"a"],[2,-2352,1531,265,0.8,0,"r"]]}
+{"t":582.1,"s":[[0,-1178,925,309,14.5,0,"a"],[1,-2147,1637,288,16.4,0,"a"],[2,-2358,1532,265,0.8,0,"r"]]}
+{"t":587.1,"s":[[0,-1272,993,304,13.8,0,"a"],[1,-2269,1687,288,15.6,0,"a"],[2,-2364,1532,266,0.7,0,"r"]]}
+{"t":592.2,"s":[[0,-1369,1055,302,14.9,0,"a"],[1,-2390,1737,288,17.0,0,"a"],[2,-2370,1535,266,0.9,0,"r"]]}
+{"t":597.2,"s":[[0,-1467,1119,303,13.3,0,"a"],[1,-2516,1787,288,15.4,0,"a"],[2,-2377,1537,266,0.8,0,"r"]]}
+{"t":602.4,"s":[[0,-1569,1183,302,14.5,0,"a"],[1,-2645,1836,288,16.5,0,"a"],[2,-2383,1537,266,0.8,0,"r"]]}
+{"t":607.4,"s":[[0,-1676,1247,301,15.2,0,"a"],[1,-2772,1886,288,16.5,0,"a"],[2,-2390,1539,267,0.9,0,"r"]]}
+{"t":612.4,"s":[[0,-1787,1312,300,14.8,0,"a"],[1,-2897,1934,288,15.3,0,"a"],[2,-2397,1541,267,0.8,0,"r"]]}
+{"t":613.9,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] secondary guns (152 mm): target CL CL-2309 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-1318 (Emden) [germany] [16 changes]"}
+{"t":617.4,"s":[[0,-1904,1377,299,31.1,0,"a"],[1,-3023,1981,288,30.9,0,"a"],[2,-2403,1541,267,1.6,0,"r"]]}
+{"t":622.5,"s":[[0,-2025,1442,298,15.4,0,"a"],[1,-3150,2029,288,15.1,0,"a"],[2,-2410,1542,267,0.8,0,"r"]]}
+{"t":626.5,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] main guns (229 mm): target CL CL-2309 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-1318 (Emden) [germany] [17 changes]"}
+{"t":627.6,"s":[[0,-2152,1507,297,33.3,0,"a"],[1,-3280,2075,288,32.3,0,"a"],[2,-2417,1543,267,1.6,0,"r"]]}
+{"t":629.7,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] all guns fire at TR Ondine (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":629.7,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] all guns fire at TR Ondine (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":630.5,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] - TR Ondine (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":632.2,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] - TR Ondine (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":632.6,"s":[[0,-2275,1569,296,15.8,0,"a"],[1,-3406,2122,288,15.4,0,"a"],[2,-2423,1545,266,0.8,0,"r"]]}
+{"t":637.7,"s":[[0,-2402,1631,296,17.1,0,"a"],[1,-3534,2171,288,16.6,0,"a"],[2,-2430,1545,266,0.8,0,"r"]]}
+{"t":642.7,"s":[[0,-2526,1690,295,16.6,0,"a"],[1,-3660,2218,288,16.3,0,"a"],[2,-2436,1547,266,0.8,0,"r"]]}
+{"t":647.8,"s":[[0,-2651,1748,295,7.2,0,"a"],[1,-3788,2267,288,7.2,0,"a"],[2,-2443,1548,266,0.4,0,"r"]]}
+{"t":648.3,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] main guns (178 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,75) instead of TR Ernest Renan (Ernest Renan) [france] [18 changes]"}
+{"t":648.3,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,75) instead of TR Ernest Renan (Ernest Renan) [france] [19 changes]"}
+{"t":648.3,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,75) instead of TR Ernest Renan (Ernest Renan) [france] [20 changes]"}
+{"t":652.8,"s":[[0,-2775,1804,294,18.0,0,"a"],[1,-3915,2315,288,17.9,0,"a"],[2,-2449,1550,266,0.8,0,"r"]]}
+{"t":657.8,"s":[[0,-2900,1860,294,16.6,0,"a"],[1,-4041,2364,288,16.4,0,"a"],[2,-2455,1551,265,0.8,0,"r"]]}
+{"t":662.9,"s":[[0,-3025,1915,294,16.6,0,"a"],[1,-4166,2414,288,16.6,0,"a"],[2,-2461,1552,265,0.7,0,"r"]]}
+{"t":663.1,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] secondary guns fire at TR Prométhée (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":663.1,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] secondary guns fire at TR Prométhée (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":664.5,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] - TR Prométhée (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":664.5,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] - TR Prométhée (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":668.0,"s":[[0,-3152,1971,293,15.6,0,"a"],[1,-4295,2464,288,15.5,0,"a"],[2,-2467,1554,265,0.8,0,"r"]],"tp":[[-4264,2502,1]]}
+{"t":668.3,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] secondary guns fire at TR Ernest Renan (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":668.3,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] secondary guns fire at TR Ernest Renan (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":670.5,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] - TR Ernest Renan (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":670.7,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] - TR Ernest Renan (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":674.1,"s":[[0,-3304,2036,293,3.7,0,"a"],[1,-4448,2523,288,3.7,0,"a"],[2,-2473,1556,264,0.2,0,"r"]],"tp":[[-4241,2735,1]]}
+{"t":679.1,"s":[[0,-3428,2089,293,16.8,0,"a"],[1,-4575,2571,288,16.8,0,"a"],[2,-2479,1556,264,0.6,0,"r"]],"tp":[[-4223,2929,1]]}
+{"t":680.5,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of none [21 changes]"}
+{"t":680.5,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of none [22 changes]"}
+{"t":680.5,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of none [23 changes]"}
+{"t":680.5,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of none [24 changes]"}
+{"t":683.6,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of TR Prométhée (Ernest Renan) [france] [25 changes]"}
+{"t":683.6,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of TR Prométhée (Ernest Renan) [france] [26 changes]"}
+{"t":684.1,"s":[[0,-3552,2141,293,16.4,0,"a"],[1,-4701,2618,288,16.4,0,"a"],[2,-2484,1557,263,0.7,0,"r"]]}
+{"t":689.2,"s":[[0,-3679,2193,292,16.4,0,"a"],[1,-4828,2666,288,16.4,0,"a"],[2,-2489,1559,263,0.7,0,"r"]]}
+{"t":689.7,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] secondary guns fire at TR Prométhée (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":689.7,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] secondary guns fire at TR Prométhée (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":692.3,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] - TR Prométhée (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":692.6,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] - TR Prométhée (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":694.3,"s":[[0,-3805,2245,292,16.4,0,"a"],[1,-4957,2713,288,16.4,0,"a"],[2,-2494,1560,262,0.6,0,"r"]]}
+{"t":699.4,"s":[[0,-3931,2296,292,16.3,0,"a"],[1,-5084,2762,288,16.4,0,"a"],[2,-2499,1560,261,0.6,0,"r"]]}
+{"t":702.1,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of none [27 changes]"}
+{"t":702.1,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of none [28 changes]"}
+{"t":702.1,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of none [29 changes]"}
+{"t":702.1,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of none [30 changes]"}
+{"t":704.4,"s":[[0,-4056,2346,292,32.9,0,"a"],[1,-5211,2806,286,32.6,0,"a"],[2,-2503,1561,261,1.1,0,"r"]]}
+{"t":704.9,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of TR Dunkerque (Ernest Renan) [france] [31 changes]"}
+{"t":704.9,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,76) instead of TR Dunkerque (Ernest Renan) [france] [32 changes]"}
+{"t":709.4,"s":[[0,-4179,2395,291,7.9,0,"a"],[1,-5337,2840,280,7.9,0,"a"],[2,-2508,1562,260,0.3,0,"r"]]}
+{"t":714.4,"s":[[0,-4302,2442,290,16.0,0,"a"],[1,-5466,2856,269,15.8,0,"a"],[2,-2512,1563,260,0.5,0,"r"]]}
+{"t":719.4,"s":[[0,-4424,2484,288,15.9,0,"a"],[1,-5594,2845,255,15.8,0,"a"],[2,-2517,1565,259,0.6,0,"r"]]}
+{"t":724.5,"s":[[0,-4547,2521,285,15.5,0,"a"],[1,-5712,2799,239,15.4,0,"a"],[2,-2521,1566,258,0.5,0,"r"]]}
+{"t":729.7,"s":[[0,-4672,2548,280,24.9,0,"a"],[1,-5811,2722,224,24.3,0,"a"],[2,-2526,1566,257,1.0,0,"r"]]}
+{"t":730.3,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] secondary guns fire at TR Jauréguiberry (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":730.3,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] secondary guns fire at TR Jauréguiberry (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":732.0,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] - TR Jauréguiberry (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":732.3,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] - TR Jauréguiberry (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":734.7,"s":[[0,-4795,2564,275,15.2,0,"a"],[1,-5885,2627,208,14.8,0,"a"],[2,-2532,1567,256,0.8,0,"r"]]}
+{"t":739.7,"s":[[0,-4921,2570,269,15.6,0,"a"],[1,-5932,2518,194,14.7,0,"a"],[2,-2538,1566,255,0.7,0,"r"]]}
+{"t":744.7,"s":[[0,-5047,2563,266,15.5,0,"a"],[1,-5951,2402,181,14.3,0,"a"],[2,-2544,1566,254,0.7,0,"r"]]}
+{"t":749.8,"s":[[0,-5174,2551,263,5.5,0,"a"],[1,-5943,2285,168,5.1,0,"a"],[2,-2550,1567,253,0.3,0,"r"]]}
+{"t":754.9,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] secondary guns fire at TR Frimaire (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":754.9,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] secondary guns fire at TR Frimaire (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":754.9,"s":[[0,-5299,2532,260,14.9,0,"a"],[1,-5913,2174,157,13.6,0,"a"],[2,-2555,1567,251,0.7,0,"r"]]}
+{"t":755.5,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] - TR Frimaire (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":756.9,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] - TR Frimaire (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":760.0,"s":[[0,-5418,2506,255,10.3,0,"a"],[1,-5863,2075,146,9.4,0,"a"],[2,-2561,1567,250,0.5,0,"r"]]}
+{"t":765.0,"s":[[0,-5533,2469,249,14.5,0,"a"],[1,-5798,1987,137,13.1,0,"a"],[2,-2567,1567,249,0.7,0,"r"]]}
+{"t":770.1,"s":[[0,-5639,2418,241,14.8,0,"a"],[1,-5723,1912,128,13.4,0,"a"],[2,-2573,1567,248,0.7,0,"r"]]}
+{"t":771.4,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] secondary guns (152 mm): target CL CL-1318 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-2309 (Emden) [germany] [33 changes]"}
+{"t":775.1,"s":[[0,-5734,2354,231,13.9,0,"a"],[1,-5638,1853,117,12.5,0,"a"],[2,-2578,1567,247,0.7,0,"r"]]}
+{"t":780.3,"s":[[0,-5816,2270,219,7.7,0,"a"],[1,-5541,1810,107,6.9,0,"a"],[2,-2583,1565,245,0.4,0,"r"]]}
+{"t":785.4,"s":[[0,-5877,2173,206,13.2,0,"a"],[1,-5439,1789,97,12.1,0,"a"],[2,-2590,1565,244,0.8,0,"r"]]}
+{"t":790.5,"s":[[0,-5914,2069,193,9.8,0,"a"],[1,-5334,1782,88,9.5,0,"a"],[2,-2596,1565,243,0.5,0,"r"]]}
+{"t":793.9,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] main guns (229 mm): target CL CL-1318 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-2309 (Emden) [germany] [34 changes]"}
+{"t":795.6,"s":[[0,-5925,1961,179,13.1,0,"a"],[1,-5226,1789,81,13.2,0,"a"],[2,-2601,1564,242,0.7,0,"r"]]}
+{"t":800.7,"s":[[0,-5910,1856,167,12.9,0,"a"],[1,-5117,1810,77,13.7,0,"a"],[2,-2606,1562,241,0.7,0,"r"]]}
+{"t":805.7,"s":[[0,-5875,1758,154,12.4,0,"a"],[1,-5005,1834,78,13.8,0,"a"],[2,-2612,1561,239,0.7,0,"r"]]}
+{"t":810.8,"ev":"ai","k":"scatter","msg":"TR Frimaire (Ernest Renan) [france] (tr) cannot outrun CL CL-2309 (Emden) [germany] (12,6 vs own 1,2 speed units, 5096 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":810.8,"ev":"ai","k":"charge","msg":"TR Frimaire (Ernest Renan) [france]: damaged beyond the charge limit - escapes on its own bearing (0 deg off straight away) under smoke"}
+{"t":810.8,"ev":"ai","k":"scatter","msg":"TR Frimaire (Ernest Renan) [france]: transport - runs, scattering"}
+{"t":810.8,"s":[[0,-5821,1672,142,12.1,0,"a"],[1,-4892,1853,81,13.7,0,"a"],[2,-2618,1560,238,0.7,0,"r"]]}
+{"t":815.9,"s":[[0,-5754,1600,132,12.3,0,"a"],[1,-4779,1868,81,14.2,0,"a"],[2,-2623,1558,237,0.7,0,"r"]]}
+{"t":821.0,"s":[[0,-5674,1543,120,11.3,0,"a"],[1,-4663,1883,81,13.6,0,"a"],[2,-2628,1557,236,0.7,0,"r"]]}
+{"t":826.0,"s":[[0,-5588,1505,108,6.7,0,"a"],[1,-4546,1900,81,8.4,0,"a"],[2,-2634,1556,235,0.4,0,"r"]]}
+{"t":831.1,"s":[[0,-5490,1483,98,11.7,0,"a"],[1,-4421,1917,81,14.7,0,"a"],[2,-2639,1554,234,0.6,0,"r"]]}
+{"t":836.2,"s":[[0,-5385,1479,88,5.1,0,"a"],[1,-4291,1937,81,6.4,0,"a"],[2,-2644,1551,232,0.3,0,"r"]]}
+{"t":837.7,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] secondary guns fire at TR Dague (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":837.7,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] secondary guns fire at TR Dague (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":838.7,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] - TR Dague (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":839.3,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] - TR Dague (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":841.3,"s":[[0,-5280,1493,79,12.8,0,"a"],[1,-4160,1957,81,16.0,0,"a"],[2,-2649,1549,231,0.7,0,"r"]]}
+{"t":846.3,"s":[[0,-5176,1522,70,12.8,0,"a"],[1,-4026,1977,81,16.0,0,"a"],[2,-2655,1548,230,0.6,0,"r"]]}
+{"t":851.3,"s":[[0,-5077,1564,65,13.8,0,"a"],[1,-3893,1996,83,17.2,0,"a"],[2,-2660,1545,229,0.7,0,"r"]]}
+{"t":856.8,"s":[[0,-4971,1615,64,4.7,0,"a"],[1,-3747,2004,90,5.8,0,"a"],[2,-2665,1542,227,0.3,0,"r"]]}
+{"t":861.9,"s":[[0,-4871,1660,68,6.8,0,"a"],[1,-3616,1992,99,8.1,0,"a"],[2,-2671,1540,226,0.4,0,"r"]]}
+{"t":863.7,"ev":"ai","k":"scatter","msg":"TR Dague (Ernest Renan) [france] (tr) cannot outrun CL CL-2309 (Emden) [germany] (12,6 vs own 1,3 speed units, 3822 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":863.7,"ev":"ai","k":"charge","msg":"TR Dague (Ernest Renan) [france]: damaged beyond the charge limit - escapes on its own bearing (+40 deg off straight away) under smoke"}
+{"t":863.7,"ev":"ai","k":"scatter","msg":"TR Dague (Ernest Renan) [france]: transport - runs, scattering"}
+{"t":866.9,"s":[[0,-4763,1694,76,14.3,0,"a"],[1,-3490,1959,108,16.3,0,"a"],[2,-2676,1538,225,0.7,0,"r"]]}
+{"t":872.0,"s":[[0,-4647,1717,81,14.5,0,"a"],[1,-3373,1906,117,15.3,0,"a"],[2,-2681,1535,224,0.7,0,"r"]]}
+{"t":877.0,"s":[[0,-4523,1734,84,15.3,0,"a"],[1,-3266,1840,125,15.3,0,"a"],[2,-2686,1533,223,0.7,0,"r"]]}
+{"t":882.1,"s":[[0,-4395,1743,88,14.7,0,"a"],[1,-3169,1762,131,14.1,0,"a"],[2,-2691,1530,222,0.7,0,"r"]]}
+{"t":887.1,"s":[[0,-4265,1743,92,15.2,0,"a"],[1,-3080,1677,133,14.4,0,"a"],[2,-2696,1527,220,0.7,0,"r"]]}
+{"t":892.2,"s":[[0,-4139,1734,96,23.0,0,"a"],[1,-2994,1595,133,21.7,0,"a"],[2,-2701,1525,219,1.1,0,"r"]]}
+{"t":897.6,"s":[[0,-4005,1716,100,1.4,0,"a"],[1,-2901,1507,133,1.4,0,"a"],[2,-2706,1521,218,0.1,0,"r"]]}
+{"t":902.7,"s":[[0,-3884,1692,103,14.9,0,"a"],[1,-2820,1425,134,14.1,0,"a"],[2,-2712,1517,217,0.9,0,"r"]]}
+{"t":907.7,"s":[[0,-3765,1661,106,14.4,0,"a"],[1,-2737,1344,134,13.5,0,"a"],[2,-2718,1514,216,0.8,0,"r"]]}
+{"t":912.8,"s":[[0,-3649,1624,109,14.3,0,"a"],[1,-2655,1262,135,13.6,0,"a"],[2,-2723,1509,215,0.8,0,"r"]]}
+{"t":918.0,"s":[[0,-3534,1581,112,9.9,0,"a"],[1,-2571,1175,136,9.9,0,"a"],[2,-2729,1504,213,0.6,0,"r"]]}
+{"t":923.0,"s":[[0,-3428,1536,114,14.0,0,"a"],[1,-2487,1090,133,14.7,0,"a"],[2,-2735,1499,212,0.9,0,"r"]]}
+{"t":928.0,"s":[[0,-3326,1487,117,3.0,0,"a"],[1,-2396,1014,126,3.1,0,"a"],[2,-2739,1493,211,0.2,0,"r"]]}
+{"t":928.9,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] secondary guns (152 mm): target CL CL-2309 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-1318 (Emden) [germany] [35 changes]"}
+{"t":933.0,"s":[[0,-3226,1436,117,14.1,0,"a"],[1,-2295,955,114,14.7,0,"a"],[2,-2745,1488,210,1.0,0,"r"]]}
+{"t":938.0,"s":[[0,-3127,1386,117,13.5,0,"a"],[1,-2184,919,103,14.1,0,"a"],[2,-2750,1483,209,0.9,0,"r"]]}
+{"t":943.1,"s":[[0,-3030,1337,117,13.2,0,"a"],[1,-2071,904,92,13.9,0,"a"],[2,-2755,1477,208,1.0,0,"r"]]}
+{"t":945.6,"ev":"ai","k":"target","msg":"BB Languedoc (Shinano) [france] main guns (229 mm): target CL CL-2309 (Emden) [germany] (cl, dmg 0,00) instead of CL CL-1318 (Emden) [germany] [36 changes]"}
+{"t":948.2,"s":[[0,-2933,1288,117,12.5,0,"a"],[1,-1958,913,80,13.1,0,"a"],[2,-2760,1470,208,1.0,0,"r"]],"tp":[[-2849,1426,0]]}
+{"t":953.4,"s":[[0,-2839,1240,117,13.0,0,"a"],[1,-1853,948,64,13.7,0,"a"],[2,-2765,1463,207,1.1,0,"r"]]}
+{"t":958.4,"s":[[0,-2749,1195,117,23.8,0,"a"],[1,-1765,1008,50,25.1,0,"a"],[2,-2771,1455,206,2.2,0,"r"]]}
+{"t":963.5,"s":[[0,-2658,1152,114,21.9,0,"a"],[1,-1694,1086,36,23.1,0,"a"],[2,-2776,1447,205,2.1,0,"r"]]}
+{"t":968.5,"s":[[0,-2566,1116,109,12.2,0,"a"],[1,-1643,1175,23,12.6,0,"a"],[2,-2781,1439,204,1.2,0,"r"]]}
+{"t":973.5,"s":[[0,-2472,1087,105,6.8,0,"a"],[1,-1613,1272,12,7.0,0,"a"],[2,-2785,1434,204,0.4,0,"r"]]}
+{"t":978.6,"s":[[0,-2376,1067,99,11.8,0,"a"],[1,-1603,1371,1,12.0,0,"a"],[2,-2789,1430,204,0.7,0,"r"]]}
+{"t":983.9,"s":[[0,-2275,1057,93,8.8,0,"a"],[1,-1612,1476,351,9.2,0,"a"],[2,-2793,1425,203,0.5,0,"r"]]}
+{"t":988.9,"s":[[0,-2182,1058,86,11.4,0,"a"],[1,-1636,1574,342,12.5,0,"a"],[2,-2797,1421,203,0.8,0,"r"]]}
+{"t":994.6,"s":[[0,-2079,1073,77,4.3,0,"a"],[1,-1683,1684,334,5.1,0,"a"],[2,-2803,1416,203,0.3,0,"r"]]}
+{"t":999.6,"s":[[0,-1992,1100,69,10.9,0,"a"],[1,-1738,1781,330,13.6,0,"a"],[2,-2806,1411,203,0.7,0,"r"]]}
+{"t":1004.7,"s":[[0,-1906,1141,60,12.2,0,"a"],[1,-1800,1884,330,15.2,0,"a"],[2,-2811,1406,203,0.9,0,"r"]]}
+{"t":1005.5,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] secondary guns fire at TR Téméraire (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":1005.5,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] secondary guns fire at TR Téméraire (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":1008.2,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] - TR Téméraire (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":1008.5,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] - TR Téméraire (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":1009.8,"s":[[0,-1825,1197,51,11.9,0,"a"],[1,-1859,1992,334,14.9,0,"a"],[2,-2815,1401,203,0.8,0,"r"]]}
+{"t":1014.8,"s":[[0,-1754,1267,41,12.3,0,"a"],[1,-1917,2103,333,15.4,0,"a"],[2,-2819,1396,203,0.8,0,"r"]]}
+{"t":1019.8,"s":[[0,-1694,1347,32,12.3,0,"a"],[1,-1976,2214,331,15.4,0,"a"],[2,-2823,1392,203,0.8,0,"r"]]}
+{"t":1024.8,"s":[[0,-1647,1436,24,12.0,0,"a"],[1,-2041,2320,325,15.0,0,"a"],[2,-2827,1387,203,0.8,0,"r"]]}
+{"t":1029.8,"s":[[0,-1615,1529,15,11.7,0,"a"],[1,-2122,2413,315,14.6,0,"a"],[2,-2831,1383,203,0.7,0,"r"]]}
+{"t":1034.9,"s":[[0,-1600,1626,4,11.9,0,"a"],[1,-2216,2489,306,14.5,0,"a"],[2,-2835,1378,204,0.7,0,"r"]]}
+{"t":1040.0,"s":[[0,-1604,1725,353,14.4,0,"a"],[1,-2318,2555,302,17.7,0,"a"],[2,-2839,1374,204,0.8,0,"r"]]}
+{"t":1040.1,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,81) instead of TR Dunkerque (Ernest Renan) [france] [37 changes]"}
+{"t":1040.1,"ev":"ai","k":"target","msg":"CL CL-1318 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,81) instead of TR Dunkerque (Ernest Renan) [france] [38 changes]"}
+{"t":1045.3,"s":[[0,-1626,1822,342,11.2,0,"a"],[1,-2424,2618,301,13.9,0,"a"],[2,-2843,1370,204,0.7,0,"r"]]}
+{"t":1050.3,"s":[[0,-1662,1907,332,11.1,0,"a"],[1,-2522,2676,301,13.8,0,"a"],[2,-2848,1367,205,0.8,0,"r"]]}
+{"t":1055.3,"s":[[0,-1710,1983,323,11.4,0,"a"],[1,-2620,2732,301,14.3,0,"a"],[2,-2852,1364,205,0.6,0,"r"]]}
+{"t":1060.4,"s":[[0,-1770,2051,315,11.0,0,"a"],[1,-2717,2789,300,13.6,0,"a"],[2,-2857,1360,206,0.7,0,"r"]]}
+{"t":1065.4,"s":[[0,-1842,2112,307,12.4,0,"a"],[1,-2819,2840,295,14.5,0,"a"],[2,-2862,1358,206,0.7,0,"r"]]}
+{"t":1070.5,"s":[[0,-1924,2169,303,7.9,0,"a"],[1,-2924,2877,285,8.8,0,"a"],[2,-2866,1354,207,0.4,0,"r"]]}
+{"t":1075.6,"s":[[0,-2012,2227,304,13.9,0,"a"],[1,-3034,2893,272,14.4,0,"a"],[2,-2869,1350,207,0.7,0,"r"]]}
+{"t":1080.7,"s":[[0,-2106,2287,301,13.5,0,"a"],[1,-3143,2882,260,12.9,0,"a"],[2,-2874,1346,207,0.7,0,"r"]]}
+{"t":1085.8,"s":[[0,-2205,2343,298,8.5,0,"a"],[1,-3244,2850,249,7.8,0,"a"],[2,-2878,1342,207,0.4,0,"r"]]}
+{"t":1090.9,"s":[[0,-2309,2395,296,4.5,0,"a"],[1,-3334,2803,239,4.1,0,"a"],[2,-2881,1338,208,0.2,0,"r"]]}
+{"t":1094.3,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] secondary guns fire at TR Farfadet (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":1094.3,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] secondary guns fire at TR Farfadet (Ernest Renan) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":1095.9,"s":[[0,-2411,2445,295,8.6,0,"a"],[1,-3416,2742,230,7.6,0,"a"],[2,-2885,1334,208,0.5,0,"r"]]}
+{"t":1096.6,"ev":"ai","k":"target","msg":"player order: CL CL-2309 (Emden) [germany] - TR Farfadet (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":1096.7,"ev":"ai","k":"target","msg":"player order: CL CL-1318 (Emden) [germany] - TR Farfadet (Ernest Renan) [france] is out of the fight, the mod picks targets again"}
+{"t":1101.0,"s":[[0,-2516,2488,290,12.9,0,"a"],[1,-3488,2666,221,12.0,0,"a"],[2,-2891,1330,208,0.7,0,"r"]]}
+{"t":1106.0,"s":[[0,-2623,2524,287,13.5,0,"a"],[1,-3551,2577,215,13.4,0,"a"],[2,-2895,1325,208,0.7,0,"r"]]}
+{"t":1111.0,"s":[[0,-2728,2553,284,13.0,0,"a"],[1,-3608,2477,213,14.2,0,"a"],[2,-2899,1321,208,0.8,0,"r"]]}
+{"t":1114.7,"ev":"ai","k":"scatter","msg":"TR Farfadet (Ernest Renan) [france] (tr) cannot outrun CL CL-2309 (Emden) [germany] (12,6 vs own 2,1 speed units, 1491 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":1114.7,"ev":"ai","k":"charge","msg":"TR Farfadet (Ernest Renan) [france]: damaged beyond the charge limit - escapes on its own bearing (0 deg off straight away) under smoke"}
+{"t":1114.7,"ev":"ai","k":"scatter","msg":"TR Farfadet (Ernest Renan) [france]: transport - runs, scattering"}
+{"t":1116.1,"s":[[0,-2831,2574,280,5.5,0,"a"],[1,-3672,2375,216,6.4,0,"a"],[2,-2903,1316,208,0.3,0,"r"]]}
+{"t":1120.7,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,86) instead of TR Gay-Lussac (Ernest Renan) [france] [39 changes]"}
+{"t":1120.7,"ev":"ai","k":"target","msg":"CL CL-2309 (Emden) [germany] secondary guns (76 mm): target BB Languedoc (Shinano) [france] (bb, dmg 0,86) instead of TR Gay-Lussac (Ernest Renan) [france] [40 changes]"}
+{"t":1121.1,"s":[[0,-2936,2587,275,12.0,0,"a"],[1,-3746,2275,219,13.9,0,"a"],[2,-2907,1312,208,0.6,0,"r"]]}
+{"t":1126.3,"s":[[0,-3041,2591,270,12.1,0,"a"],[1,-3821,2176,218,14.4,0,"a"],[2,-2910,1308,208,0.6,0,"r"]]}
+{"t":1131.3,"s":[[0,-3141,2585,264,12.2,0,"a"],[1,-3893,2075,215,15.3,0,"a"],[2,-2913,1304,208,0.6,0,"r"]]}
+{"t":1136.3,"s":[[0,-3238,2570,259,12.2,0,"a"],[1,-3954,1968,208,15.2,0,"a"],[2,-2916,1300,208,0.6,0,"r"]]}
+{"t":1141.3,"s":[[0,-3332,2547,253,4.6,0,"a"],[1,-3998,1856,197,5.8,0,"a"],[2,-2919,1296,207,0.2,0,"r"]]}
+{"t":1146.4,"s":[[0,-3423,2515,248,11.6,0,"a"],[1,-4017,1738,185,14.4,0,"a"],[2,-2922,1292,207,0.5,0,"r"]]}
+{"t":1151.5,"s":[[0,-3507,2475,242,11.0,0,"a"],[1,-4011,1622,174,13.8,0,"a"],[2,-2924,1288,207,0.5,0,"r"]]}
+{"t":1156.6,"s":[[0,-3586,2427,236,11.1,0,"a"],[1,-3986,1508,164,13.9,0,"a"],[2,-2927,1285,206,0.5,0,"r"]]}
+{"t":1161.6,"s":[[0,-3658,2371,229,10.3,0,"a"],[1,-3942,1405,154,12.7,0,"a"],[2,-2928,1283,206,0.1,0,"r"]]}
+{"t":1166.7,"s":[[0,-3722,2306,221,4.1,0,"a"],[1,-3884,1312,146,4.9,0,"a"],[2,-2929,1282,206,0.0,0,"r"]]}
+{"t":1171.8,"s":[[0,-3779,2231,214,13.3,0,"a"],[1,-3813,1228,139,15.1,0,"a"],[2,-2929,1281,206,0.1,0,"r"]]}
+{"t":1176.8,"s":[[0,-3829,2146,207,11.9,0,"a"],[1,-3735,1148,137,13.8,0,"a"],[2,-2929,1280,206,0.1,0,"r"]]}
+{"t":1181.9,"s":[[0,-3869,2052,200,12.4,0,"a"],[1,-3650,1067,132,14.2,0,"a"],[2,-2929,1279,206,0.1,0,"r"]]}
+{"t":1187.0,"s":[[0,-3898,1950,192,12.5,0,"a"],[1,-3557,999,124,13.1,0,"a"],[2,-2928,1278,206,0.2,0,"r"]]}
+{"t":1192.1,"s":[[0,-3913,1839,184,12.9,0,"a"],[1,-3455,947,115,13.1,0,"a"],[2,-2928,1277,206,0.2,0,"r"]]}
+{"t":1197.1,"s":[[0,-3915,1728,178,13.7,0,"a"],[1,-3350,910,107,13.8,0,"a"],[2,-2927,1276,205,0.2,0,"r"]]}
+{"t":1202.2,"s":[[0,-3905,1620,172,6.3,0,"a"],[1,-3244,885,103,6.4,0,"a"],[2,-2927,1275,205,0.1,0,"r"]],"tp":[[-3220,997,1]]}
+{"t":1207.2,"s":[[0,-3884,1517,165,12.7,0,"a"],[1,-3140,865,103,12.7,0,"a"],[2,-2926,1274,205,0.2,0,"r"]],"tp":[[-3100,1150,1]]}
+{"t":1212.3,"s":[[0,-3851,1417,159,22.0,0,"a"],[1,-3037,845,103,22.1,0,"a"],[2,-2926,1273,205,0.2,0,"r"]],"tp":[[-2979,1312,1]]}
+{"t":1217.4,"s":[[0,-3808,1323,152,12.6,0,"a"],[1,-2933,825,104,13.2,0,"a"],[2,-2925,1271,205,0.1,0,"r"]],"tp":[[-2860,1474,1]]}
+{"t":1223.7,"s":[[0,-3738,1219,141,5.6,0,"a"],[1,-2802,793,104,6.0,0,"a"],[2,-2925,1270,205,0.1,0,"r"]]}
+{"t":1228.7,"s":[[0,-3667,1146,131,12.3,0,"a"],[1,-2690,774,100,13.9,0,"a"],[2,-2924,1269,205,0.2,0,"r"]]}
+{"t":1233.8,"s":[[0,-3586,1086,122,12.3,0,"a"],[1,-2577,768,91,13.8,0,"a"],[2,-2924,1268,205,0.1,0,"r"]]}
+{"t":1238.9,"s":[[0,-3494,1038,114,11.6,0,"a"],[1,-2466,782,78,12.5,0,"a"],[2,-2924,1267,205,0.1,0,"r"]]}
+{"t":1243.9,"s":[[0,-3399,1000,110,12.7,0,"a"],[1,-2365,822,63,13.4,0,"a"],[2,-2924,1266,204,0.1,0,"r"]]}
+{"t":1249.0,"s":[[0,-3302,966,110,15.6,0,"a"],[1,-2276,885,50,16.5,0,"a"],[2,-2923,1265,204,0.2,0,"r"]],"tp":[[-3261,1048,1]]}
+{"t":1254.2,"s":[[0,-3207,931,110,10.5,0,"a"],[1,-2206,964,38,11.0,0,"a"],[2,-2923,1264,204,0.2,0,"r"]],"tp":[[-3099,1157,1]]}
+{"t":1259.3,"s":[[0,-3113,898,110,11.9,0,"a"],[1,-2155,1055,27,12.4,0,"a"],[2,-2922,1263,204,0.1,0,"r"]],"tp":[[-2934,1270,1]]}
+{"t":1264.4,"s":[[0,-3020,865,109,11.8,0,"a"],[1,-2121,1151,16,12.3,0,"a"],[2,-2922,1262,204,0.1,0,"r"]]}
+{"t":1269.6,"s":[[0,-2928,832,108,11.3,0,"a"],[1,-2105,1253,7,12.0,0,"a"],[2,-2922,1260,204,0.2,0,"r"]]}
+{"t":1274.6,"s":[[0,-2836,807,103,11.8,0,"a"],[1,-2106,1356,358,12.8,0,"a"],[2,-2922,1258,204,0.3,0,"r"]]}
+{"t":1277.7,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for france: enemy combat tonnage 10000 t vs own 0 t, 0 torpedo craft vs 0 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":1279.9,"ev":"sunk","id":2}
+{"t":1279.9,"s":[[0,-2735,793,93,12.0,0,"a"],[1,-2123,1467,350,13.4,0,"a"],[2,-2923,1256,204,0.2,0,"x"]]}
+{"t":1284.9,"s":[[0,-2634,795,84,11.4,0,"a"],[1,-2157,1569,339,11.8,0,"a"],[2,-2923,1256,204,0.0,0,"x"]]}
+{"t":1289.9,"s":[[0,-2534,814,75,12.4,0,"a"],[1,-2207,1658,327,12.4,0,"a"],[2,-2923,1256,204,0.0,0,"x"]]}
+{"t":1295.0,"s":[[0,-2438,850,65,11.0,0,"a"],[1,-2274,1736,317,11.0,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1300.1,"s":[[0,-2348,901,55,12.0,0,"a"],[1,-2353,1805,312,12.2,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1305.2,"s":[[0,-2269,967,45,17.6,0,"a"],[1,-2436,1874,311,18.5,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1310.2,"s":[[0,-2204,1044,36,13.2,0,"a"],[1,-2516,1944,314,14.3,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1315.3,"s":[[0,-2153,1130,26,12.2,0,"a"],[1,-2591,2024,322,13.3,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1320.4,"s":[[0,-2117,1225,15,13.0,0,"a"],[1,-2652,2114,334,13.6,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1325.4,"s":[[0,-2101,1327,4,12.5,0,"a"],[1,-2693,2213,345,12.8,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1330.5,"s":[[0,-2104,1431,353,12.6,0,"a"],[1,-2715,2315,356,12.6,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1330.8,"ev":"ai","k":"scatter","msg":"TR Gay-Lussac (Ernest Renan) [france] (tr) cannot outrun CL CL-2309 (Emden) [germany] (12,6 vs own 2,6 speed units, 2425 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":1330.8,"ev":"ai","k":"charge","msg":"TR Gay-Lussac (Ernest Renan) [france]: damaged beyond the charge limit - escapes on its own bearing (0 deg off straight away) under smoke"}
+{"t":1330.8,"ev":"ai","k":"scatter","msg":"TR Gay-Lussac (Ernest Renan) [france]: transport - runs, scattering"}
+{"t":1335.6,"s":[[0,-2125,1531,344,12.3,0,"a"],[1,-2718,2417,5,12.4,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1340.9,"s":[[0,-2164,1632,334,6.2,0,"a"],[1,-2704,2524,15,6.2,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1346.1,"s":[[0,-2215,1722,328,12.3,0,"a"],[1,-2676,2625,22,12.4,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1351.2,"s":[[0,-2272,1807,326,11.1,0,"a"],[1,-2641,2725,25,11.5,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1355.2,"ev":"ai","k":"scatter","msg":"TR Iphigénie (Ernest Renan) [france] (tr) cannot outrun CL CL-2309 (Emden) [germany] (12,6 vs own 2,1 speed units, 2406 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":1355.2,"ev":"ai","k":"charge","msg":"TR Iphigénie (Ernest Renan) [france]: damaged beyond the charge limit - escapes on its own bearing (+60 deg off straight away) under smoke"}
+{"t":1355.2,"ev":"ai","k":"scatter","msg":"TR Iphigénie (Ernest Renan) [france]: transport - runs, scattering"}
+{"t":1356.2,"s":[[0,-2328,1893,328,12.6,0,"a"],[1,-2601,2825,23,13.4,0,"a"],[2,-2923,1256,203,0.0,0,"x"]]}
+{"t":1361.2,"s":[[0,-2381,1983,332,13.1,0,"a"],[1,-2565,2932,17,14.3,0,"a"],[2,-2923,1256,202,0.0,0,"x"]]}
+{"t":1366.3,"s":[[0,-2427,2075,335,11.6,0,"a"],[1,-2545,3043,8,12.7,0,"a"],[2,-2923,1256,202,0.0,0,"x"]]}
+{"t":1371.4,"s":[[0,-2466,2167,337,24.1,0,"a"],[1,-2542,3152,0,26.3,0,"a"],[2,-2923,1256,202,0.0,0,"x"]]}
+{"t":1376.4,"s":[[0,-2504,2258,337,15.0,0,"a"],[1,-2550,3264,357,17.4,0,"a"],[2,-2923,1256,202,0.0,0,"x"]]}
+{"t":1381.5,"s":[[0,-2541,2347,337,11.1,0,"a"],[1,-2560,3379,358,13.4,0,"a"],[2,-2923,1256,201,0.0,0,"x"]]}
+{"t":1386.5,"s":[[0,-2577,2433,337,11.5,0,"a"],[1,-2564,3492,2,14.0,0,"a"],[2,-2923,1256,201,0.0,0,"x"]]}
+{"t":1391.5,"s":[[0,-2613,2519,337,11.2,0,"a"],[1,-2564,3606,2,13.9,0,"a"],[2,-2923,1256,201,0.0,0,"x"]]}
+{"t":1396.6,"s":[[0,-2648,2605,337,11.5,0,"a"],[1,-2570,3723,357,14.4,0,"a"],[2,-2923,1256,200,0.0,0,"x"]]}
+{"t":1401.6,"s":[[0,-2684,2689,337,12.2,0,"a"],[1,-2590,3835,350,14.7,0,"a"],[2,-2923,1256,200,0.0,0,"x"]]}
+{"t":1406.6,"s":[[0,-2722,2787,341,12.9,0,"a"],[1,-2622,3944,344,14.0,0,"a"],[2,-2923,1256,199,0.0,0,"x"]]}
+{"t":1411.8,"s":[[0,-2750,2890,349,15.3,0,"a"],[1,-2662,4059,343,17.8,0,"a"],[2,-2923,1256,199,0.0,0,"x"]]}
+{"t":1416.8,"s":[[0,-2761,2991,358,12.1,0,"a"],[1,-2699,4178,347,14.8,0,"a"],[2,-2923,1256,198,0.0,0,"x"]]}
+{"t":1421.9,"s":[[0,-2759,3093,3,12.1,0,"a"],[1,-2727,4299,352,14.9,0,"a"],[2,-2923,1256,197,0.0,0,"x"]]}
+{"t":1427.1,"s":[[0,-2752,3197,4,3.1,0,"a"],[1,-2734,4426,3,3.8,0,"a"],[2,-2923,1256,196,0.0,0,"x"]]}
+{"t":1432.2,"s":[[0,-2744,3293,4,11.7,0,"a"],[1,-2717,4543,16,14.5,0,"a"],[2,-2923,1256,196,0.0,0,"x"]]}
+{"t":1437.2,"s":[[0,-2737,3388,4,1.1,0,"a"],[1,-2674,4653,29,1.4,0,"a"],[2,-2923,1256,195,0.0,0,"x"]]}
+{"t":1442.3,"s":[[0,-2730,3482,4,11.4,0,"a"],[1,-2613,4752,40,14.2,0,"a"],[2,-2923,1256,194,0.0,0,"x"]]}
+{"t":1447.4,"s":[[0,-2722,3577,5,2.7,0,"a"],[1,-2534,4835,51,3.2,0,"a"],[2,-2923,1256,193,0.0,0,"x"]]}
+{"t":1452.4,"s":[[0,-2708,3683,10,13.7,0,"a"],[1,-2446,4903,61,13.7,0,"a"],[2,-2923,1256,192,0.0,0,"x"]]}
+{"t":1458.0,"s":[[0,-2680,3809,15,14.4,0,"a"],[1,-2339,4959,71,13.1,0,"a"],[2,-2923,1256,190,0.0,0,"x"]]}
+{"t":1463.0,"s":[[0,-2644,3924,19,23.2,0,"a"],[1,-2239,4993,79,20.2,0,"a"],[2,-2923,1256,189,0.0,0,"x"]]}
+{"t":1468.2,"s":[[0,-2614,4035,16,15.2,0,"a"],[1,-2132,5016,84,13.4,0,"a"],[2,-2923,1256,188,0.0,0,"x"]]}
+{"t":1473.2,"s":[[0,-2574,4149,24,24.4,0,"a"],[1,-2026,5032,84,21.4,0,"a"],[2,-2923,1256,186,0.0,0,"x"]]}
+{"t":1478.3,"s":[[0,-2516,4258,31,14.6,0,"a"],[1,-1919,5053,81,12.9,0,"a"],[2,-2923,1256,185,0.0,0,"x"]]}
+{"t":1483.9,"s":[[0,-2443,4372,34,2.9,0,"a"],[1,-1800,5077,81,2.7,0,"a"],[2,-2923,1256,183,0.0,0,"x"]]}
+{"t":1489.0,"s":[[0,-2374,4468,36,14.3,0,"a"],[1,-1690,5099,81,13.7,0,"a"],[2,-2923,1256,181,0.0,0,"x"]]}
+{"t":1494.1,"s":[[0,-2301,4562,39,7.2,0,"a"],[1,-1574,5123,81,7.3,0,"a"],[2,-2923,1256,179,0.0,0,"x"]]}
+{"t":1499.2,"s":[[0,-2225,4650,42,13.2,0,"a"],[1,-1454,5148,81,14.1,0,"a"],[2,-2923,1256,177,0.0,0,"x"]]}
+{"t":1504.2,"s":[[0,-2145,4733,46,13.9,0,"a"],[1,-1329,5174,81,15.5,0,"a"],[2,-2923,1256,176,0.0,0,"x"]]}
+{"t":1509.3,"s":[[0,-2062,4810,49,13.5,0,"a"],[1,-1202,5201,81,15.9,0,"a"],[2,-2923,1256,174,0.0,0,"x"]]}
+{"t":1514.3,"s":[[0,-1978,4879,52,13.2,0,"a"],[1,-1074,5230,81,15.9,0,"a"],[2,-2923,1256,172,0.0,0,"x"]]}
+{"t":1519.3,"s":[[0,-1890,4942,56,13.1,0,"a"],[1,-947,5257,81,15.9,0,"a"],[2,-2923,1256,170,0.0,0,"x"]]}
+{"t":1524.3,"s":[[0,-1800,4998,61,13.1,0,"a"],[1,-819,5286,81,16.2,0,"a"],[2,-2923,1256,169,0.0,0,"x"]]}
+{"t":1529.4,"s":[[0,-1704,5044,69,26.0,0,"a"],[1,-688,5313,81,32.6,0,"a"],[2,-2923,1256,167,0.0,0,"x"]]}
+{"t":1529.6,"ev":"end"}
