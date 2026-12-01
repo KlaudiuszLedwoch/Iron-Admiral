@@ -595,3 +595,4 @@ Thank you to everyone who shared their designs.
 2026-12-01 - d5f0025d61c24b38: 1 design(s): (DIP GG 1.3.5) 1890 US Empire BB Tennessee
 2026-12-01 - d5f0025d61c24b38: 1 design(s): (DIP GG 1.3.5) 1890 US Empire TB Barataria
 2026-12-01 - d5f0025d61c24b38: 1 design(s): 1890 greece Texas [65eb9728]
+2026-12-01 - 73d903e060964b57: 1 design(s): 1910 china Trident [26dbdf00]
