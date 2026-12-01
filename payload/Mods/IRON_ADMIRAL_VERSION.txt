@@ -1,4 +1,4 @@
-1.2.78-beta.755
-DIP_GG_Fixes 1.11.1994
-2026-12-01 04:09
-AIR SIGHTING REPORTS
+1.2.78-beta.756
+DIP_GG_Fixes 1.11.1995
+2026-12-01 04:17
+Finances window faster
