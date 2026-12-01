@@ -1,5 +1,12 @@
 [
     {
+        "file":  "1909d19c_1896-01_20261201_095546_battle.jsonl",
+        "who":  "Anonymous tester 1909d1",
+        "title":  "1896 USA vs Austria - 1 sunk",
+        "date":  "2026-12-01",
+        "ver":  "1.2.78-beta.690 (Thicker battle lines from the start)"
+    },
+    {
         "file":  "cdf1055b_1895-04_20261201_163409_battle.jsonl",
         "who":  "Anonymous tester cdf105",
         "title":  "1895 Britain vs Italy - 11 sunk",
