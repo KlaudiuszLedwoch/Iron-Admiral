@@ -1,4 +1,4 @@
-1.2.78-beta.797
-DIP_GG_Fixes 1.11.2040
-2026-12-02 18:13
-AI carrier orders abroad
+1.2.78-beta.798
+DIP_GG_Fixes 1.11.2042
+2026-12-02 19:20
+AI carrier conversions and war log
