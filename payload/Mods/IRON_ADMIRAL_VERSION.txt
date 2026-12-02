@@ -1,4 +1,4 @@
-1.2.78-beta.791
-DIP_GG_Fixes 1.11.2034
-2026-12-02 03:18
-Carrier technology texts
+1.2.78-beta.792
+DIP_GG_Fixes 1.11.2035
+2026-12-02 04:19
+Coal consumption log
