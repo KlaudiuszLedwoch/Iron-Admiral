@@ -1,4 +1,4 @@
-1.2.78-beta.799
-DIP_GG_Fixes 1.11.2043
-2026-12-02 19:46
-Refused peace proposals
+1.2.78-beta.800
+DIP_GG_Fixes 1.11.2045
+2026-12-02 20:14
+Autosave after a battle
