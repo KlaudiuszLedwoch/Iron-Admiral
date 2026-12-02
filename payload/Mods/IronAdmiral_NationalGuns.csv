@@ -46,3 +46,6 @@ usa,12.0,5,1944,517.1,762,2.7,navweaps WNUS_12-50_mk8,Mark 8 (Alaska Guam); 2.4-
 usa,13.0,1,1895,512.6,610,0.2,navweaps WNUS_13-35_mk1,Mark 1/2 (Indiana Kearsarge Illinois); black powder as commissioned; ~1.0 rpm with SP ca 1915
 britain,13.5,3,1912,635.0,761,1.75,navweaps WNBR_135-45_mk5,Mark V(H) (KGV Iron Duke Tiger); 1.5-2 rpm (midpoint); V(L) 574.5 kg 787 m/s (Orion Lion) skipped - same key
 usa,14.0,3,1914,635.0,792,1.5,navweaps WNUS_14-45_mk1,Marks 1-5 (New York Nevada Pennsylvania); NY 1.25-1.5 Nevada/Penn 1.5-1.75 rpm; later charge 823 m/s
+britain,14.0,3,1915,719,762,2.0,navweaps WNBR_14-45_mk1,Mark I (HMS Canada ex Almirante Latorre); APC Mk Ia
+usa,14.0,4,1935,680.4,823,1.75,navweaps WNUS_14-50_mk11,Mark 7/11 (New Mexico Tennessee); AP Mk 16; Mk 11 ca 1940
+britain,18.0,3,1917,1506,683,1.0,navweaps WNBR_18-40_mk1,Mark I (Furious; monitors 0.25-0.38 rpm); super charge 738 m/s
