@@ -1,0 +1,187 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL CL-2431 (Koblenz) [germany]","type":"cl","nation":"germany","player":true,"tons":10429},{"id":1,"name":"CL CL-1637 (Koblenz) [germany]","type":"cl","nation":"germany","player":true,"tons":10429},{"id":2,"name":"TB Möwe (S-1) [austria]","type":"tb","nation":"austria","player":false,"tons":258},{"id":3,"name":"CL Magnet (Bussard) [austria]","type":"cl","nation":"austria","player":false,"tons":1649},{"id":4,"name":"CA Kaiser Franz Joseph I (Wolfsberg) [austria]","type":"ca","nation":"austria","player":false,"tons":4500},{"id":5,"name":"CL Aurora (Bussard) [austria]","type":"cl","nation":"austria","player":false,"tons":1649},{"id":6,"name":"BB Wien (MHMW Oldenburg) [austria]","type":"bb","nation":"austria","player":false,"tons":9958}]}
+{"t":0.0,"s":[[0,-2123,-3561,26,0.0,0,"a"],[1,-2397,-4117,27,0.0,0,"a"],[2,2504,6741,152,0.0,0,"a"],[3,2353,5310,151,0.0,0,"a"],[4,-1855,4882,152,0.0,0,"a"],[5,2578,4885,152,0.0,0,"a"],[6,-954,5349,152,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for austria: enemy combat tonnage 20857 t vs own 18015 t, 3 torpedo craft vs 2 targets (needed 4 per target by day) - short of the full strength: delaying attack with at least one craft per targe"}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"TB Möwe (S-1) [austria] (tb): massed torpedo attack - charges CL CL-2431 (Koblenz) [germany] from 11293 m (torpedoes 670 m, by day - the target is closing on the flotillas); alone it would not get through, part of the at"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"TB Möwe (S-1) [austria]: speed check at the charge - SpeedMax(fff) 11,6, (ttt) 29,8, (tff) 29,8, (ftf) 11,6, (fft) 11,6, moving 9,3; target 17,1"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"TB Möwe (S-1) [austria] (tb) charges CL CL-2431 (Koblenz) [germany] (cl) at 11293 m, torpedo range 670 m, massed attack"}
+{"t":0.0,"ev":"ai","k":"target","msg":"TB Möwe (S-1) [austria]: sector port bow of CL CL-2431 (Koblenz) [germany] (division 1 on this target)"}
+{"t":1.9,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] main guns (178 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [1 changes]"}
+{"t":1.9,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target TB Möwe (S-1) [austria] (tb, dmg 0,00) instead of none [2 changes]"}
+{"t":1.9,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target TB Möwe (S-1) [austria] (tb, dmg 0,00) instead of none [3 changes]"}
+{"t":1.9,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] main guns (178 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [4 changes]"}
+{"t":1.9,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] secondary guns (51 mm): target TB Möwe (S-1) [austria] (tb, dmg 0,00) instead of none [5 changes]"}
+{"t":1.9,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] secondary guns (51 mm): target TB Möwe (S-1) [austria] (tb, dmg 0,00) instead of none [6 changes]"}
+{"t":4.0,"ev":"ai","k":"smoke","msg":"TB Möwe (S-1) [austria]: 1 ship(s) lay a smoke screen"}
+{"t":4.0,"ev":"ai","k":"target","msg":"TB Möwe (S-1) [austria]: torpedo run-in to the nearest launch point (0,5 km from CL CL-2431 (Koblenz) [germany]), own speed 7,4 vs target 10,8, 702 s to the launch point"}
+{"t":5.0,"s":[[0,-2088,-3497,27,10.8,0,"a"],[1,-2364,-4045,27,8.6,0,"a"],[2,2674,2161,151,17.5,0,"a"],[3,377,4422,151,4.4,0,"a"],[4,72,6287,152,6.1,0,"a"],[5,2072,5324,153,4.7,0,"a"],[6,1090,5124,152,6.9,0,"a"]]}
+{"t":10.1,"s":[[0,-2045,-3417,31,11.3,0,"a"],[1,-2331,-3979,27,9.1,0,"a"],[2,2743,2033,152,17.6,0,"a"],[3,397,4389,148,5.0,0,"a"],[4,96,6241,152,6.5,0,"a"],[5,2090,5287,155,5.4,0,"a"],[6,1117,5073,153,7.2,0,"a"]]}
+{"t":15.1,"s":[[0,-1988,-3337,39,12.1,0,"a"],[1,-2296,-3909,27,9.6,0,"a"],[2,2806,1904,156,17.4,0,"a"],[3,425,4349,142,6.0,0,"a"],[4,121,6194,152,6.5,0,"a"],[5,2110,5242,157,5.9,0,"a"],[6,1145,5018,153,7.5,0,"a"]]}
+{"t":20.1,"s":[[0,-1921,-3265,47,12.1,0,"a"],[1,-2259,-3839,28,9.7,0,"a"],[2,2859,1774,160,17.1,0,"a"],[3,462,4308,134,7.1,0,"a"],[4,147,6147,151,6.5,0,"a"],[5,2129,5197,158,5.9,0,"a"],[6,1173,4961,154,7.9,0,"a"]]}
+{"t":25.1,"s":[[0,-1842,-3204,57,12.2,0,"a"],[1,-2222,-3769,29,9.7,0,"a"],[2,2901,1641,165,16.9,0,"a"],[3,508,4270,126,7.5,0,"a"],[4,172,6101,151,6.4,0,"a"],[5,2146,5152,160,5.8,0,"a"],[6,1202,4902,154,8.0,0,"a"]]}
+{"t":30.1,"s":[[0,-1753,-3156,66,12.4,0,"a"],[1,-2181,-3699,31,9.9,0,"a"],[2,2930,1506,171,16.9,0,"a"],[3,564,4234,119,8.3,0,"a"],[4,198,6056,150,6.4,0,"a"],[5,2161,5107,163,5.8,0,"a"],[6,1231,4841,154,8.3,0,"a"]]}
+{"t":30.8,"ev":"ai","k":"target","msg":"player order: CL CL-2431 (Koblenz) [germany] all guns fire at TB Möwe (S-1) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":30.8,"ev":"ai","k":"target","msg":"player order: CL CL-1637 (Koblenz) [germany] all guns fire at TB Möwe (S-1) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":31.0,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany]: torpedoes held - TB Möwe (S-1) [austria] is a small target at 6578 m, not closing (launch from 1500 m)"}
+{"t":35.2,"s":[[0,-1658,-3118,71,13.6,0,"a"],[1,-2138,-3629,33,10.9,0,"a"],[2,2948,1371,174,18.0,0,"a"],[3,625,4204,113,8.9,0,"a"],[4,224,6013,148,6.6,0,"a"],[5,2172,5064,168,5.8,0,"a"],[6,1261,4781,153,8.8,0,"a"]]}
+{"t":40.2,"s":[[0,-1559,-3085,72,15.8,0,"a"],[1,-2091,-3560,36,12.6,0,"a"],[2,2960,1237,176,20.2,0,"a"],[3,689,4181,107,10.4,0,"a"],[4,250,5973,145,7.2,0,"a"],[5,2179,5022,172,6.5,0,"a"],[6,1292,4723,152,9.9,0,"a"]]}
+{"t":45.2,"s":[[0,-1460,-3051,70,12.2,0,"a"],[1,-2041,-3494,38,9.7,0,"a"],[2,2967,1105,178,15.2,0,"a"],[3,756,4163,102,8.2,0,"a"],[4,278,5936,142,5.3,0,"a"],[5,2184,4978,175,5.4,0,"a"],[6,1323,4666,150,7.5,0,"a"]]}
+{"t":50.2,"s":[[0,-1361,-3015,70,12.9,0,"a"],[1,-1987,-3429,42,10.4,0,"a"],[2,2970,976,180,15.7,0,"a"],[3,829,4151,98,9.0,0,"a"],[4,307,5901,139,5.3,0,"a"],[5,2188,4931,176,5.9,0,"a"],[6,1356,4612,148,7.7,0,"a"]]}
+{"t":55.3,"s":[[0,-1261,-2979,70,12.9,0,"a"],[1,-1928,-3367,45,10.4,0,"a"],[2,2967,848,182,15.4,0,"a"],[3,905,4144,93,9.4,0,"a"],[4,337,5868,137,5.6,0,"a"],[5,2191,4881,177,6.1,0,"a"],[6,1390,4558,148,7.9,0,"a"]]}
+{"t":60.5,"s":[[0,-1156,-2941,70,13.4,0,"a"],[1,-1864,-3305,48,10.7,0,"a"],[2,2961,718,183,15.5,0,"a"],[3,986,4142,89,9.7,0,"a"],[4,371,5832,136,5.9,0,"a"],[5,2193,4829,178,6.1,0,"a"],[6,1427,4499,148,8.3,0,"a"]]}
+{"t":64.6,"ev":"ai","k":"target","msg":"TB Möwe (S-1) [austria]: torpedo run-in to the nearest launch point (0,5 km from CL CL-2431 (Koblenz) [germany]), own speed 5,3 vs target 21,6, 1200 s to the launch point"}
+{"t":65.6,"s":[[0,-1054,-2904,70,13.2,0,"a"],[1,-1798,-3249,51,10.5,0,"a"],[2,2951,594,186,15.0,0,"a"],[3,1063,4145,86,9.3,0,"a"],[4,404,5798,135,5.6,0,"a"],[5,2195,4781,179,5.8,0,"a"],[6,1463,4443,147,8.1,0,"a"]]}
+{"t":66.7,"ev":"ai","k":"target","msg":"TB Möwe (S-1) [austria] main guns (127 mm): target CL CL-2431 (Koblenz) [germany] (cl, dmg 0,00) instead of none [7 changes]"}
+{"t":70.6,"s":[[0,-952,-2867,70,13.1,0,"a"],[1,-1729,-3196,54,10.5,0,"a"],[2,2934,473,190,14.7,0,"a"],[3,1138,4152,83,9.0,0,"a"],[4,437,5767,132,5.4,0,"a"],[5,2194,4735,182,5.5,0,"a"],[6,1499,4388,146,7.9,0,"a"]]}
+{"t":75.6,"s":[[0,-848,-2829,70,13.6,0,"a"],[1,-1656,-3146,57,10.9,0,"a"],[2,2907,354,195,15.0,0,"a"],[3,1210,4163,80,9.1,0,"a"],[4,470,5739,129,5.3,0,"a"],[5,2192,4689,184,5.7,0,"a"],[6,1536,4335,144,7.9,0,"a"]]}
+{"t":80.7,"s":[[0,-744,-2791,70,13.5,0,"a"],[1,-1581,-3099,59,10.8,0,"a"],[2,2872,237,198,14.7,0,"a"],[3,1283,4176,79,8.9,0,"a"],[4,503,5715,125,4.9,0,"a"],[5,2187,4642,186,5.9,0,"a"],[6,1574,4285,141,7.6,0,"a"]]}
+{"t":85.7,"s":[[0,-639,-2753,70,13.5,0,"a"],[1,-1503,-3055,62,10.8,0,"a"],[2,2832,124,200,14.5,0,"a"],[3,1354,4191,79,8.6,0,"a"],[4,536,5693,121,4.7,0,"a"],[5,2182,4592,186,6.0,0,"a"],[6,1614,4237,140,7.5,0,"a"]]}
+{"t":90.7,"s":[[0,-533,-2715,70,9.7,0,"a"],[1,-1423,-3013,64,7.8,0,"a"],[2,2788,12,202,10.3,0,"a"],[3,1422,4203,80,6.0,0,"a"],[4,570,5674,118,3.4,0,"a"],[5,2176,4542,186,4.3,0,"a"],[6,1654,4191,139,5.3,0,"a"]]}
+{"t":95.7,"s":[[0,-427,-2675,69,13.7,0,"a"],[1,-1342,-2974,66,11.0,0,"a"],[2,2743,-97,203,14.3,0,"a"],[3,1489,4215,80,8.2,0,"a"],[4,605,5657,115,4.7,0,"a"],[5,2172,4493,185,6.1,0,"a"],[6,1693,4146,139,7.2,0,"a"]]}
+{"t":98.1,"ev":"ai","k":"target","msg":"player order: CL CL-1637 (Koblenz) [germany] - TB Möwe (S-1) [austria] is out of the fight, the mod picks targets again"}
+{"t":98.1,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] main guns (178 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of none [8 changes]"}
+{"t":98.1,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] secondary guns (51 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of none [9 changes]"}
+{"t":98.1,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] secondary guns (51 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of none [10 changes]"}
+{"t":99.8,"ev":"ai","k":"target","msg":"player order: CL CL-2431 (Koblenz) [germany] - TB Möwe (S-1) [austria] is out of the fight, the mod picks targets again"}
+{"t":99.8,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] main guns (178 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [11 changes]"}
+{"t":99.8,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [12 changes]"}
+{"t":99.8,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [13 changes]"}
+{"t":100.7,"ev":"surrender","id":2}
+{"t":100.7,"s":[[0,-322,-2629,63,14.0,0,"a"],[1,-1257,-2937,67,11.2,0,"a"],[2,2720,-149,204,0.5,0,"s"],[3,1559,4229,77,8.8,0,"a"],[4,640,5642,111,4.7,0,"a"],[5,2167,4443,185,6.1,0,"a"],[6,1733,4099,139,7.6,0,"a"]]}
+{"t":100.8,"ev":"ai","k":"charge","msg":"CL Aurora (Bussard) [austria]: charge on CL CL-2431 (Koblenz) [germany] not started - 7495 m beyond start distance 2969 m at 6,8 vs 14,9 (under half its speed) - fighting with guns"}
+{"t":105.8,"s":[[0,-223,-2569,54,13.9,0,"a"],[1,-1171,-2903,68,11.2,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,1631,4248,74,9.0,0,"a"],[4,674,5630,107,4.3,0,"a"],[5,2162,4393,184,5.9,0,"a"],[6,1776,4052,138,7.7,0,"a"]]}
+{"t":105.9,"ev":"ai","k":"target","msg":"player order: CL CL-2431 (Koblenz) [germany] all guns fire at CL Aurora (Bussard) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":105.9,"ev":"ai","k":"target","msg":"player order: CL CL-1637 (Koblenz) [germany] all guns fire at CL Aurora (Bussard) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":106.2,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany]: torpedoes held - CL Aurora (Bussard) [austria] is a small target at 7354 m, not closing (launch from 2500 m)"}
+{"t":106.2,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany]: torpedoes held - CL Aurora (Bussard) [austria] is a small target at 8018 m, not closing (launch from 2500 m)"}
+{"t":108.9,"ev":"ai","k":"target","msg":"player order: CL CL-2431 (Koblenz) [germany] all guns fire at CL Aurora (Bussard) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":108.9,"ev":"ai","k":"target","msg":"player order: CL CL-1637 (Koblenz) [germany] all guns fire at CL Aurora (Bussard) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":110.8,"s":[[0,-136,-2492,44,13.7,0,"a"],[1,-1085,-2869,69,11.0,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,1701,4269,73,8.6,0,"a"],[4,710,5620,104,4.4,0,"a"],[5,2160,4346,181,5.4,0,"a"],[6,1819,4004,137,7.7,0,"a"]]}
+{"t":112.7,"ev":"ai","k":"target","msg":"player order: CL CL-2431 (Koblenz) [germany] all guns fire at CL Aurora (Bussard) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":112.7,"ev":"ai","k":"target","msg":"player order: CL CL-1637 (Koblenz) [germany] all guns fire at CL Aurora (Bussard) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":115.8,"s":[[0,-62,-2400,34,14.4,0,"a"],[1,-997,-2834,68,11.5,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,1771,4290,74,8.8,0,"a"],[4,751,5611,102,5.3,0,"a"],[5,2160,4301,178,5.5,0,"a"],[6,1864,3956,137,7.9,0,"a"]]}
+{"t":120.8,"s":[[0,-3,-2298,26,14.3,0,"a"],[1,-910,-2797,66,11.5,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,1841,4307,78,8.8,0,"a"],[4,796,5603,100,5.8,0,"a"],[5,2163,4256,176,5.5,0,"a"],[6,1909,3908,136,8.1,0,"a"]]}
+{"t":125.8,"s":[[0,41,-2188,19,15.6,0,"a"],[1,-825,-2757,64,12.5,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,1913,4318,84,9.6,0,"a"],[4,844,5594,99,6.5,0,"a"],[5,2167,4210,173,6.0,0,"a"],[6,1956,3859,137,8.8,0,"a"]]}
+{"t":130.8,"s":[[0,76,-2073,15,14.6,0,"a"],[1,-740,-2712,61,11.6,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,1987,4321,91,9.0,0,"a"],[4,893,5586,99,6.0,0,"a"],[5,2174,4165,171,5.6,0,"a"],[6,2002,3810,137,8.2,0,"a"]]}
+{"t":135.9,"s":[[0,108,-1956,16,15.0,0,"a"],[1,-656,-2662,58,12.0,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2061,4314,99,9.0,0,"a"],[4,942,5579,98,6.1,0,"a"],[5,2183,4119,169,5.6,0,"a"],[6,2050,3762,137,8.3,0,"a"]]}
+{"t":137.3,"ev":"ai","k":"charge","msg":"CL Aurora (Bussard) [austria]: charge on CL CL-2431 (Koblenz) [germany] not started - 6376 m beyond start distance 2969 m at 1,1 vs 14,9 (under half its speed) - fighting with guns"}
+{"t":140.7,"ev":"ai","k":"target","msg":"player order: CL CL-2431 (Koblenz) [germany] - CL Aurora (Bussard) [austria] is out of the fight, the mod picks targets again"}
+{"t":140.7,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] main guns (178 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [14 changes]"}
+{"t":140.7,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [15 changes]"}
+{"t":140.7,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [16 changes]"}
+{"t":140.7,"ev":"ai","k":"target","msg":"player order: CL CL-1637 (Koblenz) [germany] - CL Aurora (Bussard) [austria] is out of the fight, the mod picks targets again"}
+{"t":140.7,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] main guns (178 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [17 changes]"}
+{"t":140.7,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] secondary guns (51 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [18 changes]"}
+{"t":140.7,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] secondary guns (51 mm): target BB Wien (MHMW Oldenburg) [austria] (bb, dmg 0,00) instead of TR Panther (Panther) [austria] [19 changes]"}
+{"t":140.9,"ev":"sunk","id":5}
+{"t":140.9,"s":[[0,145,-1840,20,14.7,0,"a"],[1,-575,-2608,55,11.7,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2131,4299,105,8.6,0,"a"],[4,990,5573,96,5.7,0,"a"],[5,2191,4078,168,4.9,0,"x"],[6,2096,3714,136,8.0,0,"a"]]}
+{"t":145.1,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for austria: enemy combat tonnage 20857 t vs own 16108 t, 1 torpedo craft vs 2 targets (needed 3 per target at night)"}
+{"t":145.1,"ev":"ai","k":"withdraw","msg":"BB Wien (MHMW Oldenburg) [austria] (bb): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":145.1,"ev":"ai","k":"withdraw","msg":"BB Wien (MHMW Oldenburg) [austria]: withdrawing under cover"}
+{"t":145.1,"ev":"ai","k":"withdraw","msg":"CA Kaiser Franz Joseph I (Wolfsberg) [austria] (ca): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":145.1,"ev":"ai","k":"withdraw","msg":"CA Kaiser Franz Joseph I (Wolfsberg) [austria]: withdrawing under cover"}
+{"t":145.1,"ev":"ai","k":"withdraw","msg":"CL Magnet (Bussard) [austria] (cl): covers the withdrawal of BB Wien (MHMW Oldenburg) [austria] - torpedo attack on CL CL-2431 (Koblenz) [germany] (cl)"}
+{"t":145.9,"ev":"withdraw","id":4}
+{"t":145.9,"ev":"withdraw","id":6}
+{"t":145.9,"s":[[0,194,-1728,27,14.9,0,"a"],[1,-497,-2549,51,11.9,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2197,4278,111,8.5,0,"a"],[4,1035,5569,94,5.6,0,"r"],[5,2198,4045,168,4.1,0,"x"],[6,2142,3668,135,7.9,0,"r"]]}
+{"t":150.9,"s":[[0,259,-1623,37,15.1,0,"a"],[1,-422,-2484,47,12.1,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2259,4250,117,8.2,0,"a"],[4,1079,5568,91,5.3,0,"r"],[5,2205,4013,168,4.0,0,"x"],[6,2190,3625,134,7.8,0,"r"]]}
+{"t":155.9,"s":[[0,341,-1529,46,15.8,0,"a"],[1,-352,-2414,43,12.6,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2316,4217,124,8.2,0,"a"],[4,1122,5567,89,5.2,0,"r"],[5,2210,3985,168,3.5,0,"x"],[6,2238,3584,133,7.9,0,"r"]]}
+{"t":161.0,"s":[[0,437,-1448,54,15.3,0,"a"],[1,-285,-2339,40,12.3,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2368,4179,129,7.8,0,"a"],[4,1162,5570,85,4.9,0,"r"],[5,2215,3964,168,2.6,0,"x"],[6,2285,3544,130,7.5,0,"r"]]}
+{"t":166.0,"s":[[0,543,-1381,61,14.9,0,"a"],[1,-220,-2261,40,11.9,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2414,4138,133,7.2,0,"a"],[4,1200,5575,80,4.5,0,"r"],[5,2218,3946,168,2.2,0,"x"],[6,2335,3511,127,7.0,0,"r"]]}
+{"t":171.0,"s":[[0,657,-1323,64,15.6,0,"a"],[1,-153,-2184,42,12.4,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2456,4095,138,7.1,0,"a"],[4,1236,5583,75,4.3,0,"r"],[5,2221,3934,168,1.5,0,"x"],[6,2384,3480,122,6.9,0,"r"]]}
+{"t":176.0,"s":[[0,773,-1267,63,15.9,0,"a"],[1,-84,-2109,44,12.7,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2492,4051,144,7.0,0,"a"],[4,1268,5593,70,4.1,0,"r"],[5,2223,3926,168,1.0,0,"x"],[6,2433,3455,117,6.6,0,"r"]]}
+{"t":181.1,"s":[[0,887,-1205,60,15.9,0,"a"],[1,-10,-2036,46,12.8,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2522,4005,150,6.7,0,"a"],[4,1300,5606,66,4.1,0,"r"],[5,2223,3923,168,0.4,0,"x"],[6,2482,3438,111,6.4,0,"r"]]}
+{"t":181.3,"ev":"ai","k":"withdraw","msg":"BB Wien (MHMW Oldenburg) [austria] (bb): every ship badly damaged (BB Wien (MHMW Oldenburg) [austria] 26%) - the division withdraws"}
+{"t":181.3,"ev":"ai","k":"withdraw","msg":"BB Wien (MHMW Oldenburg) [austria]: withdrawing - badly damaged"}
+{"t":185.4,"ev":"ai","k":"withdraw","msg":"BB Wien (MHMW Oldenburg) [austria]: withdrawing under cover"}
+{"t":186.1,"s":[[0,999,-1139,60,15.4,0,"a"],[1,66,-1965,48,12.3,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2546,3958,155,6.0,0,"a"],[4,1331,5621,62,4.1,0,"r"],[5,2223,3923,168,0.0,0,"x"],[6,2530,3427,105,5.7,0,"r"]]}
+{"t":191.1,"s":[[0,1113,-1073,60,16.6,0,"a"],[1,145,-1895,49,13.3,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2565,3912,159,6.3,0,"a"],[4,1362,5639,58,4.5,0,"r"],[5,2223,3923,167,0.0,0,"x"],[6,2577,3420,100,5.9,0,"r"]]}
+{"t":196.1,"s":[[0,1227,-1007,60,11.5,0,"a"],[1,226,-1826,50,9.3,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2582,3866,161,4.2,0,"a"],[4,1392,5659,55,3.2,0,"r"],[5,2223,3923,167,0.0,0,"x"],[6,2621,3418,95,3.8,0,"r"]]}
+{"t":201.2,"s":[[0,1342,-940,60,16.3,0,"a"],[1,309,-1759,51,13.1,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2596,3821,163,5.8,0,"a"],[4,1422,5681,51,4.6,0,"r"],[5,2223,3923,167,0.0,0,"x"],[6,2664,3421,90,5.2,0,"r"]]}
+{"t":206.2,"s":[[0,1458,-873,60,15.5,0,"a"],[1,393,-1692,52,12.4,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2609,3776,165,5.3,0,"a"],[4,1451,5706,48,4.4,0,"r"],[5,2223,3923,167,0.0,0,"x"],[6,2703,3429,85,4.5,0,"r"]]}
+{"t":211.2,"s":[[0,1576,-806,60,16.1,0,"a"],[1,479,-1626,53,12.9,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2620,3732,168,5.3,0,"a"],[4,1479,5733,45,4.7,0,"r"],[5,2223,3923,166,0.0,0,"x"],[6,2738,3445,80,4.4,0,"r"]]}
+{"t":216.3,"s":[[0,1693,-738,60,16.3,0,"a"],[1,566,-1561,54,13.1,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2628,3688,171,5.4,0,"a"],[4,1506,5761,42,4.7,0,"r"],[5,2223,3923,166,0.0,0,"x"],[6,2766,3464,76,4.2,0,"r"]]}
+{"t":221.3,"s":[[0,1812,-669,60,17.2,0,"a"],[1,655,-1497,54,13.8,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2634,3641,173,6.1,0,"a"],[4,1532,5792,39,5.0,0,"r"],[5,2223,3923,166,0.0,0,"x"],[6,2790,3485,72,3.7,0,"r"]]}
+{"t":226.5,"s":[[0,1934,-599,60,8.2,0,"a"],[1,747,-1431,55,6.5,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2640,3591,173,2.9,0,"a"],[4,1557,5825,36,2.4,0,"r"],[5,2223,3923,166,0.0,0,"x"],[6,2811,3502,69,1.5,0,"r"]]}
+{"t":227.9,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] main guns (178 mm): target CA Kaiser Franz Joseph I (Wolfsberg) [austria] (ca, dmg 0,00) instead of none [20 changes]"}
+{"t":227.9,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target CL Magnet (Bussard) [austria] (cl, dmg 0,00) instead of none [21 changes]"}
+{"t":227.9,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target CL Magnet (Bussard) [austria] (cl, dmg 0,00) instead of none [22 changes]"}
+{"t":227.9,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] main guns (178 mm): target CA Kaiser Franz Joseph I (Wolfsberg) [austria] (ca, dmg 0,00) instead of none [23 changes]"}
+{"t":227.9,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] secondary guns (51 mm): target CL Magnet (Bussard) [austria] (cl, dmg 0,00) instead of none [24 changes]"}
+{"t":227.9,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] secondary guns (51 mm): target CL Magnet (Bussard) [austria] (cl, dmg 0,00) instead of none [25 changes]"}
+{"t":231.5,"ev":"sunk","id":6}
+{"t":231.5,"s":[[0,2054,-530,60,7.4,0,"a"],[1,838,-1367,55,5.9,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2646,3543,172,2.6,0,"a"],[4,1580,5858,34,2.2,0,"r"],[5,2223,3923,166,0.0,0,"x"],[6,2826,3509,69,2.4,0,"x"]]}
+{"t":233.7,"ev":"ai","k":"cover","msg":"covering charge for austria: enemy combat tonnage 20857 t vs own 6149 t (x3,4) - the main ships turn away and withdraw now, 1 torpedo craft charge the enemy's capital ships together to cover them"}
+{"t":233.7,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for austria: enemy combat tonnage 20857 t vs own 6149 t, 1 torpedo craft vs 2 targets (needed 3 per target at night) - short of the full strength: delaying attack with at least one craft per targ"}
+{"t":233.7,"ev":"ai","k":"cover","msg":"CA Kaiser Franz Joseph I (Wolfsberg) [austria] (ca): covering charge - turns away and withdraws while the torpedo craft attack"}
+{"t":233.7,"ev":"ai","k":"withdraw","msg":"CA Kaiser Franz Joseph I (Wolfsberg) [austria]: withdrawing - covered by a torpedo charge"}
+{"t":233.7,"ev":"ai","k":"target","msg":"CL Magnet (Bussard) [austria]: sector starboard bow of CL CL-2431 (Koblenz) [germany] (division 2 on this target)"}
+{"t":233.7,"ev":"ai","k":"target","msg":"CL Magnet (Bussard) [austria]: torpedo run-in to the nearest launch point (0,5 km from CL CL-2431 (Koblenz) [germany]), own speed 15,2 vs target 33,4, 1200 s to the launch point"}
+{"t":233.7,"ev":"ai","k":"cover","msg":"TR Panther (Panther) [austria] (tr): covering charge - turns away and withdraws while the torpedo craft attack"}
+{"t":233.7,"ev":"ai","k":"withdraw","msg":"TR Panther (Panther) [austria]: withdrawing - covered by a torpedo charge"}
+{"t":233.7,"ev":"ai","k":"cover","msg":"TR Zara (Panther) [austria] (tr): covering charge - turns away and withdraws while the torpedo craft attack"}
+{"t":233.7,"ev":"ai","k":"withdraw","msg":"TR Zara (Panther) [austria]: withdrawing - covered by a torpedo charge"}
+{"t":236.8,"s":[[0,2181,-456,60,17.1,0,"a"],[1,935,-1301,56,13.7,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2654,3494,170,5.7,0,"a"],[4,1603,5895,31,5.0,0,"r"],[5,2223,3923,166,0.0,0,"x"],[6,2840,3515,69,1.7,0,"x"]]}
+{"t":237.8,"ev":"ai","k":"withdraw","msg":"CA Kaiser Franz Joseph I (Wolfsberg) [austria]: withdrawing under cover"}
+{"t":237.8,"ev":"ai","k":"scatter","msg":"TR Panther (Panther) [austria] (tr) cannot outrun CL CL-1637 (Koblenz) [germany] (14,9 vs own 4,4 speed units, 4186 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":237.8,"ev":"ai","k":"charge","msg":"TR Panther (Panther) [austria]: damaged beyond the charge limit - escapes on its own bearing (-20 deg off straight away) under smoke"}
+{"t":237.8,"ev":"ai","k":"scatter","msg":"TR Panther (Panther) [austria]: transport - runs, scattering"}
+{"t":237.8,"ev":"ai","k":"scatter","msg":"TR Zara (Panther) [austria] (tr) cannot outrun CL CL-1637 (Koblenz) [germany] (14,9 vs own 4,1 speed units, 6067 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":237.8,"ev":"ai","k":"charge","msg":"TR Zara (Panther) [austria]: damaged beyond the charge limit - escapes on its own bearing (-40 deg off straight away) under smoke"}
+{"t":237.8,"ev":"ai","k":"scatter","msg":"TR Zara (Panther) [austria]: transport - runs, scattering"}
+{"t":241.8,"s":[[0,2303,-386,60,17.1,0,"a"],[1,1028,-1238,56,13.7,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2663,3448,168,5.7,0,"a"],[4,1624,5931,29,5.1,0,"r"],[5,2223,3923,167,0.0,0,"x"],[6,2850,3519,69,1.3,0,"x"]]}
+{"t":246.8,"s":[[0,2424,-315,59,16.6,0,"a"],[1,1122,-1175,56,13.3,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2674,3402,166,5.6,0,"a"],[4,1644,5968,26,5.0,0,"r"],[5,2223,3923,168,0.0,0,"x"],[6,2855,3521,69,0.6,0,"x"]]}
+{"t":251.9,"s":[[0,2542,-241,56,16.6,0,"a"],[1,1215,-1114,57,13.3,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2686,3356,164,5.8,0,"a"],[4,1662,6007,24,5.1,0,"r"],[5,2223,3923,170,0.0,0,"x"],[6,2856,3521,69,0.1,0,"x"]]}
+{"t":256.9,"s":[[0,2653,-161,52,16.9,0,"a"],[1,1306,-1053,57,13.5,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2700,3310,162,5.9,0,"a"],[4,1678,6047,22,5.3,0,"r"],[5,2223,3923,172,0.0,0,"x"],[6,2856,3521,69,0.0,0,"x"]]}
+{"t":261.9,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany]: torpedoes held - CL Magnet (Bussard) [austria] is a small target at 3341 m, not closing (launch from 2500 m)"}
+{"t":262.0,"s":[[0,2756,-69,44,16.5,0,"a"],[1,1398,-993,56,13.1,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2716,3266,159,5.5,0,"a"],[4,1693,6086,20,5.0,0,"r"],[5,2223,3923,176,0.0,0,"x"],[6,2856,3521,69,0.0,0,"x"]]}
+{"t":267.0,"s":[[0,2843,34,36,16.0,0,"a"],[1,1486,-932,55,12.7,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2732,3226,157,5.1,0,"a"],[4,1706,6125,18,4.8,0,"r"],[5,2223,3923,179,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":272.0,"s":[[0,2914,148,27,16.8,0,"a"],[1,1573,-869,53,13.4,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2748,3188,155,5.0,0,"a"],[4,1718,6163,16,4.9,0,"r"],[5,2223,3923,184,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":277.0,"s":[[0,2964,274,17,16.9,0,"a"],[1,1659,-804,51,13.4,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2765,3153,154,4.8,0,"a"],[4,1728,6201,14,4.9,0,"r"],[5,2223,3923,189,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":282.5,"s":[[0,2995,419,8,10.2,0,"a"],[1,1749,-727,48,8.1,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2782,3118,153,2.6,0,"a"],[4,1737,6242,12,2.9,0,"r"],[5,2223,3923,195,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":287.5,"s":[[0,3004,557,360,16.6,0,"a"],[1,1830,-652,45,13.2,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2797,3091,151,3.6,0,"a"],[4,1744,6279,10,4.5,0,"r"],[5,2223,3923,200,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":291.9,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] secondary guns (51 mm): target CA Kaiser Franz Joseph I (Wolfsberg) [austria] (ca, dmg 0,00) instead of TR Panther (Panther) [austria] [26 changes]"}
+{"t":291.9,"ev":"ai","k":"target","msg":"CL CL-1637 (Koblenz) [germany] secondary guns (51 mm): target CA Kaiser Franz Joseph I (Wolfsberg) [austria] (ca, dmg 0,00) instead of TR Panther (Panther) [austria] [27 changes]"}
+{"t":292.5,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target CA Kaiser Franz Joseph I (Wolfsberg) [austria] (ca, dmg 0,00) instead of TR Panther (Panther) [austria] [28 changes]"}
+{"t":292.5,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target CA Kaiser Franz Joseph I (Wolfsberg) [austria] (ca, dmg 0,00) instead of TR Panther (Panther) [austria] [29 changes]"}
+{"t":292.5,"ev":"surrender","id":3}
+{"t":292.5,"s":[[0,2995,695,354,16.9,0,"a"],[1,1907,-572,42,13.5,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,1.0,0,"s"],[4,1750,6316,8,4.5,0,"r"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":297.6,"s":[[0,2976,835,352,17.2,0,"a"],[1,1979,-485,38,13.8,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1755,6352,7,4.4,0,"r"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":302.6,"s":[[0,2957,975,353,17.7,0,"a"],[1,2047,-394,35,14.2,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1759,6387,5,4.3,0,"r"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":303.8,"ev":"ai","k":"target","msg":"player order: CL CL-2431 (Koblenz) [germany] all guns fire at CA Kaiser Franz Joseph I (Wolfsberg) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":303.8,"ev":"ai","k":"target","msg":"player order: CL CL-1637 (Koblenz) [germany] all guns fire at CA Kaiser Franz Joseph I (Wolfsberg) [austria] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":307.7,"s":[[0,2940,1116,353,17.4,0,"a"],[1,2110,-299,32,14.0,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1762,6419,4,3.7,0,"r"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":312.7,"s":[[0,2922,1258,353,17.8,0,"a"],[1,2167,-199,29,14.3,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1762,6448,3,3.4,0,"r"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":317.2,"ev":"ai","k":"target","msg":"player order: CL CL-2431 (Koblenz) [germany] - CA Kaiser Franz Joseph I (Wolfsberg) [austria] is out of the fight, the mod picks targets again"}
+{"t":317.7,"ev":"sunk","id":4}
+{"t":317.7,"s":[[0,2905,1400,353,17.1,0,"a"],[1,2220,-96,26,13.8,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1760,6471,2,2.7,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":318.2,"ev":"ai","k":"target","msg":"player order: CL CL-1637 (Koblenz) [germany] - CA Kaiser Franz Joseph I (Wolfsberg) [austria] is out of the fight, the mod picks targets again"}
+{"t":322.7,"s":[[0,2887,1543,353,23.2,0,"a"],[1,2268,10,23,18.7,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1760,6490,2,2.2,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":327.8,"s":[[0,2869,1688,353,16.8,0,"a"],[1,2311,120,20,13.6,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6503,2,1.7,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":331.8,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] main guns (178 mm): target TR Zara (Panther) [austria] (tr, dmg 0,00) instead of none [30 changes]"}
+{"t":331.8,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target TR Zara (Panther) [austria] (tr, dmg 0,00) instead of none [31 changes]"}
+{"t":331.8,"ev":"ai","k":"target","msg":"CL CL-2431 (Koblenz) [germany] secondary guns (51 mm): target TR Zara (Panther) [austria] (tr, dmg 0,00) instead of none [32 changes]"}
+{"t":332.8,"s":[[0,2851,1834,353,18.7,0,"a"],[1,2351,233,18,15.1,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6512,2,1.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":337.9,"s":[[0,2833,1981,353,17.4,0,"a"],[1,2386,347,16,14.2,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,2,0.5,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":342.9,"s":[[0,2815,2128,353,17.8,0,"a"],[1,2417,464,14,14.5,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,2,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":344.5,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for austria: enemy combat tonnage 20857 t vs own 0 t, 0 torpedo craft vs 0 targets (needed 3 per target at night) - too few to get through, ships faster than the enemy withdraw"}
+{"t":347.9,"s":[[0,2797,2276,353,18.7,0,"a"],[1,2445,583,12,15.3,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,1,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":352.9,"s":[[0,2780,2426,355,18.2,0,"a"],[1,2470,703,11,14.8,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,1,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":358.0,"s":[[0,2773,2578,1,18.7,0,"a"],[1,2491,825,10,15.3,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,1,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":363.0,"s":[[0,2785,2728,8,18.6,0,"a"],[1,2511,947,9,15.2,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,1,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":368.0,"s":[[0,2812,2875,13,18.5,0,"a"],[1,2530,1067,9,15.1,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,0,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":373.0,"s":[[0,2850,3018,18,17.3,0,"a"],[1,2548,1186,9,14.0,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,360,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":378.0,"s":[[0,2906,3154,27,18.3,0,"a"],[1,2568,1304,10,14.9,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,359,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":383.1,"s":[[0,2984,3278,37,18.0,0,"a"],[1,2590,1421,11,14.6,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,358,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":388.1,"s":[[0,3083,3387,47,18.0,0,"a"],[1,2616,1538,13,14.6,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,357,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":393.1,"s":[[0,3200,3478,56,18.2,0,"a"],[1,2646,1655,16,14.8,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,356,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":398.1,"s":[[0,3330,3551,65,18.3,0,"a"],[1,2682,1771,19,14.9,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,355,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":403.1,"s":[[0,3470,3605,72,18.3,0,"a"],[1,2725,1886,22,15.0,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,354,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":408.2,"s":[[0,3617,3645,76,24.0,0,"a"],[1,2775,1999,26,19.6,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,352,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":413.2,"s":[[0,3765,3681,76,18.6,0,"a"],[1,2833,2110,29,15.2,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,351,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":418.2,"s":[[0,3913,3722,73,19.4,0,"a"],[1,2898,2217,33,15.9,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,349,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":423.2,"s":[[0,4059,3770,71,18.8,0,"a"],[1,2969,2321,36,15.4,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,347,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,68,0.0,0,"x"]]}
+{"t":428.2,"s":[[0,4205,3819,72,18.9,0,"a"],[1,3045,2422,39,15.6,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,345,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,69,0.0,0,"x"]]}
+{"t":433.2,"s":[[0,4353,3866,72,19.0,0,"a"],[1,3128,2520,41,15.6,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,342,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,69,0.0,0,"x"]]}
+{"t":438.3,"s":[[0,4503,3915,72,19.9,0,"a"],[1,3215,2615,44,16.4,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,340,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,69,0.0,0,"x"]]}
+{"t":443.3,"s":[[0,4653,3963,72,19.2,0,"a"],[1,3307,2707,46,15.9,0,"a"],[2,2720,-149,204,0.0,0,"s"],[3,2805,3076,150,0.0,0,"s"],[4,1761,6516,337,0.0,0,"x"],[5,2223,3923,204,0.0,0,"x"],[6,2856,3521,69,0.0,0,"x"]]}
+{"t":443.9,"ev":"end"}
