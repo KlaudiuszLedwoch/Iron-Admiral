@@ -1,4 +1,4 @@
-1.2.78-beta.810
-DIP_GG_Fixes 1.11.2055
-2026-12-02 23:17
-Main menu exit guard
+1.2.78-beta.811
+DIP_GG_Fixes 1.11.2056
+2026-12-03 00:10
+Hull mesh diagnostics
