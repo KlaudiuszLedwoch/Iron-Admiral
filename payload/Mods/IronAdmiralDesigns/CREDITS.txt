@@ -619,3 +619,6 @@ Thank you to everyone who shared their designs.
 2026-12-02 - 8317414ba2564d0a: 1 design(s): 1891 japan ETCL01 [c239dc62]
 2026-12-02 - Gronus: 1 design(s): 1890 china Oryol [f97c6890]
 2026-12-02 - Fabyanskifab: 1 design(s): 1926 portugal 1926 Perun [a766fbe6]
+2026-12-02 - LauncesMechanist: 1 design(s): 1890 china Kaiserin Elisabeth [e5d5c08f]
+2026-12-02 - LauncesMechanist: 1 design(s): 1890 netherlands Satellit [b8a744c6]
+2026-12-02 - LauncesMechanist: 1 design(s): 1890 greece Krake [ec1a0974]

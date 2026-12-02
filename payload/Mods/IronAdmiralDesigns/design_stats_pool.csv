@@ -27,7 +27,7 @@ ac26e6b0-f1c4-4658-bdbd-e00034b6a51b,Erin (ex-Resadiye),britain,bb,7,0,0,7,6,0,0
 dfd24588-4343-41e9-9d95-98461d283491,España,spain,bb,1,0,0,1,1,0,0,16450,1
 1a157ae6-f012-42ef-826a-dd905b994fbe,Helgoland,germany,bb,3,3,0,0,0,0,0,23500,3
 822f0d12-91db-4f8c-8ad4-828fe8a266ca,Helgoland,germany,bb,1,0,0,1,1,0,0,11750,1
-206ef11c-3ce3-4ac5-9bdf-8daabcf355d4,Hibernia,greece,bb,6,1,0,5,5,5,21800,31111,6
+206ef11c-3ce3-4ac5-9bdf-8daabcf355d4,Hibernia,greece,bb,7,1,0,6,6,5,21800,31111,7
 62517dc0-f327-4203-a0ff-70614c03f169,Hibernia,britain,bb,2,0,2,0,2,0,0,31111,2
 99891c8e-d442-40c1-a88a-0f9a46ff25e6,Hibernia,britain,bb,4,0,0,4,4,4,4000,31111,4
 364ff3ff-3fe4-49af-b8df-9c013d6e0c5c,Hibernia,greece,bb,22,0,20,2,1,0,0,31111,22
@@ -230,7 +230,7 @@ f197d8a3-91e4-49be-a54b-1f746d04362c,Navarinon,britain,ca,2,2,0,0,0,0,0,13300,2
 8d47197b-01c7-4d37-9fb7-f9c3781a285e,Nokogiri,britain,ca,4,0,0,4,4,0,0,6000,4
 194d5784-ad33-468f-b831-0739f26941ee,Nokogiri,spain,ca,8,0,6,2,2,2,8300,6000,8
 3b4ed677-95fa-45dc-9e83-87e7b8226916,Norfolk,britain,ca,2,0,0,2,0,0,0,10400,2
-1755bf6d-4d12-46be-880f-dfb2aa9e0576,Northampton,usa,ca,28,21,1,6,3,13,17609,10789,27
+1755bf6d-4d12-46be-880f-dfb2aa9e0576,Northampton,usa,ca,32,21,1,10,7,13,17609,10789,31
 555d3cde-0d57-4643-a762-c262074a325e,Peloro,italy,ca,33,16,0,17,18,16,282980,22100,33
 48b8c4c0-43c4-47c3-888c-8d6e8f7a075d,Pennsylvania (Pittsburgh),usa,ca,13,0,10,3,4,0,0,12054,13
 67d022a0-7684-46e8-bf12-1bd6966e9968,Prinz Adalbert,germany,ca,2,2,0,0,0,0,0,8946,2
@@ -410,7 +410,7 @@ b9366a5c-8aaa-43c7-a8d1-937c43f31781,Wiesbaden,germany,cl,2,0,0,2,0,0,0,5199,2
 57c51b8a-aa97-4011-a145-a2da7f8c0a3f,Yulin,italy,cl,5,0,5,0,0,0,0,2500,5
 66c35618-4105-41e8-89fa-23fa943e76f1,Bearn,france,cv,1,1,0,0,0,0,0,13653,1
 c3cd3e48-2fad-4a05-b92c-a960c6201e85,Carnarvon,britain,cv,2,0,2,0,1,0,0,16012,2
-5af56ce0-97e2-4fea-b100-3ba2cd8b57f1,Carrier Mk1,usa,cv,1,0,0,1,1,,,,
+5af56ce0-97e2-4fea-b100-3ba2cd8b57f1,Carrier Mk1,usa,cv,2,0,1,1,1,0,0,9000,1
 a3746806-1009-41f2-a1d9-de148c55cc18,Carrier Mk3,germany,cv,1,1,0,0,0,,,,
 3d0851d4-8afb-432e-9c84-9feae5f00b4f,Carrier Mk4,china,cv,1,0,0,1,1,0,0,12580,1
 8c53b72d-8974-4e06-b58f-ad5580fb16b4,Essex,usa,cv,25,6,0,19,1,0,0,16513,22
