@@ -1,4 +1,4 @@
-1.2.78-beta.808
-DIP_GG_Fixes 1.11.2053
-2026-12-02 22:46
-Carrier damage diagnostics 5
+1.2.78-beta.809
+DIP_GG_Fixes 1.11.2054
+2026-12-02 23:05
+Carrier damage diagnostics 6
