@@ -95,7 +95,7 @@ d39ce612-8290-4644-b515-88800e3bae69,Mississippi (BB-23),usa,bb,1,1,0,0,0,1,1650
 b690a3bf-7f42-488c-aca2-5d674662fc84,Montana,usa,bb,3,1,0,2,2,1,243591,230354,1
 3ddb4dfd-b47c-46b7-99a0-9a388a99f709,Nanjing,austria,bb,1,0,0,1,1,0,0,7389,1
 34cd3eb7-2c9a-46de-85a8-2e3691c3a333,Nassau,germany,bb,7,0,5,2,4,6,12500,18691,7
-d64f7e28-6db3-4b63-8156-a8b88855cb3c,Nisshin,japan,bb,4,3,0,1,1,3,9177,35000,4
+d64f7e28-6db3-4b63-8156-a8b88855cb3c,Nisshin,japan,bb,6,5,0,1,1,3,9177,35000,6
 8cdf55f1-e445-46c4-a951-e21397a05193,North Carolina,usa,bb,1,1,0,0,0,2,67415,272319,1
 237b1eef-2328-4b17-9c08-6f037ffe4bd1,North Carolina (BB-55),usa,bb,2,0,0,2,0,0,0,36600,2
 e62c94ec-f943-4d1c-a120-d166dccc9aab,Ocean,britain,bb,3,0,0,3,3,0,0,29500,3
@@ -131,7 +131,7 @@ fcb42a42-0576-4745-b7b6-ce4866beee0d,Tripoli,greece,bb,1,0,0,1,1,0,0,6989,1
 a7730112-c2c8-419d-bd69-3d3c4072945a,Amagi,japan,bc,3,3,0,0,0,2,7003,40566,3
 b755cadd-8be4-481b-9b2a-38c64892ffe9,Cerere,italy,bc,1,1,0,0,0,,,,
 12b3063f-5693-42ab-9a21-d4ad99f31225,Courageous,britain,bc,1,1,0,0,0,2,6317,21000,1
-2a8caea7-86a9-4cbb-a8c6-c48c5c62f316,Eduard von Knorr,netherlands,bc,6,0,5,1,0,1,8000,26794,6
+2a8caea7-86a9-4cbb-a8c6-c48c5c62f316,Eduard von Knorr,netherlands,bc,9,0,8,1,0,1,8000,26794,9
 d561d1ee-d328-47d2-89c5-da2c6ffdc012,Ersatz Yorck (laid down),germany,bc,1,0,0,1,1,0,0,33500,1
 9eee5c55-4837-47cf-9fa9-1be4493683d0,Guantanamo,usa,bc,1,1,0,0,0,1,19370,25000,1
 99e17a99-e5a6-4bc5-ae29-e90f5b4bdd38,Hydra,greece,bc,3,0,0,3,3,0,0,46138,3
@@ -413,7 +413,7 @@ c3cd3e48-2fad-4a05-b92c-a960c6201e85,Carnarvon,britain,cv,2,0,2,0,1,0,0,16012,2
 5af56ce0-97e2-4fea-b100-3ba2cd8b57f1,Carrier Mk1,usa,cv,2,0,1,1,1,0,0,9000,1
 a3746806-1009-41f2-a1d9-de148c55cc18,Carrier Mk3,germany,cv,1,1,0,0,0,,,,
 3d0851d4-8afb-432e-9c84-9feae5f00b4f,Carrier Mk4,china,cv,1,0,0,1,1,0,0,12580,1
-8c53b72d-8974-4e06-b58f-ad5580fb16b4,Essex,usa,cv,25,6,0,19,1,0,0,16513,22
+8c53b72d-8974-4e06-b58f-ad5580fb16b4,Essex,usa,cv,28,6,0,22,1,0,0,16513,25
 a28652e5-7c54-4d94-a02b-2f104c71f427,Foudre,france,cv,1,0,0,1,0,0,0,9000,1
 37226415-85f0-4e29-a3db-cc68f2c860c5,Huron,germany,cv,1,0,0,1,1,0,0,23788,1
 b2eb3fd6-b0d2-43cf-a654-39ec2c6c4356,Huron,usa,cv,1,1,0,0,0,0,0,36000,1
@@ -424,7 +424,7 @@ e51c91f8-0d61-45c4-b4e1-66bcd1b50e71,Mikuma,japan,cv,2,1,1,0,0,0,0,9000,2
 7b2d6f8e-b9f3-4375-b1bd-efef3f689928,Mikuma,britain,cv,1,0,1,0,0,0,0,9000,1
 4af9d0a5-70d7-4a6e-b7fd-a13cd652cba3,Mikuma,spain,cv,3,0,2,1,1,0,0,9000,3
 ccf3c9c8-0e46-4044-9c56-dd1f48168f27,Mikuma,britain,cv,1,0,1,0,0,0,0,9000,1
-df2e47e2-5437-47f4-b56d-42589a65c23c,Ranger,usa,cv,5,0,2,3,2,1,9000,15597,2
+df2e47e2-5437-47f4-b56d-42589a65c23c,Ranger,usa,cv,6,0,0,6,2,0,0,15597,6
 e2492f99-49d5-4d7a-8feb-ac6b1a1f71e5,Santa Elena,germany,cv,2,1,1,0,0,4,1100,13900,2
 1f15602a-1f70-4c94-85ea-5e84f09da684,Shokaku,japan,cv,10,8,0,2,0,1,4103,14550,5
 3c32061b-caf7-4c93-b7d6-23b78c8a044c,Soryu,japan,cv,6,6,0,0,0,0,0,16200,2
