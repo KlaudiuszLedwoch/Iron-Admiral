@@ -39,3 +39,10 @@ britain,14.0,5,1940,721.2,757,2,navweaps WNBR_14-45_mk7,Mark VII (King George V)
 britain,12.0,3,1910,389.8,869,1.5,navweaps WNBR_12-50_mk11,Marks XI XI* XII (St Vincent Neptune Colossus); APC Mk VIa
 britain,12.0,1,1895,386,716,0.86,navweaps WNBR_12-35_mk8,Mark VIII (Majestic); Canopus 1.33 rpm while ready rounds last
 usa,12.0,1,1896,394.6,640,0.3,navweaps WNUS_12-35_mk1,Mark 1/2 (Texas Iowa); 0.2-0.4 rpm in 1890s (midpoint); ~2 rpm in 1900s
+britain,12.0,2,1901,386,778,1.5,navweaps WNBR_12-40_mk9,Mark IX (Formidable London Duncan KE VII); KE VII 796 m/s
+usa,12.0,2,1902,394.6,853,0.66,navweaps WNUS_12-40_mk3,Mark 3/4 (Maine Virginia); as commissioned; ~2 rpm after 1906; mv later derated to 792/732
+usa,12.0,3,1912,394.6,884,2.5,navweaps WNUS_12-50_mk7,Mark 7 (Wyoming Arkansas); 2-3 rpm (midpoint)
+usa,12.0,5,1944,517.1,762,2.7,navweaps WNUS_12-50_mk8,Mark 8 (Alaska Guam); 2.4-3.0 rpm (midpoint); SHS AP Mk 18
+usa,13.0,1,1895,512.6,610,0.2,navweaps WNUS_13-35_mk1,Mark 1/2 (Indiana Kearsarge Illinois); black powder as commissioned; ~1.0 rpm with SP ca 1915
+britain,13.5,3,1912,635.0,761,1.75,navweaps WNBR_135-45_mk5,Mark V(H) (KGV Iron Duke Tiger); 1.5-2 rpm (midpoint); V(L) 574.5 kg 787 m/s (Orion Lion) skipped - same key
+usa,14.0,3,1914,635.0,792,1.5,navweaps WNUS_14-45_mk1,Marks 1-5 (New York Nevada Pennsylvania); NY 1.25-1.5 Nevada/Penn 1.5-1.75 rpm; later charge 823 m/s
