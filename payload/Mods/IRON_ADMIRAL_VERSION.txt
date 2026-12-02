@@ -1,4 +1,4 @@
-1.2.78-beta.794
-DIP_GG_Fixes 1.11.2037
-2026-12-02 06:21
-Mine hits no longer destroy the bridge
+1.2.78-beta.795
+DIP_GG_Fixes 1.11.2038
+2026-12-02 16:46
+Anti-aliasing kept in battle
