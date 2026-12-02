@@ -1,5 +1,12 @@
 [
     {
+        "file":  "1909d19c_1894-02_20261202_090922_battle.jsonl",
+        "who":  "Anonymous tester 1909d1",
+        "title":  "1894 USA vs Britain - 26 sunk",
+        "date":  "2026-12-02",
+        "ver":  "1.2.78-beta.794 (Mine hits no longer destroy the bridge)"
+    },
+    {
         "file":  "12a0ca2e_1923-12_20261202_234931_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1923 Germany vs China - 2 sunk",
