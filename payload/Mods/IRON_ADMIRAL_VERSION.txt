@@ -1,4 +1,4 @@
-1.2.78-beta.787
-DIP_GG_Fixes 1.11.2030
-2026-12-01 23:20
-Anti-aircraft texts
+1.2.78-beta.788
+DIP_GG_Fixes 1.11.2031
+2026-12-02 01:19
+Carrier strike notice
