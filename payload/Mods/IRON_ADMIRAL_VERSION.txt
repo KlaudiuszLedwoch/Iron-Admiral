@@ -1,4 +1,4 @@
-1.2.78-beta.793
-DIP_GG_Fixes 1.11.2036
-2026-12-02 05:18
-Coal consumption sources
+1.2.78-beta.794
+DIP_GG_Fixes 1.11.2037
+2026-12-02 06:21
+Mine hits no longer destroy the bridge
