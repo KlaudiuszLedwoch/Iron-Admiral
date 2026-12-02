@@ -1,4 +1,4 @@
-1.2.78-beta.807
-DIP_GG_Fixes 1.11.2052
-2026-12-02 22:27
-Joined wars notice checked
+1.2.78-beta.808
+DIP_GG_Fixes 1.11.2053
+2026-12-02 22:46
+Carrier damage diagnostics 5
