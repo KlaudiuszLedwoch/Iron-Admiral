@@ -1,5 +1,12 @@
 [
     {
+        "file":  "1909d19c_1895-02_20261202_093349_battle.jsonl",
+        "who":  "Anonymous tester 1909d1",
+        "title":  "1895 USA vs Denmark - 16 sunk",
+        "date":  "2026-12-02",
+        "ver":  "1.2.78-beta.794 (Mine hits no longer destroy the bridge)"
+    },
+    {
         "file":  "44f411ad_1923-01_20261202_230043_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1923 Russia vs Germany - 11 sunk",
