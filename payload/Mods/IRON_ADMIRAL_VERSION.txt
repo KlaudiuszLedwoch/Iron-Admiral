@@ -1,4 +1,4 @@
-1.2.78-beta.802
-DIP_GG_Fixes 1.11.2047
-2026-12-02 20:53
-Air damage to carriers
+1.2.78-beta.803
+DIP_GG_Fixes 1.11.2048
+2026-12-02 21:12
+Carrier damage diagnostics 2
