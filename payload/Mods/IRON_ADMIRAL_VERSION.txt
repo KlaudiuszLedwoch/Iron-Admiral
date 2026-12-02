@@ -1,4 +1,4 @@
-1.2.78-beta.792
-DIP_GG_Fixes 1.11.2035
-2026-12-02 04:19
-Coal consumption log
+1.2.78-beta.793
+DIP_GG_Fixes 1.11.2036
+2026-12-02 05:18
+Coal consumption sources
