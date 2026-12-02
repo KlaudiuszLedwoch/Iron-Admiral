@@ -1,4 +1,4 @@
-1.2.78-beta.809
-DIP_GG_Fixes 1.11.2054
-2026-12-02 23:05
-Carrier damage diagnostics 6
+1.2.78-beta.810
+DIP_GG_Fixes 1.11.2055
+2026-12-02 23:17
+Main menu exit guard
