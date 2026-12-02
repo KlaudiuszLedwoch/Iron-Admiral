@@ -1,4 +1,4 @@
-1.2.78-beta.812
-DIP_GG_Fixes 1.11.2057
-2026-12-03 00:23
-Joined wars peace diagnostics
+1.2.78-beta.813
+DIP_GG_Fixes 1.11.2058
+2026-12-03 00:59
+Carrier diagnostics removed
