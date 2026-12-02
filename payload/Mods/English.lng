@@ -271,13 +271,13 @@ $technology_desc_at_6;Torpex makes the warhead about one and a half times as pow
 $technology_name_at_7;Drag Ring and Shroud Ring
 $technology_desc_at_7;The torpedo survives drops from 240-730 m at 300 knots: almost no low run-in and almost no failed runs.
 $technology_name_av_carrier_1;Seaplane Carrier
-$technology_desc_av_carrier_1;Converted ships carry seaplanes for strikes: two small waves at most, only in calm seas.
+$technology_desc_av_carrier_1;Converted ships carry seaplanes for strikes: two small waves at most, only in calm seas. Unlocks the Experimental Carrier hull (seaplanes hoisted out by crane). Air strikes also need Experimental Aerial Torpedo.
 $technology_name_av_carrier_2;Flying-Off Deck
 $technology_desc_av_carrier_2;Aircraft take off from - and land on - a deck at sea, with arrester wires and an elevator: larger waves. Unlocks the Fleet Carrier hull and aviation fuel tanks.
 $technology_name_av_carrier_3;Carrier Task Group
 $technology_desc_av_carrier_3;Several carriers operate together and coordinate their strikes: more waves in a battle.
 $technology_name_av_carrier_4;Fast Carrier Task Force
-$technology_desc_av_carrier_4;Trained deck crews respot, refuel and rearm aircraft at speed: a quarter shorter interval between waves.
+$technology_desc_av_carrier_4;Trained deck crews respot, refuel and rearm aircraft at speed: a quarter shorter interval between waves. Unlocks the Heavy Fleet Carrier hull (also unlocked earlier by Capital Ship Conversion).
 $technology_name_av_types_1;Torpedo Biplane of the 1930s
 $technology_desc_av_types_1;Torpedo aircraft of the Swordfish class: approach high, glide down, drop at 700 m.
 $technology_name_av_types_2;Enclosed-Cabin Torpedo Bomber
