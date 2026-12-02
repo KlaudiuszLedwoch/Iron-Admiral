@@ -1,4 +1,4 @@
-1.2.78-beta.789
-DIP_GG_Fixes 1.11.2032
-2026-12-02 02:20
-Fuel use at sea
+1.2.78-beta.790
+DIP_GG_Fixes 1.11.2033
+2026-12-02 02:57
+Carrier conversion after loading
