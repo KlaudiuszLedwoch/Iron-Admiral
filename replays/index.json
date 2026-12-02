@@ -1,5 +1,12 @@
 [
     {
+        "file":  "1909d19c_1892-09_20261202_083728_battle.jsonl",
+        "who":  "Anonymous tester 1909d1",
+        "title":  "1892 USA vs Britain - 6 sunk",
+        "date":  "2026-12-02",
+        "ver":  "1.2.78-beta.794 (Mine hits no longer destroy the bridge)"
+    },
+    {
         "file":  "852b6b83_1945-02_20261202_160226_battle.jsonl",
         "who":  "Anonymous tester 852b6b",
         "title":  "1945 Japan vs USA - 31 sunk",
