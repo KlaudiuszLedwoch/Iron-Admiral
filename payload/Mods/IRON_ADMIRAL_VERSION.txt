@@ -1,4 +1,4 @@
-1.2.78-beta.815
-DIP_GG_Fixes 1.11.2060
-2026-12-03 02:04
-Missing texts in other languages
+1.2.78-beta.816
+DIP_GG_Fixes 1.11.2061
+2026-12-03 02:20
+Broken AI designs at campaign start
