@@ -640,3 +640,5 @@ Thank you to everyone who shared their designs.
 2026-12-03 - 0d09c497ddf7422d: 1 design(s): 1912 spain Norfolk [66dd7462]
 2026-12-03 - f6bc3a2f17dc454b: 1 design(s): 1909 china Tongyuanju [c1f44887]
 2026-12-03 - Fabyanskifab: 2 design(s): 1925 portugal 1925 Fatta [54271274]; 1925 russia 1925 Perun [2f19f398]
+2026-12-03 - 86eeee1da1c441a7: 1 design(s): 1890 china Giuseppe Garibaldi (Sep. 1898) [1593a547]
+2026-12-03 - 86eeee1da1c441a7: 1 design(s): 1898 china Folgore [c4ea6904]
