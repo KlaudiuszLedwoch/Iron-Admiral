@@ -647,3 +647,4 @@ Thank you to everyone who shared their designs.
 2026-12-03 - 81384b17ba034203: 1 design(s): 1912 japan Hokaze [b679346c]
 2026-12-03 - LauncesMechanist: 1 design(s): 1890 netherlands Szigetvár [bc331539]
 2026-12-03 - 0df86ceff8c341eb: 1 design(s): 1919 china Ranger [bde95433]
+2026-12-03 - 0df86ceff8c341eb: 1 design(s): 1921 greece Parrott [a02fd403]
