@@ -1,4 +1,4 @@
-1.2.78-beta.835
-DIP_GG_Fixes 1.11.2082
-2026-12-03 18:44
-Research measurement
+1.2.78-beta.836
+DIP_GG_Fixes 1.11.2083
+2026-12-03 19:11
+Quieter end of turn log
