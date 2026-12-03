@@ -1,4 +1,4 @@
-1.2.78-beta.837
-DIP_GG_Fixes 1.11.2084
-2026-12-03 19:30
-Game log switched back on
+1.2.78-beta.838
+DIP_GG_Fixes 1.11.2085
+2026-12-03 19:39
+Game log restored
