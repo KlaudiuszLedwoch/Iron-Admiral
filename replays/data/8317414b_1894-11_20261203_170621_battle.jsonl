@@ -1,0 +1,95 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Kitakami (八重山) [japan]","type":"cl","nation":"japan","player":true,"tons":12000},{"id":1,"name":"CL Galilée (Constance) [france]","type":"cl","nation":"france","player":false,"tons":2137},{"id":2,"name":"CL Georges Leygues (Constance) [france]","type":"cl","nation":"france","player":false,"tons":2137},{"id":3,"name":"CA Palestro (Suffren) [france]","type":"ca","nation":"france","player":false,"tons":5702}]}
+{"t":0.0,"s":[[0,-219,5591,185,0.0,0,"a"],[1,-1281,-4013,57,0.0,0,"a"],[2,-873,-3752,57,0.0,0,"a"],[3,-1411,-2910,57,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for france: enemy combat tonnage 12000 t vs own 9976 t, 2 torpedo craft vs 1 targets (needed 4 per target by day) - short of the full strength: delaying attack with at least one craft per target "}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"CL Georges Leygues (Constance) [france] (cl): massed torpedo attack - charges CL Kitakami (八重山) [japan] from 9366 m (torpedoes 670 m, by day - the target is closing on the flotillas); alone it would not get through, part"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"CL Georges Leygues (Constance) [france]: speed check at the charge - SpeedMax(fff) 10.5, (ttt) 24.4, (tff) 24.4, (ftf) 10.5, (fft) 10.5, moving 8.4; target 12.1"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"CL Georges Leygues (Constance) [france] (cl) charges CL Kitakami (八重山) [japan] (cl) at 9366 m, torpedo range 670 m, massed attack"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Georges Leygues (Constance) [france]: sector port bow of CL Kitakami (八重山) [japan] (division 1 on this target)"}
+{"t":1.2,"ev":"ai","k":"target","msg":"player order: CL Kitakami (八重山) [japan] secondary guns fire at TR Protet (Protet) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":1.2,"ev":"ai","k":"target","msg":"player order: CL Kitakami (八重山) [japan] main guns fire at CA Palestro (Suffren) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":1.9,"ev":"ai","k":"target","msg":"CL Kitakami (八重山) [japan] secondary guns (76 mm): target CA Palestro (Suffren) [france] (ca, dmg 0.00) instead of TR Protet (Protet) [france] [1 changes]"}
+{"t":1.9,"ev":"ai","k":"target","msg":"CL Kitakami (八重山) [japan] secondary guns (76 mm): target CA Palestro (Suffren) [france] (ca, dmg 0.00) instead of TR Protet (Protet) [france] [2 changes]"}
+{"t":4.0,"ev":"ai","k":"smoke","msg":"CL Georges Leygues (Constance) [france]: 1 ship(s) lay a smoke screen"}
+{"t":4.0,"ev":"ai","k":"target","msg":"CL Georges Leygues (Constance) [france]: torpedo run-in to a bow launch station (0.5 km from CL Kitakami (八重山) [japan]), own speed 19.3 vs target 22.3, 38 s to the launch point"}
+{"t":5.0,"s":[[0,-228,5493,185,14.3,0,"a"],[1,-2196,-4629,57,10.6,0,"a"],[2,-1686,-4298,56,11.6,0,"a"],[3,-638,-3202,57,7.6,0,"a"]]}
+{"t":10.0,"s":[[0,-235,5365,181,15.7,0,"a"],[1,-2118,-4578,57,11.4,0,"a"],[2,-1603,-4240,55,12.4,0,"a"],[3,-580,-3163,56,8.7,0,"a"]]}
+{"t":15.0,"s":[[0,-230,5235,175,15.8,0,"a"],[1,-2039,-4526,57,11.5,0,"a"],[2,-1520,-4180,54,12.4,0,"a"],[3,-519,-3120,55,9.1,0,"a"]]}
+{"t":20.1,"s":[[0,-213,5108,169,15.6,0,"a"],[1,-1960,-4473,56,11.6,0,"a"],[2,-1440,-4120,52,12.0,0,"a"],[3,-460,-3077,54,8.9,0,"a"]]}
+{"t":25.1,"s":[[0,-184,4984,164,15.5,0,"a"],[1,-1882,-4420,55,11.6,0,"a"],[2,-1364,-4060,51,11.8,0,"a"],[3,-402,-3034,53,8.8,0,"a"]]}
+{"t":30.1,"s":[[0,-146,4865,160,15.2,0,"a"],[1,-1804,-4366,55,11.6,0,"a"],[2,-1293,-3998,48,11.4,0,"a"],[3,-346,-2992,53,8.5,0,"a"]]}
+{"t":33.4,"ev":"ai","k":"target","msg":"player order: CL Kitakami (八重山) [japan] secondary guns fire at TR Protet (Protet) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":33.6,"ev":"ai","k":"target","msg":"player order: CL Kitakami (八重山) [japan] - TR Protet (Protet) [france] is out of the fight, the mod picks targets again"}
+{"t":35.1,"s":[[0,-99,4750,156,15.2,0,"a"],[1,-1726,-4310,54,11.6,0,"a"],[2,-1225,-3936,47,11.3,0,"a"],[3,-290,-2951,54,8.4,0,"a"]]}
+{"t":40.1,"s":[[0,-46,4639,153,15.0,0,"a"],[1,-1650,-4253,53,11.6,0,"a"],[2,-1159,-3872,46,11.1,0,"a"],[3,-234,-2911,55,8.3,0,"a"]]}
+{"t":45.1,"s":[[0,13,4532,150,14.8,0,"a"],[1,-1575,-4194,52,11.7,0,"a"],[2,-1094,-3811,47,10.8,0,"a"],[3,-180,-2873,55,8.1,0,"a"]]}
+{"t":50.1,"s":[[0,77,4430,147,14.7,0,"a"],[1,-1500,-4135,51,11.7,0,"a"],[2,-1031,-3752,48,10.5,0,"a"],[3,-126,-2836,55,8.0,0,"a"]]}
+{"t":52.1,"ev":"ai","k":"target","msg":"CA Palestro (Suffren) [france]: no retreat yet from CL Kitakami (八重山) [japan] - target not identified"}
+{"t":55.1,"s":[[0,144,4332,145,14.5,0,"a"],[1,-1425,-4074,51,11.8,0,"a"],[2,-967,-3695,48,10.5,0,"a"],[3,-73,-2798,54,7.9,0,"a"]]}
+{"t":56.1,"ev":"ai","k":"scatter","msg":"TR Protet (Protet) [france] (tr) cannot outrun CL Kitakami (八重山) [japan] (10.4 vs own 0.3 speed units, 7109 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":56.1,"ev":"ai","k":"charge","msg":"TR Protet (Protet) [france]: damaged beyond the charge limit - escapes on its own bearing (-20 deg off straight away) under smoke"}
+{"t":56.1,"ev":"ai","k":"scatter","msg":"TR Protet (Protet) [france]: transport - runs, scattering"}
+{"t":60.1,"s":[[0,214,4237,142,14.2,0,"a"],[1,-1351,-4013,50,11.7,0,"a"],[2,-903,-3639,49,10.3,0,"a"],[3,-22,-2761,53,7.7,0,"a"]]}
+{"t":64.1,"ev":"ai","k":"target","msg":"CL Georges Leygues (Constance) [france]: torpedo run-in to the nearest launch point (0.5 km from CL Kitakami (八重山) [japan]), own speed 20.4 vs target 23.5, 263 s to the launch point"}
+{"t":65.1,"s":[[0,286,4147,141,14.0,0,"a"],[1,-1278,-3952,50,11.5,0,"a"],[2,-838,-3584,50,10.3,0,"a"],[3,27,-2723,52,7.5,0,"a"]]}
+{"t":70.1,"s":[[0,360,4059,139,14.0,0,"a"],[1,-1207,-3893,50,11.3,0,"a"],[2,-773,-3532,52,10.2,0,"a"],[3,75,-2685,51,7.4,0,"a"]]}
+{"t":75.1,"s":[[0,437,3973,138,14.1,0,"a"],[1,-1137,-3835,50,10.9,0,"a"],[2,-707,-3481,53,10.2,0,"a"],[3,121,-2648,50,7.2,0,"a"]]}
+{"t":77.1,"ev":"ai","k":"target","msg":"player order: CL Kitakami (八重山) [japan] secondary guns fire at TR Redoutable (Protet) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":77.9,"ev":"ai","k":"target","msg":"player order: CL Kitakami (八重山) [japan] - TR Redoutable (Protet) [france] is out of the fight, the mod picks targets again"}
+{"t":80.2,"s":[[0,513,3887,139,14.0,0,"a"],[1,-1070,-3779,51,10.6,0,"a"],[2,-640,-3430,53,10.3,0,"a"],[3,165,-2610,50,7.0,0,"a"]]}
+{"t":85.2,"s":[[0,589,3800,138,14.0,0,"a"],[1,-1004,-3726,51,10.2,0,"a"],[2,-571,-3377,52,10.5,0,"a"],[3,208,-2574,49,6.7,0,"a"]]}
+{"t":90.2,"s":[[0,668,3717,136,14.0,0,"a"],[1,-939,-3674,51,10.1,0,"a"],[2,-502,-3324,52,10.7,0,"a"],[3,249,-2537,48,6.7,0,"a"]]}
+{"t":95.2,"s":[[0,749,3636,134,13.9,0,"a"],[1,-877,-3624,51,9.5,0,"a"],[2,-433,-3271,53,10.6,0,"a"],[3,288,-2502,48,6.3,0,"a"]]}
+{"t":100.2,"s":[[0,832,3558,133,14.0,0,"a"],[1,-816,-3575,52,9.4,0,"a"],[2,-364,-3218,53,10.5,0,"a"],[3,326,-2468,47,6.2,0,"a"]]}
+{"t":103.0,"ev":"ai","k":"target","msg":"player order: CL Kitakami (八重山) [japan] secondary guns fire at TR Guyenne (Protet) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":104.4,"ev":"ai","k":"target","msg":"player order: CL Kitakami (八重山) [japan] - TR Guyenne (Protet) [france] is out of the fight, the mod picks targets again"}
+{"t":105.2,"s":[[0,918,3481,131,14.0,0,"a"],[1,-757,-3529,52,9.0,0,"a"],[2,-298,-3166,51,10.1,0,"a"],[3,362,-2435,47,5.8,0,"a"]]}
+{"t":110.2,"s":[[0,1005,3406,130,14.0,0,"a"],[1,-701,-3484,52,8.8,0,"a"],[2,-236,-3113,47,9.9,0,"a"],[3,395,-2403,47,5.6,0,"a"]]}
+{"t":115.2,"s":[[0,1093,3333,129,14.1,0,"a"],[1,-646,-3441,51,8.4,0,"a"],[2,-177,-3057,46,10.0,0,"a"],[3,427,-2374,47,5.1,0,"a"]]}
+{"t":116.3,"ev":"ai","k":"scatter","msg":"TR Guyenne (Protet) [france] (tr) cannot outrun CL Kitakami (八重山) [japan] (10.4 vs own 0.6 speed units, 7280 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":116.3,"ev":"ai","k":"charge","msg":"TR Guyenne (Protet) [france]: damaged beyond the charge limit - escapes on its own bearing (+20 deg off straight away) under smoke"}
+{"t":116.3,"ev":"ai","k":"scatter","msg":"TR Guyenne (Protet) [france]: transport - runs, scattering"}
+{"t":120.2,"s":[[0,1183,3261,128,14.1,0,"a"],[1,-594,-3398,50,8.2,0,"a"],[2,-118,-2999,46,10.2,0,"a"],[3,456,-2347,48,4.7,0,"a"]],"tp":[[1070,2685,1],[1039,2658,1],[1041,2603,1],[1005,2554,1]]}
+{"t":124.3,"ev":"ai","k":"target","msg":"CL Georges Leygues (Constance) [france]: torpedo run-in to the nearest launch point (0.5 km from CL Kitakami (八重山) [japan]), own speed 20.0 vs target 23.1, 416 s to the launch point"}
+{"t":125.2,"s":[[0,1274,3190,128,14.2,0,"a"],[1,-543,-3355,50,8.2,0,"a"],[2,-57,-2941,47,10.3,0,"a"],[3,484,-2322,48,4.4,0,"a"]],"tp":[[1008,1900,1],[965,1885,1],[990,1807,1],[935,1743,1]]}
+{"t":130.2,"s":[[0,1366,3119,127,14.2,0,"a"],[1,-491,-3311,49,8.3,0,"a"],[2,6,-2884,48,10.4,0,"a"],[3,510,-2298,48,4.3,0,"a"]],"tp":[[947,1116,1],[890,1111,1],[939,1010,1],[866,933,1]]}
+{"t":135.2,"s":[[0,1459,3049,127,14.2,0,"a"],[1,-439,-3266,49,8.5,0,"a"],[2,69,-2826,48,10.6,0,"a"],[3,537,-2275,49,4.3,0,"a"]],"tp":[[886,332,1],[815,338,1],[888,213,1],[796,122,1]]}
+{"t":140.2,"s":[[0,1551,2980,127,14.2,0,"a"],[1,-387,-3221,49,8.4,0,"a"],[2,132,-2768,47,10.4,0,"a"],[3,563,-2252,49,4.2,0,"a"]],"tp":[[825,-452,1],[740,-435,1],[837,-583,1],[726,-689,1]]}
+{"t":145.3,"s":[[0,1645,2910,127,14.2,0,"a"],[1,-336,-3177,49,8.2,0,"a"],[2,192,-2709,44,10.2,0,"a"],[3,589,-2230,50,4.2,0,"a"]],"tp":[[764,-1236,1],[665,-1209,1],[786,-1380,1],[657,-1500,1]]}
+{"t":150.3,"s":[[0,1740,2839,127,13.2,0,"a"],[1,-286,-3132,48,7.7,0,"a"],[2,251,-2648,43,9.5,0,"a"],[3,615,-2208,51,3.7,0,"a"]],"tp":[[701,-2036,1],[589,-1998,1],[734,-2192,1]]}
+{"t":155.4,"s":[[0,1834,2769,127,14.2,0,"a"],[1,-233,-3086,49,8.5,0,"a"],[2,307,-2586,41,10.1,0,"a"],[3,679,-2235,52,10.1,0,"a"]],"tp":[[640,-2820,1],[514,-2771,1],[683,-2989,1]]}
+{"t":160.4,"s":[[0,1928,2700,126,14.3,0,"a"],[1,-177,-3038,49,9.1,0,"a"],[2,361,-2523,40,10.1,0,"a"],[3,751,-2281,53,9.7,0,"a"]],"tp":[[579,-3604,1],[632,-3786,1]]}
+{"t":165.4,"s":[[0,2022,2630,126,14.3,0,"a"],[1,-124,-2990,47,8.8,0,"a"],[2,414,-2459,39,10.3,0,"a"],[3,834,-2348,54,13.0,0,"a"]],"tp":[[518,-4388,1],[581,-4582,1]]}
+{"t":165.6,"ev":"ai","k":"target","msg":"CL Kitakami (八重山) [japan]: torpedoes held - CL Georges Leygues (Constance) [france] is a small target at 5332 m, not closing (launch from 2500 m)"}
+{"t":168.3,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for france: enemy combat tonnage 12000 t vs own 4274 t, 2 torpedo craft vs 1 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":168.3,"ev":"ai","k":"massattack","msg":"CL Georges Leygues (Constance) [france] (cl): massed torpedo attack called off - the charge is broken off (5269 m from the nearest enemy), it would go in alone"}
+{"t":168.3,"ev":"ai","k":"charge","msg":"CL Georges Leygues (Constance) [france]: massed attack off - charge broken off"}
+{"t":168.3,"ev":"ai","k":"scatter","msg":"france: lost 57% of its force without an answer - 1 division(s) scatter on separate bearings"}
+{"t":168.3,"ev":"ai","k":"scatter","msg":"CL Georges Leygues (Constance) [france]: scattering - heavy losses without an answer"}
+{"t":168.3,"ev":"ai","k":"scatter","msg":"TR Topaze (Protet) [france]: scattering - heavy losses without an answer"}
+{"t":170.4,"ev":"sunk","id":3}
+{"t":170.4,"s":[[0,2116,2561,126,14.3,0,"a"],[1,-73,-2941,45,8.4,0,"a"],[2,467,-2393,39,10.3,0,"a"],[3,853,-2336,54,3.7,0,"x"]],"tp":[[457,-5173,1],[531,-5379,1]]}
+{"t":172.3,"ev":"ai","k":"charge","msg":"CL Georges Leygues (Constance) [france]: charge broken off - no new charge for 30 s"}
+{"t":172.3,"ev":"ai","k":"charge","msg":"CL Georges Leygues (Constance) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; CL Kitakami (八重山) [japan] at 5.2 km, guns 34.0 km, cannot get out) - attack on CL Kitakami (八重山) [jap"}
+{"t":175.4,"s":[[0,2211,2491,126,14.4,0,"a"],[1,-26,-2893,45,8.3,0,"a"],[2,521,-2327,40,10.4,0,"a"],[3,868,-2326,54,2.2,0,"x"]],"tp":[[395,-5965,1],[479,-6183,1]]}
+{"t":176.3,"ev":"ai","k":"charge","msg":"CL Georges Leygues (Constance) [france]: charge broken off - no new charge for 30 s"}
+{"t":180.4,"ev":"ai","k":"scatter","msg":"CL Georges Leygues (Constance) [france]: scattering - heavy losses without an answer"}
+{"t":180.4,"ev":"withdraw","id":2}
+{"t":180.4,"s":[[0,2306,2421,126,14.3,0,"a"],[1,21,-2845,44,8.1,0,"a"],[2,575,-2263,40,10.1,0,"r"],[3,878,-2318,54,1.5,0,"x"]],"tp":[[334,-6749,1],[428,-6980,1]]}
+{"t":184.4,"ev":"ai","k":"smoke","msg":"CL Georges Leygues (Constance) [france]: 1 ship(s) lay a smoke screen"}
+{"t":184.4,"ev":"ai","k":"charge","msg":"CL Georges Leygues (Constance) [france]: charge on CL Kitakami (八重山) [japan] not started - 4906 m beyond start distance 2969 m at 1.1 vs 10.4 (under half its speed) - fighting with guns"}
+{"t":185.4,"s":[[0,2401,2351,126,14.3,0,"a"],[1,70,-2795,45,8.5,0,"a"],[2,629,-2200,41,10.0,0,"a"],[3,884,-2313,54,0.9,0,"x"]],"tp":[[272,-7533,1],[377,-7777,1]]}
+{"t":188.4,"ev":"ai","k":"charge","msg":"CL Galilée (Constance) [france]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":190.4,"ev":"sunk","id":2}
+{"t":190.4,"s":[[0,2497,2281,126,14.5,0,"a"],[1,122,-2745,48,9.1,0,"a"],[2,681,-2140,42,9.8,0,"x"],[3,886,-2312,54,0.3,0,"x"]],"tp":[[211,-8317,1],[326,-8573,1]]}
+{"t":195.4,"s":[[0,2592,2211,126,14.5,0,"a"],[1,179,-2695,50,9.3,0,"a"],[2,731,-2084,42,9.2,0,"x"],[3,886,-2312,54,0.0,0,"x"]],"tp":[[150,-9101,1],[275,-9370,1]]}
+{"t":200.4,"ev":"ai","k":"scatter","msg":"CL Galilée (Constance) [france]: under fire without a charge - scattering under smoke"}
+{"t":200.4,"s":[[0,2688,2140,126,14.5,0,"a"],[1,240,-2646,52,9.7,0,"a"],[2,777,-2032,42,8.5,0,"x"],[3,886,-2312,54,0.0,0,"x"]],"tp":[[89,-9885,1],[224,-10167,1]]}
+{"t":204.4,"ev":"ai","k":"charge","msg":"CL Galilée (Constance) [france]: charge on CL Kitakami (八重山) [japan] not started - 5305 m beyond start distance 2969 m at 0.4 vs 10.4 (under half its speed) - fighting with guns"}
+{"t":205.4,"s":[[0,2784,2070,126,14.5,0,"a"],[1,303,-2599,54,9.5,0,"a"],[2,821,-1983,42,7.9,0,"x"],[3,886,-2312,54,0.0,0,"x"]],"tp":[[28,-10670,1],[173,-10963,1]]}
+{"t":210.4,"ev":"sunk","id":1}
+{"t":210.4,"s":[[0,2880,1999,126,14.6,0,"a"],[1,365,-2555,55,9.2,0,"x"],[2,860,-1939,42,7.2,0,"x"],[3,886,-2312,54,0.0,0,"x"]],"tp":[[-34,-11462,1],[122,-11768,1]]}
+{"t":215.4,"s":[[0,2976,1929,127,14.6,0,"a"],[1,424,-2514,55,8.8,0,"x"],[2,896,-1898,42,6.7,0,"x"],[3,886,-2312,54,0.0,0,"x"]],"tp":[[-95,-12246,1],[71,-12564,1]]}
+{"t":220.4,"s":[[0,3070,1856,129,14.3,0,"a"],[1,479,-2476,55,8.2,0,"x"],[2,929,-1860,42,6.1,0,"x"],[3,886,-2312,54,0.0,0,"x"]],"tp":[[-157,-13030,1],[20,-13361,1]]}
+{"t":225.4,"s":[[0,3158,1778,134,14.2,0,"a"],[1,529,-2441,55,7.4,0,"x"],[2,959,-1827,42,5.4,0,"x"],[3,886,-2312,54,0.0,0,"x"]],"tp":[[-218,-13814,1],[-31,-14157,1]]}
+{"t":230.4,"s":[[0,3237,1693,140,14.1,0,"a"],[1,575,-2409,55,6.8,0,"x"],[2,985,-1798,42,4.8,0,"x"],[3,886,-2312,54,0.0,0,"x"]],"tp":[[-279,-14598,1],[-82,-14954,1]]}
+{"t":230.6,"ev":"end"}
