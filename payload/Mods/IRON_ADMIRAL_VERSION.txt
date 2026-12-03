@@ -1,4 +1,4 @@
-1.2.78-beta.820
-DIP_GG_Fixes 1.11.2065
-2026-12-03 04:00
-Startup crash on log writes
+1.2.78-beta.821
+DIP_GG_Fixes 1.11.2067
+2026-12-03 04:18
+Peace diagnostics
