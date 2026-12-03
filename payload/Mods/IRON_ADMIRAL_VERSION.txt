@@ -1,4 +1,4 @@
-1.2.78-beta.817
-DIP_GG_Fixes 1.11.2062
-2026-12-03 02:38
-Relation and torpedo log lines
+1.2.78-beta.818
+DIP_GG_Fixes 1.11.2063
+2026-12-03 03:17
+Designer without a hull
