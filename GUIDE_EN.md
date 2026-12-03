@@ -1,6 +1,6 @@
 # Iron Admiral – Campaign Guide
 
-_Guide as of 9 November 2026. Latest stable version: Iron Admiral 1.2.77.5; latest beta: 1.2.78-beta.20. Updated with every release._
+_Guide as of 3 December 2026. Latest stable version: Iron Admiral 1.2.77.10; latest beta: 1.2.78-beta.827. Updated with every release._
 
 > **Iron Admiral** is a free mod for Ultimate Admiral: Dreadnoughts, built on DIP The Great Game: a battle and campaign AI that fights back, a deeper economy and historical data. Download, source code and full changelog: **https://github.com/KlaudiuszLedwoch/Iron-Admiral** (latest packages in [releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/releases)).
 
@@ -354,6 +354,7 @@ F10 switch: *BattleClimateWeather* (on by default) - off gives the game's own we
 **Scatter.** A beaten side that has lost a large part of its strength and cannot answer the enemy scatters: every ship runs away on its own course. The AI does this by itself; you have the same order as the Scatter button in the ship orders.
 
 ### Guide history
+- **3 December 2026, Iron Admiral 1.2.78-beta.827:** section 22 - technology rating explained, aircraft and weather by technology, air hits on the hull, quadruple turrets, submarine designs in custom battles, AI orders abroad, refused peace, AI bonuses by difficulty, texts in other languages.
 - **20 November 2026, Iron Admiral 1.2.78-beta.438:** section 19 - ranging procedure in the dispatch log, AIM / FULL salvoes, scatter; section 17 - strike size by air group and deck, carriers keep the player's orders.
 - **4 November 2026, Iron Admiral 1.2.77-beta.78:** section 16 - Denmark, the Ottoman Empire, starting fleets, oil, armies by economy and supply, army budget and garrisons, industrial fund, why relations change, historical build times, building ports and port fit on the map, command limit, control zone by speed and range, prizes.
 - **2 November 2026, Iron Admiral 1.2.77-beta.33:** naval treaties (limits, totals, signing and withdrawal); alliances against a common enemy.
@@ -423,3 +424,25 @@ Every battle you fight is recorded on your PC in UserData\IronAdmiral\Replays: s
 - **Expanding a port** (beta 654, switch PortExpansion). Open the port window of a port you control: the bar above the role buttons offers +5, 10, 20, 30 or 50 % of that port's capacity. Each added ton costs what a ton of shipyard expansion costs, and the work takes as long as a shipyard expansion of the same tons (6 to 24 months). It is paid month by month; with no money in the treasury the work waits. One expansion per port at a time, several ports can build at once, and finished expansions add up. A larger port also raises your nation's shipbuilding capacity.
 - **Submarines.** A submarine design is not built as a ship. With F10 Campaign AI 343 Submarines on (restart needed) the game builds its own submarines in its Submarines window; F10 374 SubmarineDesignNumbers lets them take your design's numbers. With Submarines off (the default) there is no way to get a submarine; the designer says so on the submarine hull. Mines come with the later submarine work.
 - **Battleships alone are prey at night.** Battleships are slow and see little in the dark. A faster enemy with cruisers and destroyers finds them first and picks the range, and a night battle can then open at a few kilometres - an ambush, not a bug. Give every battle group a screen of light cruisers and destroyers: they scout ahead, see the enemy earlier and meet his torpedo craft before they reach your battleships.
+
+## 22. Changes of early December 2026 (betas 795-827)
+
+**Technology rating.** The World tab shows a line such as *Advanced (2nd/8, 71 techs)*. The word compares the number of technologies your nation has researched with the other active great powers. The bracket gives your place among them, how many great powers are counted, and how many technologies you have researched. A lead of two or three technologies among nearly equal nations reads Average, not Very advanced.
+
+**Aircraft and weather.** Aircraft do not fly in a storm. The wind an air strike can still fly in depends on your aviation technology, not on the calendar year; for the newest aviation in the game the limit is wind force 7 on the Beaufort scale. The same rule now holds in custom battles.
+
+**Air hits on the hull.** A bomb, an aerial torpedo, a hangar explosion or a mine that strikes the hull now wrecks the struck hull section and kills crew. Before, such a hit on an aircraft carrier was lost. How hard these hits are is still being tuned.
+
+**Quadruple turrets.** A mount of four guns reloads at most 15 % slower than the historical rate of its gun. Before, the penalty reached 50 %.
+
+**Submarine designs in custom battles.** Submarine hulls use the destroyer and torpedo boat ship types. A submarine design you saved is no longer picked for a destroyer or torpedo boat slot of a surface force - neither in custom battles nor by the AI in the campaign.
+
+**What the AI buys abroad.** When its own shipyards are full, an AI nation orders abroad the kind of ship its fleet needs most. It no longer orders aircraft carriers again and again.
+
+**Refused peace.** A peace proposal that is refused changes nothing: the war goes on and no peace term starts.
+
+**Difficulty.** The AI bonuses rise with the difficulty level. Income: Easy x1.0, Normal x1.1, Hard x1.3, Legendary x1.5. Aggression: x0.85, x1.0, x1.2, x1.5. Tension between nations: x0.6, x0.8, x1.0, x1.2. Research: Hard x1.25, Legendary x1.5.
+
+**Other languages.** Iron Admiral has its texts in English and German. In any other game language a text of the mod without a translation is shown in English, not as a raw key.
+
+**Ministry windows.** The paper background of the ministry windows is drawn again; in many sessions the windows had fallen back to a plain colour.
