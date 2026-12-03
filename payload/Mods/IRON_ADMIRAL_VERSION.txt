@@ -1,4 +1,4 @@
-1.2.78-beta.814
-DIP_GG_Fixes 1.11.2059
-2026-12-03 01:13
-Parts on carrier hulls
+1.2.78-beta.815
+DIP_GG_Fixes 1.11.2060
+2026-12-03 02:04
+Missing texts in other languages
