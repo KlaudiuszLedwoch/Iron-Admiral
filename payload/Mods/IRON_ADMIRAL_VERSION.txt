@@ -1,4 +1,4 @@
-1.2.78-beta.827
-DIP_GG_Fixes 1.11.2073
-2026-12-03 06:47
-Quadruple turrets, submarine designs
+1.2.78-beta.828
+DIP_GG_Fixes 1.11.2074
+2026-12-03 07:23
+Help and guide for December
