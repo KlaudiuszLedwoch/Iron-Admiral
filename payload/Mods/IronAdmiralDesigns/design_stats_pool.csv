@@ -6,7 +6,7 @@ bdaa26ef-cb84-44fb-883f-729faf134351,1901 Avsen,russia,bb,6,0,2,4,4,0,0,18657,6
 59059de2-e7fb-417d-a3c7-161934ad52c7,1908 Agni,china,bb,3,0,0,3,3,1,1010,26415,3
 a488c399-a213-499e-a169-cabf5198a892,Adrias,greece,bb,2,0,0,2,2,0,0,45000,2
 8de1fccf-c7bd-4ee0-bbe9-264145d0cebe,Agincourt (ex-Rio de Janeiro - Sultan Osman I),britain,bb,2,0,0,2,2,0,0,30860,2
-d3ab1111-16f9-430e-b476-104e76b4e870,Amagi,japan,bb,6,5,0,1,1,7,142243,214424,6
+d3ab1111-16f9-430e-b476-104e76b4e870,Amagi,japan,bb,9,8,0,1,1,11,209421,214424,9
 d5197642-02e7-4795-b705-e61d95d87698,Andrea Doria,russia,bb,2,2,0,0,0,1,7200,10714,2
 9626d4b9-fbc3-46b0-bcda-8f3e3be43a1b,Arizona 1931 refit,usa,bb,1,0,0,1,1,,,,
 2988b768-ac93-433b-b28a-41dbfc8e1904,Baden,germany,bb,4,0,3,1,2,,,,
@@ -32,7 +32,7 @@ dfd24588-4343-41e9-9d95-98461d283491,España,spain,bb,1,0,0,1,1,0,0,16450,1
 822f0d12-91db-4f8c-8ad4-828fe8a266ca,Helgoland,germany,bb,1,0,0,1,1,0,0,11750,1
 99891c8e-d442-40c1-a88a-0f9a46ff25e6,Hibernia,britain,bb,4,0,0,4,4,4,4000,31111,4
 364ff3ff-3fe4-49af-b8df-9c013d6e0c5c,Hibernia,greece,bb,22,0,20,2,1,0,0,31111,22
-62517dc0-f327-4203-a0ff-70614c03f169,Hibernia,britain,bb,7,0,2,5,7,0,0,31111,7
+62517dc0-f327-4203-a0ff-70614c03f169,Hibernia,britain,bb,12,0,5,7,8,0,0,31111,12
 206ef11c-3ce3-4ac5-9bdf-8daabcf355d4,Hibernia,greece,bb,7,1,0,6,6,5,21800,31111,7
 31a676e3-881b-4edf-867c-c8fcd206b11e,Hildebrand,germany,bb,1,1,0,0,0,2,65874,140555,1
 8b199511-4a66-4563-b7c0-a65f970da1bd,Hizen,japan,bb,1,1,0,0,0,0,0,236000,1
@@ -437,7 +437,7 @@ e51c91f8-0d61-45c4-b4e1-66bcd1b50e71,Mikuma,japan,cv,2,1,1,0,0,0,0,9000,2
 4af9d0a5-70d7-4a6e-b7fd-a13cd652cba3,Mikuma,spain,cv,3,0,2,1,1,0,0,9000,3
 7b2d6f8e-b9f3-4375-b1bd-efef3f689928,Mikuma,britain,cv,1,0,1,0,0,0,0,9000,1
 ccf3c9c8-0e46-4044-9c56-dd1f48168f27,Mikuma,britain,cv,1,0,1,0,0,0,0,9000,1
-df2e47e2-5437-47f4-b56d-42589a65c23c,Ranger,usa,cv,32,8,0,24,3,0,0,15597,32
+df2e47e2-5437-47f4-b56d-42589a65c23c,Ranger,usa,cv,36,8,0,28,5,0,0,15597,36
 e2492f99-49d5-4d7a-8feb-ac6b1a1f71e5,Santa Elena,germany,cv,2,1,1,0,0,4,1100,13900,2
 1f15602a-1f70-4c94-85ea-5e84f09da684,Shokaku,japan,cv,13,11,0,2,0,1,4103,14550,8
 3c32061b-caf7-4c93-b7d6-23b78c8a044c,Soryu,japan,cv,6,6,0,0,0,0,0,16200,2
@@ -538,7 +538,7 @@ f223b4e7-ab44-411c-a361-7bd4f43043e3,Seta,britain,tb,79,7,61,11,11,1,6000,275,71
 e46a1fce-837e-438c-8daf-19e4e0fe3bae,Seta,britain,tb,28,0,25,3,4,1,2000,275,28
 f0353d0e-54d9-4080-a100-7390eac984a5,Shuanglong,russia,tb,4,0,3,1,4,0,0,500,4
 f30b0b65-5903-4b1a-9fec-4706055aa66a,Sokuten,netherlands,tb,5,0,0,5,5,0,0,275,5
-1586d198-63f2-4d2e-ada5-d2f6e110e3f8,Sparrowhawk,britain,tb,14,0,3,11,8,0,0,275,14
+1586d198-63f2-4d2e-ada5-d2f6e110e3f8,Sparrowhawk,britain,tb,21,15,3,3,14,0,0,275,21
 9b377fed-4f55-4dac-a288-78aa23ef5956,TB Killer,greece,tb,1,0,1,0,1,0,0,696,1
 9c1945ee-9b74-4a48-9a0c-5ab981fcf29c,Thornycroft,netherlands,tb,7,7,0,0,4,1,3000,275,7
 fa6be47a-9a21-49d7-a3a2-f0a17a1889c1,Toba,britain,tb,5,0,0,5,0,0,0,275,5
