@@ -1,4 +1,4 @@
-1.2.78-beta.836
-DIP_GG_Fixes 1.11.2083
-2026-12-03 19:11
-Quieter end of turn log
+1.2.78-beta.837
+DIP_GG_Fixes 1.11.2084
+2026-12-03 19:30
+Game log switched back on
