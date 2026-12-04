@@ -1,5 +1,12 @@
 [
     {
+        "file":  "7ca66714_1895-10_20261204_031533_battle.jsonl",
+        "who":  "Gronus",
+        "title":  "1895 Germany vs Russia - 1 sunk",
+        "date":  "2026-12-04",
+        "ver":  "1.2.78-beta.849"
+    },
+    {
         "file":  "dfa0d03f_1892-01_20261203_201434_battle.jsonl",
         "who":  "Anonymous tester dfa0d0",
         "title":  "1892 USA vs Spain - 1 sunk",
