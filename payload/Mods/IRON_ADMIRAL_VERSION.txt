@@ -1,4 +1,4 @@
-1.2.78-beta.847
-DIP_GG_Fixes 1.11.2094
-2026-12-04 00:31
-Relation order bar position
+1.2.78-beta.848
+DIP_GG_Fixes 1.11.2095
+2026-12-04 01:18
+GDP diagnostics
