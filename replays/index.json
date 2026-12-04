@@ -1,5 +1,12 @@
 [
     {
+        "file":  "1909d19c_1901-10_20261204_084015_battle.jsonl",
+        "who":  "Anonymous tester 1909d1",
+        "title":  "1901 USA vs Britain - 17 sunk",
+        "date":  "2026-12-04",
+        "ver":  "1.2.78-beta.794 (Mine hits no longer destroy the bridge)"
+    },
+    {
         "file":  "7ca66714_1895-10_20261204_031533_battle.jsonl",
         "who":  "Gronus",
         "title":  "1895 Germany vs Russia - 1 sunk",
