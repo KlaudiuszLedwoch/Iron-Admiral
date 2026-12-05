@@ -704,3 +704,6 @@ Thank you to everyone who shared their designs.
 2026-12-05 - 94df9bcc7c02493b: 1 design(s): 1891 japan MDB03 [39e7cb75]
 2026-12-05 - 94df9bcc7c02493b: 1 design(s): 1891 japan D 03 [db627361]
 2026-12-05 - 94df9bcc7c02493b: 1 design(s): 1891 japan MD 01 [dc0080e7]
+2026-12-05 - 94df9bcc7c02493b: 1 design(s): 1891 italy BC 01 [363830cb]
+2026-12-05 - 94df9bcc7c02493b: 1 design(s): 1892 china SACL 03 [d78f059d]
+2026-12-05 - 94df9bcc7c02493b: 1 design(s): 1892 netherlands BC 03 [7bc4b908]
