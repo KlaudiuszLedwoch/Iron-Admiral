@@ -1,5 +1,12 @@
 [
     {
+        "file":  "cdf1055b_1914-12_20261205_184501_battle.jsonl",
+        "who":  "Anonymous tester cdf105",
+        "title":  "1914 Britain vs France - 16 sunk",
+        "date":  "2026-12-05",
+        "ver":  "1.2.78-beta.851"
+    },
+    {
         "file":  "7705db8d_1890-12_20261205_134955_battle.jsonl",
         "who":  "Anonymous tester 7705db",
         "title":  "1890 Germany vs Britain - 13 sunk",
