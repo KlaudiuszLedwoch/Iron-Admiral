@@ -90,7 +90,7 @@ ec7ba746-2924-482f-ad39-f4285623c00e,MHMW Tango,japan,bb,1,1,0,0,0,,,,
 85b4613d-90e1-4418-a6db-78267ea180e8,MHMW Yamashiro,colombia,bb,1,0,1,0,0,1,12500,14702,1
 40816246-5959-42b1-a166-ac4f5e5ae072,MHMW Zuihō,japan,bb,2,2,0,0,0,,,,
 3a430266-954d-4125-9d8c-4e02917a383e,Mikasa,britain,bb,23,0,18,5,8,11,5296,11000,15
-6559d423-9ed0-4b9a-a162-786baa6ed7fb,Mikasa,britain,bb,5,0,4,1,1,0,0,11000,5
+6559d423-9ed0-4b9a-a162-786baa6ed7fb,Mikasa,britain,bb,7,0,4,3,1,0,0,11000,2
 4a57623a-750c-4b59-8b85-a41b1da7eff0,Mikasa,japan,bb,9,2,4,3,4,0,0,11000,4
 124f7147-7f6d-4253-b01c-4eccade99259,Mikasa,britain,bb,5,0,4,1,1,1,3406,11000,5
 b6fa1d0a-96bf-4d19-8157-14d477b45cf8,Mikasa,japan,bb,1,0,0,1,0,0,0,15140,1
@@ -267,13 +267,13 @@ a2fff1bc-0d59-4651-ac75-63a5f307d19d,Tengu,britain,ca,9,4,1,4,4,0,0,6000,5
 6704dc06-a21c-4d87-abb0-910853cdd459,Tengu,britain,ca,1,0,0,1,1,0,0,6000,1
 0368dd88-10bb-4ba8-aa7d-94f7e0e46d6b,Tengu,netherlands,ca,3,1,2,0,0,2,7000,3371,3
 1476b50f-b032-4581-a40d-d1e496246bea,Tone (1938),japan,ca,6,6,0,0,1,0,0,11875,5
-7ef1cb4b-84c3-4a2b-9e74-1a12f54c6c6a,TRA 1893,russia,ca,6,0,5,1,1,0,0,6500,6
+7ef1cb4b-84c3-4a2b-9e74-1a12f54c6c6a,TRA 1893,russia,ca,7,0,6,1,1,0,0,6500,1
 edef7859-a5ae-48ef-9532-b011247d54d0,TRA 1893,russia,ca,1,0,0,1,0,0,0,6500,1
 4d64b201-41f7-4ae6-99d4-a30225f8f088,TRA 1896,russia,ca,4,0,4,0,1,1,903,7500,4
 b63ef6b3-d76d-415c-ac63-ebd112c77cbd,Trento,italy,ca,4,0,0,4,4,,,,
 1fe78142-4b3f-421a-b6f2-af1ef3324ed1,Tristão Vaz Teixeira,portugal,ca,1,0,0,1,1,,,,
 dbecfcdc-3533-46e1-8215-f79a1c6cb1a8,Vandegrift,spain,ca,21,0,17,4,7,3,9000,6000,15
-b08d79b2-1738-4c1c-95cd-6d2243dbc509,Vandegrift,britain,ca,2,0,2,0,0,0,0,6000,2
+b08d79b2-1738-4c1c-95cd-6d2243dbc509,Vandegrift,britain,ca,3,0,2,1,1,0,0,6000,1
 f60d7129-a145-4b2a-9723-55ec90093c99,Vandegrift,china,ca,2,1,1,0,0,0,0,6000,2
 1ab85632-686b-4d52-b00f-56d29dd4b29d,Vittorio Veneto,mexico,ca,4,0,4,0,0,0,0,5000,4
 7a418513-f320-438e-96e4-6ae76a43b94e,Yorck,scandinavia,ca,2,0,0,2,2,0,0,15234,2
@@ -382,7 +382,7 @@ db327d11-30f4-4667-aee2-0c29dee118b8,Newark,usa,cl,8,0,7,1,1,0,0,3000,7
 e12b091c-3420-4f02-a759-ce9e8df737c6,Niitaka,usa,cl,1,0,1,0,0,0,0,3000,1
 870fd179-5c63-443f-9daa-a64cf859a78d,Niitaka,greece,cl,12,0,12,0,3,0,0,3000,12
 d5055818-c1dd-4e25-901c-8d090246a92e,Niitaka,spain,cl,8,0,0,8,8,0,0,3000,5
-7d3fa072-6ee7-48cf-9136-c4e8b3772174,Niitaka,britain,cl,10,7,3,0,0,0,0,3000,10
+7d3fa072-6ee7-48cf-9136-c4e8b3772174,Niitaka,britain,cl,19,7,3,9,7,0,0,3000,9
 086c7182-c68f-475c-a905-5cbd9de230af,Niitaka,japan,cl,5,0,5,0,5,2,550,3000,5
 958e6eda-77fa-4ffd-b491-a234ddc02708,Niitaka,mexico,cl,18,1,17,0,9,10,20500,3000,18
 d2b246d0-1c75-483a-82d5-2df90159bddc,Niitaka,mexico,cl,4,0,4,0,3,0,0,2000,4
