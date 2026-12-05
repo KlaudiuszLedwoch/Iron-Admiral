@@ -1,4 +1,4 @@
-1.2.78-beta.855
-DIP_GG_Fixes 1.11.2102
-2026-12-05 11:23
-Designer rows moved to the top
+1.2.78-beta.856
+DIP_GG_Fixes 1.11.2103
+2026-12-05 11:35
+Cut-off provinces: army frozen
