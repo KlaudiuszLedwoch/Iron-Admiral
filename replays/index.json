@@ -1,5 +1,12 @@
 [
     {
+        "file":  "cdf1055b_1910-03_20261205_103852_battle.jsonl",
+        "who":  "Anonymous tester cdf105",
+        "title":  "1910 Britain vs Germany - 1 sunk",
+        "date":  "2026-12-05",
+        "ver":  "1.2.78-beta.849"
+    },
+    {
         "file":  "71b8737a_1900-04_20261205_133642_battle.jsonl",
         "who":  "Kcirtap",
         "title":  "1900 Russia vs China - 8 sunk",
