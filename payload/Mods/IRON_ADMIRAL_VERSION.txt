@@ -1,4 +1,4 @@
-1.2.78-beta.853
-DIP_GG_Fixes 1.11.2100
-2026-12-05 10:53
-Isolated province army probe
+1.2.78-beta.854
+DIP_GG_Fixes 1.11.2101
+2026-12-05 11:08
+Export marks and carrier air group mix
