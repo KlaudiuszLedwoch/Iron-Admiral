@@ -1,0 +1,91 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CA Qinghai (Dragoness (Jan. 1904)) [china]","type":"ca","nation":"china","player":true,"tons":8172},{"id":1,"name":"TB Niuheliang (Hatchling (Jan. 1904)) [china]","type":"tb","nation":"china","player":true,"tons":275},{"id":2,"name":"CL Volga (Chasseloup Laubat) [russia]","type":"cl","nation":"russia","player":false,"tons":4423},{"id":3,"name":"CL Dnepr (Chasseloup Laubat) [russia]","type":"cl","nation":"russia","player":false,"tons":4423},{"id":4,"name":"DD Bodryi (V-2) [russia]","type":"dd","nation":"russia","player":false,"tons":738}]}
+{"t":0.0,"s":[[0,-5583,-5039,48,0.0,0,"a"],[1,-6005,-8002,48,0.0,0,"a"],[2,8751,5386,261,0.0,0,"a"],[3,8269,5268,256,0.0,0,"a"],[4,7850,6526,256,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Dnepr (Chasseloup Laubat) [russia]: no visible capital target"}
+{"t":0.0,"ev":"ai","k":"target","msg":"DD Bodryi (V-2) [russia]: no visible capital target"}
+{"t":5.0,"s":[[0,3051,2471,48,12.3,0,"a"],[1,2689,-438,48,20.9,0,"a"],[2,8658,5370,260,12.9,0,"a"],[3,8154,5241,258,16.1,0,"a"],[4,7710,6490,254,21.1,0,"a"]]}
+{"t":6.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for russia: enemy combat tonnage 8447 t vs own 9583 t, 3 torpedo craft vs 1 targets (needed 3 per target at night)"}
+{"t":10.0,"s":[[0,3124,2540,45,12.3,0,"a"],[1,2817,-323,47,21.2,0,"a"],[2,8557,5348,256,12.8,0,"a"],[3,8026,5217,260,16.0,0,"a"],[4,7546,6437,250,21.2,0,"a"]]}
+{"t":14.4,"ev":"ai","k":"target","msg":"CA Qinghai (Dragoness (Jan. 1904)) [china] secondary guns (51 mm): target CL Dnepr (Chasseloup Laubat) [russia] (cl, dmg 0.00) instead of TR Erzh (Erzh) [russia] [1 changes]"}
+{"t":14.4,"ev":"ai","k":"target","msg":"CA Qinghai (Dragoness (Jan. 1904)) [china] secondary guns (51 mm): target CL Dnepr (Chasseloup Laubat) [russia] (cl, dmg 0.00) instead of TR Erzh (Erzh) [russia] [2 changes]"}
+{"t":14.4,"ev":"ai","k":"target","msg":"CA Qinghai (Dragoness (Jan. 1904)) [china] main guns (178 mm): target CL Dnepr (Chasseloup Laubat) [russia] (cl, dmg 0.00) instead of TR Erzh (Erzh) [russia] [3 changes]"}
+{"t":14.4,"ev":"ai","k":"target","msg":"CA Qinghai (Dragoness (Jan. 1904)) [china] secondary guns (51 mm): target CL Dnepr (Chasseloup Laubat) [russia] (cl, dmg 0.00) instead of TR Erzh (Erzh) [russia] [4 changes]"}
+{"t":14.4,"ev":"ai","k":"target","msg":"CA Qinghai (Dragoness (Jan. 1904)) [china] secondary guns (51 mm): target CL Dnepr (Chasseloup Laubat) [russia] (cl, dmg 0.00) instead of TR Erzh (Erzh) [russia] [5 changes]"}
+{"t":14.4,"ev":"ai","k":"target","msg":"CA Qinghai (Dragoness (Jan. 1904)) [china] main guns (178 mm): target CL Dnepr (Chasseloup Laubat) [russia] (cl, dmg 0.00) instead of TR Erzh (Erzh) [russia] [6 changes]"}
+{"t":15.0,"s":[[0,3191,2614,38,11.8,0,"a"],[1,2939,-202,42,20.3,0,"a"],[2,8457,5321,254,12.2,0,"a"],[3,7898,5194,260,15.3,0,"a"],[4,7386,6374,247,20.2,0,"a"]]}
+{"t":18.0,"ev":"ai","k":"charge","msg":"CL Dnepr (Chasseloup Laubat) [russia]: group losses 0% since the charge began - launch at 2.6 km (75% of 3.5 km)"}
+{"t":18.0,"ev":"ai","k":"massattack","msg":"CL Dnepr (Chasseloup Laubat) [russia] (cl): massed torpedo attack - charges CA Qinghai (Dragoness (Jan. 1904)) [china] from 5242 m (torpedoes 3469 m, night); alone it would not get through, part of the attack will"}
+{"t":18.0,"ev":"ai","k":"charge","msg":"CL Dnepr (Chasseloup Laubat) [russia]: speed check at the charge - SpeedMax(fff) 11.2, (ttt) 27.7, (tff) 27.7, (ftf) 11.2, (fft) 11.2, moving 26.0; target 9.6"}
+{"t":18.0,"ev":"ai","k":"charge","msg":"CL Dnepr (Chasseloup Laubat) [russia] (cl) charges CA Qinghai (Dragoness (Jan. 1904)) [china] (ca) at 5242 m, torpedo range 3469 m, massed attack"}
+{"t":18.0,"ev":"ai","k":"target","msg":"CL Dnepr (Chasseloup Laubat) [russia]: sector starboard bow of CA Qinghai (Dragoness (Jan. 1904)) [china] (division 1 on this target)"}
+{"t":18.0,"ev":"ai","k":"charge","msg":"DD Bodryi (V-2) [russia]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":18.0,"ev":"ai","k":"massattack","msg":"DD Bodryi (V-2) [russia] (dd): massed torpedo attack - charges CA Qinghai (Dragoness (Jan. 1904)) [china] from 5478 m (torpedoes 1006 m, night); alone it would not get through, part of the attack will"}
+{"t":18.0,"ev":"ai","k":"charge","msg":"DD Bodryi (V-2) [russia]: speed check at the charge - SpeedMax(fff) 13.1, (ttt) 36.7, (tff) 36.7, (ftf) 13.1, (fft) 13.1, moving 34.9; target 9.6"}
+{"t":18.0,"ev":"ai","k":"charge","msg":"DD Bodryi (V-2) [russia] (dd) charges CA Qinghai (Dragoness (Jan. 1904)) [china] (ca) at 5478 m, torpedo range 1006 m, massed attack"}
+{"t":18.0,"ev":"ai","k":"target","msg":"DD Bodryi (V-2) [russia]: sector port bow of CA Qinghai (Dragoness (Jan. 1904)) [china] (division 2 on this target)"}
+{"t":20.0,"s":[[0,3246,2696,29,12.0,0,"a"],[1,3041,-66,32,20.7,0,"a"],[2,8357,5292,254,12.7,0,"a"],[3,7770,5173,261,15.9,0,"a"],[4,7227,6303,246,21.4,0,"a"]]}
+{"t":24.0,"ev":"ai","k":"smoke","msg":"CL Dnepr (Chasseloup Laubat) [russia]: 1 ship(s) lay a smoke screen"}
+{"t":24.0,"ev":"ai","k":"target","msg":"CL Dnepr (Chasseloup Laubat) [russia]: torpedo run-in to a bow launch station (2.3 km from CA Qinghai (Dragoness (Jan. 1904)) [china]), own speed 22.8 vs target 19.5, 70 s to the launch point"}
+{"t":25.0,"s":[[0,3285,2785,19,12.0,0,"a"],[1,3116,85,21,20.7,0,"a"],[2,8257,5266,257,12.6,0,"a"],[3,7642,5157,265,15.8,0,"a"],[4,7063,6237,250,21.6,0,"a"]]}
+{"t":30.1,"s":[[0,3308,2879,9,11.8,0,"a"],[1,3164,246,12,20.5,0,"a"],[2,8156,5248,262,12.4,0,"a"],[3,7514,5151,269,15.5,0,"a"],[4,6895,6186,257,21.4,0,"a"]]}
+{"t":35.1,"s":[[0,3314,2974,359,12.0,0,"a"],[1,3191,409,7,20.9,0,"a"],[2,8058,5235,263,12.4,0,"a"],[3,7391,5153,273,15.6,0,"a"],[4,6724,6159,265,21.9,0,"a"]]}
+{"t":40.1,"s":[[0,3304,3066,348,11.3,0,"a"],[1,3212,573,8,20.1,0,"a"],[2,7963,5225,264,11.5,0,"a"],[3,7272,5165,278,14.4,0,"a"],[4,6553,6154,271,20.7,0,"a"]]}
+{"t":42.1,"ev":"ai","k":"target","msg":"player order: CA Qinghai (Dragoness (Jan. 1904)) [china] main guns fire at TR Erzh (Erzh) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":43.5,"ev":"ai","k":"target","msg":"player order: CA Qinghai (Dragoness (Jan. 1904)) [china] - TR Erzh (Erzh) [russia] is out of the fight, the mod picks targets again"}
+{"t":45.1,"s":[[0,3277,3154,338,11.2,0,"a"],[1,3239,735,10,20.0,0,"a"],[2,7870,5217,267,11.4,0,"a"],[3,7157,5185,282,14.2,0,"a"],[4,6385,6164,274,20.6,0,"a"]]}
+{"t":48.1,"ev":"ai","k":"charge","msg":"CL Dnepr (Chasseloup Laubat) [russia]: group losses 0% since the charge began - launch at 2.6 km (75% of 3.5 km)"}
+{"t":48.1,"ev":"ai","k":"charge","msg":"DD Bodryi (V-2) [russia]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":48.1,"ev":"ai","k":"smoke","msg":"DD Bodryi (V-2) [russia]: 1 ship(s) lay a smoke screen"}
+{"t":48.1,"ev":"ai","k":"target","msg":"DD Bodryi (V-2) [russia]: torpedo run-in to a bow launch station (0.7 km from CA Qinghai (Dragoness (Jan. 1904)) [china]), own speed 24.5 vs target 17.9, 126 s to the launch point"}
+{"t":50.1,"s":[[0,3236,3235,328,11.5,0,"a"],[1,3266,896,10,20.8,0,"a"],[2,7778,5214,269,11.7,0,"a"],[3,7045,5214,286,14.6,0,"a"],[4,6216,6175,273,21.5,0,"a"]]}
+{"t":55.1,"s":[[0,3182,3307,318,10.9,0,"a"],[1,3294,1058,10,20.1,0,"a"],[2,7688,5214,272,10.8,0,"a"],[3,6939,5250,292,13.5,0,"a"],[4,6048,6178,269,20.5,0,"a"]]}
+{"t":60.2,"s":[[0,3119,3367,310,10.5,0,"a"],[1,3322,1222,10,20.1,0,"a"],[2,7601,5219,275,10.3,0,"a"],[3,6842,5298,301,12.9,0,"a"],[4,5878,6175,269,20.7,0,"a"]]}
+{"t":65.2,"s":[[0,3050,3419,305,10.9,0,"a"],[1,3349,1386,8,20.9,0,"a"],[2,7519,5229,278,10.5,0,"a"],[3,6757,5357,309,13.1,0,"a"],[4,5707,6175,271,21.7,0,"a"]]}
+{"t":70.2,"s":[[0,2978,3469,304,10.8,0,"a"],[1,3362,1550,1,20.1,0,"a"],[2,7438,5243,282,10.0,0,"a"],[3,6682,5428,317,12.5,0,"a"],[4,5533,6181,272,21.5,0,"a"]]}
+{"t":75.2,"s":[[0,2904,3520,304,11.0,0,"a"],[1,3359,1715,358,20.1,0,"a"],[2,7360,5263,287,9.7,0,"a"],[3,6618,5506,325,12.1,0,"a"],[4,5355,6185,270,21.6,0,"a"]]}
+{"t":78.2,"ev":"ai","k":"charge","msg":"CL Dnepr (Chasseloup Laubat) [russia]: group losses 0% since the charge began - launch at 2.6 km (75% of 3.5 km)"}
+{"t":78.2,"ev":"ai","k":"charge","msg":"DD Bodryi (V-2) [russia]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":80.2,"s":[[0,2828,3571,304,11.2,0,"a"],[1,3355,1881,359,20.3,0,"a"],[2,7285,5289,291,9.6,0,"a"],[3,6565,5589,331,12.1,0,"a"],[4,5177,6183,269,21.6,0,"a"]]}
+{"t":84.2,"ev":"ai","k":"target","msg":"CL Dnepr (Chasseloup Laubat) [russia]: torpedo run-in to the nearest launch point (2.3 km from CA Qinghai (Dragoness (Jan. 1904)) [china]), own speed 21.1 vs target 18.0, 415 s to the launch point"}
+{"t":85.2,"s":[[0,2751,3623,304,11.3,0,"a"],[1,3348,2047,357,20.4,0,"a"],[2,7212,5320,296,9.7,0,"a"],[3,6520,5678,336,12.1,0,"a"],[4,4998,6180,268,21.9,0,"a"]]}
+{"t":90.2,"s":[[0,2674,3676,304,11.4,0,"a"],[1,3338,2216,356,20.6,0,"a"],[2,7141,5358,301,9.7,0,"a"],[3,6485,5771,342,12.1,0,"a"],[4,4818,6172,266,21.9,0,"a"]]}
+{"t":91.1,"ev":"ai","k":"target","msg":"player order: CA Qinghai (Dragoness (Jan. 1904)) [china] main guns fire at CL Dnepr (Chasseloup Laubat) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":92.6,"ev":"ai","k":"target","msg":"player order: CA Qinghai (Dragoness (Jan. 1904)) [china] secondary guns fire at DD Bodryi (V-2) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":95.2,"s":[[0,2596,3729,304,11.5,0,"a"],[1,3326,2385,355,20.7,0,"a"],[2,7074,5402,305,9.9,0,"a"],[3,6458,5868,347,12.4,0,"a"],[4,4640,6155,264,21.7,0,"a"]]}
+{"t":100.3,"s":[[0,2518,3782,304,11.5,0,"a"],[1,3310,2554,354,20.7,0,"a"],[2,7010,5451,310,9.9,0,"a"],[3,6437,5967,348,12.3,0,"a"],[4,4464,6134,263,21.7,0,"a"]]}
+{"t":105.3,"s":[[0,2441,3835,304,11.7,0,"a"],[1,3292,2722,353,21.1,0,"a"],[2,6951,5506,315,10.0,0,"a"],[3,6415,6065,347,12.6,0,"a"],[4,4288,6111,262,22.1,0,"a"]]}
+{"t":108.3,"ev":"ai","k":"charge","msg":"CL Dnepr (Chasseloup Laubat) [russia]: group losses 0% since the charge began - launch at 2.6 km (75% of 3.5 km)"}
+{"t":108.3,"ev":"ai","k":"charge","msg":"DD Bodryi (V-2) [russia]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":108.3,"ev":"ai","k":"target","msg":"DD Bodryi (V-2) [russia]: torpedo run-in to a bow launch station (0.7 km from CA Qinghai (Dragoness (Jan. 1904)) [china]), own speed 25.7 vs target 18.8, 187 s to the launch point"}
+{"t":110.3,"s":[[0,2363,3888,304,14.2,0,"a"],[1,3270,2890,352,25.5,0,"a"],[2,6896,5564,319,12.1,0,"a"],[3,6390,6162,343,15.1,0,"a"],[4,4113,6083,261,26.7,0,"a"]]}
+{"t":113.6,"ev":"ai","k":"target","msg":"player order: TB Niuheliang (Hatchling (Jan. 1904)) [china] all guns fire at DD Bodryi (V-2) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":115.3,"s":[[0,2285,3941,304,12.8,0,"a"],[1,3243,3056,350,22.8,0,"a"],[2,6845,5625,321,10.7,0,"a"],[3,6356,6255,337,13.4,0,"a"],[4,3938,6059,263,23.9,0,"a"]]}
+{"t":120.3,"s":[[0,2207,3994,304,12.3,0,"a"],[1,3210,3219,347,21.6,0,"a"],[2,6798,5686,323,9.9,0,"a"],[3,6314,6341,330,12.3,0,"a"],[4,3764,6044,267,22.7,0,"a"]]}
+{"t":125.3,"s":[[0,2129,4048,304,11.5,0,"a"],[1,3169,3378,344,20.0,0,"a"],[2,6744,5758,323,11.7,0,"a"],[3,6266,6418,326,11.1,0,"a"],[4,3592,6037,269,21.1,0,"a"]]}
+{"t":130.3,"s":[[0,2050,4101,304,11.6,0,"a"],[1,3121,3534,342,20.0,0,"a"],[2,6683,5835,320,12.2,0,"a"],[3,6214,6492,325,11.0,0,"a"],[4,3417,6031,267,21.4,0,"a"]]}
+{"t":133.4,"ev":"ai","k":"target","msg":"CA Qinghai (Dragoness (Jan. 1904)) [china] main guns (178 mm): target CL Volga (Chasseloup Laubat) [russia] (cl, dmg 0.00) instead of DD Bodryi (V-2) [russia] [7 changes]"}
+{"t":133.4,"ev":"ai","k":"target","msg":"CA Qinghai (Dragoness (Jan. 1904)) [china] main guns (178 mm): target CL Volga (Chasseloup Laubat) [russia] (cl, dmg 0.00) instead of DD Bodryi (V-2) [russia] [8 changes]"}
+{"t":135.3,"ev":"sunk","id":3}
+{"t":135.3,"s":[[0,1972,4155,304,11.6,0,"a"],[1,3065,3689,337,20.0,0,"a"],[2,6614,5911,315,12.7,0,"a"],[3,6162,6564,324,10.8,0,"x"],[4,3243,6015,262,21.3,0,"a"]]}
+{"t":138.4,"ev":"ai","k":"charge","msg":"CL Volga (Chasseloup Laubat) [russia]: group losses 33% since the charge began - launch at 2.8 km (80% of 3.5 km)"}
+{"t":138.4,"ev":"ai","k":"charge","msg":"DD Bodryi (V-2) [russia]: group losses 33% since the charge began - launch at 0.8 km (80% of 1.0 km)"}
+{"t":140.3,"s":[[0,1893,4208,304,11.7,0,"a"],[1,2991,3833,328,19.7,0,"a"],[2,6536,5984,311,13.1,0,"a"],[3,6113,6633,324,10.3,0,"x"],[4,3073,5982,257,21.0,0,"a"]]}
+{"t":144.4,"ev":"ai","k":"target","msg":"CL Volga (Chasseloup Laubat) [russia]: torpedo run-in to the nearest launch point (2.5 km from CA Qinghai (Dragoness (Jan. 1904)) [china]), own speed 22.2 vs target 19.0, 566 s to the launch point"}
+{"t":145.3,"s":[[0,1814,4262,304,11.7,0,"a"],[1,2896,3960,319,19.2,0,"a"],[2,6453,6053,308,13.2,0,"a"],[3,6068,6697,324,9.7,0,"x"],[4,2909,5940,255,20.5,0,"a"]]}
+{"t":150.3,"s":[[0,1734,4316,304,12.0,0,"a"],[1,2787,4077,316,20.3,0,"a"],[2,6365,6117,305,13.6,0,"a"],[3,6024,6757,324,9.0,0,"x"],[4,2747,5898,255,20.8,0,"a"]]}
+{"t":150.4,"ev":"ai","k":"smoke","msg":"DD Bodryi (V-2) [russia]: hit during the approach to CA Qinghai (Dragoness (Jan. 1904)) [china] at 1877 m (division damage 0.00 -> 0.04) - smoke"}
+{"t":150.4,"ev":"ai","k":"target","msg":"CL Volga (Chasseloup Laubat) [russia] secondary guns (127 mm): target TB Niuheliang (Hatchling (Jan. 1904)) [china] (tb, dmg 0.00) instead of CA Qinghai (Dragoness (Jan. 1904)) [china] [9 changes]"}
+{"t":150.4,"ev":"ai","k":"target","msg":"CL Volga (Chasseloup Laubat) [russia] secondary guns (76 mm): target TB Niuheliang (Hatchling (Jan. 1904)) [china] (tb, dmg 0.00) instead of CA Qinghai (Dragoness (Jan. 1904)) [china] [10 changes]"}
+{"t":155.3,"s":[[0,1655,4370,304,11.8,0,"a"],[1,2671,4197,317,20.5,0,"a"],[2,6275,6177,302,13.2,0,"a"],[3,5985,6813,324,8.4,0,"x"],[4,2586,5858,257,20.3,0,"a"]]}
+{"t":160.4,"s":[[0,1574,4424,303,11.7,0,"a"],[1,2558,4322,318,20.4,0,"a"],[2,6183,6232,300,12.8,0,"a"],[3,5947,6865,324,7.7,0,"x"],[4,2423,5821,258,20.1,0,"a"]]}
+{"t":165.4,"s":[[0,1494,4472,298,11.4,0,"a"],[1,2446,4448,318,20.5,0,"a"],[2,6094,6281,298,12.2,0,"a"],[3,5913,6913,324,7.3,0,"x"],[4,2264,5785,257,19.8,0,"a"]],"tp":[[2376,4445,1],[2378,4466,1],[2376,4452,1]]}
+{"t":168.4,"ev":"ai","k":"charge","msg":"DD Bodryi (V-2) [russia]: group losses 33% since the charge began - launch at 0.8 km (80% of 1.0 km)"}
+{"t":168.4,"ev":"ai","k":"target","msg":"DD Bodryi (V-2) [russia]: torpedo run-in to the nearest launch point (0.7 km from CA Qinghai (Dragoness (Jan. 1904)) [china]), own speed 11.1 vs target 18.4, 1200 s to the launch point"}
+{"t":170.4,"s":[[0,1410,4510,290,11.2,0,"a"],[1,2334,4573,318,20.6,0,"a"],[2,6008,6325,296,11.8,0,"a"],[3,5881,6957,324,6.6,0,"x"],[4,2107,5746,256,19.8,0,"a"]],"tp":[[2193,4545,1],[2192,4588,1],[2188,4564,1]]}
+{"t":175.4,"ev":"sunk","id":2}
+{"t":175.4,"s":[[0,1321,4534,280,10.6,0,"a"],[1,2223,4698,318,19.5,0,"a"],[2,5922,6365,295,11.5,0,"x"],[3,5853,6997,324,6.0,0,"x"],[4,1951,5708,256,18.6,0,"a"]],"tp":[[2009,4644,1],[2007,4711,1],[1999,4676,1]]}
+{"t":175.9,"ev":"ai","k":"target","msg":"player order: TB Niuheliang (Hatchling (Jan. 1904)) [china] - DD Bodryi (V-2) [russia] is out of the fight, the mod picks targets again"}
+{"t":176.3,"ev":"ai","k":"target","msg":"player order: CA Qinghai (Dragoness (Jan. 1904)) [china] - DD Bodryi (V-2) [russia] is out of the fight, the mod picks targets again"}
+{"t":180.4,"ev":"sunk","id":4}
+{"t":180.4,"s":[[0,1231,4541,270,11.0,0,"a"],[1,2111,4824,318,20.6,0,"a"],[2,5838,6404,295,11.2,0,"x"],[3,5827,7033,324,5.4,0,"x"],[4,1797,5670,256,19.7,0,"x"]],"tp":[[1826,4743,1],[1822,4834,1],[1811,4787,1]]}
+{"t":185.4,"s":[[0,1143,4533,259,10.7,0,"a"],[1,1998,4950,318,20.6,0,"a"],[2,5759,6440,295,10.6,0,"x"],[3,5805,7064,323,4.8,0,"x"],[4,1647,5633,256,18.8,0,"x"]],"tp":[[1643,4843,1],[1637,4957,1],[1622,4899,1]]}
+{"t":187.2,"ev":"end"}
