@@ -1,0 +1,15 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Nagara (長良) [japan]","type":"cl","nation":"japan","player":true,"tons":12000},{"id":1,"name":"CL Noshiro (長良) [japan]","type":"cl","nation":"japan","player":true,"tons":12000},{"id":2,"name":"TB Surly (Sparrowhawk) [britain]","type":"tb","nation":"britain","player":false,"tons":275}]}
+{"t":0.0,"s":[[0,-7122,2941,104,0.0,0,"a"],[1,-6864,2838,112,0.0,0,"a"],[2,6703,-1026,292,0.0,0,"a"]]}
+{"t":0.5,"ev":"ai","k":"target","msg":"CL Noshiro (長良) [japan]: torpedoes held - TB Surly (Sparrowhawk) [britain] is a small target at 14098 m, not closing (launch from 1500 m)"}
+{"t":5.0,"ev":"withdraw","id":2}
+{"t":5.0,"s":[[0,-7206,2957,108,11.9,0,"a"],[1,-6617,2768,109,14.9,0,"a"],[2,6665,-1011,294,5.6,0,"r"]]}
+{"t":10.0,"s":[[0,-7114,2928,108,11.0,0,"a"],[1,-6505,2725,113,13.8,0,"a"],[2,6624,-990,300,5.4,0,"r"]]}
+{"t":15.0,"s":[[0,-7023,2897,109,12.2,0,"a"],[1,-6396,2674,118,15.2,0,"a"],[2,6585,-963,310,6.0,0,"r"]]}
+{"t":15.5,"ev":"ai","k":"target","msg":"CL Noshiro (長良) [japan]: torpedo shot possible again (was: TB Surly (Sparrowhawk) [britain] is a small target at 13482 m (launch from 13474 m))"}
+{"t":16.0,"ev":"ai","k":"scatter","msg":"TB Surly (Sparrowhawk) [britain]: escape mission - scattering"}
+{"t":20.2,"s":[[0,-6929,2863,111,11.9,0,"a"],[1,-6288,2612,122,14.8,0,"a"],[2,6553,-930,322,5.5,0,"a"]]}
+{"t":25.2,"s":[[0,-6837,2827,113,12.2,0,"a"],[1,-6185,2544,125,15.2,0,"a"],[2,6527,-890,331,6.1,0,"a"]]}
+{"t":30.3,"ev":"sunk","id":2}
+{"t":30.3,"s":[[0,-6741,2785,115,14.0,0,"a"],[1,-6079,2466,128,17.5,0,"a"],[2,6505,-847,339,6.7,0,"x"]]}
+{"t":35.3,"s":[[0,-6648,2740,117,13.2,0,"a"],[1,-5977,2386,128,16.5,0,"a"],[2,6488,-804,339,5.5,0,"x"]]}
+{"t":35.7,"ev":"end"}
