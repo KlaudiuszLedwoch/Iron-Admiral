@@ -1,4 +1,4 @@
-1.2.78-beta.879
-DIP_GG_Fixes 1.11.2126
-2026-12-07 23:03
-Aviation off stops carrier waves
+1.2.78-beta.880
+DIP_GG_Fixes 1.11.2127
+2026-12-07 23:19
+Course swing log by torpedo avoidance
