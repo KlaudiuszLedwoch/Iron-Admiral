@@ -1,4 +1,4 @@
-1.2.78-beta.881
-DIP_GG_Fixes 1.11.2128
-2026-12-08 00:20
-Peace terms when the war really ends
+1.2.78-beta.882
+DIP_GG_Fixes 1.11.2129
+2026-12-08 00:29
+Casemate and turret gun hit counts
