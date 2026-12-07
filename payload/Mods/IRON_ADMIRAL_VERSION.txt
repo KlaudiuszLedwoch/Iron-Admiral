@@ -1,4 +1,4 @@
-1.2.78-beta.878
-DIP_GG_Fixes 1.11.2125
-2026-12-07 22:28
-Campaign options kept with the campaign
+1.2.78-beta.879
+DIP_GG_Fixes 1.11.2126
+2026-12-07 23:03
+Aviation off stops carrier waves
