@@ -1,4 +1,4 @@
-1.2.78-beta.875
-DIP_GG_Fixes 1.11.2122
-2026-12-07 21:46
-Naval treaties window
+1.2.78-beta.876
+DIP_GG_Fixes 1.11.2123
+2026-12-07 21:52
+Fleet window role buttons
