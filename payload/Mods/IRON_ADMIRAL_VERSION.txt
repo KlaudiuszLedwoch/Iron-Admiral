@@ -1,4 +1,4 @@
-1.2.78-beta.870
-DIP_GG_Fixes 1.11.2117
-2026-12-07 18:47
-Carrier mount places under the hull part
+1.2.78-beta.871
+DIP_GG_Fixes 1.11.2118
+2026-12-07 19:04
+Carrier mount places follow the hull size
