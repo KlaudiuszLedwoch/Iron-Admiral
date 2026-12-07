@@ -1,4 +1,4 @@
-1.2.78-beta.866
-DIP_GG_Fixes 1.11.2113
-2026-12-07 18:05
-Carrier mount editor mirror move
+1.2.78-beta.867
+DIP_GG_Fixes 1.11.2114
+2026-12-07 18:08
+Carrier mount editor send to the author
