@@ -762,3 +762,6 @@ Thank you to everyone who shared their designs.
 2026-12-07 - 88df318b446b47f3: 1 design(s): 1907 japan Mogami [05a5ab4d]
 2026-12-07 - 3bf2a3500aa742a7: 1 design(s): 1890 greece Krokodil Patrol Boat [c1c99dac]
 2026-12-07 - b37536ad96de4a25: 1 design(s): 1938 usa V-44 [06994819]
+2026-12-07 - Fabyanskifab: 2 design(s): 1920 scandinavia 1920 [8ce9fa5e]; 1928 portugal 1928 Dubrava [9162f5f7]
+2026-12-07 - 86eeee1da1c441a7: 1 design(s): 1908 greece Montebello [b034b542]
+2026-12-07 - 3bf2a3500aa742a7: 1 design(s): 1890 germany S-100 [f2ee120e]
