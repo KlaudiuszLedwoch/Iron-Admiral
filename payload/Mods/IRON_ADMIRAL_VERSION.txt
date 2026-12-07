@@ -1,4 +1,4 @@
-1.2.78-beta.861
-DIP_GG_Fixes 1.11.2108
-2026-12-07 11:03
-Slow carriers out of the AI pool
+1.2.78-beta.862
+DIP_GG_Fixes 1.11.2109
+2026-12-07 17:13
+Carrier designer placement restored
