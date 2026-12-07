@@ -1,4 +1,4 @@
-1.2.78-beta.858
-DIP_GG_Fixes 1.11.2105
-2026-12-07 10:29
-Weather log, fewer weather changes
+1.2.78-beta.859
+DIP_GG_Fixes 1.11.2106
+2026-12-07 10:38
+AA guns on carriers again
