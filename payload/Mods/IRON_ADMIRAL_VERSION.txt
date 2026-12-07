@@ -1,4 +1,4 @@
-1.2.78-beta.877
-DIP_GG_Fixes 1.11.2124
-2026-12-07 21:57
-Naval treaties window layout
+1.2.78-beta.878
+DIP_GG_Fixes 1.11.2125
+2026-12-07 22:28
+Campaign options kept with the campaign
