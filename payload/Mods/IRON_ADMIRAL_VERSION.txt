@@ -1,4 +1,4 @@
-1.2.78-beta.888
-DIP_GG_Fixes 1.11.2135
-2026-12-08 04:23
-Carrier mount editor handles stay visible
+1.2.78-beta.889
+DIP_GG_Fixes 1.11.2136
+2026-12-08 05:18
+Event unrest factor in the log
