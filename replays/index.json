@@ -1,5 +1,12 @@
 [
     {
+        "file":  "cdf1055b_1931-01_20261208_104902_battle.jsonl",
+        "who":  "Anonymous tester cdf105",
+        "title":  "1931 Britain vs Japan - 41 sunk",
+        "date":  "2026-12-08",
+        "ver":  "1.2.78-beta.871"
+    },
+    {
         "file":  "b37536ad_1940-04_20261208_120549_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1940 Germany vs Austria - 2 sunk",
