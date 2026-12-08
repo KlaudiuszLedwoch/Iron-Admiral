@@ -1,4 +1,4 @@
-1.2.78-beta.882
-DIP_GG_Fixes 1.11.2129
-2026-12-08 00:29
-Casemate and turret gun hit counts
+1.2.78-beta.883
+DIP_GG_Fixes 1.11.2130
+2026-12-08 01:18
+Relations drift toward a strong navy reduced
