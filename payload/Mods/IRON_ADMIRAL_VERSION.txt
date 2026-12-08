@@ -1,4 +1,4 @@
-1.2.78-beta.894
-DIP_GG_Fixes 1.11.2141
-2026-12-08 08:22
-Fight-or-flee counts real torpedoes
+1.2.78-beta.895
+DIP_GG_Fixes 1.11.2142
+2026-12-08 08:49
+No fixed 6000 m torpedo range
