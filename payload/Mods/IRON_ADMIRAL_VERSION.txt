@@ -1,4 +1,4 @@
-1.2.78-beta.904
-DIP_GG_Fixes 1.11.2151
-2026-12-08 20:01
-Submarines on by default
+1.2.78-beta.905
+DIP_GG_Fixes 1.11.2153
+2026-12-08 20:23
+Submarine designs give their numbers
