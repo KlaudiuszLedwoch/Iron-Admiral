@@ -1,4 +1,4 @@
-1.2.78-beta.897
-DIP_GG_Fixes 1.11.2144
-2026-12-08 16:18
-Cripples at half strength, no carriers without aviation
+1.2.78-beta.898
+DIP_GG_Fixes 1.11.2145
+2026-12-08 17:42
+Carrier and submarine techs come in their year
