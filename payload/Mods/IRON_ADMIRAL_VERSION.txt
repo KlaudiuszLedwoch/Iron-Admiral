@@ -1,4 +1,4 @@
-1.2.78-beta.898
-DIP_GG_Fixes 1.11.2145
-2026-12-08 17:42
-Carrier and submarine techs come in their year
+1.2.78-beta.899
+DIP_GG_Fixes 1.11.2146
+2026-12-08 18:55
+Carrier and submarine techs in order in running campaigns
