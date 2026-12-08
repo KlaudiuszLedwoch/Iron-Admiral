@@ -1,4 +1,4 @@
-1.2.78-beta.899
-DIP_GG_Fixes 1.11.2146
-2026-12-08 18:55
-Carrier and submarine techs in order in running campaigns
+1.2.78-beta.900
+DIP_GG_Fixes 1.11.2147
+2026-12-08 19:04
+Smoke screens switch, no trim on cripples
