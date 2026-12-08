@@ -1,4 +1,4 @@
-1.2.78-beta.914
-DIP_GG_Fixes 1.11.2164
-2026-12-08 22:59
-Submarine switch in the right F10 tab
+1.2.78-beta.915
+DIP_GG_Fixes 1.11.2165
+2026-12-08 23:27
+Submarine switch shown in F10
