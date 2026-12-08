@@ -1,4 +1,4 @@
-1.2.78-beta.895
-DIP_GG_Fixes 1.11.2142
-2026-12-08 08:49
-No fixed 6000 m torpedo range
+1.2.78-beta.896
+DIP_GG_Fixes 1.11.2143
+2026-12-08 09:07
+Torpedo range estimate from technology
