@@ -1,5 +1,12 @@
 [
     {
+        "file":  "cdf1055b_1930-07_20261208_090650_battle.jsonl",
+        "who":  "Anonymous tester cdf105",
+        "title":  "1930 Britain vs Japan - 1 sunk",
+        "date":  "2026-12-08",
+        "ver":  "1.2.78-beta.871"
+    },
+    {
         "file":  "b661e3ae_1891-05_20261208_194704_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1891 China vs Japan - 3 sunk",
