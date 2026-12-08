@@ -1,4 +1,4 @@
-1.2.78-beta.912
-DIP_GG_Fixes 1.11.2162
-2026-12-08 22:18
-Submarine fully under the water
+1.2.78-beta.913
+DIP_GG_Fixes 1.11.2163
+2026-12-08 22:38
+Early submarines in battle
