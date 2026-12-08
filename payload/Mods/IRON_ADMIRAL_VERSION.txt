@@ -1,4 +1,4 @@
-1.2.78-beta.890
-DIP_GG_Fixes 1.11.2137
-2026-12-08 05:25
-Event unrest factor read from the game
+1.2.78-beta.891
+DIP_GG_Fixes 1.11.2138
+2026-12-08 06:17
+Sending files shows the real result
