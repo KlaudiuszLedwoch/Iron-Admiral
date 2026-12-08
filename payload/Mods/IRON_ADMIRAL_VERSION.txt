@@ -1,4 +1,4 @@
-1.2.78-beta.903
-DIP_GG_Fixes 1.11.2150
-2026-12-08 19:43
-Player nicknames on carrier decks
+1.2.78-beta.904
+DIP_GG_Fixes 1.11.2151
+2026-12-08 20:01
+Submarines on by default
