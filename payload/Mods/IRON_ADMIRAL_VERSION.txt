@@ -1,4 +1,4 @@
-1.2.78-beta.901
-DIP_GG_Fixes 1.11.2148
-2026-12-08 19:08
-Cripples trimmed again
+1.2.78-beta.902
+DIP_GG_Fixes 1.11.2149
+2026-12-08 19:39
+Carrier mount places for three models
