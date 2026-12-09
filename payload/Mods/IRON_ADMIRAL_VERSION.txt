@@ -1,4 +1,4 @@
-1.2.78-beta.923
-DIP_GG_Fixes 1.11.2177
-2026-12-09 12:47
-Short torpedo note
+1.2.78-beta.924
+DIP_GG_Fixes 1.11.2178
+2026-12-09 13:02
+Submarine views fixed
