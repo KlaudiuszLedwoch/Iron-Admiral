@@ -21,7 +21,7 @@ ec5c8cd2-3d77-4dc1-8894-e1f8b8be9e8c,Bohemia,austria,bb,2,1,0,1,1,1,16500,14500,
 9801f7bb-fcbf-4660-bcb1-058207779659,Canopus,britain,bb,5,0,0,5,0,0,0,14500,5
 23d5a0e6-6816-4526-b062-00e885972dce,Chigusa,japan,bb,1,0,1,0,0,9,7925,10589,1
 1fb67922-4190-4abc-a71d-c04c08b5c1f6,Chiyodagata,britain,bb,2,0,0,2,2,0,0,9965,2
-6e2ac993-27b1-4733-b562-26252d446d35,Conte Verde,italy,bb,2,0,2,0,0,0,0,11700,2
+6e2ac993-27b1-4733-b562-26252d446d35,Conte Verde,italy,bb,3,0,3,0,0,0,0,11700,3
 b6acc600-2e9c-4ace-bd1c-92deb62cdc8f,Dante Alighieri,italy,bb,5,0,0,5,2,0,0,21181,5
 1d308e60-c69f-49a1-98ca-7ddf42cb4908,Daoguang,austria,bb,9,0,7,2,1,,,,
 72e8cdd0-e4f0-4ecb-9935-60a97d83bb2d,Daoguang,china,bb,2,0,0,2,2,,,,
@@ -147,7 +147,7 @@ fcb42a42-0576-4745-b7b6-ce4866beee0d,Tripoli,greece,bb,1,0,0,1,1,0,0,6989,1
 6a85c41b-55be-4fd1-b803-26f6aaf6e873,Vasilefs Konstantinos,greece,bb,2,0,0,2,2,0,0,25000,2
 07218c35-ace0-4dd7-83f3-537043f432e0,Viribus Unitis,austria,bb,2,0,0,2,0,0,0,21000,2
 93aec6f9-54c9-412e-baa9-a87dd01a7bbf,Westfalen,germany,bb,2,2,0,0,0,22,430581,42500,2
-6f31491f-59d3-452d-a7b7-fd530d53ece2,Wittelsbach,germany,bb,1,0,1,0,0,0,0,11774,1
+6f31491f-59d3-452d-a7b7-fd530d53ece2,Wittelsbach,germany,bb,2,0,2,0,0,0,0,11774,2
 e742e4e5-ecac-437e-82ce-15aad5d8c386,Wuhan,germany,bb,1,0,0,1,1,0,0,7389,1
 d13ad6a6-48ec-45fe-a6ca-1fa2e1d92fc2,Zexu,china,bb,1,1,0,0,0,0,0,10900,1
 84d05989-dc5f-4e1a-8936-64604d454633,1907 Istok,spain,bc,15,5,10,0,0,6,71380,17500,15
@@ -269,7 +269,7 @@ b2b04931-3970-43f0-8a96-50ef69aed82c,Nokogiri,russia,ca,1,0,1,0,0,0,0,6000,1
 3b4ed677-95fa-45dc-9e83-87e7b8226916,Norfolk,britain,ca,2,0,0,2,0,0,0,10400,2
 1755bf6d-4d12-46be-880f-dfb2aa9e0576,Northampton,usa,ca,32,21,1,10,7,13,17609,10789,31
 da47697c-ec85-4722-bf75-a90ea5e1f5af,Olifant,china,ca,1,0,1,0,0,0,0,9000,1
-b06c7e04-1e58-4e0d-ac21-2b01e633cf1a,Partenope,italy,ca,5,0,5,0,0,0,0,12500,5
+b06c7e04-1e58-4e0d-ac21-2b01e633cf1a,Partenope,italy,ca,10,0,10,0,0,3,1856,12500,10
 773a1d9f-6efc-4568-b0f4-8ee76a037605,Peloro,greece,ca,31,5,24,2,7,2,15500,11000,31
 555d3cde-0d57-4643-a762-c262074a325e,Peloro,italy,ca,33,16,0,17,18,16,282980,22100,33
 48b8c4c0-43c4-47c3-888c-8d6e8f7a075d,Pennsylvania (Pittsburgh),usa,ca,13,0,10,3,4,0,0,12054,13
