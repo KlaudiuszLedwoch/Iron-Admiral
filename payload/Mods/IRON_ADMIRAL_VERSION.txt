@@ -1,4 +1,4 @@
-1.2.78-beta.924
-DIP_GG_Fixes 1.11.2178
-2026-12-09 13:02
-Submarine views fixed
+1.2.78-beta.925
+DIP_GG_Fixes 1.11.2179
+2026-12-09 14:03
+Submarine underwater view works
