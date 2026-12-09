@@ -1,5 +1,12 @@
 [
     {
+        "file":  "7ca66714_1920-01_20261209_011907_battle.jsonl",
+        "who":  "Gronus",
+        "title":  "1920 France vs Russia - 1 sunk",
+        "date":  "2026-12-09",
+        "ver":  "1.2.78-beta.915"
+    },
+    {
         "file":  "e3af4faf_1915-09_20261208_163340_battle.jsonl",
         "who":  "Anonymous tester e3af4f",
         "title":  "1915 Japan vs Germany - 8 sunk",
