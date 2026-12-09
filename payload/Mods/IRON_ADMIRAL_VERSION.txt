@@ -1,4 +1,4 @@
-1.2.78-beta.915
-DIP_GG_Fixes 1.11.2165
-2026-12-08 23:27
-Submarine switch shown in F10
+1.2.78-beta.916
+DIP_GG_Fixes 1.11.2166
+2026-12-09 07:39
+Campaign start time in the log
