@@ -1,0 +1,25 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"DD Actée (Leftwich) [france]","type":"dd","nation":"france","player":false,"tons":1700},{"id":1,"name":"DD Aquila (Simone Schiaffino) [italy]","type":"dd","nation":"italy","player":true,"tons":2182}]}
+{"t":0.0,"s":[[0,5238,-6854,340,0.0,0,"a"],[1,-9750,5612,105,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"target","msg":"DD Actée (Leftwich) [france]: no visible capital target"}
+{"t":5.0,"s":[[0,-4063,1035,337,36.0,0,"a"],[1,-9590,5566,108,25.0,0,"a"]]}
+{"t":10.0,"s":[[0,-4190,1282,328,34.0,0,"a"],[1,-9413,5493,118,23.3,0,"a"]]}
+{"t":14.0,"ev":"ai","k":"target","msg":"DD Actée (Leftwich) [france] main guns (127 mm): target DD Aquila (Simone Schiaffino) [italy] (dd, dmg 0.00) instead of TR Velella (Velella) [italy] [5 changes]"}
+{"t":14.0,"ev":"ai","k":"target","msg":"DD Actée (Leftwich) [france] secondary guns (51 mm): target DD Aquila (Simone Schiaffino) [italy] (dd, dmg 0.00) instead of TR Velella (Velella) [italy] [6 changes]"}
+{"t":14.0,"ev":"ai","k":"target","msg":"DD Actée (Leftwich) [france] secondary guns (51 mm): target DD Aquila (Simone Schiaffino) [italy] (dd, dmg 0.00) instead of TR Velella (Velella) [italy] [7 changes]"}
+{"t":14.7,"ev":"ai","k":"target","msg":"DD Aquila (Simone Schiaffino) [italy]: torpedoes held - DD Actée (Leftwich) [france] is a small target at 6284 m (launch from 5415 m)"}
+{"t":15.0,"s":[[0,-4358,1499,317,33.2,0,"a"],[1,-9257,5392,128,22.4,0,"a"]]}
+{"t":20.0,"s":[[0,-4564,1674,304,33.0,0,"a"],[1,-9117,5273,132,22.7,0,"a"]]}
+{"t":24.4,"ev":"ai","k":"target","msg":"DD Aquila (Simone Schiaffino) [italy]: torpedo shot possible again (was: DD Actée (Leftwich) [france] is a small target at 5453 m (launch from 5415 m))"}
+{"t":25.0,"s":[[0,-4802,1794,290,32.6,0,"a"],[1,-8973,5144,130,23.8,0,"a"]]}
+{"t":30.0,"s":[[0,-5061,1850,274,32.4,0,"a"],[1,-8819,5029,123,23.4,0,"a"]]}
+{"t":35.0,"s":[[0,-5323,1826,256,32.3,0,"a"],[1,-8652,4938,115,23.2,0,"a"]]}
+{"t":40.0,"s":[[0,-5564,1725,239,32.0,0,"a"],[1,-8476,4857,115,24.0,0,"a"]]}
+{"t":44.2,"ev":"ai","k":"target","msg":"DD Aquila (Simone Schiaffino) [italy]: torpedoes held - DD Actée (Leftwich) [france] is a small target at 4107 m, not closing (launch from 2500 m)"}
+{"t":45.1,"s":[[0,-5775,1566,227,32.1,0,"a"],[1,-8297,4768,118,24.2,0,"a"]]}
+{"t":50.1,"s":[[0,-5952,1373,218,32.0,0,"a"],[1,-8118,4672,118,25.2,0,"a"]]}
+{"t":54.4,"ev":"ai","k":"target","msg":"DD Aquila (Simone Schiaffino) [italy]: torpedo shot possible again (was: DD Actée (Leftwich) [france] is a small target at 3889 m, not closing (launch from 2500 m))"}
+{"t":55.1,"ev":"sunk","id":0}
+{"t":55.1,"s":[[0,-6100,1160,212,31.1,0,"x"],[1,-7935,4574,118,25.3,0,"a"]]}
+{"t":60.1,"s":[[0,-6236,941,212,31.5,0,"x"],[1,-7752,4476,118,25.3,0,"a"]]}
+{"t":65.1,"s":[[0,-6371,726,212,30.9,0,"x"],[1,-7569,4377,118,25.3,0,"a"]]}
+{"t":67.2,"ev":"end"}
