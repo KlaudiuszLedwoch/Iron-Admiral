@@ -1,4 +1,4 @@
-1.2.78-beta.917
-DIP_GG_Fixes 1.11.2167
-2026-12-09 08:13
-Submarine tile and marker
+1.2.78-beta.918
+DIP_GG_Fixes 1.11.2169
+2026-12-09 08:34
+Enemy submarine contacts and oil slicks
