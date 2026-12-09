@@ -1,4 +1,4 @@
-1.2.78-beta.931
-DIP_GG_Fixes 1.11.2185
-2026-12-09 16:48
-Submerged hull from above fixed
+1.2.78-beta.932
+DIP_GG_Fixes 1.11.2186
+2026-12-09 16:57
+Camera follows the submarine
