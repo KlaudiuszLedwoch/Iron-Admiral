@@ -1,4 +1,4 @@
-1.2.78-beta.927
-DIP_GG_Fixes 1.11.2181
-2026-12-09 14:30
-Soft submarine shade
+1.2.78-beta.928
+DIP_GG_Fixes 1.11.2182
+2026-12-09 14:43
+Submarine shade fixed
