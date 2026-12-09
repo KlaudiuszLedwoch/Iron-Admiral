@@ -784,3 +784,10 @@ Thank you to everyone who shared their designs.
 2026-12-08 - 8dd0f979c2df4977: 1 design(s): 1895 netherlands Camelia [b5060a11]
 2026-12-08 - 0df86ceff8c341eb: 1 design(s): 1930 japan Momi [8f264b09]
 2026-12-08 - 99d33e1719d54dfd: 1 design(s): 1897 britain Mikaho [c9a5b198]
+2026-12-08 - 86eeee1da1c441a7: 1 design(s): 1911 italy Roma [a0980f2d]
+2026-12-09 - 0d09c497ddf7422d: 1 design(s): (DIP GG 1.3.5) 1900 German Empire SS S-1
+2026-12-09 - 73d903e060964b57: 1 design(s): 1911 greece Bellerophon [1d882b8c]
+2026-12-09 - 73d903e060964b57: 1 design(s): 1910 china Wake [7c94643c]
+2026-12-09 - dfa0d03f6fec4a9c: 1 design(s): (DIP GG 1.3.5) 1910 Spanish Empire SS Grosa
+2026-12-09 - 38b68814eb3b4024: 1 design(s): 1895 china Conflagari [b4175dc0]
+2026-12-09 - 370d70ce3cd44ab1: 1 design(s): 1890 netherlands Azalea [812675a5]
