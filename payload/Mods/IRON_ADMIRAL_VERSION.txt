@@ -1,4 +1,4 @@
-1.2.78-beta.916
-DIP_GG_Fixes 1.11.2166
-2026-12-09 07:39
-Campaign start time in the log
+1.2.78-beta.917
+DIP_GG_Fixes 1.11.2167
+2026-12-09 08:13
+Submarine tile and marker
