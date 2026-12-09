@@ -1,4 +1,4 @@
-1.2.78-beta.925
-DIP_GG_Fixes 1.11.2179
-2026-12-09 14:03
-Submarine underwater view works
+1.2.78-beta.926
+DIP_GG_Fixes 1.11.2180
+2026-12-09 14:17
+Submarine underwater colour and shade
