@@ -1,4 +1,4 @@
-1.2.78-beta.933
-DIP_GG_Fixes 1.11.2187
-2026-12-10 07:00
-Submarine fixes from player tests
+1.2.78-beta.934
+DIP_GG_Fixes 1.11.2188
+2026-12-10 07:14
+Submarine placement fixed
