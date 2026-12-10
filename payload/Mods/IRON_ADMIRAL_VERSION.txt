@@ -1,4 +1,4 @@
-1.2.78-beta.941
-DIP_GG_Fixes 1.11.2197
-2026-12-10 14:26
-Larger fleet markers
+1.2.78-beta.942
+DIP_GG_Fixes 1.11.2198
+2026-12-10 14:50
+More submarine classes
