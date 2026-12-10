@@ -1,4 +1,4 @@
-1.2.78-beta.942
-DIP_GG_Fixes 1.11.2198
-2026-12-10 14:50
-More submarine classes
+1.2.78-beta.943
+DIP_GG_Fixes 1.11.2199
+2026-12-10 21:52
+Submarine torpedoes in every battle
