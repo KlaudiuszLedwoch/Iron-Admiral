@@ -1,4 +1,4 @@
-1.2.78-beta.945
-DIP_GG_Fixes 1.11.2201
-2026-12-10 22:08
-Secondary side check
+1.2.78-beta.946
+DIP_GG_Fixes 1.11.2202
+2026-12-10 22:21
+Secondary guns fix
