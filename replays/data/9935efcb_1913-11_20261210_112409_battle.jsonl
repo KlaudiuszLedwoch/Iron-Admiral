@@ -1,0 +1,32 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Limburg (Adventure) [germany]","type":"cl","nation":"germany","player":false,"tons":6316},{"id":1,"name":"CA Cambridge (Eastland) [usa]","type":"ca","nation":"usa","player":true,"tons":13970}]}
+{"t":0.0,"s":[[0,16551,-653,249,0.0,0,"a"],[1,-5870,14752,193,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for germany: enemy combat tonnage 13970 t vs own 6316 t, 1 torpedo craft vs 1 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Limburg (Adventure) [germany]: no visible capital target"}
+{"t":5.0,"s":[[0,-3233,12881,247,7.2,0,"a"],[1,-5882,14703,193,6.2,0,"a"]]}
+{"t":8.2,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for germany: enemy combat tonnage 13970 t vs own 6316 t, 1 torpedo craft vs 1 targets (needed 3 per target at night) - short of the full strength: delaying attack with at least one craft per targ"}
+{"t":10.0,"s":[[0,-3309,12846,245,11.1,0,"a"],[1,-5900,14623,193,11.4,0,"a"]]}
+{"t":12.6,"ev":"ai","k":"target","msg":"CL Limburg (Adventure) [germany]: no visible capital target"}
+{"t":15.1,"s":[[0,-3393,12804,241,11.5,0,"a"],[1,-5926,14511,193,14.0,0,"a"]]}
+{"t":16.6,"ev":"ai","k":"charge","msg":"CL Limburg (Adventure) [germany]: group losses 0% since the charge began - launch at 3.1 km (75% of 4.1 km)"}
+{"t":16.6,"ev":"ai","k":"massattack","msg":"CL Limburg (Adventure) [germany] (cl): massed torpedo attack - charges CA Cambridge (Eastland) [usa] from 3032 m (torpedoes 4083 m, night); alone it would not get through, part of the attack will"}
+{"t":16.6,"ev":"ai","k":"charge","msg":"CL Limburg (Adventure) [germany]: speed check at the charge - SpeedMax(fff) 12.8, (ttt) 35.2, (tff) 35.2, (ftf) 12.8, (fft) 12.8, moving 19.1; target 11.0"}
+{"t":16.6,"ev":"ai","k":"charge","msg":"CL Limburg (Adventure) [germany] (cl) charges CA Cambridge (Eastland) [usa] (ca) at 3032 m, torpedo range 4083 m, massed attack"}
+{"t":16.6,"ev":"ai","k":"target","msg":"CL Limburg (Adventure) [germany]: sector port bow of CA Cambridge (Eastland) [usa] (division 1 on this target)"}
+{"t":20.2,"s":[[0,-3476,12753,237,11.7,0,"a"],[1,-5951,14398,193,13.7,0,"a"]]}
+{"t":20.7,"ev":"ai","k":"smoke","msg":"CL Limburg (Adventure) [germany]: 1 ship(s) lay a smoke screen"}
+{"t":25.3,"s":[[0,-3556,12695,232,11.9,0,"a"],[1,-5977,14285,193,13.9,0,"a"]]}
+{"t":30.3,"s":[[0,-3633,12630,228,12.4,0,"a"],[1,-6003,14173,193,14.0,0,"a"]]}
+{"t":35.3,"s":[[0,-3707,12558,224,12.7,0,"a"],[1,-6031,14062,196,14.0,0,"a"]]}
+{"t":40.3,"s":[[0,-3778,12482,222,11.5,0,"a"],[1,-6065,13953,200,12.7,0,"a"]]}
+{"t":45.3,"s":[[0,-3849,12403,222,13.0,0,"a"],[1,-6108,13849,205,13.6,0,"a"]]}
+{"t":48.8,"ev":"ai","k":"charge","msg":"CL Limburg (Adventure) [germany]: group losses 0% since the charge began - launch at 3.1 km (75% of 4.1 km)"}
+{"t":50.3,"s":[[0,-3922,12322,222,13.1,0,"a"],[1,-6159,13750,209,13.1,0,"a"]]}
+{"t":55.3,"s":[[0,-3997,12240,221,13.8,0,"a"],[1,-6216,13656,213,13.6,0,"a"]],"tp":[[-4097,12288,0]]}
+{"t":60.3,"s":[[0,-4069,12155,220,13.4,0,"a"],[1,-6280,13567,217,13.3,0,"a"]],"tp":[[-4352,12306,0]]}
+{"t":65.4,"s":[[0,-4138,12070,219,13.4,0,"a"],[1,-6349,13481,221,13.4,0,"a"]],"tp":[[-4608,12325,0]]}
+{"t":70.4,"s":[[0,-4206,11984,218,13.3,0,"a"],[1,-6422,13399,224,13.5,0,"a"]],"tp":[[-4862,12344,0]]}
+{"t":75.4,"s":[[0,-4273,11899,219,13.1,0,"a"],[1,-6501,13321,226,13.4,0,"a"]],"tp":[[-5116,12362,0]]}
+{"t":80.4,"ev":"sunk","id":0}
+{"t":80.4,"s":[[0,-4340,11817,220,12.8,0,"x"],[1,-6582,13247,229,13.5,0,"a"]],"tp":[[-5370,12381,0]]}
+{"t":85.4,"s":[[0,-4404,11740,220,12.3,0,"x"],[1,-6667,13178,234,13.3,0,"a"]],"tp":[[-5624,12399,0]]}
+{"t":87.4,"ev":"end"}
