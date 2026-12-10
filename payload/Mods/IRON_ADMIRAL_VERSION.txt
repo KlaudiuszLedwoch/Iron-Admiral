@@ -1,4 +1,4 @@
-1.2.78-beta.940
-DIP_GG_Fixes 1.11.2196
-2026-12-10 14:17
-Fleet marker size
+1.2.78-beta.941
+DIP_GG_Fixes 1.11.2197
+2026-12-10 14:26
+Larger fleet markers
