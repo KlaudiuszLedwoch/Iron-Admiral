@@ -1,4 +1,4 @@
-1.2.78-beta.934
-DIP_GG_Fixes 1.11.2188
-2026-12-10 07:14
-Submarine placement fixed
+1.2.78-beta.935
+DIP_GG_Fixes 1.11.2189
+2026-12-10 09:24
+Sideways drift probe
