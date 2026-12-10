@@ -1,4 +1,4 @@
-1.2.78-beta.937
-DIP_GG_Fixes 1.11.2191
-2026-12-10 10:49
-Sinking ships lose way
+1.2.78-beta.938
+DIP_GG_Fixes 1.11.2194
+2026-12-10 12:11
+Submarine card and orders
