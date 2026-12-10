@@ -1,4 +1,4 @@
-1.2.78-beta.939
-DIP_GG_Fixes 1.11.2195
-2026-12-10 12:24
-Submarine strip tip
+1.2.78-beta.940
+DIP_GG_Fixes 1.11.2196
+2026-12-10 14:17
+Fleet marker size
