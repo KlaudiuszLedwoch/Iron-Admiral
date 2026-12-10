@@ -1,4 +1,4 @@
-1.2.78-beta.938
-DIP_GG_Fixes 1.11.2194
-2026-12-10 12:11
-Submarine card and orders
+1.2.78-beta.939
+DIP_GG_Fixes 1.11.2195
+2026-12-10 12:24
+Submarine strip tip
