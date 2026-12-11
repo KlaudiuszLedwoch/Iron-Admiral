@@ -1,0 +1,53 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"BB Idaho (Maryland) [usa]","type":"bb","nation":"usa","player":true,"tons":28500},{"id":1,"name":"BB Iowa (Maryland) [usa]","type":"bb","nation":"usa","player":true,"tons":28500},{"id":2,"name":"BB Maine (Maryland) [usa]","type":"bb","nation":"usa","player":true,"tons":28500},{"id":3,"name":"BB Wyoming (Maryland) [usa]","type":"bb","nation":"usa","player":true,"tons":28500},{"id":4,"name":"DD Caldwell (Yarnall) [usa]","type":"dd","nation":"usa","player":true,"tons":958},{"id":5,"name":"DD Cone (Yarnall) [usa]","type":"dd","nation":"usa","player":true,"tons":958},{"id":6,"name":"DD Helm (Yarnall) [usa]","type":"dd","nation":"usa","player":true,"tons":958},{"id":7,"name":"TB Kasatka (Skumbriya) [russia]","type":"tb","nation":"russia","player":false,"tons":714}]}
+{"t":0.0,"s":[[0,-12705,5482,115,0.0,0,"a"],[1,-12924,5586,118,0.0,0,"a"],[2,-12474,5408,108,0.0,0,"a"],[3,-13168,5713,120,0.0,0,"a"],[4,-14020,6156,111,0.0,0,"a"],[5,-14216,6231,114,0.0,0,"a"],[6,-13830,6088,110,0.0,0,"a"],[7,14213,-3669,288,0.0,0,"a"]]}
+{"t":5.0,"ev":"withdraw","id":7}
+{"t":5.0,"s":[[0,6064,-377,123,5.9,0,"a"],[1,5486,-113,119,4.9,0,"a"],[2,6583,-634,116,5.6,0,"a"],[3,4952,162,116,4.8,0,"a"],[4,5855,-2059,116,15.1,0,"a"],[5,5316,-1796,116,15.1,0,"a"],[6,6396,-2321,114,15.3,0,"a"],[7,14141,-3647,286,9.8,0,"r"]]}
+{"t":10.0,"s":[[0,6111,-407,122,7.4,0,"a"],[1,5526,-135,118,5.9,0,"a"],[2,6646,-664,115,9.3,0,"a"],[3,4989,144,117,5.1,0,"a"],[4,5965,-2112,116,14.8,0,"a"],[5,5426,-1850,116,14.8,0,"a"],[6,6513,-2364,107,15.1,0,"a"],[7,13984,-3606,284,20.0,0,"r"]]}
+{"t":12.5,"ev":"ai","k":"target","msg":"[SideCheck] BB Maine (Maryland) [usa] enemies (356 mm): the game's own target TB Kasatka (Skumbriya) [russia] is on her port - OPPOSITE (so far 29 match, 4 opposite)"}
+{"t":12.5,"ev":"ai","k":"target","msg":"[SideCheck] BB Maine (Maryland) [usa] enemies (127 mm): the game's own target TB Kasatka (Skumbriya) [russia] is on her port - OPPOSITE (so far 29 match, 5 opposite)"}
+{"t":12.5,"ev":"ai","k":"target","msg":"[SideCheck] BB Maine (Maryland) [usa] enemies (127 mm): the game's own target TB Kasatka (Skumbriya) [russia] is on her port - OPPOSITE (so far 29 match, 6 opposite)"}
+{"t":13.6,"ev":"ai","k":"target","msg":"[SideCheck] BB Idaho (Maryland) [usa] enemies (356 mm): the game's own target TB Kasatka (Skumbriya) [russia] is on her port - OPPOSITE (so far 29 match, 7 opposite)"}
+{"t":13.6,"ev":"ai","k":"target","msg":"[SideCheck] BB Idaho (Maryland) [usa] enemies (127 mm): the game's own target TB Kasatka (Skumbriya) [russia] is on her port - OPPOSITE (so far 29 match, 8 opposite)"}
+{"t":13.6,"ev":"ai","k":"target","msg":"[SideCheck] BB Idaho (Maryland) [usa] enemies (127 mm): the game's own target TB Kasatka (Skumbriya) [russia] is on her port - OPPOSITE (so far 29 match, 9 opposite)"}
+{"t":13.6,"ev":"ai","k":"target","msg":"[SideCheck] DD Caldwell (Yarnall) [usa] enemies (127 mm): the game's own target TB Kasatka (Skumbriya) [russia] is on her port - OPPOSITE (so far 29 match, 10 opposite)"}
+{"t":13.8,"ev":"ai","k":"target","msg":"[SideCheck] DD Helm (Yarnall) [usa] enemies (127 mm): the game's own target TB Kasatka (Skumbriya) [russia] is on her starboard - matches (so far 30 match, 10 opposite)"}
+{"t":14.5,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 7,3 km away - closing to make her out"}
+{"t":15.0,"s":[[0,6169,-442,120,8.3,0,"a"],[1,5574,-160,117,6.7,0,"a"],[2,6723,-700,115,10.4,0,"a"],[3,5028,124,118,5.3,0,"a"],[4,6075,-2165,115,14.8,0,"a"],[5,5535,-1903,116,14.8,0,"a"],[6,6635,-2388,95,15.3,0,"a"],[7,13825,-3563,287,20.1,0,"r"]]}
+{"t":18.0,"ev":"ai","k":"scatter","msg":"TB Kasatka (Skumbriya) [russia]: escape mission - scattering"}
+{"t":18.6,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 7,1 km away - closing to make her out"}
+{"t":20.0,"s":[[0,6229,-475,117,8.8,0,"a"],[1,5623,-184,115,7.0,0,"a"],[2,6800,-736,115,11.0,0,"a"],[3,5067,103,118,5.6,0,"a"],[4,6184,-2214,113,15.3,0,"a"],[5,5642,-1955,116,15.3,0,"a"],[6,6761,-2386,84,16.3,0,"a"],[7,13669,-3514,287,21.1,0,"a"]]}
+{"t":22.6,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 6,9 km away - closing to make her out"}
+{"t":25.0,"s":[[0,6291,-505,115,8.4,0,"a"],[1,5673,-207,114,6.7,0,"a"],[2,6879,-771,113,10.4,0,"a"],[3,5106,83,117,5.3,0,"a"],[4,6291,-2258,111,14.0,0,"a"],[5,5747,-2006,116,14.0,0,"a"],[6,6887,-2364,78,15.8,0,"a"],[7,13512,-3471,283,19.6,0,"a"]]}
+{"t":26.6,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 6,6 km away - closing to make her out"}
+{"t":30.0,"s":[[0,6354,-532,113,8.5,0,"a"],[1,5724,-229,113,6.8,0,"a"],[2,6959,-804,111,10.7,0,"a"],[3,5145,63,117,5.5,0,"a"],[4,6399,-2297,108,13.9,0,"a"],[5,5850,-2055,115,13.9,0,"a"],[6,7018,-2332,76,16.6,0,"a"],[7,13355,-3439,280,19.6,0,"a"]]}
+{"t":30.6,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 6,4 km away - closing to make her out"}
+{"t":34.6,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 6,2 km away - closing to make her out"}
+{"t":35.0,"s":[[0,6420,-559,111,8.7,0,"a"],[1,5776,-252,114,7.0,0,"a"],[2,7042,-834,108,10.9,0,"a"],[3,5186,43,117,5.6,0,"a"],[4,6509,-2329,105,14.3,0,"a"],[5,5953,-2103,115,14.0,0,"a"],[6,7156,-2301,79,17.9,0,"a"],[7,13196,-3418,275,19.7,0,"a"]]}
+{"t":38.6,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 5,9 km away - closing to make her out"}
+{"t":40.1,"ev":"withdraw","id":7}
+{"t":40.1,"s":[[0,6488,-585,111,8.8,0,"a"],[1,5829,-276,115,7.0,0,"a"],[2,7129,-861,106,11.0,0,"a"],[3,5227,22,116,5.6,0,"a"],[4,6629,-2356,101,15.1,0,"a"],[5,6058,-2150,113,13.6,0,"a"],[6,7309,-2282,87,18.9,0,"a"],[7,13035,-3413,269,19.3,0,"r"]]}
+{"t":42.6,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 5,7 km away - closing to make her out"}
+{"t":45.1,"s":[[0,6555,-611,111,8.9,0,"a"],[1,5882,-300,115,7.1,0,"a"],[2,7216,-884,104,11.1,0,"a"],[3,5269,1,116,5.7,0,"a"],[4,6757,-2377,97,16.2,0,"a"],[5,6158,-2192,112,13.3,0,"a"],[6,7471,-2285,95,20.2,0,"a"],[7,12880,-3423,263,18.9,0,"r"]]}
+{"t":46.6,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 5,4 km away - closing to make her out"}
+{"t":50.1,"s":[[0,6624,-638,112,9.4,0,"a"],[1,5935,-326,116,7.5,0,"a"],[2,7306,-906,103,11.8,0,"a"],[3,5311,-20,116,6.0,0,"a"],[4,6895,-2391,94,18.0,0,"a"],[5,6262,-2232,110,14.4,0,"a"],[6,7642,-2312,102,22.5,0,"a"],[7,12730,-3452,254,19.5,0,"r"]]}
+{"t":50.6,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 5,2 km away - closing to make her out"}
+{"t":54.7,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 4,9 km away - closing to make her out"}
+{"t":55.1,"s":[[0,6692,-666,112,9.0,0,"a"],[1,5988,-351,115,7.2,0,"a"],[2,7396,-926,102,11.3,0,"a"],[3,5354,-41,116,5.8,0,"a"],[4,7040,-2399,92,18.0,0,"a"],[5,6372,-2270,108,14.4,0,"a"],[6,7819,-2357,105,22.5,0,"a"],[7,12591,-3510,241,18.5,0,"r"]]}
+{"t":58.7,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 4,7 km away - closing to make her out"}
+{"t":60.2,"s":[[0,6761,-694,112,9.1,0,"a"],[1,6043,-376,114,7.3,0,"a"],[2,7487,-945,101,11.4,0,"a"],[3,5397,-62,116,5.8,0,"a"],[4,7192,-2403,91,18.6,0,"a"],[5,6487,-2306,106,14.9,0,"a"],[6,8001,-2406,104,23.3,0,"a"],[7,12469,-3600,227,18.4,0,"r"]]}
+{"t":62.7,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 4,5 km away - closing to make her out"}
+{"t":65.2,"s":[[0,6831,-721,110,9.0,0,"a"],[1,6097,-400,114,7.2,0,"a"],[2,7579,-961,99,11.3,0,"a"],[3,5439,-82,116,5.8,0,"a"],[4,7345,-2407,91,18.7,0,"a"],[5,6606,-2337,104,15.0,0,"a"],[6,8187,-2454,105,23.4,0,"a"],[7,12375,-3713,213,17.7,0,"r"]]}
+{"t":66.7,"ev":"ai","k":"smoke","msg":"DD Helm (Yarnall) [usa] [Scout]: heading for smoke reported 4,3 km away - closing to make her out"}
+{"t":70.2,"ev":"withdraw","id":4}
+{"t":70.2,"ev":"withdraw","id":5}
+{"t":70.2,"ev":"withdraw","id":6}
+{"t":70.2,"s":[[0,6902,-746,108,9.1,0,"a"],[1,6152,-424,113,7.2,0,"a"],[2,7672,-974,97,11.3,0,"a"],[3,5483,-103,116,5.8,0,"a"],[4,7501,-2412,93,18.9,0,"r"],[5,6728,-2365,102,15.1,0,"r"],[6,8375,-2507,107,23.6,0,"r"],[7,12313,-3844,199,17.4,0,"r"]]}
+{"t":72.2,"ev":"ai","k":"scatter","msg":"TB Kasatka (Skumbriya) [russia]: escape mission - scattering"}
+{"t":75.2,"s":[[0,6973,-768,106,9.1,0,"a"],[1,6207,-448,113,7.3,0,"a"],[2,7765,-983,94,11.4,0,"a"],[3,5526,-124,116,5.8,0,"a"],[4,7657,-2421,94,19.0,0,"r"],[5,6850,-2388,100,15.2,0,"r"],[6,8562,-2562,105,23.7,0,"r"],[7,12281,-3983,187,17.4,0,"a"]]}
+{"t":80.2,"s":[[0,7045,-788,105,9.2,0,"a"],[1,6262,-471,112,7.3,0,"a"],[2,7858,-986,90,11.5,0,"a"],[3,5569,-144,115,5.9,0,"a"],[4,7812,-2434,96,19.2,0,"r"],[5,6973,-2406,98,15.3,0,"r"],[6,8751,-2605,100,24.0,0,"r"],[7,12274,-4125,179,17.5,0,"a"]]}
+{"t":85.2,"s":[[0,7117,-805,103,9.0,0,"a"],[1,6317,-493,112,7.2,0,"a"],[2,7950,-983,86,11.3,0,"a"],[3,5612,-165,115,5.8,0,"a"],[4,7965,-2451,97,18.9,0,"r"],[5,7096,-2421,96,15.1,0,"r"],[6,8944,-2621,89,23.6,0,"r"],[7,12289,-4266,170,17.4,0,"a"]]}
+{"t":90.2,"s":[[0,7188,-821,101,8.9,0,"a"],[1,6371,-514,111,7.1,0,"a"],[2,8040,-972,80,11.1,0,"a"],[3,5654,-184,115,5.7,0,"a"],[4,8116,-2471,98,18.6,0,"r"],[5,7217,-2432,95,14.9,0,"r"],[6,9131,-2596,75,23.3,0,"r"],[7,12318,-4403,162,17.1,0,"a"]]}
+{"t":95.2,"ev":"sunk","id":7}
+{"t":95.2,"s":[[0,7259,-834,100,8.8,0,"a"],[1,6425,-535,110,7.0,0,"a"],[2,8128,-952,75,11.0,0,"a"],[3,5696,-204,115,5.6,0,"a"],[4,8266,-2489,96,18.4,0,"r"],[5,7338,-2442,94,14.8,0,"r"],[6,9305,-2524,60,23.0,0,"r"],[7,12361,-4530,160,15.9,0,"x"]]}
+{"t":100.3,"s":[[0,7330,-845,98,8.4,0,"a"],[1,6479,-555,110,6.7,0,"a"],[2,8215,-924,69,10.5,0,"a"],[3,5738,-223,114,5.4,0,"a"],[4,8421,-2503,94,18.2,0,"r"],[5,7462,-2450,94,14.5,0,"r"],[6,9456,-2408,45,22.1,0,"r"],[7,12406,-4653,160,15.8,0,"x"]]}
+{"t":103.4,"ev":"end"}
