@@ -1,5 +1,12 @@
 [
     {
+        "file":  "102120f7_1911-08_20261211_130201_battle.jsonl",
+        "who":  "Maelstrom Vortex",
+        "title":  "1911 Britain vs China - 14 sunk",
+        "date":  "2026-12-11",
+        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
+    },
+    {
         "file":  "4f8adc2b_1894-12_20261211_191339_battle.jsonl",
         "who":  "Anonymous tester 4f8adc",
         "title":  "1894 Italy vs Austria - 2 sunk",
