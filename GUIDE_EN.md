@@ -461,7 +461,16 @@ Switching the option off brings the game's music back at once. The game's own mu
 
 ## 24. Ship register, designs for sale and war on a nation that gives way (1.2.78-beta.953)
 
-**Ship register.** The map panel has a **Register** tab (F10 > Display, 521). It lists every ship of your campaign, in service and lost: class, type, tonnage, the month she entered service, her battles (won, drawn, lost), the enemy ships she sank and her fate - sunk, with the date, the ship that sank her and the weapon, or scrapped. Click a ship to see the ships she sank. Battles and sinkings count from the time the mod's service records began (the ship statistics already shown in the designer), so ships that fought before that show fewer battles. Buttons at the top show all ships, only those in service or only the lost ones.
+**Ship register.** The map panel has a **Register** tab (F10 > Display, 521). It lists every ship of your campaign, in service and lost: class, type, tonnage, the month she entered service, her battles (won, drawn, lost), the enemy ships she sank and her state or fate. Click a ship to see her history and the ships she sank. Buttons at the top show all ships, only those in service or only the lost ones.
+
+The game removes lost ships from your fleet, so since 1.2.78-beta.955 the register is kept in the mod's own save and written as things happen; loading an older save brings back the register of that save. Each month it notes new ships, completion, going into reserve and back, and refits. When a ship leaves the fleet, it records why:
+- **sunk** - with the date, the ship that sank her and the weapon when the battle was fought (an auto-resolved battle gives only "sunk");
+- **taken as a prize** by the winner, or **scuttled** by her crew after surrendering;
+- **sold** (buyer and price) or **delivered** to a nation that ordered her;
+- **handed over** to another nation in any other way (for example under peace terms);
+- **scrapped** - by you or the game, including hulls broken up on the slip.
+
+Ships lost before 1.2.78-beta.955 cannot be read from the fleet any more. Once per campaign the register adds the sinkings of your nation recorded by the mod since your campaign's start year (marked "from the sinking records"); scrapping, sales and prizes from that time were never recorded and do not appear. If you played another campaign with the same nation over the same years, its sinkings may show up there too. Battles and kills count from the time the mod's service records began.
 
 **Designs for sale.** On the **Trade** tab, under AI orders, you choose which of your designs you offer to other nations. When you offer at least one, the AI orders only from the designs you offered, and an offered design counts as proven. Without any offer, all your designs stay available as before. The Trade tab shows the number of AI orders waiting for your answer, for example "Trade (2)".
 
