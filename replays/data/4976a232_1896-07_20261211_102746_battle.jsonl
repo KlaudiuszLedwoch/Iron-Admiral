@@ -1,0 +1,374 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"TB Seta (Seta) [greece]","type":"tb","nation":"greece","player":false,"tons":275},{"id":1,"name":"CA Kastamonu (Göta (Apr. 1892)) [greece]","type":"ca","nation":"greece","player":false,"tons":6000},{"id":2,"name":"BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria]","type":"bb","nation":"austria","player":true,"tons":7200}]}
+{"t":0.0,"s":[[0,5235,-1619,306,0.0,0,"a"],[1,4022,-1879,306,0.0,0,"a"],[2,-1888,3980,147,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for greece: enemy combat tonnage 7200 t vs own 6275 t, 1 torpedo craft vs 1 targets (needed 4 per target by day) - short of the full strength: delaying attack with at least one craft per target ("}
+{"t":0.0,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":0.0,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 9.1 km, guns 11.1 km) - leaving t"}
+{"t":5.0,"s":[[0,5769,-2151,304,4.7,0,"a"],[1,4363,-1556,305,3.0,0,"a"],[2,-1869,3950,147,3.9,0,"a"]]}
+{"t":8.2,"ev":"ai","k":"smoke","msg":"CA Kastamonu (Göta (Apr. 1892)) [greece]: under fire - waiting not allowed (hopeless penetration - waiting before breaking off; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 8.3 km, guns 11.1 km) "}
+{"t":10.1,"s":[[0,5704,-2111,298,10.4,0,"a"],[1,4330,-1533,302,5.2,0,"a"],[2,-1838,3900,149,8.0,0,"a"]]}
+{"t":13.6,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (229 mm): the game's own target CA Kastamonu (Göta (Apr. 1892)) [greece] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":15.1,"s":[[0,5629,-2076,293,10.2,0,"a"],[1,4295,-1513,299,4.9,0,"a"],[2,-1807,3846,152,7.4,0,"a"]]}
+{"t":15.7,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (152 mm): the game's own target CA Kastamonu (Göta (Apr. 1892)) [greece] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":20.2,"s":[[0,5548,-2045,289,10.5,0,"a"],[1,4259,-1494,296,4.9,0,"a"],[2,-1779,3792,154,7.4,0,"a"]]}
+{"t":25.2,"s":[[0,5465,-2020,285,10.7,0,"a"],[1,4221,-1477,293,5.1,0,"a"],[2,-1755,3737,157,7.4,0,"a"]]}
+{"t":30.1,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":30.1,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 9.1 km, guns 11.1 km) - leaving t"}
+{"t":30.3,"s":[[0,5380,-2000,282,10.9,0,"a"],[1,4183,-1462,291,5.2,0,"a"],[2,-1733,3681,160,7.5,0,"a"]]}
+{"t":35.3,"s":[[0,5292,-1985,278,11.1,0,"a"],[1,4143,-1448,288,5.2,0,"a"],[2,-1713,3623,162,7.7,0,"a"]]}
+{"t":38.2,"ev":"ai","k":"smoke","msg":"CA Kastamonu (Göta (Apr. 1892)) [greece]: under fire - waiting not allowed (hopeless penetration - waiting before breaking off; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 7.7 km, guns 11.1 km) "}
+{"t":40.3,"s":[[0,5201,-1974,276,10.9,0,"a"],[1,4103,-1435,286,5.1,0,"a"],[2,-1694,3561,164,7.7,0,"a"]]}
+{"t":45.3,"s":[[0,5111,-1967,274,11.3,0,"a"],[1,4061,-1425,284,5.3,0,"a"],[2,-1677,3499,164,8.1,0,"a"]]}
+{"t":50.3,"s":[[0,5019,-1962,272,11.4,0,"a"],[1,4019,-1415,282,5.4,0,"a"],[2,-1659,3434,165,8.5,0,"a"]]}
+{"t":55.3,"s":[[0,4926,-1960,271,11.1,0,"a"],[1,3976,-1407,280,5.3,0,"a"],[2,-1642,3368,166,8.2,0,"a"]]}
+{"t":60.1,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":60.1,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 8.3 km, guns 11.1 km) - leaving t"}
+{"t":60.4,"s":[[0,4833,-1960,269,11.5,0,"a"],[1,3932,-1399,279,5.5,0,"a"],[2,-1625,3300,167,8.5,0,"a"]]}
+{"t":65.4,"s":[[0,4739,-1963,266,11.4,0,"a"],[1,3888,-1393,278,5.4,0,"a"],[2,-1609,3233,167,8.4,0,"a"]]}
+{"t":68.3,"ev":"ai","k":"smoke","msg":"CA Kastamonu (Göta (Apr. 1892)) [greece]: under fire - waiting not allowed (hopeless penetration - waiting before breaking off; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 7.1 km, guns 11.1 km) "}
+{"t":70.5,"s":[[0,4645,-1971,266,11.7,0,"a"],[1,3844,-1387,276,5.5,0,"a"],[2,-1595,3166,168,8.4,0,"a"]]}
+{"t":75.5,"s":[[0,4551,-1978,266,11.5,0,"a"],[1,3801,-1384,274,5.2,0,"a"],[2,-1582,3099,169,8.3,0,"a"]]}
+{"t":80.5,"s":[[0,4456,-1985,266,10.2,0,"a"],[1,3757,-1381,273,4.9,0,"a"],[2,-1570,3032,170,7.4,0,"a"]]}
+{"t":85.5,"s":[[0,4362,-1991,266,11.6,0,"a"],[1,3711,-1380,272,5.6,0,"a"],[2,-1557,2964,170,8.7,0,"a"]]}
+{"t":90.1,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":90.1,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 7.6 km, guns 11.1 km) - leaving t"}
+{"t":90.5,"s":[[0,4267,-1998,266,11.6,0,"a"],[1,3665,-1378,271,5.6,0,"a"],[2,-1544,2894,170,8.5,0,"a"]]}
+{"t":95.6,"s":[[0,4172,-2004,266,11.6,0,"a"],[1,3619,-1378,270,5.6,0,"a"],[2,-1533,2826,171,8.4,0,"a"]]}
+{"t":98.3,"ev":"ai","k":"smoke","msg":"CA Kastamonu (Göta (Apr. 1892)) [greece]: under fire - waiting not allowed (hopeless penetration - waiting before breaking off; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 6.6 km, guns 11.1 km) "}
+{"t":100.6,"s":[[0,4076,-2011,266,12.2,0,"a"],[1,3573,-1378,270,5.9,0,"a"],[2,-1523,2758,172,8.8,0,"a"]]}
+{"t":105.6,"s":[[0,3981,-2017,266,11.7,0,"a"],[1,3527,-1378,269,5.6,0,"a"],[2,-1514,2689,172,8.4,0,"a"]]}
+{"t":110.6,"s":[[0,3885,-2023,266,12.3,0,"a"],[1,3480,-1379,268,6.0,0,"a"],[2,-1505,2620,173,8.9,0,"a"]]}
+{"t":115.7,"s":[[0,3789,-2029,267,11.5,0,"a"],[1,3433,-1381,268,5.6,0,"a"],[2,-1497,2551,173,8.4,0,"a"]]}
+{"t":120.1,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":120.1,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 6.9 km, guns 11.1 km) - leaving t"}
+{"t":120.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (229 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 1 match, 2 opposite)"}
+{"t":120.7,"s":[[0,3692,-2035,267,11.9,0,"a"],[1,3386,-1383,268,5.8,0,"a"],[2,-1488,2482,173,8.6,0,"a"]]}
+{"t":125.7,"s":[[0,3596,-2041,266,11.4,0,"a"],[1,3339,-1384,268,5.6,0,"a"],[2,-1479,2412,172,8.2,0,"a"]]}
+{"t":130.7,"s":[[0,3500,-2048,266,11.2,0,"a"],[1,3292,-1387,267,5.5,0,"a"],[2,-1470,2342,172,8.1,0,"a"]]}
+{"t":135.8,"s":[[0,3403,-2054,267,12.0,0,"a"],[1,3244,-1389,267,5.9,0,"a"],[2,-1460,2272,172,8.8,0,"a"]]}
+{"t":140.8,"s":[[0,3306,-2059,267,9.7,0,"a"],[1,3197,-1391,267,4.7,0,"a"],[2,-1449,2203,170,6.9,0,"a"]]}
+{"t":145.8,"s":[[0,3209,-2065,267,12.0,0,"a"],[1,3149,-1394,267,5.9,0,"a"],[2,-1437,2136,169,8.4,0,"a"]]}
+{"t":150.1,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":150.1,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 6.2 km, guns 11.1 km) - leaving t"}
+{"t":150.9,"s":[[0,3112,-2070,267,11.6,0,"a"],[1,3102,-1397,266,5.7,0,"a"],[2,-1425,2068,170,8.2,0,"a"]]}
+{"t":155.9,"s":[[0,3015,-2077,265,11.7,0,"a"],[1,3055,-1400,266,5.7,0,"a"],[2,-1413,2001,171,8.2,0,"a"]]}
+{"t":160.9,"s":[[0,2917,-2085,265,11.7,0,"a"],[1,3007,-1403,266,5.7,0,"a"],[2,-1402,1932,171,8.3,0,"a"]]}
+{"t":164.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (127 mm): the game's own target CA Kastamonu (Göta (Apr. 1892)) [greece] is on her port - OPPOSITE (so far 1 match, 3 opposite)"}
+{"t":165.9,"s":[[0,2820,-2093,266,11.7,0,"a"],[1,2960,-1406,266,5.7,0,"a"],[2,-1392,1864,172,8.3,0,"a"]]}
+{"t":171.0,"s":[[0,2722,-2099,267,12.1,0,"a"],[1,2912,-1410,266,5.9,0,"a"],[2,-1382,1796,173,8.6,0,"a"]]}
+{"t":176.0,"s":[[0,2625,-2104,267,14.5,0,"a"],[1,2865,-1413,266,7.0,0,"a"],[2,-1374,1727,173,10.3,0,"a"]]}
+{"t":180.1,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":180.1,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 5.4 km, guns 11.1 km) - leaving t"}
+{"t":181.0,"s":[[0,2526,-2109,267,12.0,0,"a"],[1,2818,-1417,265,5.8,0,"a"],[2,-1366,1657,174,8.5,0,"a"]]}
+{"t":186.0,"s":[[0,2428,-2114,268,12.0,0,"a"],[1,2770,-1421,265,5.8,0,"a"],[2,-1359,1589,175,8.4,0,"a"]]}
+{"t":191.1,"s":[[0,2329,-2118,268,12.2,0,"a"],[1,2723,-1425,265,5.9,0,"a"],[2,-1353,1520,175,8.6,0,"a"]]}
+{"t":196.1,"s":[[0,2231,-2121,268,12.2,0,"a"],[1,2676,-1429,265,5.9,0,"a"],[2,-1347,1449,175,8.9,0,"a"]]}
+{"t":201.1,"s":[[0,2132,-2124,268,11.7,0,"a"],[1,2629,-1433,265,5.6,0,"a"],[2,-1341,1378,175,8.3,0,"a"]]}
+{"t":206.2,"s":[[0,2031,-2127,268,11.7,0,"a"],[1,2581,-1438,264,5.6,0,"a"],[2,-1334,1308,174,8.2,0,"a"]]}
+{"t":210.2,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":210.2,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 4.7 km, guns 11.1 km) - leaving t"}
+{"t":211.3,"s":[[0,1932,-2130,269,12.4,0,"a"],[1,2534,-1441,264,5.8,0,"a"],[2,-1327,1238,174,8.8,0,"a"]]}
+{"t":211.4,"ev":"ai","k":"target","msg":"BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] secondary guns (127 mm): target TB Seta (Seta) [greece] (tb, dmg 0.00) instead of CA Kastamonu (Göta (Apr. 1892)) [greece] [1 changes]"}
+{"t":211.4,"ev":"ai","k":"target","msg":"BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] secondary guns (152 mm): target TB Seta (Seta) [greece] (tb, dmg 0.00) instead of CA Kastamonu (Göta (Apr. 1892)) [greece] [2 changes]"}
+{"t":216.3,"s":[[0,1832,-2134,268,11.7,0,"a"],[1,2489,-1446,264,5.4,0,"a"],[2,-1319,1167,173,8.3,0,"a"]]}
+{"t":217.5,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (102 mm): the game's own target TB Seta (Seta) [greece] is on her port - OPPOSITE (so far 1 match, 4 opposite)"}
+{"t":217.5,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (102 mm): the game's own target TB Seta (Seta) [greece] is on her port - OPPOSITE (so far 1 match, 5 opposite)"}
+{"t":221.4,"s":[[0,1732,-2137,268,12.5,0,"a"],[1,2444,-1450,264,5.7,0,"a"],[2,-1310,1097,173,8.9,0,"a"]]}
+{"t":223.6,"ev":"ai","k":"target","msg":"[SideCheck] TB Seta (Seta) [greece] enemies (102 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 2 match, 5 opposite)"}
+{"t":226.4,"s":[[0,1632,-2140,269,21.1,0,"a"],[1,2399,-1455,263,9.5,0,"a"],[2,-1301,1026,173,15.1,0,"a"]]}
+{"t":231.5,"s":[[0,1532,-2142,269,12.2,0,"a"],[1,2354,-1460,263,5.4,0,"a"],[2,-1292,955,173,8.7,0,"a"]]}
+{"t":236.5,"s":[[0,1432,-2143,269,11.8,0,"a"],[1,2310,-1466,263,5.2,0,"a"],[2,-1283,884,173,8.4,0,"a"]]}
+{"t":240.3,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":240.3,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 4.0 km, guns 11.1 km) - leaving t"}
+{"t":241.6,"s":[[0,1330,-2145,269,12.6,0,"a"],[1,2266,-1472,262,5.5,0,"a"],[2,-1274,813,172,8.8,0,"a"]]}
+{"t":246.7,"s":[[0,1229,-2148,267,13.8,0,"a"],[1,2222,-1477,262,6.1,0,"a"],[2,-1264,744,171,9.6,0,"a"]]}
+{"t":251.7,"s":[[0,1128,-2153,267,12.6,0,"a"],[1,2178,-1483,262,5.5,0,"a"],[2,-1253,674,171,8.7,0,"a"]]}
+{"t":256.7,"s":[[0,1027,-2157,268,12.2,0,"a"],[1,2135,-1490,261,5.3,0,"a"],[2,-1241,605,170,8.5,0,"a"]]}
+{"t":258.1,"ev":"ai","k":"target","msg":"[SideCheck] TB Seta (Seta) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 3 match, 5 opposite)"}
+{"t":261.8,"s":[[0,926,-2159,269,12.3,0,"a"],[1,2091,-1496,261,5.3,0,"a"],[2,-1229,536,170,8.5,0,"a"]]}
+{"t":266.9,"s":[[0,823,-2160,270,11.5,0,"a"],[1,2047,-1503,261,5.0,0,"a"],[2,-1216,466,170,8.1,0,"a"]]}
+{"t":269.3,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (76 mm): the game's own target TB Seta (Seta) [greece] is on her port - OPPOSITE (so far 3 match, 6 opposite)"}
+{"t":270.3,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":270.3,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 3.2 km, guns 11.1 km) - leaving t"}
+{"t":271.9,"s":[[0,722,-2159,270,12.7,0,"a"],[1,2004,-1510,260,5.5,0,"a"],[2,-1205,397,171,8.7,0,"a"]]}
+{"t":276.9,"s":[[0,621,-2158,271,12.3,0,"a"],[1,1961,-1517,260,5.3,0,"a"],[2,-1195,330,173,8.2,0,"a"]]}
+{"t":282.0,"s":[[0,518,-2156,271,12.8,0,"a"],[1,1920,-1524,260,5.1,0,"a"],[2,-1187,264,174,8.2,0,"a"]]}
+{"t":287.0,"s":[[0,417,-2153,272,13.2,0,"a"],[1,1881,-1531,259,5.0,0,"a"],[2,-1182,199,176,8.4,0,"a"]]}
+{"t":292.1,"s":[[0,314,-2149,273,12.0,0,"a"],[1,1846,-1538,259,4.1,0,"a"],[2,-1178,132,177,7.9,0,"a"]]}
+{"t":297.2,"s":[[0,211,-2144,273,13.2,0,"a"],[1,1814,-1544,258,4.0,0,"a"],[2,-1175,63,178,8.9,0,"a"]]}
+{"t":300.3,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":300.3,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 2.5 km, guns 11.1 km) - leaving t"}
+{"t":300.6,"ev":"ai","k":"target","msg":"BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] secondary guns (102 mm): target CA Kastamonu (Göta (Apr. 1892)) [greece] (ca, dmg 0.14) instead of TB Seta (Seta) [greece] [3 changes]"}
+{"t":300.6,"ev":"ai","k":"target","msg":"BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] secondary guns (102 mm): target CA Kastamonu (Göta (Apr. 1892)) [greece] (ca, dmg 0.14) instead of TB Seta (Seta) [greece] [4 changes]"}
+{"t":300.6,"ev":"ai","k":"target","msg":"BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] secondary guns (152 mm): target CA Kastamonu (Göta (Apr. 1892)) [greece] (ca, dmg 0.14) instead of TB Seta (Seta) [greece] [5 changes]"}
+{"t":302.2,"s":[[0,109,-2138,273,13.6,0,"a"],[1,1786,-1550,258,3.7,0,"a"],[2,-1174,-4,180,8.8,0,"a"]]}
+{"t":307.3,"s":[[0,6,-2134,272,12.1,0,"a"],[1,1759,-1557,257,3.3,0,"a"],[2,-1176,-70,183,7.6,0,"a"]]}
+{"t":311.1,"ev":"ai","k":"target","msg":"BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] secondary guns (76 mm): target CA Kastamonu (Göta (Apr. 1892)) [greece] (ca, dmg 0.14) instead of TB Seta (Seta) [greece] [6 changes]"}
+{"t":312.3,"s":[[0,-96,-2130,273,12.9,0,"a"],[1,1733,-1563,257,3.4,0,"a"],[2,-1180,-133,186,7.9,0,"a"]]}
+{"t":313.5,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] all guns fire at TB Seta (Seta) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":317.3,"s":[[0,-199,-2124,274,12.5,0,"a"],[1,1706,-1570,256,3.3,0,"a"],[2,-1188,-195,189,7.5,0,"a"]]}
+{"t":318.0,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] all guns fire at TB Seta (Seta) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":322.4,"s":[[0,-302,-2117,275,13.3,0,"a"],[1,1679,-1577,256,3.5,0,"a"],[2,-1198,-256,190,8.1,0,"a"]]}
+{"t":327.0,"ev":"ai","k":"target","msg":"CA Kastamonu (Göta (Apr. 1892)) [greece] secondary guns (76 mm): target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] (bb, dmg 0.00) instead of none [7 changes]"}
+{"t":327.0,"ev":"ai","k":"target","msg":"CA Kastamonu (Göta (Apr. 1892)) [greece] secondary guns (76 mm): target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] (bb, dmg 0.00) instead of none [8 changes]"}
+{"t":327.4,"s":[[0,-404,-2108,275,12.5,0,"a"],[1,1653,-1585,255,3.3,0,"a"],[2,-1210,-319,192,7.7,0,"a"]]}
+{"t":330.4,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: group plan short of hits - shadowing ahead of the target"}
+{"t":330.4,"ev":"ai","k":"smoke","msg":"TB Seta (Seta) [greece]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] at 1.9 km, guns 11.1 km) - leaving t"}
+{"t":332.5,"s":[[0,-508,-2098,276,13.7,0,"a"],[1,1627,-1592,254,3.6,0,"a"],[2,-1225,-379,195,8.2,0,"a"]]}
+{"t":337.5,"s":[[0,-611,-2087,276,12.6,0,"a"],[1,1601,-1600,254,3.3,0,"a"],[2,-1243,-437,200,7.2,0,"a"]]}
+{"t":342.6,"s":[[0,-714,-2076,277,13.0,0,"a"],[1,1576,-1608,253,3.4,0,"a"],[2,-1266,-491,206,7.3,0,"a"]]}
+{"t":347.6,"s":[[0,-818,-2063,277,12.6,0,"a"],[1,1550,-1617,252,3.2,0,"a"],[2,-1294,-540,213,6.7,0,"a"]]}
+{"t":352.6,"s":[[0,-921,-2050,277,12.7,0,"a"],[1,1525,-1626,252,3.2,0,"a"],[2,-1326,-583,221,6.6,0,"a"]]}
+{"t":357.7,"s":[[0,-1025,-2037,277,11.1,0,"a"],[1,1500,-1635,251,2.8,0,"a"],[2,-1362,-620,228,5.5,0,"a"]]}
+{"t":360.4,"ev":"ai","k":"massattack","msg":"TB Seta (Seta) [greece] (tb): massed torpedo attack - charges BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] from 1427 m (torpedoes 670 m, by day from 5938 m); alone it would not get through, part of "}
+{"t":360.4,"ev":"ai","k":"charge","msg":"TB Seta (Seta) [greece]: speed check at the charge - SpeedMax(fff) 8.1, (ttt) 22.4, (tff) 13.7, (ftf) 8.1, (fft) 10.0, moving 20.7; target 8.3"}
+{"t":360.4,"ev":"ai","k":"charge","msg":"TB Seta (Seta) [greece] (tb) charges BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] (bb) at 1427 m, torpedo range 670 m, massed attack"}
+{"t":360.4,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: sector port bow of BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] (division 1 on this target)"}
+{"t":362.7,"s":[[0,-1128,-2024,277,12.5,0,"a"],[1,1475,-1644,250,3.2,0,"a"],[2,-1402,-651,235,6.0,0,"a"]]}
+{"t":364.4,"ev":"ai","k":"target","msg":"TB Seta (Seta) [greece]: torpedo run-in to the nearest launch point (0.5 km from BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria]), own speed 9.9 vs target 10.1, 86 s to the launch point"}
+{"t":367.8,"s":[[0,-1227,-2009,280,11.6,0,"a"],[1,1450,-1654,250,3.1,0,"a"],[2,-1443,-676,242,5.6,0,"a"]]}
+{"t":372.9,"s":[[0,-1322,-1988,285,12.0,0,"a"],[1,1425,-1664,249,3.3,0,"a"],[2,-1485,-695,249,5.7,0,"a"]]}
+{"t":377.9,"s":[[0,-1410,-1960,290,11.5,0,"a"],[1,1401,-1674,249,3.3,0,"a"],[2,-1527,-708,256,5.6,0,"a"]]}
+{"t":383.0,"s":[[0,-1494,-1928,291,10.7,0,"a"],[1,1376,-1685,248,3.2,0,"a"],[2,-1573,-717,262,5.7,0,"a"]]}
+{"t":388.0,"s":[[0,-1576,-1899,289,10.5,0,"a"],[1,1352,-1695,248,3.3,0,"a"],[2,-1621,-721,268,5.9,0,"a"]]}
+{"t":392.5,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 4 match, 6 opposite)"}
+{"t":393.0,"s":[[0,-1657,-1873,287,9.3,0,"a"],[1,1327,-1706,247,3.0,0,"a"],[2,-1670,-720,273,5.4,0,"a"]]}
+{"t":394.8,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 5 match, 6 opposite)"}
+{"t":396.7,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 6 match, 6 opposite)"}
+{"t":396.7,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] - TB Seta (Seta) [greece] is out of the fight, the mod picks targets again"}
+{"t":396.7,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (127 mm): the game's own target CA Kastamonu (Göta (Apr. 1892)) [greece] is on her port - OPPOSITE (so far 6 match, 7 opposite)"}
+{"t":396.7,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (102 mm): the game's own target CA Kastamonu (Göta (Apr. 1892)) [greece] is on her port - OPPOSITE (so far 6 match, 8 opposite)"}
+{"t":396.7,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (76 mm): the game's own target CA Kastamonu (Göta (Apr. 1892)) [greece] is on her port - OPPOSITE (so far 6 match, 9 opposite)"}
+{"t":396.7,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (102 mm): the game's own target CA Kastamonu (Göta (Apr. 1892)) [greece] is on her port - OPPOSITE (so far 6 match, 10 opposite)"}
+{"t":396.7,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (229 mm): the game's own target CA Kastamonu (Göta (Apr. 1892)) [greece] is on her port - OPPOSITE (so far 6 match, 11 opposite)"}
+{"t":396.7,"ev":"ai","k":"target","msg":"[SideCheck] BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] enemies (152 mm): the game's own target CA Kastamonu (Göta (Apr. 1892)) [greece] is on her port - OPPOSITE (so far 6 match, 12 opposite)"}
+{"t":398.1,"ev":"sunk","id":0}
+{"t":398.1,"s":[[0,-1731,-1852,286,9.0,0,"x"],[1,1302,-1717,247,3.4,0,"a"],[2,-1721,-715,278,6.5,0,"a"]]}
+{"t":398.7,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 7 match, 12 opposite)"}
+{"t":400.8,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 8 match, 12 opposite)"}
+{"t":402.8,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 9 match, 12 opposite)"}
+{"t":403.1,"s":[[0,-1804,-1831,286,9.2,0,"x"],[1,1277,-1728,248,3.4,0,"a"],[2,-1774,-705,283,6.7,0,"a"]]}
+{"t":405.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 10 match, 12 opposite)"}
+{"t":407.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 11 match, 12 opposite)"}
+{"t":407.6,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] all guns fire at CA Kastamonu (Göta (Apr. 1892)) [greece] - the mod's target selection leaves them alone until the target is sunk or surren"}
+{"t":408.2,"s":[[0,-1865,-1814,286,7.7,0,"x"],[1,1253,-1738,248,3.2,0,"a"],[2,-1826,-691,287,6.6,0,"a"]]}
+{"t":409.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 12 match, 12 opposite)"}
+{"t":411.3,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 13 match, 12 opposite)"}
+{"t":413.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 14 match, 12 opposite)"}
+{"t":413.2,"s":[[0,-1918,-1799,286,6.7,0,"x"],[1,1229,-1748,249,3.3,0,"a"],[2,-1879,-673,291,7.0,0,"a"]]}
+{"t":415.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 15 match, 12 opposite)"}
+{"t":417.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 16 match, 12 opposite)"}
+{"t":418.3,"s":[[0,-1957,-1788,285,4.8,0,"x"],[1,1204,-1758,250,3.4,0,"a"],[2,-1933,-650,294,7.5,0,"a"]]}
+{"t":418.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 17 match, 12 opposite)"}
+{"t":420.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 18 match, 12 opposite)"}
+{"t":422.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 19 match, 12 opposite)"}
+{"t":423.3,"s":[[0,-1985,-1780,285,3.5,0,"x"],[1,1179,-1769,250,3.2,0,"a"],[2,-1988,-624,296,7.3,0,"a"]]}
+{"t":424.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 20 match, 12 opposite)"}
+{"t":425.9,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] all guns fire at CA Kastamonu (Göta (Apr. 1892)) [greece] - the mod's target selection leaves them alone until the target is sunk or surren"}
+{"t":426.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 21 match, 12 opposite)"}
+{"t":428.3,"s":[[0,-2001,-1775,284,2.0,0,"x"],[1,1154,-1779,249,3.3,0,"a"],[2,-2044,-596,296,7.7,0,"a"]]}
+{"t":428.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 22 match, 12 opposite)"}
+{"t":431.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 23 match, 12 opposite)"}
+{"t":433.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 24 match, 12 opposite)"}
+{"t":433.4,"s":[[0,-2009,-1773,283,1.1,0,"x"],[1,1129,-1789,249,3.1,0,"a"],[2,-2104,-567,295,7.6,0,"a"]]}
+{"t":435.3,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 25 match, 12 opposite)"}
+{"t":437.3,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 26 match, 12 opposite)"}
+{"t":438.4,"s":[[0,-2014,-1771,281,0.5,0,"x"],[1,1103,-1800,249,3.3,0,"a"],[2,-2163,-541,293,7.9,0,"a"]]}
+{"t":439.5,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 27 match, 12 opposite)"}
+{"t":441.5,"ev":"ai","k":"target","msg":"[SideCheck] CA Kastamonu (Göta (Apr. 1892)) [greece] enemies (76 mm): the game's own target BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] is on her starboard - matches (so far 28 match, 12 opposite)"}
+{"t":443.5,"s":[[0,-2015,-1771,279,0.2,0,"x"],[1,1078,-1810,249,3.3,0,"a"],[2,-2223,-518,289,7.6,0,"a"]]}
+{"t":448.5,"s":[[0,-2016,-1771,276,0.1,0,"x"],[1,1053,-1821,249,3.3,0,"a"],[2,-2282,-501,284,7.4,0,"a"]]}
+{"t":453.6,"s":[[0,-2017,-1771,273,0.0,0,"x"],[1,1028,-1831,249,3.3,0,"a"],[2,-2341,-488,280,7.2,0,"a"]]}
+{"t":458.6,"s":[[0,-2017,-1770,270,0.0,0,"x"],[1,1003,-1841,250,3.2,0,"a"],[2,-2397,-480,276,6.6,0,"a"]]}
+{"t":463.6,"s":[[0,-2017,-1770,266,0.0,0,"x"],[1,978,-1852,250,3.3,0,"a"],[2,-2453,-476,271,6.7,0,"a"]]}
+{"t":468.7,"s":[[0,-2017,-1770,261,0.0,0,"x"],[1,952,-1862,250,3.5,0,"a"],[2,-2506,-478,265,6.7,0,"a"]]}
+{"t":474.2,"s":[[0,-2017,-1770,254,0.0,0,"x"],[1,925,-1873,250,2.1,0,"a"],[2,-2561,-487,257,3.8,0,"a"]]}
+{"t":479.3,"s":[[0,-2017,-1770,247,0.0,0,"x"],[1,899,-1883,250,3.3,0,"a"],[2,-2609,-502,250,5.9,0,"a"]]}
+{"t":484.4,"s":[[0,-2017,-1770,239,0.0,0,"x"],[1,873,-1893,250,3.2,0,"a"],[2,-2653,-521,242,5.5,0,"a"]]}
+{"t":489.4,"s":[[0,-2017,-1770,230,0.0,0,"x"],[1,848,-1903,250,3.3,0,"a"],[2,-2691,-545,235,5.4,0,"a"]]}
+{"t":494.5,"s":[[0,-2017,-1770,220,0.0,0,"x"],[1,823,-1914,250,3.4,0,"a"],[2,-2725,-572,228,5.4,0,"a"]]}
+{"t":499.5,"s":[[0,-2017,-1770,210,0.0,0,"x"],[1,798,-1924,250,3.2,0,"a"],[2,-2756,-603,221,5.2,0,"a"]]}
+{"t":504.5,"s":[[0,-2017,-1770,198,0.0,0,"x"],[1,773,-1934,249,3.4,0,"a"],[2,-2783,-639,215,5.8,0,"a"]]}
+{"t":510.0,"s":[[0,-2017,-1770,184,0.0,0,"x"],[1,746,-1946,249,2.1,0,"a"],[2,-2810,-683,208,3.7,0,"a"]]}
+{"t":515.1,"s":[[0,-2017,-1770,170,0.0,0,"x"],[1,721,-1957,249,3.4,0,"a"],[2,-2831,-728,203,6.2,0,"a"]]}
+{"t":520.2,"s":[[0,-2017,-1770,155,0.0,0,"x"],[1,696,-1967,248,3.4,0,"a"],[2,-2850,-779,199,7.0,0,"a"]]}
+{"t":525.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,671,-1978,248,3.2,0,"a"],[2,-2867,-835,196,7.2,0,"a"]]}
+{"t":530.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,647,-1989,248,3.3,0,"a"],[2,-2882,-892,193,7.6,0,"a"]]}
+{"t":535.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,622,-2000,247,3.2,0,"a"],[2,-2895,-953,191,7.6,0,"a"]]}
+{"t":540.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,598,-2011,246,3.2,0,"a"],[2,-2906,-1016,189,7.7,0,"a"]]}
+{"t":545.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,574,-2023,246,3.1,0,"a"],[2,-2914,-1079,186,7.5,0,"a"]]}
+{"t":550.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,551,-2035,245,3.2,0,"a"],[2,-2920,-1142,185,7.8,0,"a"]]}
+{"t":555.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,527,-2047,245,3.3,0,"a"],[2,-2924,-1207,183,8.2,0,"a"]]}
+{"t":560.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,504,-2060,244,3.1,0,"a"],[2,-2927,-1273,181,7.7,0,"a"]]}
+{"t":565.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,480,-2073,243,3.2,0,"a"],[2,-2927,-1339,180,8.0,0,"a"]]}
+{"t":570.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,457,-2086,243,3.2,0,"a"],[2,-2926,-1405,178,8.1,0,"a"]]}
+{"t":575.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,434,-2099,242,3.2,0,"a"],[2,-2923,-1472,177,8.1,0,"a"]]}
+{"t":580.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,411,-2113,241,3.2,0,"a"],[2,-2919,-1539,176,8.2,0,"a"]]}
+{"t":585.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,389,-2126,241,3.1,0,"a"],[2,-2913,-1606,175,8.0,0,"a"]]}
+{"t":590.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,367,-2141,240,3.3,0,"a"],[2,-2906,-1673,174,8.5,0,"a"]]}
+{"t":595.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,344,-2155,239,3.3,0,"a"],[2,-2898,-1741,173,8.5,0,"a"]]}
+{"t":600.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,322,-2170,238,3.3,0,"a"],[2,-2888,-1809,172,8.6,0,"a"]]}
+{"t":605.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,301,-2185,238,3.4,0,"a"],[2,-2878,-1877,171,8.9,0,"a"]]}
+{"t":610.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,279,-2200,237,3.2,0,"a"],[2,-2866,-1946,170,8.4,0,"a"]]}
+{"t":616.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,257,-2216,236,2.9,0,"a"],[2,-2854,-2015,169,7.6,0,"a"]]}
+{"t":621.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,236,-2231,235,3.3,0,"a"],[2,-2841,-2083,169,8.7,0,"a"]]}
+{"t":626.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,215,-2247,235,3.3,0,"a"],[2,-2826,-2153,169,8.9,0,"a"]]}
+{"t":631.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,194,-2264,234,3.2,0,"a"],[2,-2813,-2221,169,8.5,0,"a"]]}
+{"t":636.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,174,-2280,233,3.1,0,"a"],[2,-2800,-2290,170,8.1,0,"a"]]}
+{"t":641.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,154,-2297,232,3.1,0,"a"],[2,-2789,-2359,171,8.1,0,"a"]]}
+{"t":646.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,134,-2314,231,3.3,0,"a"],[2,-2778,-2428,171,8.7,0,"a"]]}
+{"t":651.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,114,-2332,230,3.2,0,"a"],[2,-2768,-2497,172,8.5,0,"a"]]}
+{"t":656.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,95,-2350,230,3.2,0,"a"],[2,-2758,-2566,172,8.5,0,"a"]]}
+{"t":661.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,76,-2368,229,3.0,0,"a"],[2,-2749,-2637,172,8.1,0,"a"]]}
+{"t":666.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,57,-2386,228,3.1,0,"a"],[2,-2739,-2706,171,8.1,0,"a"]]}
+{"t":671.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,38,-2405,227,3.2,0,"a"],[2,-2728,-2774,171,8.3,0,"a"]]}
+{"t":676.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,20,-2424,226,3.2,0,"a"],[2,-2716,-2842,169,8.2,0,"a"]]}
+{"t":681.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,2,-2443,225,3.2,0,"a"],[2,-2703,-2908,168,8.2,0,"a"]]}
+{"t":686.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-15,-2463,224,3.4,0,"a"],[2,-2689,-2975,167,8.8,0,"a"]]}
+{"t":692.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-32,-2483,223,3.2,0,"a"],[2,-2673,-3041,166,8.3,0,"a"]]}
+{"t":697.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-49,-2503,222,3.2,0,"a"],[2,-2656,-3110,165,8.3,0,"a"]]}
+{"t":702.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-65,-2524,221,3.3,0,"a"],[2,-2638,-3177,165,8.6,0,"a"]]}
+{"t":707.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-81,-2545,220,3.1,0,"a"],[2,-2619,-3244,164,8.1,0,"a"]]}
+{"t":712.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-94,-2564,219,2.6,0,"a"],[2,-2600,-3310,163,8.7,0,"a"]]}
+{"t":717.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-105,-2582,218,2.4,0,"a"],[2,-2578,-3379,162,8.7,0,"a"]]}
+{"t":722.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-116,-2598,217,2.3,0,"a"],[2,-2557,-3446,162,8.5,0,"a"]]}
+{"t":727.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-127,-2614,216,2.2,0,"a"],[2,-2534,-3512,160,8.1,0,"a"]]}
+{"t":732.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-136,-2630,215,2.4,0,"a"],[2,-2510,-3574,157,8.5,0,"a"]]}
+{"t":737.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-146,-2646,214,2.3,0,"a"],[2,-2482,-3632,152,8.0,0,"a"]]}
+{"t":742.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-155,-2662,214,2.1,0,"a"],[2,-2451,-3686,148,7.0,0,"a"]]}
+{"t":747.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-164,-2678,213,2.2,0,"a"],[2,-2417,-3737,144,7.3,0,"a"]]}
+{"t":752.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-173,-2694,212,1.9,0,"a"],[2,-2382,-3783,141,5.9,0,"a"]]}
+{"t":758.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-181,-2711,211,2.2,0,"a"],[2,-2344,-3826,138,6.8,0,"a"]]}
+{"t":763.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-189,-2727,210,2.2,0,"a"],[2,-2307,-3866,135,6.6,0,"a"]]}
+{"t":768.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-197,-2743,209,2.3,0,"a"],[2,-2269,-3902,133,6.5,0,"a"]]}
+{"t":773.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-204,-2760,208,2.2,0,"a"],[2,-2231,-3936,131,6.1,0,"a"]]}
+{"t":778.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-211,-2777,207,2.2,0,"a"],[2,-2194,-3967,129,5.7,0,"a"]]}
+{"t":783.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-218,-2794,206,2.3,0,"a"],[2,-2157,-3996,126,5.7,0,"a"]]}
+{"t":788.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-224,-2811,205,2.3,0,"a"],[2,-2121,-4021,125,5.6,0,"a"]]}
+{"t":793.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-230,-2828,204,2.2,0,"a"],[2,-2086,-4045,123,5.2,0,"a"]]}
+{"t":798.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-236,-2845,203,2.2,0,"a"],[2,-2052,-4066,121,4.9,0,"a"]]}
+{"t":803.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-241,-2862,202,2.2,0,"a"],[2,-2019,-4085,119,4.5,0,"a"]]}
+{"t":808.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-247,-2879,201,2.3,0,"a"],[2,-1988,-4102,118,4.4,0,"a"]]}
+{"t":813.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-252,-2897,201,2.2,0,"a"],[2,-1956,-4119,117,4.2,0,"a"]]}
+{"t":818.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-257,-2915,200,2.4,0,"a"],[2,-1924,-4134,115,4.6,0,"a"]]}
+{"t":823.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-260,-2933,199,2.1,0,"a"],[2,-1891,-4149,114,3.9,0,"a"]]}
+{"t":828.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-263,-2951,198,2.1,0,"a"],[2,-1858,-4164,113,4.3,0,"a"]]}
+{"t":833.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-267,-2969,197,2.2,0,"a"],[2,-1825,-4178,112,4.4,0,"a"]]}
+{"t":838.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-271,-2986,197,2.2,0,"a"],[2,-1791,-4191,111,4.6,0,"a"]]}
+{"t":842.4,"ev":"ai","k":"withdraw","msg":"CA Kastamonu (Göta (Apr. 1892)) [greece] (ca): every ship badly damaged (CA Kastamonu (Göta (Apr. 1892)) [greece] 58%) - the division withdraws"}
+{"t":842.4,"ev":"ai","k":"withdraw","msg":"CA Kastamonu (Göta (Apr. 1892)) [greece]: withdrawing - badly damaged"}
+{"t":843.9,"ev":"withdraw","id":1}
+{"t":843.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-274,-3004,196,2.1,0,"r"],[2,-1756,-4204,110,4.4,0,"a"]]}
+{"t":849.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-278,-3020,195,2.0,0,"a"],[2,-1721,-4217,110,4.3,0,"a"]]}
+{"t":854.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-280,-3038,194,2.2,0,"a"],[2,-1687,-4229,109,4.6,0,"a"]]}
+{"t":859.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-283,-3055,194,2.2,0,"a"],[2,-1651,-4241,108,4.6,0,"a"]]}
+{"t":864.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-284,-3072,193,2.4,0,"a"],[2,-1616,-4252,108,5.1,0,"a"]]}
+{"t":869.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-284,-3090,192,2.3,0,"a"],[2,-1581,-4263,107,4.8,0,"a"]]}
+{"t":874.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-285,-3107,192,2.2,0,"a"],[2,-1545,-4274,106,4.7,0,"a"]]}
+{"t":879.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-286,-3124,191,2.1,0,"a"],[2,-1509,-4284,106,4.5,0,"a"]]}
+{"t":884.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-288,-3142,190,2.2,0,"a"],[2,-1469,-4295,105,5.5,0,"a"]]}
+{"t":889.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-289,-3159,189,2.2,0,"a"],[2,-1425,-4307,105,5.7,0,"a"]]}
+{"t":894.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-291,-3176,189,2.1,0,"a"],[2,-1380,-4319,104,5.8,0,"a"]]}
+{"t":899.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-291,-3193,188,2.1,0,"a"],[2,-1328,-4331,104,6.6,0,"a"]]}
+{"t":904.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-292,-3210,187,2.1,0,"a"],[2,-1273,-4345,104,7.2,0,"a"]]}
+{"t":909.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-293,-3227,186,2.3,0,"a"],[2,-1216,-4359,105,8.1,0,"a"]]}
+{"t":914.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-294,-3243,185,1.9,0,"a"],[2,-1156,-4375,105,7.5,0,"a"]]}
+{"t":919.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-293,-3259,184,2.0,0,"a"],[2,-1092,-4393,105,8.2,0,"a"]]}
+{"t":924.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-292,-3275,182,1.9,0,"a"],[2,-1027,-4410,105,8.2,0,"a"]]}
+{"t":929.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-291,-3291,180,1.8,0,"a"],[2,-960,-4429,105,8.0,0,"a"]]}
+{"t":934.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-290,-3306,178,1.9,0,"a"],[2,-891,-4448,106,8.7,0,"a"]]}
+{"t":939.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-287,-3322,176,1.8,0,"a"],[2,-821,-4467,106,8.7,0,"a"]]}
+{"t":944.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-285,-3336,174,1.8,0,"a"],[2,-752,-4487,106,8.7,0,"a"]]}
+{"t":949.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-281,-3351,172,1.8,0,"a"],[2,-683,-4506,106,8.7,0,"a"]]}
+{"t":954.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-278,-3365,170,1.8,0,"a"],[2,-614,-4526,106,8.7,0,"a"]]}
+{"t":959.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-273,-3379,168,1.7,0,"a"],[2,-545,-4545,106,8.7,0,"a"]]}
+{"t":964.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-268,-3392,165,1.6,0,"a"],[2,-475,-4565,106,8.0,0,"a"]]}
+{"t":969.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-262,-3404,163,1.7,0,"a"],[2,-406,-4584,106,9.0,0,"a"]]}
+{"t":975.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-256,-3417,160,1.7,0,"a"],[2,-336,-4604,106,8.7,0,"a"]]}
+{"t":980.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-249,-3429,158,1.6,0,"a"],[2,-267,-4624,106,8.2,0,"a"]]}
+{"t":985.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-241,-3440,156,1.6,0,"a"],[2,-199,-4642,105,8.6,0,"a"]]}
+{"t":990.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-233,-3451,153,1.6,0,"a"],[2,-132,-4659,103,8.3,0,"a"]]}
+{"t":995.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-225,-3461,151,1.6,0,"a"],[2,-67,-4674,102,8.1,0,"a"]]}
+{"t":1000.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-215,-3471,148,1.6,0,"a"],[2,-1,-4687,101,8.0,0,"a"]]}
+{"t":1005.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-205,-3480,146,1.6,0,"a"],[2,64,-4698,99,8.1,0,"a"]]}
+{"t":1010.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-196,-3489,144,1.6,0,"a"],[2,128,-4707,97,7.7,0,"a"]]}
+{"t":1015.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-185,-3498,142,1.7,0,"a"],[2,193,-4715,96,7.9,0,"a"]]}
+{"t":1020.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-174,-3506,139,1.6,0,"a"],[2,258,-4720,94,8.0,0,"a"]]}
+{"t":1025.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-163,-3514,137,1.6,0,"a"],[2,324,-4724,93,7.8,0,"a"]]}
+{"t":1025.9,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] all guns fire at CA Kastamonu (Göta (Apr. 1892)) [greece] - the mod's target selection leaves them alone until the target is sunk or surren"}
+{"t":1030.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-151,-3521,135,1.7,0,"a"],[2,390,-4727,91,7.9,0,"a"]]}
+{"t":1035.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-139,-3527,133,1.6,0,"a"],[2,457,-4728,90,8.0,0,"a"]]}
+{"t":1040.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-129,-3534,131,1.6,0,"a"],[2,521,-4726,87,7.7,0,"a"]]}
+{"t":1045.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-117,-3541,129,1.6,0,"a"],[2,584,-4721,84,7.6,0,"a"]]}
+{"t":1050.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-104,-3546,127,1.7,0,"a"],[2,644,-4712,81,7.3,0,"a"]]}
+{"t":1055.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-93,-3552,125,1.6,0,"a"],[2,703,-4701,78,7.4,0,"a"]]}
+{"t":1060.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-81,-3558,124,1.6,0,"a"],[2,761,-4686,74,7.0,0,"a"]]}
+{"t":1065.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-68,-3563,122,1.7,0,"a"],[2,815,-4669,69,7.1,0,"a"]]}
+{"t":1070.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-55,-3567,120,1.7,0,"a"],[2,866,-4646,64,6.7,0,"a"]]}
+{"t":1075.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-43,-3572,118,1.6,0,"a"],[2,914,-4621,59,6.5,0,"a"]]}
+{"t":1080.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-30,-3576,116,1.7,0,"a"],[2,958,-4592,54,6.3,0,"a"]]}
+{"t":1085.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-16,-3579,115,1.7,0,"a"],[2,998,-4560,49,6.3,0,"a"]]}
+{"t":1090.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,-3,-3581,113,1.7,0,"a"],[2,1036,-4524,44,6.7,0,"a"]]}
+{"t":1095.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,10,-3584,111,1.6,0,"a"],[2,1071,-4485,40,6.5,0,"a"]]}
+{"t":1100.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,24,-3585,109,1.7,0,"a"],[2,1103,-4443,35,6.5,0,"a"]]}
+{"t":1105.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,37,-3586,107,1.6,0,"a"],[2,1133,-4398,31,6.6,0,"a"]]}
+{"t":1106.5,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] all guns fire at CA Kastamonu (Göta (Apr. 1892)) [greece] - the mod's target selection leaves them alone until the target is sunk or surren"}
+{"t":1110.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,50,-3588,105,1.6,0,"a"],[2,1160,-4349,27,6.7,0,"a"]]}
+{"t":1115.5,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] all guns fire at CA Kastamonu (Göta (Apr. 1892)) [greece] - the mod's target selection leaves them alone until the target is sunk or surren"}
+{"t":1115.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,63,-3588,103,1.5,0,"a"],[2,1185,-4297,24,6.7,0,"a"]]}
+{"t":1120.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,77,-3585,101,1.7,0,"a"],[2,1207,-4243,20,7.1,0,"a"]]}
+{"t":1125.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,90,-3580,99,1.8,0,"a"],[2,1226,-4187,17,7.2,0,"a"]]}
+{"t":1128.3,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] all guns fire at CA Kastamonu (Göta (Apr. 1892)) [greece] - the mod's target selection leaves them alone until the target is sunk or surren"}
+{"t":1130.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,103,-3578,97,1.5,0,"a"],[2,1242,-4129,14,7.2,0,"a"]]}
+{"t":1135.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,115,-3577,95,1.5,0,"a"],[2,1256,-4070,12,7.5,0,"a"]]}
+{"t":1140.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,127,-3575,93,1.5,0,"a"],[2,1268,-4009,9,7.8,0,"a"]]}
+{"t":1145.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,139,-3573,91,1.4,0,"a"],[2,1277,-3947,7,7.6,0,"a"]]}
+{"t":1150.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,150,-3570,88,1.4,0,"a"],[2,1283,-3886,4,7.4,0,"a"]]}
+{"t":1155.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,161,-3567,86,1.4,0,"a"],[2,1286,-3825,2,7.4,0,"a"]]}
+{"t":1157.1,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] all guns fire at CA Kastamonu (Göta (Apr. 1892)) [greece] - the mod's target selection leaves them alone until the target is sunk or surren"}
+{"t":1160.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,171,-3563,84,1.4,0,"a"],[2,1286,-3763,359,7.7,0,"a"]]}
+{"t":1166.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,182,-3559,82,1.3,0,"a"],[2,1284,-3701,357,7.6,0,"a"]]}
+{"t":1171.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,192,-3555,79,1.3,0,"a"],[2,1279,-3637,355,7.7,0,"a"]]}
+{"t":1176.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,201,-3550,77,1.3,0,"a"],[2,1272,-3574,353,7.7,0,"a"]]}
+{"t":1181.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,211,-3545,74,1.3,0,"a"],[2,1263,-3510,351,7.9,0,"a"]]}
+{"t":1186.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,219,-3540,72,1.2,0,"a"],[2,1252,-3446,349,7.7,0,"a"]]}
+{"t":1191.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,228,-3534,69,1.2,0,"a"],[2,1239,-3384,347,7.7,0,"a"]]}
+{"t":1196.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,235,-3529,66,1.1,0,"a"],[2,1223,-3323,345,7.5,0,"a"]]}
+{"t":1201.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,242,-3523,64,1.1,0,"a"],[2,1205,-3261,343,7.9,0,"a"]]}
+{"t":1206.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,249,-3517,61,1.1,0,"a"],[2,1185,-3202,339,7.9,0,"a"]]}
+{"t":1211.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,254,-3510,58,1.0,0,"a"],[2,1162,-3146,336,7.3,0,"a"]]}
+{"t":1216.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,260,-3505,55,1.0,0,"a"],[2,1136,-3094,332,7.2,0,"a"]]}
+{"t":1221.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,265,-3498,52,1.0,0,"a"],[2,1107,-3043,329,6.8,0,"a"]]}
+{"t":1226.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,270,-3492,49,1.0,0,"a"],[2,1075,-2993,326,7.4,0,"a"]]}
+{"t":1231.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,275,-3485,46,1.1,0,"a"],[2,1040,-2942,324,8.1,0,"a"]]}
+{"t":1236.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,279,-3478,44,1.0,0,"a"],[2,1002,-2894,321,7.4,0,"a"]]}
+{"t":1241.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,283,-3471,41,1.1,0,"a"],[2,963,-2848,318,7.9,0,"a"]]}
+{"t":1246.5,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,287,-3464,38,1.0,0,"a"],[2,921,-2803,316,7.5,0,"a"]]}
+{"t":1251.6,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,290,-3456,35,0.9,0,"a"],[2,876,-2759,313,6.9,0,"a"]]}
+{"t":1256.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,292,-3448,32,1.0,0,"a"],[2,829,-2716,311,7.5,0,"a"]]}
+{"t":1261.7,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,296,-3441,29,1.0,0,"a"],[2,782,-2677,308,7.9,0,"a"]]}
+{"t":1266.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,298,-3433,26,0.9,0,"a"],[2,733,-2641,305,6.3,0,"a"]]}
+{"t":1271.8,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,299,-3425,24,1.0,0,"a"],[2,684,-2609,301,6.9,0,"a"]]}
+{"t":1276.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,299,-3416,21,1.0,0,"a"],[2,634,-2581,297,6.8,0,"a"]]}
+{"t":1281.9,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,300,-3409,18,1.0,0,"a"],[2,583,-2558,292,6.9,0,"a"]]}
+{"t":1287.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,301,-3400,15,1.0,0,"a"],[2,532,-2540,288,6.6,0,"a"]]}
+{"t":1292.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,301,-3392,12,0.9,0,"a"],[2,478,-2525,284,6.4,0,"a"]]}
+{"t":1297.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,302,-3385,10,0.8,0,"a"],[2,423,-2513,280,5.5,0,"a"]]}
+{"t":1302.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,305,-3377,7,1.1,0,"a"],[2,366,-2505,277,7.2,0,"a"]]}
+{"t":1307.0,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,308,-3368,5,1.0,0,"a"],[2,308,-2500,273,6.6,0,"a"]]}
+{"t":1312.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,311,-3360,2,1.2,0,"a"],[2,248,-2498,270,7.3,0,"a"]]}
+{"t":1317.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,313,-3350,360,1.2,0,"a"],[2,188,-2499,267,7.4,0,"a"]]}
+{"t":1322.1,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,316,-3341,358,1.2,0,"a"],[2,130,-2504,264,7.1,0,"a"]]}
+{"t":1327.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,318,-3331,356,1.2,0,"a"],[2,72,-2511,261,7.0,0,"a"]]}
+{"t":1332.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,319,-3321,354,1.2,0,"a"],[2,14,-2523,258,7.1,0,"a"]]}
+{"t":1337.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,322,-3311,352,1.5,0,"a"],[2,-44,-2537,255,7.6,0,"a"]]}
+{"t":1342.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,327,-3300,350,1.6,0,"a"],[2,-104,-2554,253,7.6,0,"a"]]}
+{"t":1347.2,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,331,-3288,349,1.4,0,"a"],[2,-163,-2574,251,7.8,0,"a"]]}
+{"t":1352.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,331,-3277,347,1.4,0,"a"],[2,-224,-2596,250,8.1,0,"a"]]}
+{"t":1357.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,330,-3266,346,1.4,0,"a"],[2,-287,-2617,251,8.3,0,"a"]]}
+{"t":1362.3,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,330,-3254,345,1.5,0,"a"],[2,-352,-2639,252,8.5,0,"a"]]}
+{"t":1367.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,330,-3241,345,1.5,0,"a"],[2,-419,-2662,251,8.4,0,"a"]]}
+{"t":1371.9,"ev":"ai","k":"target","msg":"player order: BB Erzherzog Friedrich (Erzherzog Friedrich (Jun. 1893)) [austria] - CA Kastamonu (Göta (Apr. 1892)) [greece] is out of the fight, the mod picks targets again"}
+{"t":1372.4,"ev":"sunk","id":1}
+{"t":1372.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,329,-3232,344,0.8,0,"x"],[2,-484,-2685,249,8.1,0,"a"]]}
+{"t":1377.4,"s":[[0,-2017,-1770,151,0.0,0,"x"],[1,328,-3227,344,0.6,0,"x"],[2,-546,-2710,247,8.1,0,"a"]]}
+{"t":1382.3,"ev":"end"}
