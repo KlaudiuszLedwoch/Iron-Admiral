@@ -1,5 +1,12 @@
 [
     {
+        "file":  "1909d19c_1927-09_20261211_145803_battle.jsonl",
+        "who":  "Anonymous tester 1909d1",
+        "title":  "1927 USA vs Britain - 1 sunk",
+        "date":  "2026-12-11",
+        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
+    },
+    {
         "file":  "540d8446_1921-11_20261211_145225_battle.jsonl",
         "who":  "Anonymous tester 540d84",
         "title":  "1921 USA vs Britain - 4 sunk",
