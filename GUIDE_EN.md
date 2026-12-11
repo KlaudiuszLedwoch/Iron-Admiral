@@ -457,3 +457,12 @@ You can play your own music instead of the game's - for example public domain re
 4. For a YouTube playlist, write its link (https://www.youtube.com/playlist?list=...) into a text file `playlist.txt` in the same folder and leave no music files there. The game cannot play YouTube itself: the link opens in your browser and the game's music is silenced while the option is on.
 
 Switching the option off brings the game's music back at once. The game's own music files and settings are not changed.
+
+
+## 24. Ship register, designs for sale and war on a nation that gives way (1.2.78-beta.953)
+
+**Ship register.** The map panel has a **Register** tab (F10 > Display, 521). It lists every ship of your campaign, in service and lost: class, type, tonnage, the month she entered service, her battles (won, drawn, lost), the enemy ships she sank and her fate - sunk, with the date, the ship that sank her and the weapon, or scrapped. Click a ship to see the ships she sank. Battles and sinkings count from the time the mod's service records began (the ship statistics already shown in the designer), so ships that fought before that show fewer battles. Buttons at the top show all ships, only those in service or only the lost ones.
+
+**Designs for sale.** On the **Trade** tab, under AI orders, you choose which of your designs you offer to other nations. When you offer at least one, the AI orders only from the designs you offered, and an offered design counts as proven. Without any offer, all your designs stay available as before. The Trade tab shows the number of AI orders waiting for your answer, for example "Trade (2)".
+
+**War on a nation that gives way.** A smaller nation in tension with you may keep giving way - it pays instead of fighting - and the war never comes. The **Rivals** tab now has a **Declare war** button beside every great power in tension with you (F10 > Diplomacy, 520). The first click asks for confirmation, the second declares war. The other great powers think less of you: relations drop with each of them (15 by default, set with the slider beside the option; nations already at war with the same enemy take no offence) and unrest rises by 2. A peace treaty still binds you, and the limit of wars still applies; if either stops the war, a message tells you so.
