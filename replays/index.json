@@ -1,5 +1,12 @@
 [
     {
+        "file":  "1909d19c_1928-03_20261211_155344_battle.jsonl",
+        "who":  "Anonymous tester 1909d1",
+        "title":  "1928 USA vs Spain - 16 sunk",
+        "date":  "2026-12-12",
+        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
+    },
+    {
         "file":  "ec8e0527_1901-07_20261211_165203_battle.jsonl",
         "who":  "Anonymous tester ec8e05",
         "title":  "1901 Italy vs Ottoman Empire - 1 sunk",
