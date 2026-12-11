@@ -156,7 +156,7 @@ fcb42a42-0576-4745-b7b6-ce4866beee0d,Tripoli,greece,bb,1,0,0,1,1,0,0,6989,1
 6f31491f-59d3-452d-a7b7-fd530d53ece2,Wittelsbach,germany,bb,3,0,2,1,1,2,1104,11774,3
 e742e4e5-ecac-437e-82ce-15aad5d8c386,Wuhan,germany,bb,1,0,0,1,1,0,0,7389,1
 d13ad6a6-48ec-45fe-a6ca-1fa2e1d92fc2,Zexu,china,bb,1,1,0,0,0,0,0,10900,1
-84d05989-dc5f-4e1a-8936-64604d454633,1907 Istok,spain,bc,15,5,10,0,0,6,71380,17500,15
+84d05989-dc5f-4e1a-8936-64604d454633,1907 Istok,spain,bc,18,5,10,3,2,7,72580,17500,18
 a7730112-c2c8-419d-bd69-3d3c4072945a,Amagi,japan,bc,3,3,0,0,0,2,7003,40566,3
 b755cadd-8be4-481b-9b2a-38c64892ffe9,Cerere,italy,bc,1,1,0,0,0,,,,
 12b3063f-5693-42ab-9a21-d4ad99f31225,Courageous,britain,bc,1,1,0,0,0,2,6317,21000,1
@@ -194,7 +194,7 @@ ee692a88-c015-4369-9fde-b34b03442ced,Admiral Hipper,germany,ca,6,5,0,1,1,4,16000
 266e5e4a-6ac0-4eb8-bbaa-ba63f689001b,Algérie,france,ca,11,1,1,9,9,0,0,10075,11
 baab7e72-1cc4-41e7-acf1-ffe6d55144cc,Anqing,china,ca,5,0,2,3,2,1,5000,7500,5
 65fd5ff6-7352-4b4f-abe7-cc07e08f903e,Azuma,japan,ca,5,0,0,5,5,,,,
-9759a28e-3aa1-47ec-a78e-2f348ac42ed3,Blake,britain,ca,79,0,34,45,40,2,3650,5056,27
+9759a28e-3aa1-47ec-a78e-2f348ac42ed3,Blake,britain,ca,81,0,34,47,41,2,3650,5056,29
 1c1cc21a-725f-4911-b457-802f0a508b1e,Blenheim,britain,ca,33,17,0,16,16,18,978739,17500,33
 0bfb5452-ffe5-4808-bce6-4cddc750aaf0,Bolzano,italy,ca,16,0,0,16,16,15,32981,10839,16
 29995c0b-9d85-4bf0-a80a-7ea9e96f0c9d,Brindisi,italy,ca,1,1,0,0,0,,,,
@@ -206,7 +206,7 @@ f2ebc263-d7f9-4aeb-a73d-36347732ff73,Coronel,germany,ca,3,0,1,2,3,0,0,4500,2
 526adf6f-19eb-43fe-96ef-dddf29645f54,Coronel,germany,ca,24,1,21,2,3,0,0,17500,23
 41504acd-40d5-4ccc-b12d-57293878196e,Coronel,austria,ca,6,4,0,2,2,0,0,4500,5
 50b78474-9913-4aa7-b6fe-0e3b4d8fc163,Datong,china,ca,41,6,28,7,6,12,30607,6000,37
-e7c9692a-b18a-4bed-81e7-b0340070e342,Des Moines,spain,ca,32,0,30,2,2,0,0,11000,32
+e7c9692a-b18a-4bed-81e7-b0340070e342,Des Moines,spain,ca,35,0,30,5,5,2,2400,11000,35
 9da1cd75-6ed6-4eb7-8ef0-76f99441c899,Dmitrii Donskoi,britain,ca,2,0,0,2,2,0,0,6500,2
 1faf6e3d-251b-4155-8ba4-7662bfa247fe,Duquesne,france,ca,11,0,8,3,1,0,0,10160,3
 4679196a-c99b-454c-92fe-be0b0ae6b3f7,Emperador Carlos V,spain,ca,14,0,14,0,1,0,0,9090,14
@@ -457,7 +457,7 @@ c72d206b-0268-42d2-b66d-bbab50aab95d,Oakland,greece,cl,9,4,3,2,6,3,1455,3500,9
 8e1da671-cc67-422e-ad2d-cba6682f7d83,Oliveira da Figueira,portugal,cl,3,0,0,3,3,,,,
 aa5d3889-1ef2-40a4-9673-a12a11402ef9,Ōyodo,greece,cl,1,0,1,0,1,0,0,3000,1
 4de02e5f-39f1-4445-a7f5-0cf536048bca,Ōyodo,britain,cl,3,0,0,3,3,0,0,3000,3
-ed423792-d7fb-48d7-b2bb-e6bbe5dba1d4,Pactolus,britain,cl,17,0,15,2,4,0,0,2135,17
+ed423792-d7fb-48d7-b2bb-e6bbe5dba1d4,Pactolus,britain,cl,19,0,15,4,6,0,0,2135,19
 d003e204-ab2a-426c-bebc-3220e5178968,Pallas,britain,cl,1,0,0,1,0,0,0,2575,1
 0c5abef7-e1cc-4282-9ea2-d131556b539c,Pallas,greece,cl,11,0,2,9,9,0,0,3000,11
 6aaf22db-175c-4571-8616-824887183ef7,Poseidon,greece,cl,1,0,0,1,1,,,,
