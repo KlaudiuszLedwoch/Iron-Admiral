@@ -1,4 +1,4 @@
-1.2.78-beta.955
-DIP_GG_Fixes 1.11.2211
-2026-12-11 11:52
-Ship register keeps lost ships
+1.2.78-beta.956
+DIP_GG_Fixes 1.11.2212
+2026-12-11 12:34
+Register names
