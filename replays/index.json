@@ -1,5 +1,12 @@
 [
     {
+        "file":  "102120f7_1911-07_20261211_120055_battle.jsonl",
+        "who":  "Maelstrom Vortex",
+        "title":  "1911 China vs Denmark - 1 sunk",
+        "date":  "2026-12-11",
+        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
+    },
+    {
         "file":  "102120f7_1911-06_20261211_115410_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1911 Britain vs China - 2 sunk",
