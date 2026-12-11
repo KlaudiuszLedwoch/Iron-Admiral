@@ -1,5 +1,12 @@
 [
     {
+        "file":  "102120f7_1911-06_20261211_115410_battle.jsonl",
+        "who":  "Maelstrom Vortex",
+        "title":  "1911 Britain vs China - 2 sunk",
+        "date":  "2026-12-11",
+        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
+    },
+    {
         "file":  "c83abdc1_1901-09_20261211_174316_battle.jsonl",
         "who":  "Anonymous tester c83abd",
         "title":  "1901 Japan vs China - 2 sunk",
