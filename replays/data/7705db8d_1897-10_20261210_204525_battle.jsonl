@@ -1,0 +1,38 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Frankfurt (Emden (Jan. 1896)) [germany]","type":"cl","nation":"germany","player":true,"tons":2160},{"id":1,"name":"CL Leipzig (Emden (Jan. 1896)) [germany]","type":"cl","nation":"germany","player":true,"tons":2160},{"id":2,"name":"CL Stettin (Emden (Jan. 1896)) [germany]","type":"cl","nation":"germany","player":true,"tons":2160},{"id":3,"name":"CL Ettore Fieramosca (Niitaka) [italy]","type":"cl","nation":"italy","player":false,"tons":3000},{"id":4,"name":"CL Emanuele Filiberto (Niitaka) [italy]","type":"cl","nation":"italy","player":false,"tons":3000}]}
+{"t":0.0,"s":[[0,-5180,-597,79,8.2,0,"a"],[1,-5664,-692,76,14.3,0,"a"],[2,-6145,-811,77,8.9,0,"a"],[3,3153,3158,231,0.0,0,"a"],[4,3540,3470,233,0.0,0,"a"]]}
+{"t":5.0,"s":[[0,-2336,641,78,6.6,0,"a"],[1,-2930,508,77,5.3,0,"a"],[2,-3520,375,77,4.6,0,"a"],[3,-1934,867,232,8.8,0,"a"],[4,-1450,1242,232,7.0,0,"a"]]}
+{"t":10.0,"s":[[0,-2284,652,78,6.4,0,"a"],[1,-2889,517,77,5.2,0,"a"],[2,-3484,383,77,4.3,0,"a"],[3,-1990,823,232,8.7,0,"a"],[4,-1495,1207,232,6.9,0,"a"]],"tp":[[-2230,687,1],[-2238,688,1],[-2245,688,1],[-2198,705,1]]}
+{"t":15.0,"s":[[0,-2234,663,78,6.2,0,"a"],[1,-2849,526,77,5.0,0,"a"],[2,-3452,390,77,4.0,0,"a"],[3,-2043,780,230,8.3,0,"a"],[4,-1541,1171,231,7.2,0,"a"]],"tp":[[-2064,779,1],[-2073,774,1]]}
+{"t":20.1,"s":[[0,-2183,672,81,6.4,0,"a"],[1,-2809,535,78,5.1,0,"a"],[2,-3420,398,77,4.1,0,"a"],[3,-2090,732,228,8.2,0,"a"],[4,-1585,1132,227,7.1,0,"a"]]}
+{"t":20.2,"ev":"ai","k":"target","msg":"player order: CL Frankfurt (Emden (Jan. 1896)) [germany] all guns fire at CL Ettore Fieramosca (Niitaka) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":20.2,"ev":"ai","k":"target","msg":"player order: CL Leipzig (Emden (Jan. 1896)) [germany] all guns fire at CL Ettore Fieramosca (Niitaka) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":20.2,"ev":"ai","k":"target","msg":"player order: CL Stettin (Emden (Jan. 1896)) [germany] all guns fire at CL Ettore Fieramosca (Niitaka) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":25.1,"s":[[0,-2131,653,91,7.3,0,"a"],[1,-2762,545,79,6.1,0,"a"],[2,-3383,406,77,4.9,0,"a"],[3,-2125,692,243,6.3,0,"a"],[4,-1626,1089,221,7.2,0,"a"]]}
+{"t":29.5,"ev":"ai","k":"target","msg":"player order: CL Frankfurt (Emden (Jan. 1896)) [germany] all guns fire at CL Emanuele Filiberto (Niitaka) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":30.1,"s":[[0,-2055,649,94,9.7,0,"a"],[1,-2702,555,81,7.7,0,"a"],[2,-3336,417,78,6.2,0,"a"],[3,-2177,662,244,7.3,0,"a"],[4,-1664,1039,213,7.8,0,"a"]]}
+{"t":35.2,"s":[[0,-1973,640,98,10.0,0,"a"],[1,-2637,564,83,8.0,0,"a"],[2,-3284,428,78,6.4,0,"a"],[3,-2215,608,244,8.0,0,"a"],[4,-1696,983,207,7.8,0,"a"]]}
+{"t":40.2,"s":[[0,-1892,627,100,9.8,0,"a"],[1,-2571,572,85,7.8,0,"a"],[2,-3232,439,78,6.3,0,"a"],[3,-2251,563,245,6.9,0,"a"],[4,-1722,927,203,7.1,0,"a"]]}
+{"t":45.2,"s":[[0,-1810,613,99,9.7,0,"a"],[1,-2505,577,86,7.8,0,"a"],[2,-3180,449,79,6.2,0,"a"],[3,-2277,507,246,8.1,0,"a"],[4,-1744,873,201,6.9,0,"a"]],"tp":[[-1766,666,1]]}
+{"t":49.6,"ev":"ai","k":"target","msg":"player order: CL Leipzig (Emden (Jan. 1896)) [germany] all guns fire at CL Ettore Fieramosca (Niitaka) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":49.6,"ev":"ai","k":"target","msg":"player order: CL Stettin (Emden (Jan. 1896)) [germany] all guns fire at CL Ettore Fieramosca (Niitaka) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":50.3,"ev":"withdraw","id":0}
+{"t":50.3,"s":[[0,-1735,602,97,6.2,0,"r"],[1,-2444,580,88,5.1,0,"a"],[2,-3132,458,80,4.1,0,"a"],[3,-2304,469,246,3.7,0,"a"],[4,-1765,821,202,4.6,0,"a"]]}
+{"t":55.3,"s":[[0,-1663,593,95,8.7,0,"r"],[1,-2374,582,88,9.0,0,"a"],[2,-3077,468,80,7.2,0,"a"],[3,-2326,431,246,5.0,0,"a"],[4,-1786,769,203,7.0,0,"a"]],"tp":[[-1726,710,0],[-2330,447,0]]}
+{"t":55.8,"ev":"ai","k":"target","msg":"player order: CL Stettin (Emden (Jan. 1896)) [germany] - CL Ettore Fieramosca (Niitaka) [italy] is out of the fight, the mod picks targets again"}
+{"t":56.3,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for italy: enemy combat tonnage 6481 t vs own 3000 t, 1 torpedo craft vs 0 targets (needed 3 per target at night) - too few to get through, ships faster than the enemy withdraw"}
+{"t":56.3,"ev":"ai","k":"scatter","msg":"italy: lost 50% of its force without an answer - 1 division(s) scatter on separate bearings"}
+{"t":56.3,"ev":"ai","k":"scatter","msg":"CL Emanuele Filiberto (Niitaka) [italy]: scattering - heavy losses without an answer"}
+{"t":58.3,"ev":"ai","k":"target","msg":"player order: CL Leipzig (Emden (Jan. 1896)) [germany] - CL Ettore Fieramosca (Niitaka) [italy] is out of the fight, the mod picks targets again"}
+{"t":60.4,"ev":"sunk","id":3}
+{"t":60.4,"s":[[0,-1595,587,95,7.1,0,"a"],[1,-2289,587,86,9.2,0,"a"],[2,-3010,479,81,7.3,0,"a"],[3,-2349,419,246,3.3,0,"x"],[4,-1811,712,204,6.9,0,"a"]]}
+{"t":60.7,"ev":"ai","k":"target","msg":"player order: CL Leipzig (Emden (Jan. 1896)) [germany] all guns fire at CL Emanuele Filiberto (Niitaka) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":60.7,"ev":"ai","k":"target","msg":"player order: CL Stettin (Emden (Jan. 1896)) [germany] all guns fire at CL Emanuele Filiberto (Niitaka) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":65.5,"s":[[0,-1535,559,97,7.8,0,"a"],[1,-2204,596,82,10.1,0,"a"],[2,-2942,489,82,8.1,0,"a"],[3,-2369,410,245,2.7,0,"x"],[4,-1836,655,204,7.2,0,"a"]],"tp":[[-2025,628,1]]}
+{"t":70.5,"s":[[0,-1485,532,101,7.5,0,"a"],[1,-2120,612,77,10.4,0,"a"],[2,-2872,498,84,8.6,0,"a"],[3,-2385,403,245,2.1,0,"x"],[4,-1859,601,204,7.1,0,"a"]],"tp":[[-2224,561,1]]}
+{"t":75.6,"s":[[0,-1445,494,104,8.4,0,"a"],[1,-2038,634,73,13.9,0,"a"],[2,-2800,505,84,12.0,0,"a"],[3,-2393,399,245,1.1,0,"x"],[4,-1882,550,205,9.0,0,"a"]],"tp":[[-1609,496,1],[-1646,498,1],[-1673,502,0],[-2423,494,1]]}
+{"t":80.6,"s":[[0,-1415,454,107,5.6,0,"a"],[1,-1956,662,69,10.6,0,"a"],[2,-2720,515,82,10.0,0,"a"],[3,-2399,397,245,0.7,0,"x"],[4,-1907,497,206,7.5,0,"a"]],"tp":[[-1500,445,1],[-1809,466,1],[-1850,466,1],[-1872,469,0]]}
+{"t":85.6,"ev":"sunk","id":4}
+{"t":85.6,"s":[[0,-1396,426,110,3.5,0,"a"],[1,-1875,695,66,11.0,0,"a"],[2,-2639,529,78,10.5,0,"a"],[3,-2401,396,245,0.3,0,"x"],[4,-1932,446,206,6.6,0,"x"]],"tp":[[-1699,407,1]]}
+{"t":90.6,"s":[[0,-1393,389,112,6.2,0,"a"],[1,-1796,733,63,10.7,0,"a"],[2,-2557,551,72,10.3,0,"a"],[3,-2402,395,245,0.1,0,"x"],[4,-1956,396,206,6.8,0,"x"]],"tp":[[-1904,367,1]]}
+{"t":95.6,"s":[[0,-1396,363,114,2.6,0,"a"],[1,-1718,776,60,10.9,0,"a"],[2,-2480,583,64,10.1,0,"a"],[3,-2402,395,245,0.0,0,"x"],[4,-1977,354,206,5.7,0,"x"]]}
+{"t":99.1,"ev":"end"}
