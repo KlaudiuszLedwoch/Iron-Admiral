@@ -446,3 +446,14 @@ Every battle you fight is recorded on your PC in UserData\IronAdmiral\Replays: s
 **Other languages.** Iron Admiral has its texts in English and German. In any other game language a text of the mod without a translation is shown in English, not as a raw key.
 
 **Ministry windows.** The paper background of the ministry windows is drawn again; in many sessions the windows had fallen back to a plain colour.
+
+## 23. Your own music (1.2.78-beta.951)
+
+You can play your own music instead of the game's - for example public domain recordings for videos.
+
+1. Open F10 > Display and switch on **Your own music** (option 519). The slider beside it sets its volume. If the music folder is empty, the mod opens it for you.
+2. Put mp3, ogg or wav files into `Mods\IronAdmiral_Music` in the game folder. They play in shuffled order, one after another.
+3. For different music in battle and on the map, make the subfolders `battle` and `map` there and put files into them. A subfolder is used only when it holds files; otherwise the files in the main folder play.
+4. For a YouTube playlist, write its link (https://www.youtube.com/playlist?list=...) into a text file `playlist.txt` in the same folder and leave no music files there. The game cannot play YouTube itself: the link opens in your browser and the game's music is silenced while the option is on.
+
+Switching the option off brings the game's music back at once. The game's own music files and settings are not changed.
