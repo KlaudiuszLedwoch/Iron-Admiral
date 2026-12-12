@@ -1,4 +1,4 @@
-1.2.78-beta.961
-DIP_GG_Fixes 1.11.2217
-2026-12-11 21:45
-Designer diagnostics 2
+1.2.78-beta.962
+DIP_GG_Fixes 1.11.2218
+2026-12-12 08:30
+Incompatible mods notice
