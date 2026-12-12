@@ -1,4 +1,4 @@
-1.2.78-beta.969
-DIP_GG_Fixes 1.11.2226
-2026-12-12 13:41
-Coalfields count
+1.2.78-beta.970
+DIP_GG_Fixes 1.11.2227
+2026-12-12 14:24
+Oil for economy and army
