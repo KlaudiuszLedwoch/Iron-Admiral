@@ -8820,24 +8820,10 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "0bc0280b_1894-05_20261205_162112_battle.jsonl",
-        "who":  "Anonymous tester 0bc028",
-        "title":  "1894 Germany vs France - 1 sunk",
-        "date":  "2026-12-05",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "12a0ca2e_1927-03_20261205_183556_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1927 Germany vs Netherlands - 3 sunk",
         "date":  "2026-12-05",
         "ver":  "1.2.78-beta.817"
-    },
-    {
-        "file":  "0599a616_1892-02_20261205_162108_battle.jsonl",
-        "who":  "Anonymous tester 0599a6",
-        "title":  "1892 Britain vs Japan - 14 sunk",
-        "date":  "2026-12-05",
-        "ver":  "1.2.78-beta.849"
     }
 ]
