@@ -1,4 +1,4 @@
-1.2.78-beta.965
-DIP_GG_Fixes 1.11.2221
-2026-12-12 12:23
-More national guns
+1.2.78-beta.966
+DIP_GG_Fixes 1.11.2222
+2026-12-12 12:51
+Barrel length counts
