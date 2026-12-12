@@ -8841,20 +8841,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "cdf1055b_1910-06_20261205_113156_battle.jsonl",
-        "who":  "Anonymous tester cdf105",
-        "title":  "1910 Britain vs Germany - 14 sunk",
-        "date":  "2026-12-05",
-        "ver":  "1.2.78-beta.851"
-    },
-    {
-        "file":  "cdf1055b_1910-05_20261205_111201_battle.jsonl",
-        "who":  "Anonymous tester cdf105",
-        "title":  "1910 Britain vs Germany - 30 sunk",
-        "date":  "2026-12-05",
-        "ver":  "1.2.78-beta.851"
-    },
-    {
         "file":  "71b8737a_1900-04_20261205_141056_battle.jsonl",
         "who":  "Kcirtap",
         "title":  "1900 Russia vs Romania vs Ottoman Empire - 3 sunk",
@@ -8874,13 +8860,6 @@
         "title":  "1900 Russia vs China - 8 sunk",
         "date":  "2026-12-05",
         "ver":  "1.2.78-beta.855"
-    },
-    {
-        "file":  "86eeee1d_1905-08_20261205_110616_battle.jsonl",
-        "who":  "Anonymous tester 86eeee",
-        "title":  "1905 Italy vs Britain - 30 sunk",
-        "date":  "2026-12-05",
-        "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
     },
     {
         "file":  "7f800f80_1919-02_20261205_123343_battle.jsonl",
@@ -8907,13 +8886,6 @@
         "file":  "71b8737a_1900-02_20261205_114040_battle.jsonl",
         "who":  "Kcirtap",
         "title":  "1900 Russia vs China - 5 sunk",
-        "date":  "2026-12-05",
-        "ver":  "1.2.78-beta.849"
-    },
-    {
-        "file":  "71b8737a_1900-01_20261205_113344_battle.jsonl",
-        "who":  "Kcirtap",
-        "title":  "1900 Russia vs Ottoman Empire - 1 sunk",
         "date":  "2026-12-05",
         "ver":  "1.2.78-beta.849"
     },
