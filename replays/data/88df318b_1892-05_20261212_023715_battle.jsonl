@@ -1,0 +1,92 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Cabot (Omaha) [usa]","type":"cl","nation":"usa","player":true,"tons":3000},{"id":1,"name":"CL Omaha (Omaha) [usa]","type":"cl","nation":"usa","player":true,"tons":3000},{"id":2,"name":"CL Prosperidad (Niitaka) [spain]","type":"cl","nation":"spain","player":false,"tons":3000},{"id":3,"name":"CL Huelva (Niitaka) [spain]","type":"cl","nation":"spain","player":false,"tons":3000}]}
+{"t":0.0,"s":[[0,1371,4661,251,0.0,0,"a"],[1,909,4448,245,0.0,0,"a"],[2,3358,-4159,324,0.0,0,"a"],[3,3045,-3772,321,0.0,0,"a"]]}
+{"t":5.0,"s":[[0,1302,4636,249,11.0,0,"a"],[1,826,4410,245,13.7,0,"a"],[2,1512,3362,322,9.2,0,"a"],[3,1188,3758,320,11.6,0,"a"]]}
+{"t":10.0,"s":[[0,1220,4602,246,11.0,0,"a"],[1,725,4363,244,13.7,0,"a"],[2,1465,3420,320,9.2,0,"a"],[3,1126,3829,317,11.5,0,"a"]]}
+{"t":13.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (127 mm): the game's own target CL Omaha (Omaha) [usa] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":13.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Cabot (Omaha) [usa] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":13.6,"ev":"ai","k":"target","msg":"CL Huelva (Niitaka) [spain] secondary guns (51 mm): target CL Omaha (Omaha) [usa] (cl, dmg 0.00) instead of CL Cabot (Omaha) [usa] [1 changes]"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (127 mm): the game's own target CL Cabot (Omaha) [usa] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Cabot (Omaha) [usa] is on her starboard - matches (so far 4 match, 0 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Omaha (Omaha) [usa] enemies (178 mm): the game's own target CL Huelva (Niitaka) [spain] is on her port - OPPOSITE (so far 4 match, 1 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Omaha (Omaha) [usa] enemies (76 mm): the game's own target CL Huelva (Niitaka) [spain] is on her port - OPPOSITE (so far 4 match, 2 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Omaha (Omaha) [usa] enemies (76 mm): the game's own target CL Huelva (Niitaka) [spain] is on her port - OPPOSITE (so far 4 match, 3 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Omaha (Omaha) [usa] enemies (51 mm): the game's own target CL Huelva (Niitaka) [spain] is on her port - OPPOSITE (so far 4 match, 4 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Cabot (Omaha) [usa] enemies (178 mm): the game's own target CL Huelva (Niitaka) [spain] is on her port - OPPOSITE (so far 4 match, 5 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Cabot (Omaha) [usa] enemies (76 mm): the game's own target CL Huelva (Niitaka) [spain] is on her port - OPPOSITE (so far 4 match, 6 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Cabot (Omaha) [usa] enemies (76 mm): the game's own target CL Huelva (Niitaka) [spain] is on her port - OPPOSITE (so far 4 match, 7 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Cabot (Omaha) [usa] enemies (51 mm): the game's own target CL Huelva (Niitaka) [spain] is on her port - OPPOSITE (so far 4 match, 8 opposite)"}
+{"t":15.0,"s":[[0,1141,4563,242,10.7,0,"a"],[1,627,4312,241,13.4,0,"a"],[2,1418,3477,320,8.8,0,"a"],[3,1060,3893,312,11.0,0,"a"]]}
+{"t":19.4,"ev":"ai","k":"target","msg":"CL Huelva (Niitaka) [spain] secondary guns (51 mm): target CL Cabot (Omaha) [usa] (cl, dmg 0.00) instead of CL Omaha (Omaha) [usa] [2 changes]"}
+{"t":20.0,"s":[[0,1063,4521,242,11.5,0,"a"],[1,534,4254,235,14.4,0,"a"],[2,1370,3531,319,9.5,0,"a"],[3,990,3949,304,11.7,0,"a"]],"tp":[[727,4178,1],[828,3960,0]]}
+{"t":25.1,"s":[[0,985,4480,243,10.7,0,"a"],[1,450,4186,228,13.1,0,"a"],[2,1322,3586,319,8.9,0,"a"],[3,914,3991,295,10.6,0,"a"]],"tp":[[958,4348,1],[879,4057,1],[638,3990,0]]}
+{"t":30.1,"s":[[0,908,4440,242,10.6,0,"a"],[1,373,4112,224,13.1,0,"a"],[2,1272,3642,317,9.4,0,"a"],[3,834,4020,285,10.4,0,"a"]],"tp":[[866,4179,1],[1032,3937,1],[447,4019,0]]}
+{"t":35.1,"s":[[0,834,4398,239,10.3,0,"a"],[1,301,4035,223,12.8,0,"a"],[2,1217,3698,313,9.8,0,"a"],[3,753,4035,275,10.0,0,"a"]],"tp":[[788,4231,1]]}
+{"t":40.2,"s":[[0,764,4351,234,10.1,0,"a"],[1,238,3950,223,12.8,0,"a"],[2,1156,3749,308,9.4,0,"a"],[3,673,4036,266,9.6,0,"a"]]}
+{"t":45.2,"s":[[0,696,4304,232,10.1,0,"a"],[1,174,3867,224,12.8,0,"a"],[2,1094,3793,302,9.2,0,"a"],[3,596,4026,259,9.4,0,"a"]]}
+{"t":50.2,"s":[[0,628,4262,232,9.7,0,"a"],[1,109,3787,223,12.5,0,"a"],[2,1030,3829,297,8.8,0,"a"],[3,523,4009,254,9.0,0,"a"]]}
+{"t":55.3,"s":[[0,560,4222,235,9.1,0,"a"],[1,44,3706,220,12.2,0,"a"],[2,965,3859,292,8.4,0,"a"],[3,451,3986,251,9.1,0,"a"]]}
+{"t":60.3,"s":[[0,494,4187,240,8.9,0,"a"],[1,-14,3622,214,12.3,0,"a"],[2,900,3881,287,8.2,0,"a"],[3,380,3959,248,9.3,0,"a"]]}
+{"t":65.4,"s":[[0,429,4160,243,8.7,0,"a"],[1,-64,3535,206,12.4,0,"a"],[2,836,3897,281,8.1,0,"a"],[3,308,3929,246,9.7,0,"a"]]}
+{"t":70.4,"s":[[0,360,4149,247,8.4,0,"a"],[1,-96,3440,195,12.0,0,"a"],[2,771,3907,276,7.9,0,"a"],[3,234,3895,244,9.9,0,"a"]]}
+{"t":75.5,"s":[[0,295,4140,250,7.6,0,"a"],[1,-105,3341,185,12.0,0,"a"],[2,704,3911,271,8.1,0,"a"],[3,159,3858,244,10.2,0,"a"]]}
+{"t":80.5,"s":[[0,236,4129,252,7.4,0,"a"],[1,-95,3244,174,12.1,0,"a"],[2,638,3909,266,8.2,0,"a"],[3,84,3823,246,10.2,0,"a"]]}
+{"t":85.5,"s":[[0,178,4120,255,7.1,0,"a"],[1,-72,3151,163,11.8,0,"a"],[2,575,3901,261,7.8,0,"a"],[3,9,3794,251,9.8,0,"a"]]}
+{"t":90.3,"ev":"ai","k":"target","msg":"CL Huelva (Niitaka) [spain] main guns (127 mm): target CL Cabot (Omaha) [usa] (cl, dmg 0.28) instead of CL Omaha (Omaha) [usa] [3 changes]"}
+{"t":90.5,"s":[[0,122,4112,257,6.8,0,"a"],[1,-31,3063,152,11.6,0,"a"],[2,513,3889,257,7.5,0,"a"],[3,-66,3773,258,9.4,0,"a"]]}
+{"t":95.5,"s":[[0,68,4110,258,6.9,0,"a"],[1,19,2983,142,11.9,0,"a"],[2,455,3875,257,7.6,0,"a"],[3,-141,3763,266,9.5,0,"a"]]}
+{"t":100.5,"s":[[0,14,4121,261,6.9,0,"a"],[1,87,2920,131,11.7,0,"a"],[2,397,3862,258,7.4,0,"a"],[3,-214,3761,271,9.2,0,"a"]]}
+{"t":105.5,"s":[[0,-36,4131,266,5.9,0,"a"],[1,164,2868,120,11.2,0,"a"],[2,336,3852,261,7.7,0,"a"],[3,-291,3764,273,9.6,0,"a"]]}
+{"t":108.8,"ev":"ai","k":"target","msg":"CL Omaha (Omaha) [usa] secondary guns (76 mm): target CL Prosperidad (Niitaka) [spain] (cl, dmg 0.00) instead of CL Huelva (Niitaka) [spain] [4 changes]"}
+{"t":108.8,"ev":"ai","k":"target","msg":"CL Omaha (Omaha) [usa] secondary guns (76 mm): target CL Prosperidad (Niitaka) [spain] (cl, dmg 0.00) instead of CL Huelva (Niitaka) [spain] [5 changes]"}
+{"t":108.8,"ev":"ai","k":"target","msg":"CL Omaha (Omaha) [usa] secondary guns (51 mm): target CL Prosperidad (Niitaka) [spain] (cl, dmg 0.00) instead of CL Huelva (Niitaka) [spain] [6 changes]"}
+{"t":110.5,"s":[[0,-80,4137,275,5.5,0,"a"],[1,248,2831,110,11.3,0,"a"],[2,273,3843,263,8.0,0,"a"],[3,-372,3768,273,10.0,0,"a"]]}
+{"t":115.6,"s":[[0,-122,4148,285,5.0,0,"a"],[1,336,2807,99,11.2,0,"a"],[2,208,3836,264,7.9,0,"a"],[3,-453,3771,270,9.8,0,"a"]]}
+{"t":120.6,"s":[[0,-156,4167,295,4.8,0,"a"],[1,425,2801,88,11.0,0,"a"],[2,146,3830,265,7.6,0,"a"],[3,-530,3768,266,9.5,0,"a"]],"tp":[[68,3920,0]]}
+{"t":125.6,"s":[[0,-171,4203,303,4.9,0,"a"],[1,512,2823,78,10.9,0,"a"],[2,85,3824,265,7.4,0,"a"],[3,-607,3760,262,9.2,0,"a"]],"tp":[[-76,4044,0]]}
+{"t":126.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (127 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 9 opposite)"}
+{"t":126.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 10 opposite)"}
+{"t":126.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (127 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 11 opposite)"}
+{"t":126.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 12 opposite)"}
+{"t":128.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 13 opposite)"}
+{"t":129.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 14 opposite)"}
+{"t":130.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 15 opposite)"}
+{"t":130.6,"ev":"sunk","id":0}
+{"t":130.6,"s":[[0,-195,4220,303,3.6,0,"x"],[1,591,2863,67,10.8,0,"a"],[2,24,3818,265,7.5,0,"a"],[3,-682,3747,259,9.4,0,"a"]],"tp":[[-222,4170,0]]}
+{"t":130.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 16 opposite)"}
+{"t":132.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 17 opposite)"}
+{"t":133.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 18 opposite)"}
+{"t":134.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 19 opposite)"}
+{"t":134.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 20 opposite)"}
+{"t":135.6,"s":[[0,-216,4233,303,3.0,0,"x"],[1,665,2909,57,10.6,0,"a"],[2,-38,3812,264,7.6,0,"a"],[3,-758,3730,256,9.5,0,"a"]],"tp":[[-366,4294,0]]}
+{"t":136.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 21 opposite)"}
+{"t":136.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 22 opposite)"}
+{"t":138.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 23 opposite)"}
+{"t":138.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 24 opposite)"}
+{"t":140.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 25 opposite)"}
+{"t":140.6,"s":[[0,-232,4243,303,2.3,0,"x"],[1,732,2963,49,10.2,0,"a"],[2,-102,3805,263,7.8,0,"a"],[3,-837,3710,256,9.8,0,"a"]]}
+{"t":141.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 26 opposite)"}
+{"t":141.4,"ev":"ai","k":"target","msg":"player order: CL Omaha (Omaha) [usa] all guns fire at CL Prosperidad (Niitaka) [spain] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":142.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 27 opposite)"}
+{"t":143.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 28 opposite)"}
+{"t":144.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 29 opposite)"}
+{"t":145.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 30 opposite)"}
+{"t":145.6,"s":[[0,-243,4251,303,1.6,0,"x"],[1,791,3024,44,9.6,0,"a"],[2,-168,3796,262,7.5,0,"a"],[3,-918,3692,258,9.4,0,"a"]]}
+{"t":147.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 31 opposite)"}
+{"t":147.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 32 opposite)"}
+{"t":149.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 33 opposite)"}
+{"t":149.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 34 opposite)"}
+{"t":150.7,"s":[[0,-249,4255,303,1.0,0,"x"],[1,842,3092,42,10.4,0,"a"],[2,-233,3787,262,8.1,0,"a"],[3,-999,3677,261,10.1,0,"a"]]}
+{"t":151.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Prosperidad (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 35 opposite)"}
+{"t":151.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Huelva (Niitaka) [spain] enemies (51 mm): the game's own target CL Omaha (Omaha) [usa] is on her port - OPPOSITE (so far 4 match, 36 opposite)"}
+{"t":155.7,"s":[[0,-253,4257,303,0.5,0,"x"],[1,885,3165,42,10.4,0,"a"],[2,-300,3778,262,8.3,0,"a"],[3,-1081,3664,262,10.4,0,"a"]]}
+{"t":160.7,"s":[[0,-254,4258,303,0.2,0,"x"],[1,938,3229,43,9.7,0,"a"],[2,-368,3768,262,8.2,0,"a"],[3,-1167,3653,263,10.3,0,"a"]]}
+{"t":165.7,"s":[[0,-254,4258,303,0.1,0,"x"],[1,989,3293,43,9.9,0,"a"],[2,-438,3758,262,8.6,0,"a"],[3,-1254,3644,264,10.7,0,"a"]]}
+{"t":170.7,"s":[[0,-255,4258,304,0.0,0,"x"],[1,1037,3359,44,9.8,0,"a"],[2,-507,3748,262,8.6,0,"a"],[3,-1342,3634,264,10.7,0,"a"]]}
+{"t":175.7,"s":[[0,-255,4258,304,0.0,0,"x"],[1,1082,3425,44,10.2,0,"a"],[2,-577,3739,262,8.9,0,"a"],[3,-1429,3624,263,11.1,0,"a"]]}
+{"t":180.7,"s":[[0,-255,4258,304,0.0,0,"x"],[1,1130,3488,44,9.4,0,"a"],[2,-646,3729,262,8.3,0,"a"],[3,-1516,3612,262,10.4,0,"a"]]}
+{"t":185.7,"ev":"sunk","id":1}
+{"t":185.7,"s":[[0,-255,4258,305,0.0,0,"x"],[1,1181,3547,44,9.6,0,"x"],[2,-715,3720,262,8.4,0,"a"],[3,-1601,3599,261,10.5,0,"a"]]}
+{"t":190.7,"s":[[0,-255,4258,305,0.0,0,"x"],[1,1232,3599,44,9.0,0,"x"],[2,-783,3711,262,8.5,0,"a"],[3,-1686,3585,260,10.6,0,"a"]]}
+{"t":192.5,"ev":"ai","k":"target","msg":"CL Huelva (Niitaka) [spain]: no visible capital target"}
+{"t":195.7,"s":[[0,-255,4258,306,0.0,0,"x"],[1,1280,3648,44,8.3,0,"x"],[2,-852,3701,262,8.8,0,"a"],[3,-1771,3568,258,11.0,0,"a"]]}
+{"t":196.5,"ev":"end"}
