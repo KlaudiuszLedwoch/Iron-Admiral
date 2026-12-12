@@ -1,0 +1,45 @@
+# Iron Admiral - national consumption of oil and coal (civil economy, army and peacetime navy together), million metric tons a year,
+# with the GDP of the same year and territory (Maddison Project Database 2020, billion 2011 international $, gdppc x pop).
+# quality: data = from the source; lower = lower bound; estimate = estimate (method in the note). Coal = hard coal (no lignite) except where noted.
+# Long tons x1.016. Barrels x 1/7.33 per tonne (ASSUMPTION, average crude).
+nation,fuel,year,consumption_mt,gdp_bn,quality,source
+britain,oil,1913,2.261,374.9,data,Gibson PhD Glasgow 2012 Table 2-1 p.73 (POWE 33/13): consumption 2 225 605 long t
+britain,oil,1938,12.0,474.4,data,IJSSH 255-S00048 citing Moniteur du Petrole Roumain; imports 11.14 Mt (Jacobini)
+germany,oil,1913,1.145,378.3,data,Statistisches Jahrbuch 1915 p.348: foreign Erdoel consumed 1 024 220 t + domestic 120 983 t (excl. lubricants)
+germany,oil,1938,7.5,545.7,data,IJSSH 255-S00048 citing Moniteur du Petrole Roumain
+france,oil,1913,0.806,230.3,data,Les ports de commerce francais 1914-1965 (PUR) ch.III: imports 805 769 t; production nil
+france,oil,1938,7.0,298.7,data,IJSSH 255-S00048; imports 8.13 Mt (Jacobini)
+italy,oil,1913,0.258,151.1,data,Mascia PhD Cagliari p.9 citing Pizzigallo: imports 251 041 t + production 6 466 long t (NERC SS 1913-22)
+italy,oil,1938,2.9,216.3,data,IJSSH 255-S00048; imports 2.56 Mt (Jacobini)
+russia,oil,1913,7.70,352.1,data,Slade 1918 (CAB 24/59) via Gibson p.39: production 8.37 Mt minus exports 0.67 Mt
+russia,oil,1935,22.0,533.7,data,NERC Statistical Summary 1933-35: production 24 842 000 long t minus exports 3 187 645 long t
+usa,oil,1914,21.1,905.1,data,NBER c1572 Table 18: domestic distribution 154.7 Mbbl (1914; used for the 1913 start)
+usa,oil,1938,159.3,1373.4,data,USNI Proceedings Feb 1952 How Much Oil: 3.2 Mbbl/day
+japan,oil,1913,0.283,125.6,lower,NERC SS 1913-22: production Japan and Formosa 273 522 long t; imports not found (lower bound)
+japan,oil,1936,5.27,279.7,data,Stranges AIChE 2003 citing Otaki 1937: imports 2.14 Mt crude + 2.5 Mt products + domestic 0.63 Mt
+spain,oil,1913,0.067,62.1,estimate,consumption per GDP from GDP per capita - fit on britain/germany/france/italy 1913 (elasticity 1.77 r2 0.97)
+spain,oil,1935,0.811,93.5,data,NERC Statistical Summary 1933-35 p.303: imports 798 344 long t; production nil; exports ~0
+austria,oil,1913,0.113,37.4,estimate,Austria proper; consumption per GDP from GDP per capita - fit on britain/germany/france/italy 1913
+austria,oil,1937,0.314,34.0,data,NERC Statistical Summary 1936-38 p.309: imports 309 169 long t (Austria proper; own production not added)
+china,oil,1913,0.50,430.6,estimate,China Year Book 1914 kerosene net imports - two OCR blocks 186.1 and 145.7 million gallons (year columns unclear) -> 0.44-0.56 Mt
+china,oil,1936,0.805,541.0,data,NERC Statistical Summary 1936-38 p.323: imports 792 625 long t (Manchuria excluded)
+britain,coal,1913,196.1,374.9,data,NERC SS 1913-22 pp.16-17: production 287 431 k long t - exports 73 400 118 - bunkers 21 024 000 (Hansard 13 Feb 1930)
+britain,coal,1938,184.8,474.4,data,Hansard 14 Feb 1939: production 228 214 000 - exports and bunkers 46 350 000 long t
+germany,coal,1913,166.1,378.3,data,hard coal 190.11 Mt + imports 10 370 607 - exports incl. bunkers 34 041 961 long t (NERC SS 1913-22)
+germany,coal,1938,161.5,545.7,data,NERC SS 1936-38: bituminous 183 238 362 + imports 4 891 495 - exports 28 832 190 - foreign bunkers 338 849 long t
+france,coal,1913,57.6,230.3,data,hard coal 40.05 Mt + imports 18 410 224 - exports 1 131 956 long t (NERC SS 1913-22)
+france,coal,1938,64.3,298.7,data,NERC SS 1936-38: 45 762 612 + imports 16 343 165 + 2 045 699 - exports 865 546 - bunkers 36 143 long t
+italy,coal,1913,10.8,151.1,data,NERC SS 1913-22: imports 10 659 890 long t (domestic hard coal negligible)
+italy,coal,1937,12.7,210.1,data,NERC SS 1936-38: 93 559 + 855 654 + imports 11 552 185 - exports 10 317 long t
+austria,coal,1913,28.8,81.7,data,Cisleithania: IGME 1913 p.431 hard coal 15.798 Mt + imports 13 469 150 - exports 697 602 long t (NERC); GDP = Austria + Czechoslovakia (Galicia not included)
+austria,coal,1937,2.88,34.0,data,Austria proper: NERC SS 1936-38 226 584 + imports 2 606 772 - exports 154 long t
+russia,coal,1913,41.3,352.1,lower,production 35.17 Mt + British coal to Russia 5 998 434 long t (Hansard 2 Oct 1924); German coal not included
+russia,coal,1938,132.9,646.0,data,League of Nations Statistical Year-Book 1938/39 Table 71; trade negligible
+spain,coal,1913,6.54,62.1,data,IGME Estadistica Minera 1913 p.430: hard coal 3 852 329 t + imports 2 701 913 t - exports 13 549 t
+spain,coal,1935,8.07,93.5,data,LoN Year-Book Table 71 7.017 Mt + imports 1 057 581 - exports 15 607 long t (NERC SS 1933-35)
+japan,coal,1913,17.4,125.6,data,NERC SS 1913-22: 20 973 k long t - exports 3 808 394 long t (imports not listed)
+japan,coal,1937,49.4,290.5,data,LoN Year-Book Table 71 about 46.0 Mt (yearbook estimate) + imports 4 356 465 - exports 1 011 375 long t
+usa,coal,1913,496.0,986.6,data,NERC SS 1913-22: 508 893 k long t incl. lignite - exports 22 141 143 + imports 1 439 777 long t
+usa,coal,1937,438.1,1462.3,data,NERC SS 1936-38: 46 300 387 + 397 795 937 incl. lignite - exports 13 445 403 + imports 549 284 long t
+china,coal,1913,14.0,430.6,data,NERC SS 1913-22: 13 558 k long t + imports 1 663 717 - exports 1 465 249 long t
+china,coal,1936,14.2,541.0,data,LoN Year-Book about 15.0 Mt (estimate) + imports 549 805 - exports 1 303 625 long t (Manchuria excluded)
