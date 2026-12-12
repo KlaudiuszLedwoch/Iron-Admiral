@@ -1,4 +1,4 @@
-1.2.78-beta.978
-DIP_GG_Fixes 1.11.2235
-2026-12-12 22:02
-Synthetic oil technology gate
+1.2.78-beta.979
+DIP_GG_Fixes 1.11.2236
+2026-12-12 22:11
+Synthetic oil needs oil firing
