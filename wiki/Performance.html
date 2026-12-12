@@ -1,0 +1,439 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Performance - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="The same battle of 6 ships at 3840x2160, each group of Iron Admiral effects switched on alone :"><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral/wiki/Performance.html">
+<link rel="alternate" type="text/markdown" href="Performance.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
+.wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
+main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
+td,th{border:1px solid #d0d7de;padding:4px 10px}pre{background:#f6f8fa;padding:12px;overflow:auto}pre.long{white-space:pre-wrap}
+img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font-size:14px}
+@media(max-width:800px){.wrap{display:block}nav{border-right:0;border-bottom:1px solid #d0d7de}main{padding:16px}}
+@media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
+<header><a href="../">Iron Admiral</a> / <a href="index.html">Wiki</a> / Performance &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Performance">this page on GitHub</a> &middot; <a href="Performance.md">Markdown</a></header>
+<div class="wrap"><nav><p><strong>Iron Admiral</strong>
+stable 1.2.77.10 / beta 1.2.78-beta.964</p>
+<p><strong>Start</strong></p>
+<ul>
+<li>
+<a href="index.html">Home</a>
+<ul>
+<li><a href="index.html#pages">Pages</a></li>
+<li><a href="index.html#downloads-and-links">Downloads and links</a></li>
+<li><a href="index.html#two-lines">Two lines</a></li>
+</ul>
+</li>
+<li>
+<a href="Installation.html">Installation</a>
+<ul>
+<li><a href="Installation.html#a-one-click-install-recommended">A. One-click install (recommended)</a></li>
+<li><a href="Installation.html#b-one-file-setup-script-everything-in-one-go">B. One-file setup script (everything in one go)</a></li>
+<li><a href="Installation.html#c-mods-only-zip-melonloader-installed-by-hand">C. Mods-only zip (MelonLoader installed by hand)</a></li>
+<li><a href="Installation.html#d-updating">D. Updating</a></li>
+<li><a href="Installation.html#e-uninstall">E. Uninstall</a></li>
+<li><a href="Installation.html#f-troubleshooting">F. Troubleshooting</a></li>
+</ul>
+</li>
+<li>
+<a href="Reporting-problems.html">Reporting problems</a>
+<ul>
+<li><a href="Reporting-problems.html#1-create-the-report">1. Create the report</a></li>
+<li><a href="Reporting-problems.html#2-add-it-on-github">2. Add it on GitHub</a></li>
+<li><a href="Reporting-problems.html#github-limits">GitHub limits</a></li>
+</ul>
+</li>
+<li>
+<a href="Beta-testing.html">Beta testing</a>
+<ul>
+<li><a href="Beta-testing.html#what-the-1275-betas-change-beta-only">What the 1.2.75 betas change (beta only)</a></li>
+<li><a href="Beta-testing.html#earlier-betas-now-in-the-stable-line">Earlier betas, now in the stable line</a></li>
+<li><a href="Beta-testing.html#what-the-1269-betas-changed-in-the-stable-line-since-1269">What the 1.2.69 betas changed (in the stable line since 1.2.69)</a></li>
+<li><a href="Beta-testing.html#what-i-am-watching-newest-beta">What I am watching (newest beta)</a></li>
+<li><a href="Beta-testing.html#what-i-watched-in-the-1269-betas">What I watched in the 1.2.69 betas</a></li>
+<li><a href="Beta-testing.html#screenshots-from-the-test-sessions">Screenshots from the test sessions</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>Playing</strong></p>
+<ul>
+<li>
+<a href="Campaign-guide.html">Campaign guide</a>
+<ul>
+<li><a href="Campaign-guide.html#1-battles-the-enemy-no-longer-waits-to-be-picked-off">1. Battles: the enemy no longer waits to be picked off</a></li>
+<li><a href="Campaign-guide.html#2-crews-surrender-and-prizes">2. Crews, surrender and prizes</a></li>
+<li><a href="Campaign-guide.html#3-building-ships-think-in-classes-not-in-single-ships">3. Building ships: think in classes, not in single ships</a></li>
+<li><a href="Campaign-guide.html#4-money-the-ai-saves-up--and-so-should-you">4. Money: the AI saves up – and so should you</a></li>
+<li><a href="Campaign-guide.html#5-treasury-crisis-inflation-and-credit">5. Treasury crisis, inflation and credit</a></li>
+<li><a href="Campaign-guide.html#6-diplomacy-expansion-and-minor-nations">6. Diplomacy, expansion and minor nations</a></li>
+<li><a href="Campaign-guide.html#7-choosing-what-you-play-with">7. Choosing what you play with</a></li>
+<li><a href="Campaign-guide.html#8-a-short-checklist-for-a-new-campaign">8. A short checklist for a new campaign</a></li>
+<li><a href="Campaign-guide.html#9-fog-of-war-you-see-what-your-scouts-see">9. Fog of war: you see what your scouts see</a></li>
+<li><a href="Campaign-guide.html#10-angle-your-armour">10. Angle your armour</a></li>
+<li><a href="Campaign-guide.html#11-buying-and-selling-ships">11. Buying and selling ships</a></li>
+<li><a href="Campaign-guide.html#12-custom-battles-where-the-ships-come-from">12. Custom battles: where the ships come from</a></li>
+<li><a href="Campaign-guide.html#13-fleet-battle-doctrine-who-attacks-first-and-how-each-navy-fights">13. Fleet battle doctrine: who attacks first, and how each navy fights</a></li>
+<li><a href="Campaign-guide.html#14-new-in-the-1276-betas">14. New in the 1.2.76 betas</a></li>
+<li><a href="Campaign-guide.html#15-war-and-peace-invasions-and-torpedoes-1277-betas">15. War and peace, invasions and torpedoes (1.2.77 betas)</a></li>
+<li><a href="Campaign-guide.html#16-economy-armies-nations-and-fleets-1277-betas-34-78">16. Economy, armies, nations and fleets (1.2.77 betas 34-78)</a></li>
+<li><a href="Campaign-guide.html#17-carrier-aviation-1278-betas">17. Carrier aviation (1.2.78 betas)</a></li>
+<li><a href="Campaign-guide.html#18-battle-weather">18. Battle weather</a></li>
+<li><a href="Campaign-guide.html#19-gunnery-ranging-and-scattering">19. Gunnery: ranging and scattering</a></li>
+<li><a href="Campaign-guide.html#20-battle-replays-1278-betas">20. Battle replays (1.2.78 betas)</a></li>
+<li><a href="Campaign-guide.html#21-ports-submarines-and-battle-groups-1278-betas">21. Ports, submarines and battle groups (1.2.78 betas)</a></li>
+<li><a href="Campaign-guide.html#22-changes-of-early-december-2026-betas-795-827">22. Changes of early December 2026 (betas 795-827)</a></li>
+<li><a href="Campaign-guide.html#23-your-own-music-1278-beta952">23. Your own music (1.2.78-beta.952)</a></li>
+<li><a href="Campaign-guide.html#24-ship-register-designs-for-sale-and-war-on-a-nation-that-gives-way-1278-beta953">24. Ship register, designs for sale and war on a nation that gives way (1.2.78-beta.953)</a></li>
+</ul>
+</li>
+<li>
+<a href="In-game-help.html">In-game help</a>
+<ul>
+<li><a href="In-game-help.html#1-iron-admiral---what-is-different">1. Iron Admiral - what is different</a></li>
+<li><a href="In-game-help.html#2-battle-ai---how-the-enemy-fights">2. Battle AI - how the enemy fights</a></li>
+<li><a href="In-game-help.html#3-your-ships-in-battle">3. Your ships in battle</a></li>
+<li><a href="In-game-help.html#4-crews-surrender-and-prizes">4. Crews, surrender and prizes</a></li>
+<li><a href="In-game-help.html#5-campaign-ai-and-diplomacy">5. Campaign AI and diplomacy</a></li>
+<li><a href="In-game-help.html#6-minor-nations-and-conquest">6. Minor nations and conquest</a></li>
+<li><a href="In-game-help.html#7-treasury-crisis">7. Treasury crisis</a></li>
+<li><a href="In-game-help.html#8-inflation-credit-and-growth">8. Inflation, credit and growth</a></li>
+<li><a href="In-game-help.html#9-series-production---how-to-order-ships">9. Series production - how to order ships</a></li>
+<li><a href="In-game-help.html#10-research-ships-and-technology">10. Research, ships and technology</a></li>
+<li><a href="In-game-help.html#11-treasury-panel-reports-and-settings">11. Treasury panel, reports and settings</a></li>
+<li><a href="In-game-help.html#12-fog-of-war">12. Fog of war</a></li>
+<li><a href="In-game-help.html#13-custom-battles-where-the-ships-come-from">13. Custom battles: where the ships come from</a></li>
+<li><a href="In-game-help.html#14-division-orders-in-battle">14. Division orders in battle</a></li>
+<li><a href="In-game-help.html#15-ballistics-from-physics-and-technology">15. Ballistics from physics and technology</a></li>
+<li><a href="In-game-help.html#16-occupied-lands---decisions">16. Occupied lands - decisions</a></li>
+<li><a href="In-game-help.html#17-lost-territory">17. Lost territory</a></li>
+<li><a href="In-game-help.html#18-technology-diffusion-and-catch-up">18. Technology diffusion and catch-up</a></li>
+<li><a href="In-game-help.html#19-the-ais-ship-designs">19. The AI's ship designs</a></li>
+<li><a href="In-game-help.html#20-ship-trade-and-refits-for-buyers">20. Ship trade and refits for buyers</a></li>
+<li><a href="In-game-help.html#21-ai-divisions-in-battle---spacing-and-doctrine">21. AI divisions in battle - spacing and doctrine</a></li>
+<li><a href="In-game-help.html#22-torpedo-settings-and-targets-in-battle">22. Torpedo settings and targets in battle</a></li>
+<li><a href="In-game-help.html#23-air-strikes-and-naval-aviation">23. Air strikes and naval aviation</a></li>
+<li><a href="In-game-help.html#24-your-designs-and-their-service-record">24. Your designs and their service record</a></li>
+<li><a href="In-game-help.html#25-shared-designs-exchange-and-your-name">25. Shared designs exchange and your name</a></li>
+</ul>
+</li>
+<li>
+<a href="Naval-aviation.html">Naval aviation</a>
+<ul>
+<li><a href="Naval-aviation.html#spotting-aircraft">Spotting aircraft</a></li>
+<li><a href="Naval-aviation.html#air-strikes-in-the-campaign">Air strikes in the campaign</a></li>
+<li><a href="Naval-aviation.html#aircraft-and-anti-aircraft-fire-in-battle">Aircraft and anti-aircraft fire in battle</a></li>
+<li><a href="Naval-aviation.html#pilots-training-and-aces-beta439">Pilots, training and aces (beta.439)</a></li>
+<li><a href="Naval-aviation.html#budget-and-number-of-aircraft-beta108">Budget and number of aircraft (beta.108)</a></li>
+<li><a href="Naval-aviation.html#carriers-as-ships">Carriers as ships</a></li>
+<li><a href="Naval-aviation.html#carrier-designer-and-mount-places-betas-863-872">Carrier designer and mount places (betas 863-872)</a></li>
+<li><a href="Naval-aviation.html#changes-of-early-december-2026-betas-795-828">Changes of early December 2026 (betas 795-828)</a></li>
+<li><a href="Naval-aviation.html#screenshots">Screenshots</a></li>
+<li><a href="Naval-aviation.html#switches">Switches</a></li>
+</ul>
+</li>
+<li>
+<a href="Penetration-table.html">Penetration table</a>
+<ul>
+<li><a href="Penetration-table.html#measured-in-battle">Measured in battle</a></li>
+<li><a href="Penetration-table.html#torpedoes">Torpedoes</a></li>
+</ul>
+</li>
+<li>
+<a href="Torpedo-table.html">Torpedo table</a>
+<ul>
+<li><a href="Torpedo-table.html#measured-in-battle">Measured in battle</a></li>
+</ul>
+</li>
+<li>
+<a href="Armour-layers.html">Armour layers</a>
+<ul>
+<li><a href="Armour-layers.html#the-question">The question</a></li>
+<li><a href="Armour-layers.html#what-the-game-says-today">What the game says today</a></li>
+<li><a href="Armour-layers.html#what-history-says">What history says</a></li>
+<li><a href="Armour-layers.html#where-layers-do-pay">Where layers do pay</a></li>
+<li><a href="Armour-layers.html#historical-schemes">Historical schemes</a></li>
+<li><a href="Armour-layers.html#what-i-am-preparing-not-in-the-game-yet">What I am preparing (not in the game yet)</a></li>
+</ul>
+</li>
+<li>
+<a href="Immune-zone.html">Immune zone</a>
+<ul>
+<li><a href="Immune-zone.html#why-there-is-a-zone-at-all">Why there is a zone at all</a></li>
+<li><a href="Immune-zone.html#where-you-see-it-in-the-game">Where you see it in the game</a></li>
+<li><a href="Immune-zone.html#what-the-ai-does-with-it">What the AI does with it</a></li>
+<li><a href="Immune-zone.html#how-to-use-it">How to use it</a></li>
+<li><a href="Immune-zone.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Historical-classes.html">Historical classes</a>
+<ul>
+<li><a href="Historical-classes.html#summary-by-navy">Summary by navy</a></li>
+<li><a href="Historical-classes.html#how-close-the-designs-are">How close the designs are</a></li>
+<li><a href="Historical-classes.html#austria-hungary">Austria-Hungary</a></li>
+<li><a href="Historical-classes.html#china">China</a></li>
+<li><a href="Historical-classes.html#france">France</a></li>
+<li><a href="Historical-classes.html#germany">Germany</a></li>
+<li><a href="Historical-classes.html#greece">Greece</a></li>
+<li><a href="Historical-classes.html#italy">Italy</a></li>
+<li><a href="Historical-classes.html#japan">Japan</a></li>
+<li><a href="Historical-classes.html#netherlands">Netherlands</a></li>
+<li><a href="Historical-classes.html#portugal">Portugal</a></li>
+<li><a href="Historical-classes.html#russia">Russia</a></li>
+<li><a href="Historical-classes.html#scandinavia">Scandinavia</a></li>
+<li><a href="Historical-classes.html#spain">Spain</a></li>
+<li><a href="Historical-classes.html#united-kingdom">United Kingdom</a></li>
+<li><a href="Historical-classes.html#united-states">United States</a></li>
+<li><a href="Historical-classes.html#not-in-the-pack-yet">Not in the pack yet</a></li>
+</ul>
+</li>
+<li>
+<a href="Gallery.html">Gallery</a>
+<ul>
+<li><a href="Gallery.html#naval-aviation">Naval aviation</a></li>
+<li><a href="Gallery.html#surface-actions">Surface actions</a></li>
+<li><a href="Gallery.html#interface">Interface</a></li>
+<li><a href="Gallery.html#from-the-players">From the players</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>About the mod</strong></p>
+<ul>
+<li><a href="Feature-overview.html">Feature overview</a></li>
+<li>
+<a href="Differences-from-vanilla.html">Differences from vanilla</a>
+<ul>
+<li><a href="Differences-from-vanilla.html#content">Content</a></li>
+<li><a href="Differences-from-vanilla.html#battle-ballistics-accuracy-damage">Battle: ballistics, accuracy, damage</a></li>
+<li><a href="Differences-from-vanilla.html#battle-ai-and-orders">Battle: AI and orders</a></li>
+<li><a href="Differences-from-vanilla.html#campaign">Campaign</a></li>
+<li><a href="Differences-from-vanilla.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Differences-from-DIP.html">Differences from DIP</a>
+<ul>
+<li><a href="Differences-from-DIP.html#what-i-keep-from-dip">What I keep from DIP</a></li>
+<li><a href="Differences-from-DIP.html#ballistics-accuracy-and-damage">Ballistics, accuracy and damage</a></li>
+<li><a href="Differences-from-DIP.html#ship-weights-and-designs">Ship weights and designs</a></li>
+<li><a href="Differences-from-DIP.html#ai-and-orders-in-battle">AI and orders in battle</a></li>
+<li><a href="Differences-from-DIP.html#campaign-economy-and-politics">Campaign, economy and politics</a></li>
+<li><a href="Differences-from-DIP.html#naval-aviation">Naval aviation</a></li>
+<li><a href="Differences-from-DIP.html#submarines-and-mines">Submarines and mines</a></li>
+<li><a href="Differences-from-DIP.html#armour-and-survivability">Armour and survivability</a></li>
+<li><a href="Differences-from-DIP.html#battle-presentation-and-weather">Battle presentation and weather</a></li>
+<li><a href="Differences-from-DIP.html#campaign-additions-in-the-beta">Campaign additions in the beta</a></li>
+<li><a href="Differences-from-DIP.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Differences-from-SMS.html">Differences from SMS</a>
+<ul>
+<li><a href="Differences-from-SMS.html#ship-design">Ship design</a></li>
+<li><a href="Differences-from-SMS.html#battle-ai-and-orders">Battle AI and orders</a></li>
+<li><a href="Differences-from-SMS.html#damage-and-crews">Damage and crews</a></li>
+<li><a href="Differences-from-SMS.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Development-plan.html">Development plan</a>
+<ul>
+<li><a href="Development-plan.html#now-beta">Now (beta)</a></li>
+<li><a href="Development-plan.html#next-in-this-order">Next, in this order</a></li>
+<li><a href="Development-plan.html#later">Later</a></li>
+<li><a href="Development-plan.html#the-rule-behind-the-historical-overhaul">The rule behind the historical overhaul</a></li>
+<li><a href="Development-plan.html#how-the-plan-is-tested">How the plan is tested</a></li>
+</ul>
+</li>
+<li><a href="Changelog-EN.html">Changelog EN</a></li>
+<li><a href="Changelog-PL.html">Changelog PL</a></li>
+</ul>
+<p><strong>Community</strong></p>
+<ul>
+<li>
+<a href="Shared-designs.html">Shared designs exchange</a>
+<ul>
+<li><a href="Shared-designs.html#how-it-works">How it works</a></li>
+<li><a href="Shared-designs.html#what-it-changes-in-the-game">What it changes in the game</a></li>
+<li><a href="Shared-designs.html#privacy">Privacy</a></li>
+<li><a href="Shared-designs.html#order-of-designs">Order of designs</a></li>
+</ul>
+</li>
+<li>
+<a href="Help-wanted.html">Help wanted</a>
+<ul>
+<li><a href="Help-wanted.html#what-would-help-most">What would help most</a></li>
+<li><a href="Help-wanted.html#how-it-works">How it works</a></li>
+</ul>
+</li>
+<li>
+<a href="Licence.html">Licence</a>
+<ul>
+<li><a href="Licence.html#how-to-contribute">How to contribute</a></li>
+<li><a href="Licence.html#terms-for-contributions">Terms for contributions</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>More</strong></p>
+<ul>
+<li>
+<a href="Changes-5-November-2026.html">Changes of 5 November 2026</a>
+<ul>
+<li><a href="Changes-5-November-2026.html#naval-aviation-and-anti-aircraft-fire">Naval aviation and anti-aircraft fire</a></li>
+<li><a href="Changes-5-November-2026.html#battle">Battle</a></li>
+<li><a href="Changes-5-November-2026.html#campaign-and-economy">Campaign and economy</a></li>
+<li><a href="Changes-5-November-2026.html#background-ship-design">Background ship design</a></li>
+<li><a href="Changes-5-November-2026.html#shared-designs-and-your-name">Shared designs and your name</a></li>
+<li><a href="Changes-5-November-2026.html#windows-and-settings">Windows and settings</a></li>
+<li><a href="Changes-5-November-2026.html#updates">Updates</a></li>
+<li><a href="Changes-5-November-2026.html#tried-and-withdrawn">Tried and withdrawn</a></li>
+</ul>
+</li>
+<li>
+<a href="Citadel.html">Citadel: armour, buoyancy and bulkheads</a>
+<ul>
+<li><a href="Citadel.html#what-the-citadel-is">What the citadel is</a></li>
+<li><a href="Citadel.html#where-the-citadel-is-designer">Where the citadel is (designer)</a></li>
+<li><a href="Citadel.html#how-shells-get-in---penetration">How shells get in - penetration</a></li>
+<li><a href="Citadel.html#reserve-of-buoyancy">Reserve of buoyancy</a></li>
+<li><a href="Citadel.html#transverse-bulkheads">Transverse bulkheads</a></li>
+<li><a href="Citadel.html#longitudinal-bulkheads---list-and-capsizing">Longitudinal bulkheads - list and capsizing</a></li>
+<li><a href="Citadel.html#what-this-means-for-designs">What this means for designs</a></li>
+<li><a href="Citadel.html#assumptions">Assumptions</a></li>
+</ul>
+</li>
+<li>
+<a href="Credits.html">Credits</a>
+<ul>
+<li><a href="Credits.html#design-packs">Design packs</a></li>
+<li><a href="Credits.html#mods-iron-admiral-builds-on">Mods Iron Admiral builds on</a></li>
+<li><a href="Credits.html#players">Players</a></li>
+</ul>
+</li>
+<li>
+<a href="Design-ranking.html">Design ranking</a>
+<ul>
+<li><a href="Design-ranking.html#in-numbers">In numbers</a></li>
+<li><a href="Design-ranking.html#best-of-each-type">Best of each type</a></li>
+<li><a href="Design-ranking.html#most-ships-lost">Most ships lost</a></li>
+<li><a href="Design-ranking.html#how-to-get-your-design-here">How to get your design here</a></li>
+</ul>
+</li>
+<li>
+<a href="Hit-model.html">How a shell finds its way into a ship</a>
+<ul>
+<li><a href="Hit-model.html#the-gun">The gun</a></li>
+<li><a href="Hit-model.html#the-flight">The flight</a></li>
+<li><a href="Hit-model.html#the-impact">The impact</a></li>
+<li><a href="Hit-model.html#the-citadel">The citadel</a></li>
+<li><a href="Hit-model.html#after-the-hit">After the hit</a></li>
+<li><a href="Hit-model.html#for-everyone">For everyone</a></li>
+</ul>
+</li>
+<li>
+<a href="Performance.html">Frame rate - what costs what</a>
+<ul>
+<li><a href="Performance.html#measured-cost-of-the-mods-effects">Measured cost of the mod's effects</a></li>
+<li><a href="Performance.html#game-settings-that-help">Game settings that help</a></li>
+<li><a href="Performance.html#mod-settings-f10">Mod settings (F10)</a></li>
+</ul>
+</li>
+<li>
+<a href="ReShade-guide.html">ReShade with Iron Admiral</a>
+<ul>
+<li><a href="ReShade-guide.html#1-what-the-game-uses">1. What the game uses</a></li>
+<li><a href="ReShade-guide.html#2-installation">2. Installation</a></li>
+<li><a href="ReShade-guide.html#3-depth-buffer---required-for-every-depth-effect">3. Depth buffer - required for every depth effect</a></li>
+<li><a href="ReShade-guide.html#4-iron-admiral-already-draws-these---do-not-double-them">4. Iron Admiral already draws these - do not double them</a></li>
+<li><a href="ReShade-guide.html#5-a-tested-preset">5. A tested preset</a></li>
+<li><a href="ReShade-guide.html#6-frame-rate">6. Frame rate</a></li>
+<li><a href="ReShade-guide.html#7-known-effects-on-the-interface">7. Known effects on the interface</a></li>
+</ul>
+</li>
+<li>
+<a href="Videos.html">Videos</a>
+<ul>
+<li><a href="Videos.html#carrier-designer-7-december-2026">Carrier designer, 7 December 2026</a></li>
+<li><a href="Videos.html#naval-aviation-6-november-2026">Naval aviation, 6 November 2026</a></li>
+<li><a href="Videos.html#surface-actions-6-november-2026">Surface actions, 6 November 2026</a></li>
+<li><a href="Videos.html#what-you-see-in-the-videos">What you see in the videos</a></li>
+</ul>
+</li>
+</ul>
+<p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
+</nav><main><div class="markdown-heading"><h1 class="heading-element">Frame rate - what costs what</h1><a id="frame-rate---what-costs-what" class="anchor" aria-label="Permalink: Frame rate - what costs what" href="#frame-rate---what-costs-what"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p><em>Reference: Iron Admiral 1.2.78-beta.419, 18 November 2026. The same text is in the game's Help (Esc -&gt; Help -&gt; Iron Admiral - new mechanics -&gt; Frame rate).</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Measured cost of the mod's effects</h2><a id="measured-cost-of-the-mods-effects" class="anchor" aria-label="Permalink: Measured cost of the mod's effects" href="#measured-cost-of-the-mods-effects"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>The same battle of 6 ships at 3840x2160, each group of Iron Admiral effects switched on alone (frame rate from the third minute of the battle):</p>
+<table>
+<thead>
+<tr>
+<th>Effects on</th>
+<th>fps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>none</td>
+<td>35-45</td>
+</tr>
+<tr>
+<td>sea (haze, foam, mist, lightning, weather)</td>
+<td>37-38</td>
+</tr>
+<tr>
+<td>hull (steel, rust, ship and camera rock, deck over water)</td>
+<td>37</td>
+</tr>
+<tr>
+<td>long wake</td>
+<td>30-38</td>
+</tr>
+<tr>
+<td>foam along the hull</td>
+<td>32-36</td>
+</tr>
+<tr>
+<td>side spray and bow slam</td>
+<td>30-36</td>
+</tr>
+<tr>
+<td>fire glow and debris</td>
+<td>43-48</td>
+</tr>
+</tbody>
+</table>
+<p>No single effect dominates any more.</p>
+<div class="markdown-heading"><h2 class="heading-element">Game settings that help</h2><a id="game-settings-that-help" class="anchor" aria-label="Permalink: Game settings that help" href="#game-settings-that-help"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>
+<strong>Shadow Details High -&gt; Medium</strong> - every shadow-casting object is extra draw work for the processor; the biggest processor saving in battles with many ships.</li>
+<li>
+<strong>Anti Aliasing 8X -&gt; 2X or Off, with FXAA on</strong> - mostly a graphics card cost, but 8X at 4K is very expensive and FXAA already smooths the edges.</li>
+<li>
+<strong>VSync</strong> - keep it on: it caps the frame rate at the screen refresh and adds no work.</li>
+</ul>
+<div class="markdown-heading"><h2 class="heading-element">Mod settings (F10)</h2><a id="mod-settings-f10" class="anchor" aria-label="Permalink: Mod settings (F10)" href="#mod-settings-f10"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<ul>
+<li>
+<p><strong>AdaptiveQuality (#328)</strong> - when the frame rate stays below the floor for 3 s (default 30 fps, 45 recommended) the picture steps down one level:</p>
+<ol>
+<li>lighter mod effects (fewer flak and smoke puffs, no steel sheen)</li>
+<li>mod effects off (hull foam, wake, mist, fire glow and others)</li>
+<li>shadows at half distance</li>
+<li>no shadows</li>
+<li>less detail far away, no anti-aliasing</li>
+<li>the 3D scene drawn at 1920x1080</li>
+<li>the 3D scene drawn at 1280x720</li>
+</ol>
+<p>The order tiles, squadron cards, labels and windows of the mod are drawn on top at full resolution and stay sharp. Above the upper value (60 fps) for 12 s it steps back up. A step that gives no frames is skipped (resolution steps when the processor is the limit, effect steps when the graphics card is). Everything returns when the battle ends.</p>
+</li>
+<li>
+<p>Independent of the frame rate, the mod's sea effects are dropped when the camera is far from the ships: some from 1.5 km, the rest from 4 km.</p>
+</li>
+<li>
+<p>The frame counter (<strong>FpsCounter</strong>) shows next to the number whether the processor (CPU limit) or the graphics card (GPU limit) holds the frame rate back.</p>
+</li>
+<li>
+<p>Short of frames in a large battle: <strong>VisualHullFoam</strong> and <strong>VisualWake</strong> off give the most.</p>
+</li>
+</ul>
+<p>Most of the processor time in a battle goes to the game itself - the number of ships and shells at once. Graphics settings change that only a little.</p>
+<p>Still slow? Post the log as described in <a href="Reporting-problems.html">Reporting problems</a>.</p>
+</main></div></body></html>

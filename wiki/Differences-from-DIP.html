@@ -1,0 +1,1021 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Differences from DIP - Iron Admiral wiki (Ultimate Admiral: Dreadnoughts mod)</title><meta name="description" content="Iron Admiral is built on DIP The Great Game 1.3.5 . I keep DIP's content - hulls, parts, playable nations, the map and the technology tree - and change..."><link rel="canonical" href="https://klaudiuszledwoch.github.io/Iron-Admiral/wiki/Differences-from-DIP.html">
+<link rel="alternate" type="text/markdown" href="Differences-from-DIP.md"><style>body{margin:0;font:16px/1.55 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;color:#1f2328;background:#fff}
+.wrap{display:flex;max-width:1280px;margin:0 auto}nav{flex:0 0 250px;padding:16px;border-right:1px solid #d0d7de;font-size:14px}
+main{flex:1;min-width:0;padding:16px 32px}a{color:#0969da}table{border-collapse:collapse;display:block;overflow:auto}
+td,th{border:1px solid #d0d7de;padding:4px 10px}pre{background:#f6f8fa;padding:12px;overflow:auto}pre.long{white-space:pre-wrap}
+img{max-width:100%}header{padding:10px 16px;border-bottom:1px solid #d0d7de;font-size:14px}
+@media(max-width:800px){.wrap{display:block}nav{border-right:0;border-bottom:1px solid #d0d7de}main{padding:16px}}
+@media(prefers-color-scheme:dark){body{background:#0d1117;color:#e6edf3}a{color:#4493f8}pre{background:#161b22}td,th,nav,header{border-color:#30363d}}</style></head><body>
+<header><a href="../">Iron Admiral</a> / <a href="index.html">Wiki</a> / Differences from DIP &middot; <a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Differences-from-DIP">this page on GitHub</a> &middot; <a href="Differences-from-DIP.md">Markdown</a></header>
+<div class="wrap"><nav><p><strong>Iron Admiral</strong>
+stable 1.2.77.10 / beta 1.2.78-beta.964</p>
+<p><strong>Start</strong></p>
+<ul>
+<li>
+<a href="index.html">Home</a>
+<ul>
+<li><a href="index.html#pages">Pages</a></li>
+<li><a href="index.html#downloads-and-links">Downloads and links</a></li>
+<li><a href="index.html#two-lines">Two lines</a></li>
+</ul>
+</li>
+<li>
+<a href="Installation.html">Installation</a>
+<ul>
+<li><a href="Installation.html#a-one-click-install-recommended">A. One-click install (recommended)</a></li>
+<li><a href="Installation.html#b-one-file-setup-script-everything-in-one-go">B. One-file setup script (everything in one go)</a></li>
+<li><a href="Installation.html#c-mods-only-zip-melonloader-installed-by-hand">C. Mods-only zip (MelonLoader installed by hand)</a></li>
+<li><a href="Installation.html#d-updating">D. Updating</a></li>
+<li><a href="Installation.html#e-uninstall">E. Uninstall</a></li>
+<li><a href="Installation.html#f-troubleshooting">F. Troubleshooting</a></li>
+</ul>
+</li>
+<li>
+<a href="Reporting-problems.html">Reporting problems</a>
+<ul>
+<li><a href="Reporting-problems.html#1-create-the-report">1. Create the report</a></li>
+<li><a href="Reporting-problems.html#2-add-it-on-github">2. Add it on GitHub</a></li>
+<li><a href="Reporting-problems.html#github-limits">GitHub limits</a></li>
+</ul>
+</li>
+<li>
+<a href="Beta-testing.html">Beta testing</a>
+<ul>
+<li><a href="Beta-testing.html#what-the-1275-betas-change-beta-only">What the 1.2.75 betas change (beta only)</a></li>
+<li><a href="Beta-testing.html#earlier-betas-now-in-the-stable-line">Earlier betas, now in the stable line</a></li>
+<li><a href="Beta-testing.html#what-the-1269-betas-changed-in-the-stable-line-since-1269">What the 1.2.69 betas changed (in the stable line since 1.2.69)</a></li>
+<li><a href="Beta-testing.html#what-i-am-watching-newest-beta">What I am watching (newest beta)</a></li>
+<li><a href="Beta-testing.html#what-i-watched-in-the-1269-betas">What I watched in the 1.2.69 betas</a></li>
+<li><a href="Beta-testing.html#screenshots-from-the-test-sessions">Screenshots from the test sessions</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>Playing</strong></p>
+<ul>
+<li>
+<a href="Campaign-guide.html">Campaign guide</a>
+<ul>
+<li><a href="Campaign-guide.html#1-battles-the-enemy-no-longer-waits-to-be-picked-off">1. Battles: the enemy no longer waits to be picked off</a></li>
+<li><a href="Campaign-guide.html#2-crews-surrender-and-prizes">2. Crews, surrender and prizes</a></li>
+<li><a href="Campaign-guide.html#3-building-ships-think-in-classes-not-in-single-ships">3. Building ships: think in classes, not in single ships</a></li>
+<li><a href="Campaign-guide.html#4-money-the-ai-saves-up--and-so-should-you">4. Money: the AI saves up – and so should you</a></li>
+<li><a href="Campaign-guide.html#5-treasury-crisis-inflation-and-credit">5. Treasury crisis, inflation and credit</a></li>
+<li><a href="Campaign-guide.html#6-diplomacy-expansion-and-minor-nations">6. Diplomacy, expansion and minor nations</a></li>
+<li><a href="Campaign-guide.html#7-choosing-what-you-play-with">7. Choosing what you play with</a></li>
+<li><a href="Campaign-guide.html#8-a-short-checklist-for-a-new-campaign">8. A short checklist for a new campaign</a></li>
+<li><a href="Campaign-guide.html#9-fog-of-war-you-see-what-your-scouts-see">9. Fog of war: you see what your scouts see</a></li>
+<li><a href="Campaign-guide.html#10-angle-your-armour">10. Angle your armour</a></li>
+<li><a href="Campaign-guide.html#11-buying-and-selling-ships">11. Buying and selling ships</a></li>
+<li><a href="Campaign-guide.html#12-custom-battles-where-the-ships-come-from">12. Custom battles: where the ships come from</a></li>
+<li><a href="Campaign-guide.html#13-fleet-battle-doctrine-who-attacks-first-and-how-each-navy-fights">13. Fleet battle doctrine: who attacks first, and how each navy fights</a></li>
+<li><a href="Campaign-guide.html#14-new-in-the-1276-betas">14. New in the 1.2.76 betas</a></li>
+<li><a href="Campaign-guide.html#15-war-and-peace-invasions-and-torpedoes-1277-betas">15. War and peace, invasions and torpedoes (1.2.77 betas)</a></li>
+<li><a href="Campaign-guide.html#16-economy-armies-nations-and-fleets-1277-betas-34-78">16. Economy, armies, nations and fleets (1.2.77 betas 34-78)</a></li>
+<li><a href="Campaign-guide.html#17-carrier-aviation-1278-betas">17. Carrier aviation (1.2.78 betas)</a></li>
+<li><a href="Campaign-guide.html#18-battle-weather">18. Battle weather</a></li>
+<li><a href="Campaign-guide.html#19-gunnery-ranging-and-scattering">19. Gunnery: ranging and scattering</a></li>
+<li><a href="Campaign-guide.html#20-battle-replays-1278-betas">20. Battle replays (1.2.78 betas)</a></li>
+<li><a href="Campaign-guide.html#21-ports-submarines-and-battle-groups-1278-betas">21. Ports, submarines and battle groups (1.2.78 betas)</a></li>
+<li><a href="Campaign-guide.html#22-changes-of-early-december-2026-betas-795-827">22. Changes of early December 2026 (betas 795-827)</a></li>
+<li><a href="Campaign-guide.html#23-your-own-music-1278-beta952">23. Your own music (1.2.78-beta.952)</a></li>
+<li><a href="Campaign-guide.html#24-ship-register-designs-for-sale-and-war-on-a-nation-that-gives-way-1278-beta953">24. Ship register, designs for sale and war on a nation that gives way (1.2.78-beta.953)</a></li>
+</ul>
+</li>
+<li>
+<a href="In-game-help.html">In-game help</a>
+<ul>
+<li><a href="In-game-help.html#1-iron-admiral---what-is-different">1. Iron Admiral - what is different</a></li>
+<li><a href="In-game-help.html#2-battle-ai---how-the-enemy-fights">2. Battle AI - how the enemy fights</a></li>
+<li><a href="In-game-help.html#3-your-ships-in-battle">3. Your ships in battle</a></li>
+<li><a href="In-game-help.html#4-crews-surrender-and-prizes">4. Crews, surrender and prizes</a></li>
+<li><a href="In-game-help.html#5-campaign-ai-and-diplomacy">5. Campaign AI and diplomacy</a></li>
+<li><a href="In-game-help.html#6-minor-nations-and-conquest">6. Minor nations and conquest</a></li>
+<li><a href="In-game-help.html#7-treasury-crisis">7. Treasury crisis</a></li>
+<li><a href="In-game-help.html#8-inflation-credit-and-growth">8. Inflation, credit and growth</a></li>
+<li><a href="In-game-help.html#9-series-production---how-to-order-ships">9. Series production - how to order ships</a></li>
+<li><a href="In-game-help.html#10-research-ships-and-technology">10. Research, ships and technology</a></li>
+<li><a href="In-game-help.html#11-treasury-panel-reports-and-settings">11. Treasury panel, reports and settings</a></li>
+<li><a href="In-game-help.html#12-fog-of-war">12. Fog of war</a></li>
+<li><a href="In-game-help.html#13-custom-battles-where-the-ships-come-from">13. Custom battles: where the ships come from</a></li>
+<li><a href="In-game-help.html#14-division-orders-in-battle">14. Division orders in battle</a></li>
+<li><a href="In-game-help.html#15-ballistics-from-physics-and-technology">15. Ballistics from physics and technology</a></li>
+<li><a href="In-game-help.html#16-occupied-lands---decisions">16. Occupied lands - decisions</a></li>
+<li><a href="In-game-help.html#17-lost-territory">17. Lost territory</a></li>
+<li><a href="In-game-help.html#18-technology-diffusion-and-catch-up">18. Technology diffusion and catch-up</a></li>
+<li><a href="In-game-help.html#19-the-ais-ship-designs">19. The AI's ship designs</a></li>
+<li><a href="In-game-help.html#20-ship-trade-and-refits-for-buyers">20. Ship trade and refits for buyers</a></li>
+<li><a href="In-game-help.html#21-ai-divisions-in-battle---spacing-and-doctrine">21. AI divisions in battle - spacing and doctrine</a></li>
+<li><a href="In-game-help.html#22-torpedo-settings-and-targets-in-battle">22. Torpedo settings and targets in battle</a></li>
+<li><a href="In-game-help.html#23-air-strikes-and-naval-aviation">23. Air strikes and naval aviation</a></li>
+<li><a href="In-game-help.html#24-your-designs-and-their-service-record">24. Your designs and their service record</a></li>
+<li><a href="In-game-help.html#25-shared-designs-exchange-and-your-name">25. Shared designs exchange and your name</a></li>
+</ul>
+</li>
+<li>
+<a href="Naval-aviation.html">Naval aviation</a>
+<ul>
+<li><a href="Naval-aviation.html#spotting-aircraft">Spotting aircraft</a></li>
+<li><a href="Naval-aviation.html#air-strikes-in-the-campaign">Air strikes in the campaign</a></li>
+<li><a href="Naval-aviation.html#aircraft-and-anti-aircraft-fire-in-battle">Aircraft and anti-aircraft fire in battle</a></li>
+<li><a href="Naval-aviation.html#pilots-training-and-aces-beta439">Pilots, training and aces (beta.439)</a></li>
+<li><a href="Naval-aviation.html#budget-and-number-of-aircraft-beta108">Budget and number of aircraft (beta.108)</a></li>
+<li><a href="Naval-aviation.html#carriers-as-ships">Carriers as ships</a></li>
+<li><a href="Naval-aviation.html#carrier-designer-and-mount-places-betas-863-872">Carrier designer and mount places (betas 863-872)</a></li>
+<li><a href="Naval-aviation.html#changes-of-early-december-2026-betas-795-828">Changes of early December 2026 (betas 795-828)</a></li>
+<li><a href="Naval-aviation.html#screenshots">Screenshots</a></li>
+<li><a href="Naval-aviation.html#switches">Switches</a></li>
+</ul>
+</li>
+<li>
+<a href="Penetration-table.html">Penetration table</a>
+<ul>
+<li><a href="Penetration-table.html#measured-in-battle">Measured in battle</a></li>
+<li><a href="Penetration-table.html#torpedoes">Torpedoes</a></li>
+</ul>
+</li>
+<li>
+<a href="Torpedo-table.html">Torpedo table</a>
+<ul>
+<li><a href="Torpedo-table.html#measured-in-battle">Measured in battle</a></li>
+</ul>
+</li>
+<li>
+<a href="Armour-layers.html">Armour layers</a>
+<ul>
+<li><a href="Armour-layers.html#the-question">The question</a></li>
+<li><a href="Armour-layers.html#what-the-game-says-today">What the game says today</a></li>
+<li><a href="Armour-layers.html#what-history-says">What history says</a></li>
+<li><a href="Armour-layers.html#where-layers-do-pay">Where layers do pay</a></li>
+<li><a href="Armour-layers.html#historical-schemes">Historical schemes</a></li>
+<li><a href="Armour-layers.html#what-i-am-preparing-not-in-the-game-yet">What I am preparing (not in the game yet)</a></li>
+</ul>
+</li>
+<li>
+<a href="Immune-zone.html">Immune zone</a>
+<ul>
+<li><a href="Immune-zone.html#why-there-is-a-zone-at-all">Why there is a zone at all</a></li>
+<li><a href="Immune-zone.html#where-you-see-it-in-the-game">Where you see it in the game</a></li>
+<li><a href="Immune-zone.html#what-the-ai-does-with-it">What the AI does with it</a></li>
+<li><a href="Immune-zone.html#how-to-use-it">How to use it</a></li>
+<li><a href="Immune-zone.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Historical-classes.html">Historical classes</a>
+<ul>
+<li><a href="Historical-classes.html#summary-by-navy">Summary by navy</a></li>
+<li><a href="Historical-classes.html#how-close-the-designs-are">How close the designs are</a></li>
+<li><a href="Historical-classes.html#austria-hungary">Austria-Hungary</a></li>
+<li><a href="Historical-classes.html#china">China</a></li>
+<li><a href="Historical-classes.html#france">France</a></li>
+<li><a href="Historical-classes.html#germany">Germany</a></li>
+<li><a href="Historical-classes.html#greece">Greece</a></li>
+<li><a href="Historical-classes.html#italy">Italy</a></li>
+<li><a href="Historical-classes.html#japan">Japan</a></li>
+<li><a href="Historical-classes.html#netherlands">Netherlands</a></li>
+<li><a href="Historical-classes.html#portugal">Portugal</a></li>
+<li><a href="Historical-classes.html#russia">Russia</a></li>
+<li><a href="Historical-classes.html#scandinavia">Scandinavia</a></li>
+<li><a href="Historical-classes.html#spain">Spain</a></li>
+<li><a href="Historical-classes.html#united-kingdom">United Kingdom</a></li>
+<li><a href="Historical-classes.html#united-states">United States</a></li>
+<li><a href="Historical-classes.html#not-in-the-pack-yet">Not in the pack yet</a></li>
+</ul>
+</li>
+<li>
+<a href="Gallery.html">Gallery</a>
+<ul>
+<li><a href="Gallery.html#naval-aviation">Naval aviation</a></li>
+<li><a href="Gallery.html#surface-actions">Surface actions</a></li>
+<li><a href="Gallery.html#interface">Interface</a></li>
+<li><a href="Gallery.html#from-the-players">From the players</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>About the mod</strong></p>
+<ul>
+<li><a href="Feature-overview.html">Feature overview</a></li>
+<li>
+<a href="Differences-from-vanilla.html">Differences from vanilla</a>
+<ul>
+<li><a href="Differences-from-vanilla.html#content">Content</a></li>
+<li><a href="Differences-from-vanilla.html#battle-ballistics-accuracy-damage">Battle: ballistics, accuracy, damage</a></li>
+<li><a href="Differences-from-vanilla.html#battle-ai-and-orders">Battle: AI and orders</a></li>
+<li><a href="Differences-from-vanilla.html#campaign">Campaign</a></li>
+<li><a href="Differences-from-vanilla.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Differences-from-DIP.html">Differences from DIP</a>
+<ul>
+<li><a href="Differences-from-DIP.html#what-i-keep-from-dip">What I keep from DIP</a></li>
+<li><a href="Differences-from-DIP.html#ballistics-accuracy-and-damage">Ballistics, accuracy and damage</a></li>
+<li><a href="Differences-from-DIP.html#ship-weights-and-designs">Ship weights and designs</a></li>
+<li><a href="Differences-from-DIP.html#ai-and-orders-in-battle">AI and orders in battle</a></li>
+<li><a href="Differences-from-DIP.html#campaign-economy-and-politics">Campaign, economy and politics</a></li>
+<li><a href="Differences-from-DIP.html#naval-aviation">Naval aviation</a></li>
+<li><a href="Differences-from-DIP.html#submarines-and-mines">Submarines and mines</a></li>
+<li><a href="Differences-from-DIP.html#armour-and-survivability">Armour and survivability</a></li>
+<li><a href="Differences-from-DIP.html#battle-presentation-and-weather">Battle presentation and weather</a></li>
+<li><a href="Differences-from-DIP.html#campaign-additions-in-the-beta">Campaign additions in the beta</a></li>
+<li><a href="Differences-from-DIP.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Differences-from-SMS.html">Differences from SMS</a>
+<ul>
+<li><a href="Differences-from-SMS.html#ship-design">Ship design</a></li>
+<li><a href="Differences-from-SMS.html#battle-ai-and-orders">Battle AI and orders</a></li>
+<li><a href="Differences-from-SMS.html#damage-and-crews">Damage and crews</a></li>
+<li><a href="Differences-from-SMS.html#sources">Sources</a></li>
+</ul>
+</li>
+<li>
+<a href="Development-plan.html">Development plan</a>
+<ul>
+<li><a href="Development-plan.html#now-beta">Now (beta)</a></li>
+<li><a href="Development-plan.html#next-in-this-order">Next, in this order</a></li>
+<li><a href="Development-plan.html#later">Later</a></li>
+<li><a href="Development-plan.html#the-rule-behind-the-historical-overhaul">The rule behind the historical overhaul</a></li>
+<li><a href="Development-plan.html#how-the-plan-is-tested">How the plan is tested</a></li>
+</ul>
+</li>
+<li><a href="Changelog-EN.html">Changelog EN</a></li>
+<li><a href="Changelog-PL.html">Changelog PL</a></li>
+</ul>
+<p><strong>Community</strong></p>
+<ul>
+<li>
+<a href="Shared-designs.html">Shared designs exchange</a>
+<ul>
+<li><a href="Shared-designs.html#how-it-works">How it works</a></li>
+<li><a href="Shared-designs.html#what-it-changes-in-the-game">What it changes in the game</a></li>
+<li><a href="Shared-designs.html#privacy">Privacy</a></li>
+<li><a href="Shared-designs.html#order-of-designs">Order of designs</a></li>
+</ul>
+</li>
+<li>
+<a href="Help-wanted.html">Help wanted</a>
+<ul>
+<li><a href="Help-wanted.html#what-would-help-most">What would help most</a></li>
+<li><a href="Help-wanted.html#how-it-works">How it works</a></li>
+</ul>
+</li>
+<li>
+<a href="Licence.html">Licence</a>
+<ul>
+<li><a href="Licence.html#how-to-contribute">How to contribute</a></li>
+<li><a href="Licence.html#terms-for-contributions">Terms for contributions</a></li>
+</ul>
+</li>
+</ul>
+<p><strong>More</strong></p>
+<ul>
+<li>
+<a href="Changes-5-November-2026.html">Changes of 5 November 2026</a>
+<ul>
+<li><a href="Changes-5-November-2026.html#naval-aviation-and-anti-aircraft-fire">Naval aviation and anti-aircraft fire</a></li>
+<li><a href="Changes-5-November-2026.html#battle">Battle</a></li>
+<li><a href="Changes-5-November-2026.html#campaign-and-economy">Campaign and economy</a></li>
+<li><a href="Changes-5-November-2026.html#background-ship-design">Background ship design</a></li>
+<li><a href="Changes-5-November-2026.html#shared-designs-and-your-name">Shared designs and your name</a></li>
+<li><a href="Changes-5-November-2026.html#windows-and-settings">Windows and settings</a></li>
+<li><a href="Changes-5-November-2026.html#updates">Updates</a></li>
+<li><a href="Changes-5-November-2026.html#tried-and-withdrawn">Tried and withdrawn</a></li>
+</ul>
+</li>
+<li>
+<a href="Citadel.html">Citadel: armour, buoyancy and bulkheads</a>
+<ul>
+<li><a href="Citadel.html#what-the-citadel-is">What the citadel is</a></li>
+<li><a href="Citadel.html#where-the-citadel-is-designer">Where the citadel is (designer)</a></li>
+<li><a href="Citadel.html#how-shells-get-in---penetration">How shells get in - penetration</a></li>
+<li><a href="Citadel.html#reserve-of-buoyancy">Reserve of buoyancy</a></li>
+<li><a href="Citadel.html#transverse-bulkheads">Transverse bulkheads</a></li>
+<li><a href="Citadel.html#longitudinal-bulkheads---list-and-capsizing">Longitudinal bulkheads - list and capsizing</a></li>
+<li><a href="Citadel.html#what-this-means-for-designs">What this means for designs</a></li>
+<li><a href="Citadel.html#assumptions">Assumptions</a></li>
+</ul>
+</li>
+<li>
+<a href="Credits.html">Credits</a>
+<ul>
+<li><a href="Credits.html#design-packs">Design packs</a></li>
+<li><a href="Credits.html#mods-iron-admiral-builds-on">Mods Iron Admiral builds on</a></li>
+<li><a href="Credits.html#players">Players</a></li>
+</ul>
+</li>
+<li>
+<a href="Design-ranking.html">Design ranking</a>
+<ul>
+<li><a href="Design-ranking.html#in-numbers">In numbers</a></li>
+<li><a href="Design-ranking.html#best-of-each-type">Best of each type</a></li>
+<li><a href="Design-ranking.html#most-ships-lost">Most ships lost</a></li>
+<li><a href="Design-ranking.html#how-to-get-your-design-here">How to get your design here</a></li>
+</ul>
+</li>
+<li>
+<a href="Hit-model.html">How a shell finds its way into a ship</a>
+<ul>
+<li><a href="Hit-model.html#the-gun">The gun</a></li>
+<li><a href="Hit-model.html#the-flight">The flight</a></li>
+<li><a href="Hit-model.html#the-impact">The impact</a></li>
+<li><a href="Hit-model.html#the-citadel">The citadel</a></li>
+<li><a href="Hit-model.html#after-the-hit">After the hit</a></li>
+<li><a href="Hit-model.html#for-everyone">For everyone</a></li>
+</ul>
+</li>
+<li>
+<a href="Performance.html">Frame rate - what costs what</a>
+<ul>
+<li><a href="Performance.html#measured-cost-of-the-mods-effects">Measured cost of the mod's effects</a></li>
+<li><a href="Performance.html#game-settings-that-help">Game settings that help</a></li>
+<li><a href="Performance.html#mod-settings-f10">Mod settings (F10)</a></li>
+</ul>
+</li>
+<li>
+<a href="ReShade-guide.html">ReShade with Iron Admiral</a>
+<ul>
+<li><a href="ReShade-guide.html#1-what-the-game-uses">1. What the game uses</a></li>
+<li><a href="ReShade-guide.html#2-installation">2. Installation</a></li>
+<li><a href="ReShade-guide.html#3-depth-buffer---required-for-every-depth-effect">3. Depth buffer - required for every depth effect</a></li>
+<li><a href="ReShade-guide.html#4-iron-admiral-already-draws-these---do-not-double-them">4. Iron Admiral already draws these - do not double them</a></li>
+<li><a href="ReShade-guide.html#5-a-tested-preset">5. A tested preset</a></li>
+<li><a href="ReShade-guide.html#6-frame-rate">6. Frame rate</a></li>
+<li><a href="ReShade-guide.html#7-known-effects-on-the-interface">7. Known effects on the interface</a></li>
+</ul>
+</li>
+<li>
+<a href="Videos.html">Videos</a>
+<ul>
+<li><a href="Videos.html#carrier-designer-7-december-2026">Carrier designer, 7 December 2026</a></li>
+<li><a href="Videos.html#naval-aviation-6-november-2026">Naval aviation, 6 November 2026</a></li>
+<li><a href="Videos.html#surface-actions-6-november-2026">Surface actions, 6 November 2026</a></li>
+<li><a href="Videos.html#what-you-see-in-the-videos">What you see in the videos</a></li>
+</ul>
+</li>
+</ul>
+<p><a href="https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases">Releases</a> | <a href="https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66" rel="nofollow">Nexus</a></p>
+</nav><main><div class="markdown-heading"><h1 class="heading-element">Differences from DIP</h1><a id="differences-from-dip" class="anchor" aria-label="Permalink: Differences from DIP" href="#differences-from-dip"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>Iron Admiral is built on <strong>DIP The Great Game 1.3.5</strong> (with TweaksAndFixes). I keep DIP's content - hulls, parts, playable nations, the map and the technology tree - and change how battles, the AI and the campaign work. This page compares the two at feature level. The historical sources behind the changes are listed at the end of the page. DIP is used under the Apache 2.0 licence its author published on GitHub, with his permission; details are in the mod's licence folder and in the in-game Help, chapter Credits and licences.</p>
+<p><strong>Reference point:</strong> the newest beta. Each table says which build it describes. "Stable since 1.2.N" means the feature is also in the stable line from that version on; "beta only" means it is so far only in the beta. Every Iron Admiral mechanic has its own switch in the F10 panel.</p>
+<div class="markdown-heading"><h2 class="heading-element">What I keep from DIP</h2><a id="what-i-keep-from-dip" class="anchor" aria-label="Permalink: What I keep from DIP" href="#what-i-keep-from-dip"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>DIP 1.3.5</th>
+<th>Iron Admiral</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hulls and parts</td>
+<td>Several hundred hulls and superstructures added for new nations and eras</td>
+<td>Kept</td>
+<td>stable since 1.2.0</td>
+</tr>
+<tr>
+<td>Playable nations</td>
+<td>Eleven more nations playable (Portugal, the Netherlands, the Ottoman Empire / Byzantium and others)</td>
+<td>Kept; 8 more playable nations taken from DIP Extended</td>
+<td>stable since 1.2.0; DIP Extended nations beta only (since 1.2.78-beta.27)</td>
+</tr>
+<tr>
+<td>Technology tree</td>
+<td>Reworked: technologies removed, added, re-dated</td>
+<td>Kept; my research changes sit on top (see below)</td>
+<td>stable since 1.2.0</td>
+</tr>
+<tr>
+<td>Refits</td>
+<td>Same refit economy as the base game</td>
+<td>Kept; a ship already above the current displacement limit can be refitted; treaty-era refit allowance</td>
+<td>stable since 1.2.21</td>
+</tr>
+<tr>
+<td>Fire spread, torpedo-tube explosions, torpedo flooding</td>
+<td>DIP values</td>
+<td>Kept - closer to the record than the base game</td>
+<td>stable since 1.2.69</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reference: Iron Admiral 1.2.78-beta.964 (DIP_GG_Fixes 1.11.2220) / stable 1.2.77.10, 17 November 2026.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Ballistics, accuracy and damage</h2><a id="ballistics-accuracy-and-damage" class="anchor" aria-label="Permalink: Ballistics, accuracy and damage" href="#ballistics-accuracy-and-damage"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>DIP 1.3.5</th>
+<th>Iron Admiral</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shell flight</td>
+<td>Very flat arcs: in a measured test the shells flew with about a third of real gravity and fell at a shallow angle</td>
+<td>Every arc rebuilt from physics: real gravity, air drag by shell shape, historical muzzle velocity and shell weight; times of flight and angles of fall checked against range tables</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Gun range</td>
+<td>A number from the gun table</td>
+<td>The distance the shell flies at the elevation of its mount generation, with the ship's own gun and shell technologies</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Hit rates</td>
+<td>Far above real battles in measured tests</td>
+<td>Set by the fire-control equipment of the shooting ship (rangefinder or radar), calibrated on historical battles; the calendar year is never used</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Dispersion</td>
+<td>Narrowed almost to a point</td>
+<td>The game's own dispersion, wider or tighter with the fire-control technology of the ship</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Guns and shells by generation</td>
+<td>DIP gun table</td>
+<td>Rate of fire, range, muzzle velocity and shell weight of every calibre and generation follow real guns of the period</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Armour penetration</td>
+<td>A simpler replacement table</td>
+<td>Penetration of every shot from its physics (shell weight, striking velocity, angle of fall, plate quality), checked against historical range tables</td>
+<td>stable since 1.2.74</td>
+</tr>
+<tr>
+<td>Penetration on screen and in the AI's judgement</td>
+<td>Game table and game estimate</td>
+<td>The gun window (every game language) and the AI's "can I penetrate" use the same physics as the hit; the AI judges with its largest gun</td>
+<td>beta only (since 1.2.75-beta.5)</td>
+</tr>
+<tr>
+<td>Armour quality</td>
+<td>Each plate multiplied again by its armour technology on top of the penetration table</td>
+<td>Plate counted by its quality relative to Krupp cemented armour</td>
+<td>stable since 1.2.70</td>
+</tr>
+<tr>
+<td>Angle of impact</td>
+<td>Base game handling</td>
+<td>Obliquity of the hit counts</td>
+<td>stable since 1.2.48</td>
+</tr>
+<tr>
+<td>Shells passing through</td>
+<td>Almost harmless</td>
+<td>Real damage, by the part of the ship the shell went through (calibration still in progress)</td>
+<td>stable since 1.2.73</td>
+</tr>
+<tr>
+<td>Full penetrations</td>
+<td>DIP damage values</td>
+<td>Historical damage model, from war damage reports</td>
+<td>stable since 1.2.74</td>
+</tr>
+<tr>
+<td>HE against thin plating</td>
+<td>Bursts on the surface</td>
+<td>Blows through plating much thinner than its calibre and bursts inside</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Torpedo damage</td>
+<td>Base raised to the WWII level on top of torpedo technologies</td>
+<td>The game's base, scaled by the torpedo technologies of the firing ship</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Aiming at close range</td>
+<td>Base game aiming</td>
+<td>With a flat trajectory gunners aim AP at the waterline</td>
+<td>stable since 1.2.74</td>
+</tr>
+<tr>
+<td>Hit log</td>
+<td>-</td>
+<td>Every hit logged with calibre, result, place struck and damage; battle summary</td>
+<td>stable since 1.2.71; damage actually dealt: beta only (1.2.75-beta.2)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reference: Iron Admiral 1.2.78-beta.964 (DIP_GG_Fixes 1.11.2220) / stable 1.2.77.10, 17 November 2026.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Ship weights and designs</h2><a id="ship-weights-and-designs" class="anchor" aria-label="Permalink: Ship weights and designs" href="#ship-weights-and-designs"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>DIP 1.3.5</th>
+<th>Iron Admiral</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Machinery weight</td>
+<td>Battleship and cruiser machinery close to each other</td>
+<td>Battleship machinery heavier and cruiser machinery lighter per horsepower, as on real ships</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Fuel for range</td>
+<td>Much heavier than the base game</td>
+<td>Follows real ships of the period</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Secondary mounts</td>
+<td>Light armour weight</td>
+<td>Armour weight of secondary mounts as in the period; small guns allowed in casemates</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>AI ship designer</td>
+<td>Often fails on overweight designs and old hulls</td>
+<td>Newest hulls only, finished designs kept and reused, calibre and turret limits by displacement, light guns trimmed before armour</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Historical classes</td>
+<td>-</td>
+<td>Real classes rebuilt from historical data, used first in custom battles and by the AI when they fit (180 classes of 14 navies in the beta since 1.2.75-beta.4; 147 classes of 11 navies in the stable line)</td>
+<td>stable since 1.2.48</td>
+</tr>
+<tr>
+<td>Shippack designs</td>
+<td>Not included</td>
+<td>Included, with technologies unknown to DIP removed</td>
+<td>stable since 1.2.47</td>
+</tr>
+<tr>
+<td>Custom battles</td>
+<td>Pregenerated step tries designs made for removed technologies</td>
+<td>Historical classes first, the broken pregenerated step off by default</td>
+<td>stable since 1.2.52</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reference: Iron Admiral 1.2.78-beta.964 (DIP_GG_Fixes 1.11.2220) / stable 1.2.77.10, 17 November 2026.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">AI and orders in battle</h2><a id="ai-and-orders-in-battle" class="anchor" aria-label="Permalink: AI and orders in battle" href="#ai-and-orders-in-battle"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>DIP 1.3.5</th>
+<th>Iron Admiral</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Torpedo attacks</td>
+<td>Base game behaviour</td>
+<td>Light forces charge by torpedo range and speed, withdraw to reload and come back; massed attacks only with enough boats</td>
+<td>stable since 1.2.0</td>
+</tr>
+<tr>
+<td>Fleet doctrine</td>
+<td>Base game behaviour</td>
+<td>Battle line first, destroyers once the lines are engaged, cruisers guard and pin; each navy and period has its own doctrine</td>
+<td>stable since 1.2.54</td>
+</tr>
+<tr>
+<td>Retreat and pursuit</td>
+<td>Base game behaviour</td>
+<td>A division that cannot escape fights; hopeless battleships withdraw under cover of cheaper ships; AI battleships stay in action when they cannot pierce the enemy line</td>
+<td>stable since 1.2.0, extended to 1.2.70</td>
+</tr>
+<tr>
+<td>Escort first</td>
+<td>-</td>
+<td>Convoy battles: escorts engaged before the transports</td>
+<td>stable since 1.2.72</td>
+</tr>
+<tr>
+<td>Division orders</td>
+<td>-</td>
+<td>Screen, Scout, Torpedo, Free action, Hunt, on a folding panel (Alt+1-6); Finish off - go for badly damaged enemies (Alt+7)</td>
+<td>stable since 1.2.69; Finish off beta only (since 1.2.75-beta.6)</td>
+</tr>
+<tr>
+<td>Scouts</td>
+<td>-</td>
+<td>Head for smoke reported by the lookouts and close until the ship can be identified</td>
+<td>stable since 1.2.72</td>
+</tr>
+<tr>
+<td>Torpedo settings and targets</td>
+<td>-</td>
+<td>Run setting and class priorities for torpedoes of the player's divisions</td>
+<td>stable since 1.2.72</td>
+</tr>
+<tr>
+<td>Gun orders</td>
+<td>-</td>
+<td>Target priorities for main and secondary batteries of the player's divisions</td>
+<td>stable since 1.2.73</td>
+</tr>
+<tr>
+<td>Crews</td>
+<td>DIP crew values</td>
+<td>Much wider gap; surrender and panic by training</td>
+<td>stable since 1.2.0</td>
+</tr>
+<tr>
+<td>Prizes</td>
+<td>Base game handling</td>
+<td>Captured by the winner, with their design</td>
+<td>stable since 1.2.24</td>
+</tr>
+<tr>
+<td>Dispatches</td>
+<td>-</td>
+<td>Short reports above the ships; crews' voices</td>
+<td>stable since 1.2.54 (voices since 1.2.74); in each navy's own language: beta only (1.2.75-beta.3)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reference: Iron Admiral 1.2.78-beta.964 (DIP_GG_Fixes 1.11.2220) / stable 1.2.77.10, 17 November 2026.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Campaign, economy and politics</h2><a id="campaign-economy-and-politics" class="anchor" aria-label="Permalink: Campaign, economy and politics" href="#campaign-economy-and-politics"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>DIP 1.3.5</th>
+<th>Iron Admiral</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fog of war</td>
+<td>Base game visibility</td>
+<td>Strategic map, contact reports and identification in battle depend on reconnaissance; the AI is in the same fog</td>
+<td>stable since 1.2.31</td>
+</tr>
+<tr>
+<td>Economy</td>
+<td>DIP economy values</td>
+<td>DIP values underneath, plus inflation, credit rating, loans and savings, treasury panel (F8)</td>
+<td>stable since 1.2.16</td>
+</tr>
+<tr>
+<td>Series production</td>
+<td>-</td>
+<td>Prototype, learning curve, batches, shipyard workload</td>
+<td>stable since 1.2.16</td>
+</tr>
+<tr>
+<td>Treasury crisis</td>
+<td>-</td>
+<td>War loan, money printing or fleet cuts</td>
+<td>stable since 1.2.0</td>
+</tr>
+<tr>
+<td>Diplomacy</td>
+<td>DIP values</td>
+<td>Relations worsen faster than they improve; coalitions against a dominant power</td>
+<td>stable since 1.2.20</td>
+</tr>
+<tr>
+<td>Minor nations</td>
+<td>DIP map</td>
+<td>Historical territories restored, stronger minors, fleets pass to the conqueror</td>
+<td>stable since 1.2.0</td>
+</tr>
+<tr>
+<td>Occupied lands</td>
+<td>-</td>
+<td>Decisions province by province for player and AI; risings in occupied core provinces</td>
+<td>stable since 1.2.69 (risings since 1.2.30)</td>
+</tr>
+<tr>
+<td>Lost territory</td>
+<td>-</td>
+<td>Great powers work to win back lost provinces</td>
+<td>stable since 1.2.69</td>
+</tr>
+<tr>
+<td>Research</td>
+<td>DIP research</td>
+<td>National research profiles; technology diffusion and catch-up</td>
+<td>stable since 1.2.0 (diffusion since 1.2.69)</td>
+</tr>
+<tr>
+<td>Ship trade</td>
+<td>-</td>
+<td>Buying and selling ships (F9), refits for buyers</td>
+<td>stable since 1.2.48 (refits since 1.2.69)</td>
+</tr>
+<tr>
+<td>Settings</td>
+<td>-</td>
+<td>Every mechanic switchable in the F10 panel; problem report button</td>
+<td>stable since 1.2.22</td>
+</tr>
+<tr>
+<td>Great powers and nations</td>
+<td>Scandinavia and Byzantium as great powers</td>
+<td>Denmark (with Iceland, the Faroes, Greenland) replaces Scandinavia; Sweden is a minor with Norway until 1905; the Ottoman Empire in place of Byzantium; Panama Colombian until 1903</td>
+<td>stable since 1.2.77</td>
+</tr>
+<tr>
+<td>Starting fleets</td>
+<td>Some great powers start without ships (as in DIP)</td>
+<td>Every great power starts with a fleet; the starting crew pool follows the naval budget</td>
+<td>stable since 1.2.77</td>
+</tr>
+<tr>
+<td>Oil</td>
+<td>Fixed deposits (as in DIP)</td>
+<td>Historical oil of Romania and Galicia from 1890; optional random distribution of deposits still to be discovered</td>
+<td>stable since 1.2.77</td>
+</tr>
+<tr>
+<td>Armies</td>
+<td>Size by population, hidden budget (as in DIP)</td>
+<td>Capped by what the economy can pay; weaker far from home; army budget set by a slider in the Finances window; garrisons of occupied provinces paid from it, with their cost shown</td>
+<td>stable since 1.2.77</td>
+</tr>
+<tr>
+<td>Shipyards</td>
+<td>Dock grows by research only (as in DIP)</td>
+<td>Industrial fund: a share of revenue goes to the industry and the largest dock grows when it covers the next step</td>
+<td>stable since 1.2.77</td>
+</tr>
+<tr>
+<td>Build times</td>
+<td>Short for large ships (as in DIP)</td>
+<td>At least the historical yard times (light cruisers about two years, heavy ships 30-36 months), a quarter less in wartime; ships laid down only in a port large enough to hold them</td>
+<td>stable since 1.2.77</td>
+</tr>
+<tr>
+<td>Ports on the map</td>
+<td>-</td>
+<td>Selecting a task force rings your ports green where it fits and red where it does not</td>
+<td>stable since 1.2.77</td>
+</tr>
+<tr>
+<td>Relations</td>
+<td>No explanation (as in DIP)</td>
+<td>Monthly report lists the net change of relations with each nation and its largest causes</td>
+<td>stable since 1.2.77</td>
+</tr>
+<tr>
+<td>Wars</td>
+<td>No limit (as in DIP)</td>
+<td>An AI nation already fighting two wars declares no new war itself</td>
+<td>stable since 1.2.77</td>
+</tr>
+<tr>
+<td>Admiral command limit</td>
+<td>-</td>
+<td>12 ships until 1909, 16 from 1910, 24 from 1930; ships beyond it shoot worse and obey orders late (better crews halve both)</td>
+<td>stable since 1.2.77</td>
+</tr>
+<tr>
+<td>Control zone</td>
+<td>20-100 km by tonnage (as in DIP)</td>
+<td>Grows with the speed of the slowest ship and the shortest range in the force, up to 300 km</td>
+<td>stable since 1.2.77</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reference: Iron Admiral 1.2.78-beta.964 (DIP_GG_Fixes 1.11.2220) / stable 1.2.77.10, 17 November 2026.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Naval aviation</h2><a id="naval-aviation" class="anchor" aria-label="Permalink: Naval aviation" href="#naval-aviation"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>DIP 1.3.5</th>
+<th>Iron Admiral</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Carriers in battle</td>
+<td>Carrier hulls without working air operations</td>
+<td>Carriers launch, form up and land their air groups; torpedo bombers, dive bombers and fighters with historical air group sizes per navy and year</td>
+<td>beta only (since 1.2.78-beta.8)</td>
+</tr>
+<tr>
+<td>Air combat</td>
+<td>-</td>
+<td>Fighters escort their wave, intercept attackers and run out of ammunition; flak by calibre, with the proximity fuze from its technology</td>
+<td>beta only (since 1.2.78-beta.10)</td>
+</tr>
+<tr>
+<td>Bombs and aerial torpedoes</td>
+<td>-</td>
+<td>Historical bombs and torpedoes; hits damage hull and crew; hangar fires on carriers; torpedo runs can fail by torpedo technology</td>
+<td>beta only (since 1.2.78-beta.11)</td>
+</tr>
+<tr>
+<td>Aircraft models</td>
+<td>-</td>
+<td>National types by year at true size and in national paint; carrier models of the main classes</td>
+<td>beta only (since 1.2.78-beta.93)</td>
+</tr>
+<tr>
+<td>Carrier design</td>
+<td>Not available</td>
+<td>Own carrier designs with island, air group shown in the designer; ready historical carrier designs</td>
+<td>beta only (since 1.2.78-beta.138)</td>
+</tr>
+<tr>
+<td>Carrier strikes</td>
+<td>-</td>
+<td>Strikes follow each new sighting of the enemy; every carrier launches; sinkings and hits are credited to the carrier</td>
+<td>beta only (since 1.2.78-beta.361)</td>
+</tr>
+<tr>
+<td>Cost of carriers</td>
+<td>Base game cost</td>
+<td>3 times the build cost, 5 times the upkeep</td>
+<td>beta only (since 1.2.78-beta.165)</td>
+</tr>
+<tr>
+<td>Carriers on the map</td>
+<td>-</td>
+<td>Carrier strikes on enemy forces and ports within the air group's radius</td>
+<td>beta only (since 1.2.78-beta.179)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reference: Iron Admiral 1.2.78-beta.964 (DIP_GG_Fixes 1.11.2220) / stable 1.2.77.10, 17 November 2026.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Submarines and mines</h2><a id="submarines-and-mines" class="anchor" aria-label="Permalink: Submarines and mines" href="#submarines-and-mines"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>DIP 1.3.5</th>
+<th>Iron Admiral</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Submarines</td>
+<td>Abstract campaign submarines only</td>
+<td>Submarine designer (submarine hulls, tubes, deck guns); historical submarine and anti-submarine data; submarines in battle as a test feature</td>
+<td>beta only, experimental switches (since 1.2.78-beta.41)</td>
+</tr>
+<tr>
+<td>Mines</td>
+<td>-</td>
+<td>Minefields in the campaign, mine technologies (added to older saves), minelayers</td>
+<td>beta only (since 1.2.78-beta.188)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reference: Iron Admiral 1.2.78-beta.964 (DIP_GG_Fixes 1.11.2220) / stable 1.2.77.10, 17 November 2026.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Armour and survivability</h2><a id="armour-and-survivability" class="anchor" aria-label="Permalink: Armour and survivability" href="#armour-and-survivability"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>DIP 1.3.5</th>
+<th>Iron Admiral</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Layered armour</td>
+<td>Several plates added together with a multiplier</td>
+<td>Each plate resists on its own; a thin outer plate strips the cap of an AP shell; the fuze can burst the shell between plates</td>
+<td>beta only (since 1.2.78-beta.265)</td>
+</tr>
+<tr>
+<td>Citadel</td>
+<td>-</td>
+<td>The citadel follows the length of the belt; the designer warns when the vitals are not covered</td>
+<td>beta only (since 1.2.78-beta.289)</td>
+</tr>
+<tr>
+<td>Upper works</td>
+<td>One value for all ships</td>
+<td>Upper works armour by ship type; HE against turrets judged by the plate</td>
+<td>beta only (since 1.2.78-beta.176)</td>
+</tr>
+<tr>
+<td>Capsizing</td>
+<td>Base game</td>
+<td>Battleships capsize more readily after heavy flooding</td>
+<td>beta only (since 1.2.78-beta.169)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reference: Iron Admiral 1.2.78-beta.964 (DIP_GG_Fixes 1.11.2220) / stable 1.2.77.10, 17 November 2026.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Battle presentation and weather</h2><a id="battle-presentation-and-weather" class="anchor" aria-label="Permalink: Battle presentation and weather" href="#battle-presentation-and-weather"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>DIP 1.3.5</th>
+<th>Iron Admiral</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Orders</td>
+<td>Base game panel</td>
+<td>Orders as icons above the bottom bar, with division and squadron cards</td>
+<td>beta only (since 1.2.78-beta.170)</td>
+</tr>
+<tr>
+<td>Weather</td>
+<td>Base game weather</td>
+<td>Weather by the latitude and season of the battle, from an atlas; storms, haze and sun breaks</td>
+<td>beta only (since 1.2.78-beta.40)</td>
+</tr>
+<tr>
+<td>Sea</td>
+<td>Base game sea</td>
+<td>Ships ride the waves; spray and green water on the sides and upper works, by the force of the impact</td>
+<td>beta only (since 1.2.78-beta.324)</td>
+</tr>
+<tr>
+<td>Ships</td>
+<td>Base game look</td>
+<td>Weathered steel, rust that grows with time at sea since the last port call, navy-specific paint; funnel smoke by engine, power, speed and wind</td>
+<td>beta only (since 1.2.78-beta.312)</td>
+</tr>
+<tr>
+<td>Screenshots</td>
+<td>-</td>
+<td>Close-up and aircraft-view screenshots from the F10 panel</td>
+<td>beta only (since 1.2.78-beta.277)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reference: Iron Admiral 1.2.78-beta.964 (DIP_GG_Fixes 1.11.2220) / stable 1.2.77.10, 17 November 2026.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Campaign additions in the beta</h2><a id="campaign-additions-in-the-beta" class="anchor" aria-label="Permalink: Campaign additions in the beta" href="#campaign-additions-in-the-beta"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>DIP 1.3.5</th>
+<th>Iron Admiral</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Peace treaties</td>
+<td>Wars often went on after peace</td>
+<td>Peace treaties hold for 5 years; breaking one costs the breaker</td>
+<td>beta only (since 1.2.78-beta.63)</td>
+</tr>
+<tr>
+<td>Diplomacy</td>
+<td>DIP values</td>
+<td>Alliances that last, a balance of power (nations take the weaker side), memory kept in the save; allies help a land offensive only when they are at war with the defender</td>
+<td>beta only (since 1.2.78-beta.243)</td>
+</tr>
+<tr>
+<td>Naval treaties</td>
+<td>-</td>
+<td>Battleship limits and treaties, also for ships ordered abroad</td>
+<td>beta only (since 1.2.78-beta.184)</td>
+</tr>
+<tr>
+<td>Ships built abroad</td>
+<td>-</td>
+<td>Foreign orders follow the buyer's treaty limits and are marked in the builder's fleet</td>
+<td>beta only (since 1.2.78-beta.360)</td>
+</tr>
+<tr>
+<td>AI designs</td>
+<td>Generated every turn</td>
+<td>AI picks from a library of historical and community designs on its own hulls and research</td>
+<td>beta only (since 1.2.78-beta.222)</td>
+</tr>
+<tr>
+<td>Task forces</td>
+<td>Base game orders</td>
+<td>Return to port, fleet operations, names; AI forces gather before they attack</td>
+<td>beta only (since 1.2.78-beta.132)</td>
+</tr>
+<tr>
+<td>Bailouts</td>
+<td>Base game</td>
+<td>Every further bailout costs more naval prestige</td>
+<td>beta only (since 1.2.78-beta.299)</td>
+</tr>
+</tbody>
+</table>
+<p><em>Reference: Iron Admiral 1.2.78-beta.964 (DIP_GG_Fixes 1.11.2220) / stable 1.2.77.10, 17 November 2026.</em></p>
+<div class="markdown-heading"><h2 class="heading-element">Sources</h2><a id="sources" class="anchor" aria-label="Permalink: Sources" href="#sources"><span aria-hidden="true" class="octicon octicon-link"></span></a></div>
+<p>The DIP side comes from a file-by-file comparison of DIP 1.3.5 with the base game data and from test battles with DIP values. The Iron Admiral side comes from the <a href="Changelog-EN.html">changelog</a> and the <a href="In-game-help.html">in-game help</a>, where every changed combat value has its historical source.</p>
+</main></div></body></html>
