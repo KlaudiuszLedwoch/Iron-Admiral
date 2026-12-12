@@ -6,7 +6,7 @@
 
 Enemy flotillas charge your battle line with torpedoes. Carriers send out strikes and scouts. Fleets on the map hide in the fog of war. Every ship is built in classes and paid for in an economy with inflation and credit. And every feature has its own switch in the F10 panel.
 
-[Download (Releases)](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) | [Nexus Mods](https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66) | [Wiki](https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki) | [Discord](https://discord.gg/EgKHjQ5DB)
+[Download (Releases)](https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases) | [Nexus Mods](https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66) | [Wiki](https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki) ([web version](https://klaudiuszledwoch.github.io/Iron-Admiral/wiki/)) | [Discord](https://discord.gg/EgKHjQ5DB)
 
 ## Iron Admiral Battle AI
 - **Torpedo attacks** - torpedo boats, destroyers and light cruisers charge capital ships to get into torpedo range, pull back when empty or hit, and return if they carry reloads.
