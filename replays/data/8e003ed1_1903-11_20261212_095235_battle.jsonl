@@ -1,0 +1,138 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"TB Fawn (Truxton (Oct. 1901)) [usa]","type":"tb","nation":"usa","player":true,"tons":700},{"id":1,"name":"TB Fort Morgan (Truxton (Oct. 1901)) [usa]","type":"tb","nation":"usa","player":true,"tons":700},{"id":2,"name":"DD Sirocco (Le Hardi) [france]","type":"dd","nation":"france","player":false,"tons":696},{"id":3,"name":"TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france]","type":"tb","nation":"france","player":false,"tons":700}]}
+{"t":0.0,"s":[[0,7141,-5869,290,0.0,0,"a"],[1,7580,-6028,285,0.0,0,"a"],[2,2802,7363,255,0.0,0,"a"],[3,3518,8370,258,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"target","msg":"DD Sirocco (Le Hardi) [france]: no visible capital target"}
+{"t":0.0,"ev":"ai","k":"target","msg":"TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france]: no visible capital target"}
+{"t":5.0,"s":[[0,6687,-4054,288,15.8,0,"a"],[1,7280,-4243,288,12.7,0,"a"],[2,5890,-3191,258,18.2,0,"a"],[3,7327,-2497,256,7.8,0,"a"]]}
+{"t":10.1,"s":[[0,6564,-4013,289,10.6,0,"a"],[1,7181,-4212,288,8.5,0,"a"],[2,5743,-3217,263,12.3,0,"a"],[3,7261,-2517,251,5.8,0,"a"]]}
+{"t":14.4,"ev":"ai","k":"target","msg":"[SideCheck] TB Fawn (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":14.4,"ev":"ai","k":"target","msg":"[SideCheck] TB Fawn (Truxton (Oct. 1901)) [usa] enemies (51 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":14.4,"ev":"ai","k":"target","msg":"[SideCheck] TB Fawn (Truxton (Oct. 1901)) [usa] enemies (51 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":14.6,"ev":"ai","k":"target","msg":"[SideCheck] DD Sirocco (Le Hardi) [france] enemies (102 mm): the game's own target TB Fawn (Truxton (Oct. 1901)) [usa] is on her port - OPPOSITE (so far 3 match, 1 opposite)"}
+{"t":14.8,"ev":"ai","k":"target","msg":"[SideCheck] TR Refuge (Le Mars) [france] enemies (102 mm): the game's own target TB Fawn (Truxton (Oct. 1901)) [usa] is on her port - OPPOSITE (so far 3 match, 2 opposite)"}
+{"t":14.9,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 4 match, 2 opposite)"}
+{"t":14.9,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (51 mm): the game's own target TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] is on her starboard - matches (so far 5 match, 2 opposite)"}
+{"t":14.9,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (51 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 6 match, 2 opposite)"}
+{"t":14.9,"ev":"ai","k":"target","msg":"TB Fort Morgan (Truxton (Oct. 1901)) [usa] secondary guns (51 mm): target TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] (tb, dmg 0.00) instead of DD Sirocco (Le Hardi) [france] [1 changes]"}
+{"t":14.9,"ev":"ai","k":"target","msg":"TB Fort Morgan (Truxton (Oct. 1901)) [usa] secondary guns (51 mm): target TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] (tb, dmg 0.00) instead of DD Sirocco (Le Hardi) [france] [2 changes]"}
+{"t":15.1,"ev":"ai","k":"target","msg":"[SideCheck] TR Le Mars (Le Mars) [france] enemies (102 mm): the game's own target TB Fawn (Truxton (Oct. 1901)) [usa] is on her port - OPPOSITE (so far 6 match, 3 opposite)"}
+{"t":15.1,"ev":"ai","k":"target","msg":"[SideCheck] TR Esturgeon (Le Mars) [france] enemies (102 mm): the game's own target TB Fawn (Truxton (Oct. 1901)) [usa] is on her port - OPPOSITE (so far 6 match, 4 opposite)"}
+{"t":15.2,"s":[[0,6444,-3972,289,15.8,0,"a"],[1,7084,-4180,288,12.6,0,"a"],[2,5596,-3226,271,18.2,0,"a"],[3,7190,-2546,244,9.6,0,"a"]]}
+{"t":15.4,"ev":"ai","k":"target","msg":"[SideCheck] TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] enemies (127 mm): the game's own target TB Fawn (Truxton (Oct. 1901)) [usa] is on her port - OPPOSITE (so far 6 match, 5 opposite)"}
+{"t":15.4,"ev":"ai","k":"target","msg":"[SideCheck] TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] enemies (51 mm): the game's own target TB Fawn (Truxton (Oct. 1901)) [usa] is on her port - OPPOSITE (so far 6 match, 6 opposite)"}
+{"t":15.4,"ev":"ai","k":"target","msg":"[SideCheck] TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] enemies (51 mm): the game's own target TB Fawn (Truxton (Oct. 1901)) [usa] is on her port - OPPOSITE (so far 6 match, 7 opposite)"}
+{"t":15.4,"ev":"ai","k":"target","msg":"TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] secondary guns (51 mm): target TB Fawn (Truxton (Oct. 1901)) [usa] (tb, dmg 0.00) instead of TB Fort Morgan (Truxton (Oct. 1901)) [usa] [3 changes]"}
+{"t":20.3,"s":[[0,6326,-3931,289,10.1,0,"a"],[1,6990,-4149,288,8.1,0,"a"],[2,5454,-3211,280,11.6,0,"a"],[3,7122,-2583,240,6.3,0,"a"]]}
+{"t":20.8,"ev":"ai","k":"target","msg":"TR Esturgeon (Le Mars) [france] main guns (102 mm): target TB Fort Morgan (Truxton (Oct. 1901)) [usa] (tb, dmg 0.00) instead of TB Fawn (Truxton (Oct. 1901)) [usa] [4 changes]"}
+{"t":25.4,"s":[[0,6207,-3891,287,14.5,0,"a"],[1,6894,-4118,288,11.6,0,"a"],[2,5315,-3174,289,16.6,0,"a"],[3,7050,-2627,239,10.0,0,"a"]]}
+{"t":26.2,"ev":"ai","k":"target","msg":"TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] secondary guns (51 mm): target TB Fort Morgan (Truxton (Oct. 1901)) [usa] (tb, dmg 0.00) instead of TB Fawn (Truxton (Oct. 1901)) [usa] [5 changes]"}
+{"t":26.2,"ev":"ai","k":"target","msg":"TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] secondary guns (51 mm): target TB Fort Morgan (Truxton (Oct. 1901)) [usa] (tb, dmg 0.00) instead of TB Fawn (Truxton (Oct. 1901)) [usa] [6 changes]"}
+{"t":30.4,"s":[[0,6089,-3860,283,15.2,0,"a"],[1,6801,-4088,288,12.1,0,"a"],[2,5185,-3121,296,17.5,0,"a"],[3,6977,-2668,242,10.4,0,"a"]]}
+{"t":35.5,"s":[[0,5975,-3839,279,9.2,0,"a"],[1,6713,-4060,287,7.3,0,"a"],[2,5068,-3055,302,10.7,0,"a"],[3,6906,-2700,249,6.2,0,"a"]]}
+{"t":36.0,"ev":"ai","k":"target","msg":"TR Le Mars (Le Mars) [france] main guns (102 mm): target TB Fort Morgan (Truxton (Oct. 1901)) [usa] (tb, dmg 0.00) instead of TB Fawn (Truxton (Oct. 1901)) [usa] [7 changes]"}
+{"t":40.5,"s":[[0,5858,-3824,277,13.5,0,"a"],[1,6622,-4033,286,10.8,0,"a"],[2,4955,-2977,308,15.6,0,"a"],[3,6829,-2726,254,9.5,0,"a"]]}
+{"t":45.6,"s":[[0,5740,-3808,278,15.2,0,"a"],[1,6531,-4008,285,12.1,0,"a"],[2,4852,-2890,312,17.2,0,"a"],[3,6747,-2747,256,11.1,0,"a"]]}
+{"t":50.6,"s":[[0,5624,-3789,281,18.6,0,"a"],[1,6439,-3985,284,14.9,0,"a"],[2,4758,-2797,317,21.0,0,"a"],[3,6660,-2769,255,14.3,0,"a"]]}
+{"t":55.7,"s":[[0,5509,-3764,283,15.7,0,"a"],[1,6348,-3962,283,12.5,0,"a"],[2,4671,-2697,321,17.5,0,"a"],[3,6573,-2792,256,11.9,0,"a"]]}
+{"t":55.8,"ev":"ai","k":"target","msg":"TB Fawn (Truxton (Oct. 1901)) [usa] main guns (127 mm): target TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] (tb, dmg 0.00) instead of DD Sirocco (Le Hardi) [france] [8 changes]"}
+{"t":56.0,"ev":"ai","k":"target","msg":"TB Fort Morgan (Truxton (Oct. 1901)) [usa] main guns (127 mm): target TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] (tb, dmg 0.00) instead of DD Sirocco (Le Hardi) [france] [9 changes]"}
+{"t":56.8,"ev":"ai","k":"target","msg":"[SideCheck] TR Armide (Le Mars) [france] enemies (102 mm): the game's own target TB Fawn (Truxton (Oct. 1901)) [usa] is on her port - OPPOSITE (so far 6 match, 8 opposite)"}
+{"t":60.8,"s":[[0,5394,-3735,285,17.5,0,"a"],[1,6255,-3940,283,14.0,0,"a"],[2,4591,-2594,324,19.2,0,"a"],[3,6485,-2812,259,13.2,0,"a"]]}
+{"t":61.0,"ev":"ai","k":"target","msg":"TR Refuge (Le Mars) [france] main guns (102 mm): target TB Fort Morgan (Truxton (Oct. 1901)) [usa] (tb, dmg 0.00) instead of TB Fawn (Truxton (Oct. 1901)) [usa] [10 changes]"}
+{"t":65.9,"s":[[0,5280,-3701,287,14.3,0,"a"],[1,6163,-3918,284,11.4,0,"a"],[2,4517,-2487,327,15.6,0,"a"],[3,6397,-2826,262,10.7,0,"a"]]}
+{"t":70.9,"s":[[0,5167,-3665,289,14.3,0,"a"],[1,6070,-3896,284,11.5,0,"a"],[2,4449,-2377,329,15.6,0,"a"],[3,6310,-2835,266,10.6,0,"a"]]}
+{"t":76.0,"s":[[0,5055,-3625,290,19.8,0,"a"],[1,5978,-3873,284,15.9,0,"a"],[2,4386,-2264,332,21.6,0,"a"],[3,6223,-2839,269,14.5,0,"a"]]}
+{"t":79.0,"ev":"ai","k":"target","msg":"player order: TB Fawn (Truxton (Oct. 1901)) [usa] secondary guns fire at TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":79.0,"ev":"ai","k":"target","msg":"player order: TB Fort Morgan (Truxton (Oct. 1901)) [usa] secondary guns fire at TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] - the mod's target selection leaves them alone until the target is sunk or surrend"}
+{"t":81.0,"s":[[0,4947,-3584,292,13.2,0,"a"],[1,5889,-3849,285,10.6,0,"a"],[2,4328,-2152,334,14.4,0,"a"],[3,6139,-2837,273,9.6,0,"a"]]}
+{"t":86.0,"s":[[0,4840,-3539,294,13.4,0,"a"],[1,5797,-3825,285,10.9,0,"a"],[2,4272,-2035,335,14.9,0,"a"],[3,6053,-2829,277,9.9,0,"a"]]}
+{"t":91.1,"s":[[0,4736,-3490,296,9.7,0,"a"],[1,5706,-3800,286,8.0,0,"a"],[2,4219,-1916,337,11.1,0,"a"],[3,5969,-2815,281,7.2,0,"a"]]}
+{"t":96.3,"s":[[0,4634,-3438,298,11.2,0,"a"],[1,5612,-3772,287,9.6,0,"a"],[2,4167,-1792,338,13.2,0,"a"],[3,5885,-2794,286,8.5,0,"a"]]}
+{"t":101.3,"s":[[0,4539,-3387,300,12.6,0,"a"],[1,5521,-3744,288,11.3,0,"a"],[2,4119,-1670,339,15.4,0,"a"],[3,5805,-2768,290,9.8,0,"a"]]}
+{"t":106.4,"s":[[0,4448,-3334,301,11.8,0,"a"],[1,5430,-3715,288,10.6,0,"a"],[2,4074,-1548,340,14.7,0,"a"],[3,5729,-2737,294,9.2,0,"a"]]}
+{"t":111.4,"s":[[0,4360,-3280,302,11.1,0,"a"],[1,5343,-3685,289,9.9,0,"a"],[2,4031,-1425,341,14.0,0,"a"],[3,5656,-2701,298,8.6,0,"a"]]}
+{"t":112.3,"ev":"ai","k":"target","msg":"player order: TB Fawn (Truxton (Oct. 1901)) [usa] all guns fire at TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":116.4,"s":[[0,4277,-3228,302,12.0,0,"a"],[1,5261,-3654,291,11.0,0,"a"],[2,3990,-1307,341,15.5,0,"a"],[3,5591,-2663,302,9.3,0,"a"]]}
+{"t":121.4,"s":[[0,4190,-3178,299,12.2,0,"a"],[1,5175,-3619,294,11.4,0,"a"],[2,3947,-1183,341,15.9,0,"a"],[3,5528,-2618,306,9.4,0,"a"]]}
+{"t":126.4,"s":[[0,4101,-3137,291,12.0,0,"a"],[1,5090,-3578,298,11.6,0,"a"],[2,3906,-1059,341,16.1,0,"a"],[3,5468,-2571,309,9.2,0,"a"]]}
+{"t":131.5,"s":[[0,4007,-3111,280,12.0,0,"a"],[1,5008,-3529,304,11.7,0,"a"],[2,3864,-934,342,16.2,0,"a"],[3,5412,-2521,313,9.2,0,"a"]]}
+{"t":136.5,"s":[[0,3910,-3104,268,10.8,0,"a"],[1,4931,-3472,309,10.8,0,"a"],[2,3822,-808,342,15.0,0,"a"],[3,5361,-2468,316,8.2,0,"a"]]}
+{"t":140.5,"ev":"ai","k":"target","msg":"TB Fort Morgan (Truxton (Oct. 1901)) [usa] main guns (127 mm): target DD Sirocco (Le Hardi) [france] (dd, dmg 0.00) instead of TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] [11 changes]"}
+{"t":140.5,"ev":"ai","k":"target","msg":"player order: TB Fort Morgan (Truxton (Oct. 1901)) [usa] - TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] is out of the fight, the mod picks targets again"}
+{"t":140.5,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (51 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 7 match, 8 opposite)"}
+{"t":140.5,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (51 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 8 match, 8 opposite)"}
+{"t":140.5,"ev":"ai","k":"target","msg":"TR Armide (Le Mars) [france] main guns (102 mm): target TB Fort Morgan (Truxton (Oct. 1901)) [usa] (tb, dmg 0.00) instead of TB Fawn (Truxton (Oct. 1901)) [usa] [12 changes]"}
+{"t":141.6,"ev":"sunk","id":3}
+{"t":141.6,"s":[[0,3818,-3118,255,11.7,0,"a"],[1,4862,-3409,314,11.7,0,"a"],[2,3781,-684,342,16.4,0,"a"],[3,5315,-2416,318,8.4,0,"x"]]}
+{"t":141.7,"ev":"ai","k":"target","msg":"player order: TB Fawn (Truxton (Oct. 1901)) [usa] - TB Truxton (Oct. 1901) T-3 (Truxton (Oct. 1901)) [france] is out of the fight, the mod picks targets again"}
+{"t":141.7,"ev":"ai","k":"target","msg":"[SideCheck] TB Fawn (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 9 match, 8 opposite)"}
+{"t":141.7,"ev":"ai","k":"target","msg":"[SideCheck] TB Fawn (Truxton (Oct. 1901)) [usa] enemies (51 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 10 match, 8 opposite)"}
+{"t":141.7,"ev":"ai","k":"target","msg":"[SideCheck] TB Fawn (Truxton (Oct. 1901)) [usa] enemies (51 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 11 match, 8 opposite)"}
+{"t":146.1,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for france: enemy combat tonnage 1400 t vs own 696 t, 1 torpedo craft vs 0 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":146.1,"ev":"ai","k":"withdraw","msg":"DD Sirocco (Le Hardi) [france] (dd): enemy force too strong and too few torpedo craft for a massed attack - withdraws (can get away: faster than every visible enemy (11.2 vs 5.4))"}
+{"t":146.1,"ev":"ai","k":"withdraw","msg":"DD Sirocco (Le Hardi) [france]: withdrawing - outmatched"}
+{"t":146.1,"ev":"ai","k":"scatter","msg":"france: lost 50% of its force without an answer - 1 division(s) scatter on separate bearings"}
+{"t":146.1,"ev":"ai","k":"scatter","msg":"TR Le Mars (Le Mars) [france]: scattering - heavy losses without an answer"}
+{"t":146.1,"ev":"ai","k":"scatter","msg":"TR Armide (Le Mars) [france]: scattering - heavy losses without an answer"}
+{"t":146.6,"s":[[0,3731,-3152,243,11.2,0,"a"],[1,4797,-3342,318,11.3,0,"a"],[2,3740,-559,342,16.0,0,"a"],[3,5271,-2367,318,7.9,0,"x"]]}
+{"t":150.1,"ev":"ai","k":"smoke","msg":"DD Sirocco (Le Hardi) [france]: 1 ship(s) lay a smoke screen"}
+{"t":150.1,"ev":"ai","k":"target","msg":"DD Sirocco (Le Hardi) [france]: no visible capital target"}
+{"t":151.6,"s":[[0,3656,-3203,230,10.7,0,"a"],[1,4736,-3273,319,10.9,0,"a"],[2,3700,-433,343,15.6,0,"a"],[3,5231,-2323,318,7.2,0,"x"]]}
+{"t":154.8,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 12 match, 8 opposite)"}
+{"t":156.6,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 13 match, 8 opposite)"}
+{"t":156.6,"s":[[0,3594,-3268,218,10.9,0,"a"],[1,4674,-3205,315,11.1,0,"a"],[2,3660,-307,341,16.0,0,"a"],[3,5194,-2282,318,6.7,0,"x"]]}
+{"t":158.4,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 14 match, 8 opposite)"}
+{"t":160.6,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 15 match, 8 opposite)"}
+{"t":161.6,"s":[[0,3546,-3342,209,10.7,0,"a"],[1,4607,-3144,309,11.1,0,"a"],[2,3614,-186,336,15.9,0,"a"],[3,5163,-2248,318,5.6,0,"x"]]}
+{"t":162.8,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 16 match, 8 opposite)"}
+{"t":164.8,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 17 match, 8 opposite)"}
+{"t":166.6,"s":[[0,3508,-3420,204,10.6,0,"a"],[1,4532,-3094,298,11.0,0,"a"],[2,3553,-73,327,15.7,0,"a"],[3,5140,-2222,319,4.3,0,"x"]]}
+{"t":166.7,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 18 match, 8 opposite)"}
+{"t":168.9,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 19 match, 8 opposite)"}
+{"t":171.1,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 20 match, 8 opposite)"}
+{"t":171.6,"s":[[0,3475,-3498,203,10.3,0,"a"],[1,4450,-3059,287,10.9,0,"a"],[2,3472,25,314,15.4,0,"a"],[3,5124,-2205,320,2.9,0,"x"]]}
+{"t":173.0,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 21 match, 8 opposite)"}
+{"t":175.0,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 22 match, 8 opposite)"}
+{"t":176.7,"s":[[0,3442,-3575,205,10.2,0,"a"],[1,4363,-3040,278,10.9,0,"a"],[2,3373,100,301,15.3,0,"a"],[3,5118,-2198,321,1.1,0,"x"]]}
+{"t":177.2,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 23 match, 8 opposite)"}
+{"t":179.2,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 24 match, 8 opposite)"}
+{"t":181.0,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 25 match, 8 opposite)"}
+{"t":181.7,"s":[[0,3407,-3649,207,10.0,0,"a"],[1,4275,-3035,270,10.8,0,"a"],[2,3261,150,287,15.0,0,"a"],[3,5115,-2195,322,0.5,0,"x"]]}
+{"t":183.1,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 26 match, 8 opposite)"}
+{"t":184.9,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 27 match, 8 opposite)"}
+{"t":186.7,"s":[[0,3370,-3722,208,9.5,0,"a"],[1,4187,-3041,262,10.3,0,"a"],[2,3142,173,274,14.3,0,"a"],[3,5114,-2194,323,0.3,0,"x"]]}
+{"t":187.0,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 28 match, 8 opposite)"}
+{"t":189.2,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 29 match, 8 opposite)"}
+{"t":191.1,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 30 match, 8 opposite)"}
+{"t":191.7,"s":[[0,3331,-3791,210,9.6,0,"a"],[1,4102,-3059,254,10.5,0,"a"],[2,3022,168,261,14.4,0,"a"],[3,5113,-2193,325,0.1,0,"x"]]}
+{"t":193.2,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 31 match, 8 opposite)"}
+{"t":195.2,"ev":"ai","k":"target","msg":"[SideCheck] TB Fort Morgan (Truxton (Oct. 1901)) [usa] enemies (127 mm): the game's own target DD Sirocco (Le Hardi) [france] is on her starboard - matches (so far 32 match, 8 opposite)"}
+{"t":196.8,"s":[[0,3292,-3859,211,9.7,0,"a"],[1,4020,-3087,247,10.8,0,"a"],[2,2909,136,248,14.7,0,"a"],[3,5113,-2193,328,0.0,0,"x"]]}
+{"t":201.8,"s":[[0,3252,-3924,212,9.2,0,"a"],[1,3943,-3124,241,10.4,0,"a"],[2,2807,83,237,14.0,0,"a"],[3,5113,-2193,331,0.0,0,"x"]]}
+{"t":206.8,"s":[[0,3211,-3988,213,9.1,0,"a"],[1,3871,-3169,236,10.3,0,"a"],[2,2716,13,228,13.8,0,"a"],[3,5113,-2193,334,0.0,0,"x"]]}
+{"t":211.8,"s":[[0,3171,-4049,214,8.8,0,"a"],[1,3803,-3219,231,10.1,0,"a"],[2,2638,-68,220,13.5,0,"a"],[3,5113,-2193,338,0.0,0,"x"]]}
+{"t":216.8,"s":[[0,3130,-4109,215,8.9,0,"a"],[1,3740,-3274,227,10.3,0,"a"],[2,2573,-158,212,13.8,0,"a"],[3,5113,-2193,343,0.0,0,"x"]]}
+{"t":221.8,"s":[[0,3090,-4167,215,8.6,0,"a"],[1,3682,-3333,223,10.1,0,"a"],[2,2519,-256,206,13.7,0,"a"],[3,5113,-2193,348,0.0,0,"x"]]}
+{"t":226.8,"s":[[0,3051,-4224,214,8.4,0,"a"],[1,3628,-3395,219,10.0,0,"a"],[2,2474,-358,201,13.6,0,"a"],[3,5113,-2193,353,0.0,0,"x"]]}
+{"t":231.8,"s":[[0,3015,-4281,212,8.9,0,"a"],[1,3579,-3460,216,10.8,0,"a"],[2,2439,-465,196,14.9,0,"a"],[3,5113,-2193,360,0.0,0,"x"]]}
+{"t":236.9,"s":[[0,2980,-4338,211,7.9,0,"a"],[1,3533,-3527,213,9.8,0,"a"],[2,2411,-574,192,13.6,0,"a"],[3,5113,-2193,7,0.0,0,"x"]]}
+{"t":241.9,"s":[[0,2949,-4394,209,7.9,0,"a"],[1,3491,-3595,211,9.8,0,"a"],[2,2391,-685,189,13.8,0,"a"],[3,5113,-2193,15,0.0,0,"x"]]}
+{"t":246.9,"s":[[0,2919,-4450,208,7.7,0,"a"],[1,3451,-3664,209,9.7,0,"a"],[2,2377,-797,186,13.8,0,"a"],[3,5113,-2193,23,0.0,0,"x"]]}
+{"t":251.9,"s":[[0,2891,-4505,207,7.4,0,"a"],[1,3412,-3733,211,9.5,0,"a"],[2,2369,-910,183,13.7,0,"a"],[3,5113,-2193,32,0.0,0,"x"]]}
+{"t":256.9,"s":[[0,2864,-4559,208,7.3,0,"a"],[1,3371,-3800,212,9.5,0,"a"],[2,2365,-1023,181,13.9,0,"a"],[3,5113,-2193,43,0.0,0,"x"]]}
+{"t":261.9,"s":[[0,2836,-4611,209,7.1,0,"a"],[1,3330,-3865,213,9.4,0,"a"],[2,2366,-1136,179,13.8,0,"a"],[3,5113,-2193,55,0.0,0,"x"]]}
+{"t":266.9,"s":[[0,2809,-4662,209,6.9,0,"a"],[1,3288,-3930,213,9.4,0,"a"],[2,2370,-1250,177,13.9,0,"a"],[3,5113,-2193,68,0.0,0,"x"]]}
+{"t":271.9,"s":[[0,2783,-4710,209,6.8,0,"a"],[1,3246,-3993,213,9.3,0,"a"],[2,2377,-1364,176,13.9,0,"a"],[3,5113,-2193,85,0.0,0,"x"]]}
+{"t":277.0,"s":[[0,2757,-4758,209,6.6,0,"a"],[1,3205,-4057,213,9.1,0,"a"],[2,2386,-1477,175,13.8,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":282.0,"s":[[0,2731,-4805,209,6.5,0,"a"],[1,3165,-4120,213,9.3,0,"a"],[2,2397,-1591,174,14.2,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":287.0,"s":[[0,2706,-4850,210,6.2,0,"a"],[1,3125,-4182,212,9.0,0,"a"],[2,2408,-1705,174,14.0,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":292.0,"s":[[0,2682,-4893,210,6.2,0,"a"],[1,3085,-4245,212,9.2,0,"a"],[2,2419,-1820,175,14.5,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":297.0,"s":[[0,2659,-4936,210,5.9,0,"a"],[1,3047,-4307,212,8.9,0,"a"],[2,2427,-1935,178,14.0,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":302.0,"s":[[0,2636,-4977,210,5.6,0,"a"],[1,3009,-4368,212,8.7,0,"a"],[2,2426,-2050,183,14.0,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":307.1,"s":[[0,2614,-5017,210,5.5,0,"a"],[1,2971,-4429,211,8.7,0,"a"],[2,2417,-2165,187,14.0,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":312.1,"s":[[0,2593,-5055,210,5.3,0,"a"],[1,2934,-4489,211,8.5,0,"a"],[2,2400,-2279,190,14.0,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":317.1,"s":[[0,2572,-5092,210,5.3,0,"a"],[1,2898,-4550,211,8.8,0,"a"],[2,2376,-2392,193,14.5,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":322.1,"s":[[0,2552,-5128,210,5.6,0,"a"],[1,2863,-4609,211,9.6,0,"a"],[2,2346,-2505,196,16.2,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":327.1,"s":[[0,2533,-5162,210,4.5,0,"a"],[1,2829,-4667,211,7.7,0,"a"],[2,2311,-2615,198,13.6,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":327.2,"ev":"ai","k":"target","msg":"TR Refuge (Le Mars) [france] main guns (102 mm): target TB Fawn (Truxton (Oct. 1901)) [usa] (tb, dmg 0.08) instead of TB Fort Morgan (Truxton (Oct. 1901)) [usa] [13 changes]"}
+{"t":332.1,"s":[[0,2515,-5194,210,4.3,0,"a"],[1,2796,-4723,211,7.9,0,"a"],[2,2272,-2726,200,14.1,0,"a"],[3,5113,-2193,98,0.0,0,"x"]]}
+{"t":337.0,"ev":"end"}
