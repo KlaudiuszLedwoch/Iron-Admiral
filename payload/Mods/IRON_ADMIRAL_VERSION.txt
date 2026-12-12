@@ -1,4 +1,4 @@
-1.2.78-beta.976
-DIP_GG_Fixes 1.11.2233
-2026-12-12 21:07
-Synthetic oil
+1.2.78-beta.977
+DIP_GG_Fixes 1.11.2234
+2026-12-12 21:29
+Synthetic oil diagnostics
