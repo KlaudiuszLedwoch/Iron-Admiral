@@ -1,4 +1,4 @@
-1.2.78-beta.974
-DIP_GG_Fixes 1.11.2231
-2026-12-12 17:45
-Fuel help and guide
+1.2.78-beta.975
+DIP_GG_Fixes 1.11.2232
+2026-12-12 19:43
+Battle performance fixes
