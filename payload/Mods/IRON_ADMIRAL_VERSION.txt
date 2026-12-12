@@ -1,4 +1,4 @@
-1.2.78-beta.966
-DIP_GG_Fixes 1.11.2222
-2026-12-12 12:51
-Barrel length counts
+1.2.78-beta.967
+DIP_GG_Fixes 1.11.2223
+2026-12-12 13:06
+Fuel import routes
