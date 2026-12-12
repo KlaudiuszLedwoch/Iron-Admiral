@@ -1,4 +1,4 @@
-1.2.78-beta.968
-DIP_GG_Fixes 1.11.2225
-2026-12-12 13:23
-Fuel supply and prices
+1.2.78-beta.969
+DIP_GG_Fixes 1.11.2226
+2026-12-12 13:41
+Coalfields count
