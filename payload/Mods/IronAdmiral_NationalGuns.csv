@@ -49,3 +49,55 @@ usa,14.0,3,1914,635.0,792,1.5,navweaps WNUS_14-45_mk1,Marks 1-5 (New York Nevada
 britain,14.0,3,1915,719,762,2.0,navweaps WNBR_14-45_mk1,Mark I (HMS Canada ex Almirante Latorre); APC Mk Ia
 usa,14.0,4,1935,680.4,823,1.75,navweaps WNUS_14-50_mk11,Mark 7/11 (New Mexico Tennessee); AP Mk 16; Mk 11 ca 1940
 britain,18.0,3,1917,1506,683,1.0,navweaps WNBR_18-40_mk1,Mark I (Furious; monitors 0.25-0.38 rpm); super charge 738 m/s
+france,12.0,3,1911,435.5,780,2,navweaps WNFR_12-45_m1906,Model 1906 (Danton) APC M1906; M1906-1910 (Courbet) 428.35 kg 783 m/s skipped - same key
+france,13.4,3,1915,540,794,2,navweaps WNFR_134-45_m1912,Model 1912 (Bretagne Normandie); APC M1912; M1912-1921 554 kg 780 m/s skipped - same key; page about 2 rpm (cycle 28-35 s)
+france,15.0,5,1941,884,830,1.65,navweaps WNFR_15-45_m1935,Models 1935/1936 (Richelieu); APC M1936; original charge 830 m/s (785 after April 1942); page 1.3-2.0 rpm; middle
+france,12.0,2,1898,349,815,1,navweaps WNFR_12-40_m1893,Model 1893/1896 (Gaulois Iena Suffren Republique Liberte); M1893 (Bouvet Massena) 780 m/s; Mk 2 by in-service 1898 - assumption
+france,13.0,5,1939,560,870,1.75,navweaps WNFR_13-50_m1931,Model 1931 (Dunkerque Strasbourg); SAPC 560 kg (some references call it APC); page 1.5-2 rpm; middle (designed 3 never met)
+france,8.0,4,1928,123.1,850,3,navweaps WNFR_8-50_m1924,Model 1924 (Duquesne Suffren Surcouf); SAPBC M1924 standard charge; APC M1936 weight not given (820 m/s later charge)
+france,6.0,4,1935,54.5,870,4.5,navweaps WNFR_6-55_m1930,Model 1930 (Emile Bertin La Galissonniere Richelieu); SAPC M1931 without dye; cruisers 4-5 rpm; middle
+france,10.8,1,1898,255,815,2,navweaps WNFR_10-45_m1893,274 mm/45 Model 1887/1893 (Bouvet Massena); APC; page about 2 rpm
+france,9.45,3,1911,221,800,3,navweaps WNFR_94-50_m1902,240 mm/50 Model 1902/1906 (Danton); AP
+russia,14.0,3,1913,747.8,731.5,3,navweaps WNRussian_14-52_mk6,Pattern 1913 (Izmail class - not completed; page in service 1931 as railway gun); AP mod 1911; triple turrets 3 rpm; Mk 3 by design year - assumption
+russia,12.0,2,1902,470.9,700,1.5,navweaps WNRussian_12-40_m1895,Pattern 1895 (Retvisan Tsesarevich Borodino Potemkin Evstafii); AP mod 1911 (APC); Borodino 1.5 rpm (Andrey Pervozvanny 2; Russo-Japanese War 0.5-0.7); old-model AP 331.7 kg has no mv on the page; Mk 2 by these ships - assumption
+russia,10.0,1,1891,225.2,693,0.58,navweaps WNRussian_10-45_m1891,Pattern 1891 (Pobeda Admiral Apraksin Rostislav); AP and HE 225.2 kg; Pobeda 777 m/s; page gives 1 shot per 1.5-2 min (Apraksin) - converted to rpm, middle; no in-service date - Mk 1 by pattern year
+russia,8.0,2,1905,139.2,792.5,3,navweaps WNRussian_8-50_m1905,Pattern 1905 (Rurik II Andrey Pervozvanny Evstafii); AP mod 1913; turret mounts 3 rpm (open and casemate 4); AP mod 1915 112.2 kg 807.7 m/s skipped
+russia,12.0,1,1891,455,610,0.42,navweaps WNRussian_12-35_m1886,Pattern 1886 (Chesma Georgy Pobedonosets Navarin); heavy shell AP and HE 455 kg 610 m/s (light 331.7 kg 637 m/s); page gives 1 shot per 2 min 22 s - converted to rpm
+russia,16.0,5,1941,1108,830,2.18,navweaps WNRussian_16-50_m1937,B-37 Pattern 1937 (Sovetskii Soyuz - not completed; page in service 1941 as land artillery); AP as designed 830 m/s (recommended 870); page 1.75-2.6 rpm; middle
+russia,6.0,5,1949,55,950,7.5,navweaps WNRussian_6-57_m1938,B-38 Pattern 1938 (Chapaev Sverdlov Sovetskii Soyuz); AP B-35; MK-4 and MK-5 turrets 7.5 rpm (MK-5bis 6.5)
+japan,14.0,3,1913,673.5,772.5,2,navweaps WNJAP_14-45_t41,Vickers Mark A / 41st Year Type (Kongo Ise Fuso); APC Type 91 (WWII) - the only AP with a mv on the page (770-775 m/s; middle); WWI APC Type 3 probably 635 kg without mv
+japan,12.0,3,1908,386,810,2,navweaps WNJAP_12-45_EA,Armstrong/Vickers 12in/45 41st Year Type (Katori Satsuma Kawachi Tsukuba Kurama); APC 386 kg; mv not tied to a shell type on the page; 12in/50 (Kawachi 1912: 386 kg 869 m/s 2 rpm) skipped - same key
+japan,10.0,3,1909,235,810,1.5,navweaps WNJAP_10-45_Vickers,Vickers Mark B / 41st Year Type (Satsuma Katori); AP 235 kg; page about 1.5 rpm
+japan,8.0,1,1898,113.4,762,2,navweaps WNJAP_8-45_EOC,EOC Patterns S U UI (Takasago Asama Izumo Tokiwa Yakumo Kasuga Nisshin); AP 113.4 kg; mv 1905 (WWII 760); page about 2 rpm
+japan,6.1,4,1935,55.87,922.5,5.5,navweaps WNJAP_61-60_3ns,15.5 cm/60 3rd Year Type (Mogami; reused Yamato Oyodo); AP Type 91; mv AP and HE 920-925 m/s (middle); page 5-6 rpm; middle
+italy,15.0,5,1940,884.8,850,1.3,navweaps WNIT_15-50_m1934,381 mm/50 Ansaldo 1934 and OTO (Littorio class); APC (Palla) 850 m/s (originally 870); SAPCBC 824.3 kg 880 m/s skipped
+italy,15.0,3,1916,884,700,1.75,navweaps WNIT_15-40_m1914,381 mm/40 A/V/S 1914 (Caracciolo - not completed; monitors); AP 884 kg; mv not tied to a shell; page 1.5-2 rpm; middle
+italy,12.6,5,1940,525,830,2,navweaps WNIT_126-44_m1934,320 mm/44 OTO 1934 and Ansaldo 1936 (Cavour Doria rebuilt; in service 1940 as remanufactured); APC (Palla) 525 kg; SAPCBC 458 kg skipped
+italy,10.0,3,1909,223.7,870,2.6,navweaps WNIT_10-45_M1908,254 mm/45 V 1906 and A 1908 (Pisa San Giorgio); AP 223.7 kg; mv not tied to a shell
+italy,8.0,4,1931,125.3,960,2.9,navweaps WNIT_8-53_m1927,203 mm/53 Ansaldo 1927 and 1929 (Zara Bolzano); SAP 1924 with 50.8 kg charge (900 m/s with 41.8 kg); page 2-3.8 rpm; middle; 8in/50 Trento (1928: 125.3 kg 905 m/s, 1.5-3.4 rpm) skipped - same key
+italy,8.0,1,1896,116,790,2,navweaps WNIT_8-45_EOC,203 mm/45 EOC Pattern W (Regina Elena Garibaldi); AP 116 kg; page about 2 rpm
+usa,16.0,4,1921,957.1,792,1.5,navweaps WNUS_16-45_mk1,16in/45 Mark 1 (Colorado); AP Mark 3 (957.1 kg after the mid-1920s); page about 1.5 rpm
+usa,8.0,4,1927,118,853,3.5,navweaps WNUS_8-55_mk9,8in/55 Marks 9-14 (Pensacola Northampton Portland New Orleans); AP Mark 19 from Marks 9-13 (Mark 14 823 m/s); page 3-4 rpm; middle
+usa,8.0,5,1939,152,762,3.5,navweaps WNUS_8-55_mk12-15,8in/55 Marks 12 and 15 (Wichita Baltimore Oregon City); AP Mark 21 super heavy (Mark 19 118 kg 823 m/s in Tuscaloosa Wichita); page 3-4 rpm; middle
+usa,8.0,2,1906,118,838,1.5,navweaps WNUS_8-45_mk6,8in/45 Mark 6 (Virginia Connecticut Mississippi; rearmed New York Pennsylvania ACRs); naval AP; page 1-2 rpm; middle
+usa,8.0,1,1889,118,640,0.65,navweaps WNUS_8-35_mk3,8in/35 Marks 3 and 4 (Indiana Iowa Kearsarge New York Brooklyn Olympia); AP; 1890s 0.5-0.8 rpm; middle (1900s 2-2.8); 8in/40 Mark 5 (1894) 762 m/s
+britain,9.2,2,1900,172.4,839,3.5,navweaps WNBR_92-47_mk10,9.2in/47 Mark X (King Edward VII Drake Cressy Duke of Edinburgh Warrior); APC 2crh 380 lb; AP 839 m/s (armour penetration section); page 3-4 rpm; middle
+britain,9.2,3,1908,172.4,876,4,navweaps WNBR_92-50_mk11,9.2in/50 Mark XI (Lord Nelson secondary Minotaur main); 2crh AP 876 m/s (gun 881); page 3-5 rpm; middle
+britain,10.0,2,1904,227,810,2.5,navweaps WNBR_10-45_mk6-7,10in/45 Marks VI and VII (Swiftsure Mark VI 3 rpm Triumph Mark VII 2 rpm - middle); APC 500 lb
+britain,8.0,4,1927,116.1,831,3.5,navweaps WNBR_8-50_mk8,8in/50 Mark VIII (Kent London Norfolk York); SAPC Mark Ib (no AP shell); 831 m/s range note (group 855); page 3-6 rpm, sustained 3-4 in action - middle of 3-4
+britain,7.5,4,1919,90.7,844,5.5,navweaps WNBR_75-45_mk6,7.5in/45 Mark VI (Hawkins Vindictive); SAPC (only armour-piercing type listed); page 5-6 rpm; middle
+britain,7.5,3,1908,90.7,862,4,navweaps WNBR_75-50_mk2,7.5in/50 Marks II and V (Warrior Minotaur Achilles); AP 200 lb; mv not tied to a shell
+britain,13.5,1,1885,600,614,0.4,navweaps WNBR_135-30_mk1,13.5in/30 Marks I-IV (Admiral Trafalgar Royal Sovereign); AP 1250 lb; mv with SBC charge (cordite 640); page 0.3-0.5 rpm; middle
+germany,9.45,1,1898,140,690,0.5,navweaps WNGER_945-40_skc94,24 cm/40 SK L/40 (Kaiser Friedrich III Wittelsbach Furst Bismarck Prinz Heinrich); APC L/2,6 C/01; mv 1895-1918 (WWII 810) not per shell; 0.33 (no pusher hoists) to 0.67 rpm (with); middle
+germany,8.27,2,1902,108,780,4.5,navweaps WNGER_827-40_skc95,21 cm/40 SK L/40 (Victoria Louise Prinz Adalbert Roon Scharnhorst 1907); in service 1898-1905 - Mk 2 by the middle (assumption); AP L/2,9; page 4-5 rpm; middle
+germany,8.27,3,1909,107.7,900,5,navweaps WNGER_827-45_skc05,21 cm/45 SK L/45 (Blucher); AP L/2,9; mv one value for all ammunition; page 4-6 rpm; middle
+germany,8.0,5,1939,122,925,4.5,navweaps WNGER_8-60_skc34,20.3 cm/60 SK C/34 (Admiral Hipper Prinz Eugen); APC L/4,4; page 4-5 rpm; middle
+germany,13.8,3,1917,600,820,2.5,navweaps WNGER_14-45_skc14,35 cm/45 SK L/45 (Mackensen class - not completed; in service 1917 as field artillery); APC L/3,6
+germany,5.9,3,1908,45.3,835,6,navweaps WNGER_59-45_skc16,15 cm/45 SK L/45 (most WWI capital ships; Frankfurt Elbing Konigsberg II Dresden II); AP L/3,7 C/09; mv for all non-illumination shells; page 5-7 rpm; middle
+germany,5.9,4,1929,45.5,960,7,navweaps WNGER_59-60_skc25,15 cm/60 SK C/25 (Konigsberg Leipzig Nurnberg); APC L/3,7; full charge (reduced 835); page 6-8 rpm; middle; 15 cm/55 SK C/28 (1934: 45.3 kg 875 m/s 6-8 rpm) skipped - same key
+germany,5.9,1,1898,40,800,4.5,navweaps WNGER_59-40_skc96,15 cm/40 SK L/40 (Kaiser Friedrich III Wittelsbach Victoria Louise Prinz Adalbert Roon); AP C/01 standard charge; page 4-5 rpm; middle
+austria,5.9,1,1898,40,800,4.5,navweaps WNGER_59-40_skc96,15 cm/40 Krupp K94 and K96 Skoda (Monarch Habsburg Karl VI St Georg); same page as the German SK L/40; AP C/01 standard charge; page 4-5 rpm; middle
+austria,13.8,3,1916,635,800,2,navweaps WNAust_138-45,35 cm G. L/45 K14 Skoda (improved Tegetthoff - not built; in service 1916 as artillery); APCBC; mv for the gun, not per shell; page about 2 rpm
+austria,7.5,2,1905,97,825,4,navweaps WNAust_75-42_Skoda,19 cm G. L/42 Skoda (Erzherzog Karl Sankt Georg; Maria Theresa rearmed); APC 97 kg; Austro-Hungarian mv
+spain,9.45,2,1900,202,700,1,navweaps WNSpain_945-42_m1896,24 cm/42 Guillen Model 1896 (Cardenal Cisneros Cataluna Emperador Filippe II Cristobal Colon); AP 202 kg; page gives 2997 fps (700 mps) - figures disagree (2997 fps = 913 m/s); 700 m/s used as written; page about 1 rpm
+spain,15.0,4,1929,885,762,2,navweaps WNSpain_15-45_mkB,15in/45 Mark B Model 1926 (Spanish coastal artillery; Brazil Riachuelo cancelled); APC 885 kg; page about 2 rpm

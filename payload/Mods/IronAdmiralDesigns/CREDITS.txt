@@ -862,3 +862,9 @@ Thank you to everyone who shared their designs.
 2026-12-12 - 99d33e1719d54dfd: 1 design(s): 1892 china Minamikoma [1dac776e]
 2026-12-12 - 99d33e1719d54dfd: 1 design(s): 1897 greece Tsushima [ed1b3e7e]
 2026-12-12 - 7888e876879d490d: 1 design(s): 1896 france Tonnerre [27ebdc92]
+2026-12-12 - Gronus: 1 design(s): 1904 china Nyan [46a4a288]
+2026-12-12 - 88df318b446b47f3: 1 design(s): 1891 greece Kansas [a4510ef4]
+2026-12-12 - 99e0d339a53a4a7c: 1 design(s): 1930 usa North Dakota [2e791b20]
+2026-12-12 - Gronus: 1 design(s): 1906 china Bijin [0d6e2863]
+2026-12-12 - 86eeee1da1c441a7: 2 design(s): (DIP GG 1.3.5) 1891 German Empire BB Kaiser Friedrich III; (DIP GG 1.3.5) 1891 Kingdom of Portugal BB São Mateus
+2026-12-12 - 12a0ca2e1ae5452e: 1 design(s): 1908 china Pittsburgh [be06d57e]
