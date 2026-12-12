@@ -879,3 +879,6 @@ Thank you to everyone who shared their designs.
 2026-12-12 - 0c6390cd0a5d4fae: 1 design(s): 1890 netherlands Gazelle [1eeff2cb]
 2026-12-12 - Ice Guy: 1 design(s): 1900 portugal Schwalbe [21b5a57f]
 2026-12-12 - Ice Guy: 1 design(s): 1900 netherlands V-1 [e65def33]
+2026-12-12 - 88df318b446b47f3: 1 design(s): 1895 netherlands Pennsylvania [bcc811ef]
+2026-12-12 - 88df318b446b47f3: 1 design(s): 1895 china Macon [51d49448]
+2026-12-12 - 88df318b446b47f3: 1 design(s): 1895 greece Vicksburg [73698b31]
