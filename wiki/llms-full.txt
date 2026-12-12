@@ -38,6 +38,7 @@ I develop the mod alone; this wiki is where I keep the player-facing documentati
 - Nexus Mods: https://www.nexusmods.com/ultimateadmiraldreadnoughts/mods/66 (stable installer and Mods-only zip; the beta is on GitHub and in the in-game updater only)
 - Discord: https://discord.gg/EgKHjQ5DB (releases posted automatically, help, bug reports, ship designs)
 - GitHub releases: https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases (stable marked *latest*, betas marked *pre-release*)
+- Web version of this wiki (searchable, plain text for language models in llms.txt): https://klaudiuszledwoch.github.io/Iron-Admiral/wiki/
 
 ## Two lines
 
