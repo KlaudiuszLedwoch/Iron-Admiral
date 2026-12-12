@@ -1,0 +1,119 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Ivar (Ivar) [russia]","type":"cl","nation":"russia","player":false,"tons":2750},{"id":1,"name":"TB Kasatka (Kasatka) [russia]","type":"tb","nation":"russia","player":false,"tons":233},{"id":2,"name":"CL Skjøn Valborg (Veborg) [scandinavia]","type":"cl","nation":"scandinavia","player":true,"tons":3000}]}
+{"t":0.0,"s":[[0,2696,1328,278,0.0,0,"a"],[1,2849,1428,278,0.0,0,"a"],[2,-2786,-19,78,0.0,0,"a"]]}
+{"t":5.0,"s":[[0,2659,1333,277,4.7,0,"a"],[1,2742,1441,276,16.7,0,"a"],[2,-2735,-8,78,7.4,0,"a"]]}
+{"t":10.0,"s":[[0,2620,1338,276,4.9,0,"a"],[1,2601,1451,271,17.3,0,"a"],[2,-2673,6,78,7.9,0,"a"]]}
+{"t":12.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Ivar (Ivar) [russia] enemies (152 mm): the game's own target CL Skjøn Valborg (Veborg) [scandinavia] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Skjøn Valborg (Veborg) [scandinavia] enemies (178 mm): the game's own target CL Ivar (Ivar) [russia] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":15.0,"s":[[0,2580,1342,276,4.9,0,"a"],[1,2461,1448,266,17.0,0,"a"],[2,-2611,19,78,7.7,0,"a"]]}
+{"t":16.0,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":16.0,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 5.2 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":20.0,"s":[[0,2540,1346,276,4.5,0,"a"],[1,2324,1432,262,15.3,0,"a"],[2,-2551,32,79,6.8,0,"a"]]}
+{"t":25.0,"s":[[0,2499,1351,277,5.0,0,"a"],[1,2188,1412,261,16.7,0,"a"],[2,-2491,43,81,7.4,0,"a"]]}
+{"t":30.1,"s":[[0,2459,1356,278,4.9,0,"a"],[1,2055,1392,262,16.3,0,"a"],[2,-2433,52,82,7.1,0,"a"]]}
+{"t":35.1,"s":[[0,2419,1362,279,4.9,0,"a"],[1,1923,1374,263,16.2,0,"a"],[2,-2376,58,84,7.0,0,"a"]]}
+{"t":40.1,"s":[[0,2380,1369,280,4.9,0,"a"],[1,1792,1361,266,15.9,0,"a"],[2,-2320,63,85,6.7,0,"a"]]}
+{"t":45.1,"s":[[0,2340,1376,281,5.0,0,"a"],[1,1663,1356,269,15.9,0,"a"],[2,-2266,68,86,6.6,0,"a"]]}
+{"t":46.0,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":46.0,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 4.1 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":50.1,"s":[[0,2300,1384,282,5.0,0,"a"],[1,1536,1358,273,15.5,0,"a"],[2,-2214,71,86,6.4,0,"a"]]}
+{"t":55.1,"s":[[0,2260,1393,283,5.1,0,"a"],[1,1412,1368,276,15.1,0,"a"],[2,-2163,74,87,6.1,0,"a"]]}
+{"t":60.1,"s":[[0,2219,1402,284,5.1,0,"a"],[1,1289,1384,278,15.1,0,"a"],[2,-2114,77,87,5.8,0,"a"]]}
+{"t":63.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Skjøn Valborg (Veborg) [scandinavia] enemies (178 mm): the game's own target TB Kasatka (Kasatka) [russia] is on her port - OPPOSITE (so far 0 match, 3 opposite)"}
+{"t":65.1,"s":[[0,2177,1412,284,5.2,0,"a"],[1,1166,1402,279,15.2,0,"a"],[2,-2067,78,88,5.7,0,"a"]]}
+{"t":69.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Ivar (Ivar) [russia] enemies (102 mm): the game's own target CL Skjøn Valborg (Veborg) [scandinavia] is on her port - OPPOSITE (so far 0 match, 4 opposite)"}
+{"t":70.2,"s":[[0,2135,1423,285,5.2,0,"a"],[1,1042,1423,280,15.1,0,"a"],[2,-2020,80,88,5.7,0,"a"]]}
+{"t":75.2,"s":[[0,2094,1435,286,5.3,0,"a"],[1,920,1446,281,15.1,0,"a"],[2,-1973,81,89,5.7,0,"a"]]}
+{"t":76.0,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":76.0,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 3.2 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":80.2,"s":[[0,2051,1447,286,5.4,0,"a"],[1,797,1470,281,15.2,0,"a"],[2,-1926,82,89,5.7,0,"a"]]}
+{"t":82.4,"ev":"ai","k":"target","msg":"[SideCheck] TB Kasatka (Kasatka) [russia] enemies (76 mm): the game's own target CL Skjøn Valborg (Veborg) [scandinavia] is on her port - OPPOSITE (so far 0 match, 5 opposite)"}
+{"t":85.2,"s":[[0,2009,1459,287,5.4,0,"a"],[1,675,1493,280,15.2,0,"a"],[2,-1879,82,90,5.7,0,"a"]]}
+{"t":87.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Skjøn Valborg (Veborg) [scandinavia] enemies (76 mm): the game's own target TB Kasatka (Kasatka) [russia] is on her port - OPPOSITE (so far 0 match, 6 opposite)"}
+{"t":87.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Skjøn Valborg (Veborg) [scandinavia] enemies (76 mm): the game's own target TB Kasatka (Kasatka) [russia] is on her port - OPPOSITE (so far 0 match, 7 opposite)"}
+{"t":90.3,"s":[[0,1966,1472,287,5.5,0,"a"],[1,552,1515,280,15.3,0,"a"],[2,-1832,82,90,5.8,0,"a"]]}
+{"t":95.3,"s":[[0,1923,1485,287,5.5,0,"a"],[1,428,1535,279,15.3,0,"a"],[2,-1785,81,91,5.8,0,"a"]]}
+{"t":100.3,"s":[[0,1879,1499,287,5.6,0,"a"],[1,304,1553,278,15.3,0,"a"],[2,-1736,80,91,6.1,0,"a"]]}
+{"t":105.2,"ev":"ai","k":"target","msg":"CL Skjøn Valborg (Veborg) [scandinavia] main guns (178 mm): target CL Ivar (Ivar) [russia] (cl, dmg 0.00) instead of TB Kasatka (Kasatka) [russia] [1 changes]"}
+{"t":105.3,"s":[[0,1836,1513,287,5.7,0,"a"],[1,180,1569,277,15.4,0,"a"],[2,-1685,80,89,6.4,0,"a"]]}
+{"t":106.1,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":106.1,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 2.4 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":110.3,"s":[[0,1791,1526,287,5.7,0,"a"],[1,55,1582,276,15.4,0,"a"],[2,-1631,81,88,6.5,0,"a"]]}
+{"t":115.3,"s":[[0,1746,1540,287,5.7,0,"a"],[1,-70,1594,275,15.3,0,"a"],[2,-1578,84,87,6.5,0,"a"]]}
+{"t":119.1,"ev":"ai","k":"target","msg":"player order: CL Skjøn Valborg (Veborg) [scandinavia] all guns fire at TB Kasatka (Kasatka) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":120.3,"s":[[0,1701,1553,286,5.9,0,"a"],[1,-196,1602,273,15.5,0,"a"],[2,-1525,87,86,6.6,0,"a"]]}
+{"t":125.3,"s":[[0,1655,1566,286,5.8,0,"a"],[1,-320,1607,271,15.3,0,"a"],[2,-1471,92,84,6.5,0,"a"]]}
+{"t":130.3,"s":[[0,1609,1579,285,5.8,0,"a"],[1,-445,1608,270,15.1,0,"a"],[2,-1418,97,83,6.5,0,"a"]]}
+{"t":135.4,"s":[[0,1562,1592,285,5.9,0,"a"],[1,-569,1606,268,15.2,0,"a"],[2,-1364,104,82,6.6,0,"a"]]}
+{"t":136.1,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":136.1,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 1.7 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":140.4,"s":[[0,1515,1604,284,6.0,0,"a"],[1,-693,1601,267,15.1,0,"a"],[2,-1311,112,81,6.6,0,"a"]]}
+{"t":145.5,"s":[[0,1466,1616,284,6.0,0,"a"],[1,-819,1594,266,15.2,0,"a"],[2,-1256,121,81,6.6,0,"a"]]}
+{"t":150.5,"s":[[0,1417,1628,283,6.0,0,"a"],[1,-942,1583,264,14.9,0,"a"],[2,-1201,130,81,6.8,0,"a"]]}
+{"t":151.5,"ev":"ai","k":"target","msg":"player order: CL Skjøn Valborg (Veborg) [scandinavia] all guns fire at CL Ivar (Ivar) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":155.5,"s":[[0,1369,1639,283,6.1,0,"a"],[1,-1063,1568,262,14.9,0,"a"],[2,-1146,138,82,6.8,0,"a"]]}
+{"t":160.5,"s":[[0,1319,1650,282,6.2,0,"a"],[1,-1184,1548,260,15.0,0,"a"],[2,-1090,146,82,6.9,0,"a"]]}
+{"t":165.5,"s":[[0,1269,1661,282,6.2,0,"a"],[1,-1303,1523,257,14.9,0,"a"],[2,-1034,153,83,6.8,0,"a"]]}
+{"t":166.1,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":166.1,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 1.4 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":170.5,"s":[[0,1219,1671,281,6.3,0,"a"],[1,-1421,1494,255,15.0,0,"a"],[2,-979,160,83,6.9,0,"a"]]}
+{"t":175.5,"s":[[0,1168,1680,280,6.4,0,"a"],[1,-1538,1461,253,14.9,0,"a"],[2,-923,166,84,6.9,0,"a"]]}
+{"t":180.5,"s":[[0,1117,1689,279,6.4,0,"a"],[1,-1653,1423,251,14.9,0,"a"],[2,-867,172,84,6.9,0,"a"]]}
+{"t":185.6,"s":[[0,1065,1697,279,6.4,0,"a"],[1,-1767,1380,248,14.7,0,"a"],[2,-811,177,85,6.8,0,"a"]]}
+{"t":190.6,"s":[[0,1013,1705,278,6.6,0,"a"],[1,-1878,1332,246,15.0,0,"a"],[2,-755,183,84,7.0,0,"a"]]}
+{"t":195.6,"s":[[0,960,1712,278,6.5,0,"a"],[1,-1988,1281,243,14.8,0,"a"],[2,-700,189,84,6.9,0,"a"]]}
+{"t":196.1,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":196.1,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 1.7 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":200.6,"s":[[0,907,1719,277,6.7,0,"a"],[1,-2095,1225,242,15.2,0,"a"],[2,-644,195,83,7.0,0,"a"]]}
+{"t":205.6,"s":[[0,853,1726,277,5.9,0,"a"],[1,-2200,1165,239,13.0,0,"a"],[2,-588,202,83,6.1,0,"a"]]}
+{"t":210.6,"s":[[0,799,1732,276,6.6,0,"a"],[1,-2302,1101,237,14.6,0,"a"],[2,-533,210,82,6.8,0,"a"]]}
+{"t":215.6,"s":[[0,745,1738,276,6.7,0,"a"],[1,-2400,1033,234,14.7,0,"a"],[2,-477,218,82,6.9,0,"a"]]}
+{"t":220.6,"s":[[0,690,1743,276,6.7,0,"a"],[1,-2496,960,231,14.6,0,"a"],[2,-423,226,81,6.6,0,"a"]]}
+{"t":225.6,"s":[[0,635,1748,275,6.8,0,"a"],[1,-2588,883,229,14.7,0,"a"],[2,-370,235,79,6.6,0,"a"]]}
+{"t":226.1,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":226.1,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 2.3 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":230.6,"s":[[0,580,1753,275,6.8,0,"a"],[1,-2676,803,227,14.6,0,"a"],[2,-318,245,77,6.4,0,"a"]]}
+{"t":235.6,"s":[[0,524,1758,275,6.9,0,"a"],[1,-2763,720,225,14.6,0,"a"],[2,-266,253,75,6.4,0,"a"]]}
+{"t":240.7,"s":[[0,468,1763,274,6.6,0,"a"],[1,-2844,634,222,13.8,0,"a"],[2,-216,266,73,6.0,0,"a"]]}
+{"t":245.7,"s":[[0,411,1767,274,6.8,0,"a"],[1,-2921,543,219,14.4,0,"a"],[2,-167,280,72,6.1,0,"a"]]}
+{"t":250.7,"s":[[0,357,1771,275,6.1,0,"a"],[1,-2993,450,216,13.5,0,"a"],[2,-120,295,70,5.6,0,"a"]]}
+{"t":255.7,"s":[[0,306,1777,277,6.3,0,"a"],[1,-3060,353,213,14.3,0,"a"],[2,-75,311,68,5.8,0,"a"]]}
+{"t":256.1,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":256.1,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 3.0 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":260.7,"s":[[0,256,1784,281,5.3,0,"a"],[1,-3121,252,210,12.7,0,"a"],[2,-31,328,66,5.0,0,"a"]]}
+{"t":265.7,"s":[[0,210,1795,284,5.6,0,"a"],[1,-3177,148,207,14.3,0,"a"],[2,10,347,63,5.4,0,"a"]]}
+{"t":270.8,"s":[[0,168,1807,288,5.3,0,"a"],[1,-3227,42,204,14.4,0,"a"],[2,48,367,60,5.2,0,"a"]]}
+{"t":275.8,"s":[[0,128,1821,291,5.0,0,"a"],[1,-3270,-66,200,14.0,0,"a"],[2,85,386,57,4.9,0,"a"]]}
+{"t":280.8,"s":[[0,92,1836,294,4.7,0,"a"],[1,-3308,-177,197,14.3,0,"a"],[2,119,406,54,4.8,0,"a"]]}
+{"t":285.8,"s":[[0,59,1852,298,4.3,0,"a"],[1,-3339,-290,194,14.3,0,"a"],[2,150,427,50,4.4,0,"a"]]}
+{"t":286.1,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":286.1,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 3.6 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":290.8,"s":[[0,29,1869,300,4.0,0,"a"],[1,-3364,-404,191,14.2,0,"a"],[2,179,448,47,4.2,0,"a"]]}
+{"t":295.8,"s":[[0,0,1886,302,4.1,0,"a"],[1,-3384,-519,188,14.2,0,"a"],[2,204,469,45,4.0,0,"a"]]}
+{"t":300.8,"s":[[0,-28,1905,303,4.2,0,"a"],[1,-3396,-635,185,14.3,0,"a"],[2,227,490,42,3.7,0,"a"]]}
+{"t":305.8,"s":[[0,-58,1923,302,4.2,0,"a"],[1,-3402,-751,181,14.1,0,"a"],[2,247,510,39,3.3,0,"a"]]}
+{"t":310.8,"s":[[0,-87,1941,300,4.1,0,"a"],[1,-3401,-868,178,14.2,0,"a"],[2,265,529,37,3.0,0,"a"]]}
+{"t":315.8,"s":[[0,-114,1956,297,3.4,0,"a"],[1,-3394,-984,175,13.0,0,"a"],[2,280,545,34,2.4,0,"a"]]}
+{"t":316.1,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":316.1,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 4.0 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":320.8,"s":[[0,-140,1968,294,3.3,0,"a"],[1,-3381,-1100,173,14.2,0,"a"],[2,293,559,32,2.2,0,"a"]]}
+{"t":325.8,"s":[[0,-165,1978,291,3.3,0,"a"],[1,-3363,-1215,170,14.2,0,"a"],[2,303,571,30,1.6,0,"a"]]}
+{"t":330.8,"s":[[0,-191,1987,287,3.4,0,"a"],[1,-3340,-1329,167,14.3,0,"a"],[2,310,580,28,1.3,0,"a"]]}
+{"t":335.9,"s":[[0,-217,1995,284,3.3,0,"a"],[1,-3310,-1442,163,14.3,0,"a"],[2,313,583,27,0.4,0,"a"]]}
+{"t":340.9,"s":[[0,-243,2001,281,3.2,0,"a"],[1,-3274,-1553,160,14.2,0,"a"],[2,313,577,27,0.9,0,"a"]]}
+{"t":345.9,"s":[[0,-270,2005,278,3.4,0,"a"],[1,-3231,-1662,157,14.6,0,"a"],[2,312,571,27,0.6,0,"a"]]}
+{"t":346.1,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":346.1,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 4.2 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":351.0,"s":[[0,-296,2008,274,3.4,0,"a"],[1,-3182,-1770,154,14.9,0,"a"],[2,311,563,27,1.2,0,"a"]]}
+{"t":356.0,"ev":"withdraw","id":2}
+{"t":356.0,"s":[[0,-322,2009,271,3.3,0,"a"],[1,-3129,-1874,151,14.8,0,"a"],[2,308,550,27,1.7,0,"r"]]}
+{"t":361.1,"s":[[0,-348,2009,267,3.1,0,"a"],[1,-3069,-1977,148,14.3,0,"a"],[2,307,545,27,0.5,0,"r"]]}
+{"t":366.1,"s":[[0,-374,2007,264,3.4,0,"a"],[1,-3005,-2075,146,15.2,0,"a"],[2,305,540,27,1.1,0,"r"]]}
+{"t":371.1,"s":[[0,-400,2003,261,3.2,0,"a"],[1,-2937,-2171,143,14.4,0,"a"],[2,302,526,27,2.1,0,"r"]]}
+{"t":376.1,"s":[[0,-426,1998,257,3.2,0,"a"],[1,-2863,-2263,140,14.3,0,"a"],[2,302,516,27,0.8,0,"r"]]}
+{"t":376.2,"ev":"ai","k":"target","msg":"TB Kasatka (Kasatka) [russia]: group plan short of hits - shadowing ahead of the target"}
+{"t":376.2,"ev":"ai","k":"smoke","msg":"TB Kasatka (Kasatka) [russia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Skjøn Valborg (Veborg) [scandinavia] at 4.2 km, guns 6.2 km) - leaving the guns under smoke ch"}
+{"t":381.1,"s":[[0,-453,1991,255,3.6,0,"a"],[1,-2787,-2352,139,14.8,0,"a"],[2,300,511,27,0.8,0,"r"]]}
+{"t":386.1,"ev":"sunk","id":2}
+{"t":386.1,"s":[[0,-480,1983,252,3.6,0,"a"],[1,-2707,-2439,136,14.4,0,"a"],[2,299,507,27,0.0,0,"x"]]}
+{"t":391.1,"s":[[0,-508,1973,250,3.6,0,"a"],[1,-2623,-2522,134,14.4,0,"a"],[2,299,507,27,0.0,0,"x"]]}
+{"t":394.8,"ev":"end"}
