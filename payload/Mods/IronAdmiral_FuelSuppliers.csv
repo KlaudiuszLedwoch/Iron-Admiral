@@ -1,0 +1,72 @@
+# Iron Admiral - who supplies each great power's imported oil and coal (shares of imports; the rest = other suppliers).
+# Rows of the year nearest the campaign year are used. "approx" = an estimate to be checked against trade statistics.
+importer,fuel,year,supplier,share,source,note
+britain,oil,1913,usa,0.60,approx,US and Mexican oil dominated British fuel oil imports before 1914
+britain,oil,1913,russia,0.10,approx,Baku
+britain,oil,1913,romania,0.08,approx,
+britain,oil,1913,dutch_east_indies,0.08,approx,Shell
+britain,oil,1913,mexico,0.08,approx,Mexican Eagle
+britain,oil,1938,venezuela,0.30,approx,incl. refined at Curacao and Aruba
+britain,oil,1938,persia,0.20,approx,Anglo-Iranian
+britain,oil,1938,usa,0.20,approx,
+britain,oil,1938,iraq,0.08,approx,
+britain,oil,1938,dutch_east_indies,0.07,approx,
+germany,oil,1913,usa,0.70,approx,Standard Oil affiliates
+germany,oil,1913,romania,0.12,approx,
+germany,oil,1913,russia,0.08,approx,
+germany,oil,1913,austria,0.05,approx,Galicia
+germany,oil,1938,venezuela,0.30,approx,incl. Curacao and Aruba
+germany,oil,1938,usa,0.20,approx,
+germany,oil,1938,mexico,0.15,approx,after the 1938 nationalisation
+germany,oil,1938,romania,0.12,approx,
+germany,oil,1938,russia,0.05,approx,
+france,oil,1913,usa,0.70,approx,
+france,oil,1913,russia,0.10,approx,
+france,oil,1913,romania,0.10,approx,
+france,oil,1938,iraq,0.40,approx,Iraq Petroleum Company - French share
+france,oil,1938,usa,0.20,approx,
+france,oil,1938,venezuela,0.15,approx,
+france,oil,1938,romania,0.10,approx,
+italy,oil,1913,usa,0.60,approx,
+italy,oil,1913,russia,0.20,approx,
+italy,oil,1913,romania,0.15,approx,
+italy,oil,1938,romania,0.30,approx,
+italy,oil,1938,usa,0.25,approx,the US kept selling during the 1935-36 League sanctions
+italy,oil,1938,russia,0.10,approx,
+italy,oil,1938,iraq,0.10,approx,
+italy,oil,1938,venezuela,0.10,approx,
+japan,oil,1913,usa,0.60,approx,
+japan,oil,1913,dutch_east_indies,0.30,approx,
+japan,oil,1938,usa,0.80,approx,about 80% of Japan's oil came from the US by 1939 - US embargo 1 August 1941
+japan,oil,1938,dutch_east_indies,0.12,approx,
+spain,oil,1913,usa,0.80,approx,
+spain,oil,1938,usa,0.50,approx,Texaco supplied Nationalist Spain
+spain,oil,1938,russia,0.20,approx,Republican Spain
+spain,oil,1938,mexico,0.10,approx,
+usa,oil,1913,mexico,0.90,approx,net exporter - small imports from Mexico
+austria,oil,1913,russia,0.30,approx,Galicia covered most needs
+china,oil,1913,usa,0.70,approx,Standard Oil kerosene
+china,oil,1913,dutch_east_indies,0.20,approx,
+china,oil,1938,usa,0.50,approx,
+china,oil,1938,dutch_east_indies,0.30,approx,
+italy,coal,1913,britain,0.88,approx,Welsh and Northumbrian coal by sea
+italy,coal,1913,germany,0.08,approx,
+italy,coal,1938,germany,0.65,approx,German coal by rail through the Brenner after the 1935-36 sanctions
+italy,coal,1938,britain,0.20,approx,
+italy,coal,1938,poland,0.10,approx,
+france,coal,1913,britain,0.50,approx,
+france,coal,1913,germany,0.30,approx,
+france,coal,1913,belgium,0.20,approx,
+france,coal,1938,germany,0.35,approx,
+france,coal,1938,britain,0.30,approx,
+france,coal,1938,belgium,0.20,approx,
+france,coal,1938,poland,0.10,approx,
+russia,coal,1913,britain,0.70,approx,St Petersburg and the Baltic fleet burned British coal
+russia,coal,1913,germany,0.30,approx,
+spain,coal,1913,britain,0.90,approx,
+spain,coal,1938,britain,0.70,approx,
+austria,coal,1913,germany,0.90,approx,Prussian Silesia
+japan,coal,1938,china,0.60,approx,Manchuria and North China
+germany,coal,1913,britain,0.80,approx,net exporter - imports to the North Sea ports
+britain,coal,1913,usa,0.50,approx,net exporter - almost no imports
+usa,coal,1913,britain,0.50,approx,net exporter - almost no imports
