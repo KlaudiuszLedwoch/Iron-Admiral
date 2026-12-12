@@ -1,12 +1,15 @@
 name: Discord
 
+# 11.12.2026 (.iainf on Discord: fewer notifications; author: "powiadomienia zbiorczo"): a stable release is posted at once,
+# betas are collected into one post at 09:00 and 19:00 UTC (10:00 and 20:00 in Poland) with each beta's one-line title.
 on:
   release:
     types: [published]
   issues:
     types: [opened, closed, reopened]
   schedule:
-    - cron: '0 21 * * *'
+    - cron: '0 9 * * *'
+    - cron: '0 19 * * *'
   workflow_dispatch:
 
 permissions:
@@ -15,21 +18,19 @@ permissions:
 
 jobs:
   release:
-    if: github.event_name == 'release'
+    if: github.event_name == 'release' && github.event.release.prerelease == false
     runs-on: ubuntu-latest
     steps:
-      - name: Post release
+      - name: Post stable release
         env:
           HOOK: ${{ secrets.DISCORD_RELEASES }}
           NAME: ${{ github.event.release.name }}
           URL: ${{ github.event.release.html_url }}
-          PRE: ${{ github.event.release.prerelease }}
           BODY: ${{ github.event.release.body }}
         run: |
           [ -z "$HOOK" ] && { echo "no webhook set"; exit 0; }
-          if [ "$PRE" = "true" ]; then KIND="Beta"; C=15105570; else KIND="Stable release"; C=3066993; fi
           TEXT=$(printf '%s' "$BODY" | head -c 3500)
-          jq -n --arg t "$KIND: $NAME" --arg u "$URL" --arg d "$TEXT" --argjson c $C \
+          jq -n --arg t "Stable release: $NAME" --arg u "$URL" --arg d "$TEXT" --argjson c 3066993 \
             '{username:"Iron Admiral", embeds:[{title:$t, url:$u, description:$d, color:$c}]}' \
             | curl -sf -H 'Content-Type: application/json' -d @- "$HOOK"
 
@@ -55,23 +56,24 @@ jobs:
             '{username:"Iron Admiral", embeds:[{title:$t, url:$u, description:$d, color:$c}]}' \
             | curl -sf -H 'Content-Type: application/json' -d @- "$HOOK"
 
-  daily:
+  digest:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
-      - name: Daily summary
+      - name: Betas of the last 12 hours
         env:
           HOOK: ${{ secrets.DISCORD_RELEASES }}
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
         run: |
           [ -z "$HOOK" ] && { echo "no webhook set"; exit 0; }
-          SINCE=$(date -u -d '24 hours ago' +%Y-%m-%dT%H:%M:%SZ)
-          REL=$(gh api "repos/$REPO/releases?per_page=30" --jq "[.[] | select(.published_at > \"$SINCE\") | .tag_name] | join(\", \")")
+          SINCE=$(date -u -d '12 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          LIST=$(gh api "repos/$REPO/releases?per_page=40" --jq "[.[] | select(.prerelease and .published_at > \"$SINCE\")] | sort_by(.published_at) | .[] | \"- [\" + (.tag_name | sub(\"^v\";\"\")) + \"](\" + .html_url + \"): \" + ((.body | split(\"\n\") | map(select(length > 0)) | .[1] // \"\") | split(\" | \") | .[0])")
           OPENED=$(gh api "search/issues?q=repo:$REPO+is:issue+created:>$SINCE" --jq '.total_count')
           CLOSED=$(gh api "search/issues?q=repo:$REPO+is:issue+closed:>$SINCE" --jq '.total_count')
-          if [ -z "$REL" ] && [ "$OPENED" = "0" ] && [ "$CLOSED" = "0" ]; then echo "quiet day"; exit 0; fi
-          D=$(printf 'Releases: %s\nIssues opened: %s, closed: %s' "${REL:-none}" "$OPENED" "$CLOSED")
-          jq -n --arg d "$D" --arg u "https://github.com/$REPO" \
-            '{username:"Iron Admiral", embeds:[{title:"Iron Admiral - last 24 hours", url:$u, description:$d, color:9807270}]}' \
+          if [ -z "$LIST" ] && [ "$OPENED" = "0" ] && [ "$CLOSED" = "0" ]; then echo "quiet"; exit 0; fi
+          LATEST=$(gh api "repos/$REPO/releases?per_page=1" --jq '.[0].html_url')
+          D=$(printf '%s\n\nIssues opened: %s, closed: %s\nNewest: %s' "${LIST:-No new beta.}" "$OPENED" "$CLOSED" "$LATEST" | head -c 3900)
+          jq -n --arg d "$D" --arg u "https://github.com/$REPO/releases" \
+            '{username:"Iron Admiral", embeds:[{title:"Iron Admiral - betas of the last 12 hours", url:$u, description:$d, color:15105570}]}' \
             | curl -sf -H 'Content-Type: application/json' -d @- "$HOOK"
