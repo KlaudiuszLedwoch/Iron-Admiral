@@ -1,5 +1,12 @@
 [
     {
+        "file":  "12a0ca2e_1910-10_20261212_204513_battle.jsonl",
+        "who":  "Anonymous tester 12a0ca",
+        "title":  "1910 USA vs Germany - 1 sunk",
+        "date":  "2026-12-12",
+        "ver":  "1.2.78-beta.964"
+    },
+    {
         "file":  "b661e3ae_1901-04_20261212_233729_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1901 France vs Japan - 7 sunk",
