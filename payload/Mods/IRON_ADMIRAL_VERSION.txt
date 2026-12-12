@@ -1,4 +1,4 @@
-1.2.78-beta.970
-DIP_GG_Fixes 1.11.2227
-2026-12-12 14:24
-Oil for economy and army
+1.2.78-beta.971
+DIP_GG_Fixes 1.11.2228
+2026-12-12 14:54
+Fuel shortage hurts
