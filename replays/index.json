@@ -1,5 +1,12 @@
 [
     {
+        "file":  "42a73bb7_1900-12_20261212_020529_battle.jsonl",
+        "who":  "Anonymous tester 42a73b",
+        "title":  "1900 USA vs Denmark - 1 sunk",
+        "date":  "2026-12-12",
+        "ver":  "1.2.78-beta.962"
+    },
+    {
         "file":  "b661e3ae_1900-06_20261212_184742_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1900 Japan vs France - 2 sunk",
