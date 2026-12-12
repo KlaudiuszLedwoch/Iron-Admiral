@@ -8981,27 +8981,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "370d70ce_1918-02_20261205_233144_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1918 USA vs France - 3 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "370d70ce_1918-01_20261205_232827_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1918 USA vs Britain - 2 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "370d70ce_1918-01_20261205_232652_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1918 USA vs France - 2 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "94df9bcc_1898-01_20261206_161231_battle.jsonl",
         "who":  "Anonymous tester 94df9b",
         "title":  "1898 Japan vs Britain - 8 sunk",
@@ -9166,13 +9145,6 @@
         "file":  "12a0ca2e_1895-08_20261205_235347_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1895 USA vs Britain - 1 sunk",
-        "date":  "2026-12-05",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "12a0ca2e_1895-04_20261205_233319_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1895 USA vs Britain - 2 sunk",
         "date":  "2026-12-05",
         "ver":  "1.2.78-beta.857"
     }
