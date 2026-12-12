@@ -475,3 +475,25 @@ Ships lost before 1.2.78-beta.955 cannot be read from the fleet any more. When a
 **Designs for sale.** On the **Trade** tab, under AI orders, you choose which of your designs you offer to other nations. When you offer at least one, the AI orders only from the designs you offered, and an offered design counts as proven. Without any offer, all your designs stay available as before. The Trade tab shows the number of AI orders waiting for your answer, for example "Trade (2)".
 
 **War on a nation that gives way.** A smaller nation in tension with you may keep giving way - it pays instead of fighting - and the war never comes. The **Rivals** tab now has a **Declare war** button beside every great power in tension with you (F10 > Diplomacy, 520). The first click asks for confirmation, the second declares war. The other great powers think less of you: relations drop with each of them (15 by default, set with the slider beside the option; nations already at war with the same enemy take no offence) and unrest rises by 2. A peace treaty still binds you, and the limit of wars still applies; if either stops the war, a message tells you so.
+
+## 25. Oil, coal and the fuel market (1.2.78 betas 968-973)
+
+Fuel now matters in the campaign. Every great power burns oil and coal - its fleet at sea, and also its economy and army. What its own provinces do not produce must be imported.
+
+**Where you see it.** Finances window > **Fuel** button. It shows your own output, what the economy, the army and the ships at sea need, the deficit, your suppliers with your relations to each of them, and the prices you pay.
+
+**Demand follows history and your growth.** Each nation's oil and coal use comes from its real consumption in 1913 and the late 1930s, scaled by its GDP in your campaign. A nation that grows faster than it did historically needs more. At war with a great power, oil demand rises sharply. Coalfields count for every nation that holds them (Wales, Scotland, the Ruhr, Silesia, Belgium and others).
+
+**Suppliers and diplomacy.** Your imports come from historical suppliers - the US, Russia, Romania, Mexico, the Dutch East Indies, Persia, Venezuela and others. If relations with a supplier fall too low, it imposes sanctions; further down, an embargo; at war it sends nothing. A monthly notice warns you before this happens.
+
+**The market.** Every month you get the price of a barrel of oil and a ton of coal: the historical price of the year, moved by world supply and demand. An embargo makes the remaining suppliers dearer for as long as it lasts. Good relations get you a discount, bad ones a surcharge.
+
+**Freight.** Imported fuel costs more than at the source. The longer the sea route to your main port, the dearer it is. A large merchant fleet makes it cheaper, a small one dearer, and losses of tankers to the enemy push it up further. Imports are paid from your treasury every month.
+
+**If you have a surplus,** you set your price for each buyer - cheap, market, expensive or embargo. Selling cheap improves relations; selling dear or refusing worsens them.
+
+**Your price limit.** In the Fuel panel you can set the highest price you will pay (Auto buys at any price). If the market is above your limit, nothing is bought that month.
+
+**Shortage hurts.** Fuel you cannot get - because of a blockade or your own limit - slows your economic growth and your shipyards. An oil shortage also keeps ships in port: bases take their share first, and only the rest keeps the fleet at sea. The biggest ships are laid up first; destroyers stay out longest. Crews in port do not train at sea. You get a month's warning to choose which squadrons sail.
+
+The same rules apply to the AI. Every part can be switched or tuned in **F10 > Economy** (FuelInfo 522 to FuelRiskShipK 538). Coal for the economy is prepared but still off (FuelCivilCoal 529).
