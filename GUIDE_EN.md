@@ -476,7 +476,7 @@ Ships lost before 1.2.78-beta.955 cannot be read from the fleet any more. When a
 
 **War on a nation that gives way.** A smaller nation in tension with you may keep giving way - it pays instead of fighting - and the war never comes. The **Rivals** tab now has a **Declare war** button beside every great power in tension with you (F10 > Diplomacy, 520). The first click asks for confirmation, the second declares war. The other great powers think less of you: relations drop with each of them (15 by default, set with the slider beside the option; nations already at war with the same enemy take no offence) and unrest rises by 2. A peace treaty still binds you, and the limit of wars still applies; if either stops the war, a message tells you so.
 
-## 25. Oil, coal and the fuel market (1.2.78 betas 968-973)
+## 25. Oil, coal and the fuel market (1.2.78 betas 968-976)
 
 Fuel now matters in the campaign. Every great power burns oil and coal - its fleet at sea, and also its economy and army. What its own provinces do not produce must be imported.
 
@@ -497,3 +497,7 @@ Fuel now matters in the campaign. Every great power burns oil and coal - its fle
 **Shortage hurts.** Fuel you cannot get - because of a blockade or your own limit - slows your economic growth and your shipyards. An oil shortage also keeps ships in port: bases take their share first, and only the rest keeps the fleet at sea. The biggest ships are laid up first; destroyers stay out longest. Crews in port do not train at sea. You get a month's warning to choose which squadrons sail.
 
 The same rules apply to the AI. Every part can be switched or tuned in **F10 > Economy** (FuelInfo 522 to FuelRiskShipK 538). Coal for the economy is prepared but still off (FuelCivilCoal 529).
+
+### Synthetic oil (beta 976)
+
+A nation with coal and the boiler technology of 1925 can build plants that turn coal into oil. In the Fuel panel the row Synthetic oil shows your capacity, the plants being built and the most your coal allows; the button Build plant starts one plant (0.25 million tons a year). A plant takes three years and costs a large sum; every ton it makes costs several times the price of imported crude, but a blockade or an embargo cannot stop it. AI nations with a large oil deficit build plants by the same rules. Historical reference: Germany made 1.6 million tons of synthetic oil in 1938 and 5.7 million in 1943.
