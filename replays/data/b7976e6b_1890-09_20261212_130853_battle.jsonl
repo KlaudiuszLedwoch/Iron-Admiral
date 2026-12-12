@@ -1,0 +1,334 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"TB S-11 (S-1) [germany]","type":"tb","nation":"germany","player":false,"tons":258},{"id":1,"name":"TB S-10 (S-1) [germany]","type":"tb","nation":"germany","player":false,"tons":258},{"id":2,"name":"BB 1890 Pochatok (1890 Pochatok) [russia]","type":"bb","nation":"russia","player":true,"tons":12875},{"id":3,"name":"BB Rostislav (1890 Pochatok) [russia]","type":"bb","nation":"russia","player":true,"tons":12875}]}
+{"t":0.0,"s":[[0,3524,1028,271,0.0,0,"a"],[1,3076,1032,271,0.0,0,"a"],[2,-3161,814,90,0.0,0,"a"],[3,-3564,818,90,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for germany: enemy combat tonnage 25751 t vs own 515 t, 2 torpedo craft vs 2 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":0.0,"ev":"ai","k":"withdraw","msg":"TB S-10 (S-1) [germany] (tb): enemy force too strong and too few torpedo craft for a massed attack - withdraws (can get away: faster than every visible enemy (12.2 vs 9.3))"}
+{"t":0.0,"ev":"ai","k":"withdraw","msg":"TB S-10 (S-1) [germany]: withdrawing - outmatched"}
+{"t":5.9,"ev":"withdraw","id":0}
+{"t":5.9,"ev":"withdraw","id":1}
+{"t":5.9,"s":[[0,3169,1021,271,14.0,0,"r"],[1,2687,1028,273,18.6,0,"r"],[2,-3111,814,90,5.5,0,"a"],[3,-3520,818,90,4.5,0,"a"]]}
+{"t":8.9,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for germany: enemy combat tonnage 25751 t vs own 515 t, 2 torpedo craft vs 2 targets (needed 3 per target at night) - short of the full strength: delaying attack with at least one craft per targe"}
+{"t":8.9,"ev":"ai","k":"massattack","msg":"TB S-10 (S-1) [germany] (tb): massed torpedo attack now possible - withdrawal called off, the division attacks"}
+{"t":8.9,"ev":"ai","k":"massattack","msg":"TB S-10 (S-1) [germany] (tb): massed torpedo attack - charges BB 1890 Pochatok (1890 Pochatok) [russia] from 5782 m (torpedoes 1000 m, night); alone it would not get through, part of the attack will"}
+{"t":8.9,"ev":"ai","k":"charge","msg":"TB S-10 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 12.1, (ttt) 32.1, (tff) 32.1, (ftf) 12.1, (fft) 12.1, moving 30.4; target 9.3"}
+{"t":8.9,"ev":"ai","k":"charge","msg":"TB S-10 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 5782 m, torpedo range 1000 m, massed attack"}
+{"t":8.9,"ev":"ai","k":"target","msg":"TB S-10 (S-1) [germany]: sector port bow of BB 1890 Pochatok (1890 Pochatok) [russia] (division 1 on this target)"}
+{"t":11.9,"s":[[0,3028,1026,272,14.3,0,"a"],[1,2506,1043,276,18.5,0,"a"],[2,-3047,813,90,6.2,0,"a"],[3,-3474,818,91,4.5,0,"a"]]}
+{"t":14.4,"ev":"ai","k":"target","msg":"TB S-10 (S-1) [germany]: torpedo run-in to a bow launch station (0.4 km from BB 1890 Pochatok (1890 Pochatok) [russia]), own speed 15.4 vs target 11.8, 153 s to the launch point"}
+{"t":17.4,"s":[[0,2897,1032,273,21.8,0,"a"],[1,2344,1065,278,27.1,0,"a"],[2,-2982,813,90,10.8,0,"a"],[3,-3425,817,91,8.3,0,"a"]]}
+{"t":18.9,"ev":"ai","k":"target","msg":"TB S-10 (S-1) [germany]: no visible capital target"}
+{"t":22.9,"s":[[0,2770,1040,274,28.3,0,"a"],[1,2187,1087,278,35.1,0,"a"],[2,-2917,812,90,14.5,0,"a"],[3,-3373,817,91,11.5,0,"a"]]}
+{"t":28.4,"s":[[0,2646,1051,275,13.7,0,"a"],[1,2034,1109,278,17.1,0,"a"],[2,-2852,812,90,7.3,0,"a"],[3,-3321,816,91,5.8,0,"a"]]}
+{"t":33.9,"s":[[0,2525,1063,276,13.4,0,"a"],[1,1884,1130,278,16.7,0,"a"],[2,-2785,811,90,7.4,0,"a"],[3,-3268,816,91,5.9,0,"a"]]}
+{"t":39.4,"s":[[0,2406,1076,276,13.2,0,"a"],[1,1736,1151,278,16.5,0,"a"],[2,-2718,811,90,7.5,0,"a"],[3,-3214,815,91,6.0,0,"a"]]}
+{"t":44.9,"s":[[0,2290,1089,277,12.9,0,"a"],[1,1592,1170,277,16.0,0,"a"],[2,-2650,810,90,7.5,0,"a"],[3,-3160,815,91,6.0,0,"a"]]}
+{"t":50.4,"s":[[0,2179,1102,277,18.6,0,"a"],[1,1453,1187,277,23.1,0,"a"],[2,-2583,809,90,11.3,0,"a"],[3,-3106,814,91,9.1,0,"a"]]}
+{"t":55.4,"ev":"ai","k":"charge","msg":"TB S-10 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.2, (tff) 23.2, (ftf) 10.2, (fft) 10.2, moving 24.6; target 7.8"}
+{"t":55.4,"ev":"ai","k":"charge","msg":"TB S-10 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3907 m, torpedo range 1000 m, massed attack"}
+{"t":56.4,"s":[[0,2060,1116,277,8.1,0,"a"],[1,1306,1204,276,10.0,0,"a"],[2,-2508,809,91,5.0,0,"a"],[3,-3047,814,91,4.0,0,"a"]]}
+{"t":61.9,"s":[[0,1955,1128,277,11.8,0,"a"],[1,1175,1220,277,14.7,0,"a"],[2,-2441,807,92,7.5,0,"a"],[3,-2993,813,91,6.0,0,"a"]]}
+{"t":63.4,"ev":"ai","k":"target","msg":"[SideCheck] TB S-10 (S-1) [germany] enemies (127 mm): the game's own target BB 1890 Pochatok (1890 Pochatok) [russia] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":64.9,"ev":"ai","k":"target","msg":"[SideCheck] TB S-11 (S-1) [germany] enemies (127 mm): the game's own target BB 1890 Pochatok (1890 Pochatok) [russia] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":67.4,"s":[[0,1853,1140,277,11.3,0,"a"],[1,1048,1238,279,14.1,0,"a"],[2,-2376,803,95,7.1,0,"a"],[3,-2940,812,91,5.7,0,"a"]]}
+{"t":72.9,"s":[[0,1755,1152,277,10.9,0,"a"],[1,927,1259,281,13.5,0,"a"],[2,-2314,796,98,6.8,0,"a"],[3,-2890,812,91,5.5,0,"a"]]}
+{"t":77.4,"ev":"ai","k":"target","msg":"TB S-10 (S-1) [germany]: torpedo run-in to a bow launch station (0.4 km from BB 1890 Pochatok (1890 Pochatok) [russia]), own speed 14.8 vs target 11.4, 97 s to the launch point"}
+{"t":78.4,"s":[[0,1661,1164,278,10.5,0,"a"],[1,811,1282,281,13.0,0,"a"],[2,-2255,785,101,6.6,0,"a"],[3,-2842,810,92,5.3,0,"a"]]}
+{"t":83.9,"s":[[0,1569,1177,278,10.2,0,"a"],[1,698,1304,281,12.7,0,"a"],[2,-2199,772,104,6.3,0,"a"],[3,-2796,808,93,5.1,0,"a"]]}
+{"t":89.4,"s":[[0,1480,1190,278,10.0,0,"a"],[1,588,1322,278,12.4,0,"a"],[2,-2146,757,107,6.2,0,"a"],[3,-2751,805,94,5.0,0,"a"]]}
+{"t":92.4,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok (1890 Pochatok) [russia] enemies (229 mm): the game's own target TB S-10 (S-1) [germany] is on her port - OPPOSITE (so far 0 match, 3 opposite)"}
+{"t":92.4,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok (1890 Pochatok) [russia] enemies (152 mm): the game's own target TB S-10 (S-1) [germany] is on her port - OPPOSITE (so far 0 match, 4 opposite)"}
+{"t":94.9,"ev":"ai","k":"target","msg":"[SideCheck] BB Rostislav (1890 Pochatok) [russia] enemies (229 mm): the game's own target TB S-10 (S-1) [germany] is on her port - OPPOSITE (so far 0 match, 5 opposite)"}
+{"t":94.9,"ev":"ai","k":"target","msg":"[SideCheck] BB Rostislav (1890 Pochatok) [russia] enemies (152 mm): the game's own target TB S-10 (S-1) [germany] is on her port - OPPOSITE (so far 0 match, 6 opposite)"}
+{"t":94.9,"s":[[0,1394,1202,278,4.8,0,"a"],[1,480,1332,273,6.0,0,"a"],[2,-2094,740,109,2.9,0,"a"],[3,-2708,802,95,2.4,0,"a"]]}
+{"t":100.9,"s":[[0,1303,1215,278,6.2,0,"a"],[1,365,1333,269,7.8,0,"a"],[2,-2041,720,112,3.9,0,"a"],[3,-2663,797,96,3.1,0,"a"]]}
+{"t":107.9,"s":[[0,1196,1229,277,2.4,0,"a"],[1,231,1329,267,2.9,0,"a"],[2,-1978,693,114,1.5,0,"a"],[3,-2609,790,98,1.2,0,"a"]]}
+{"t":113.4,"s":[[0,1114,1239,276,9.2,0,"a"],[1,128,1318,263,11.4,0,"a"],[2,-1930,670,116,6.0,0,"a"],[3,-2566,783,99,4.8,0,"a"]]}
+{"t":116.9,"ev":"ai","k":"charge","msg":"TB S-10 (S-1) [germany]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":118.9,"s":[[0,1027,1248,276,9.7,0,"a"],[1,28,1301,258,11.3,0,"a"],[2,-1881,645,118,6.1,0,"a"],[3,-2523,776,101,4.9,0,"a"]]}
+{"t":124.4,"s":[[0,941,1256,275,9.7,0,"a"],[1,-69,1275,252,11.0,0,"a"],[2,-1833,618,120,6.2,0,"a"],[3,-2480,767,102,4.9,0,"a"]]}
+{"t":129.9,"s":[[0,849,1262,274,10.2,0,"a"],[1,-158,1241,246,10.5,0,"a"],[2,-1785,589,122,6.1,0,"a"],[3,-2436,756,104,4.9,0,"a"]]}
+{"t":135.4,"s":[[0,759,1267,272,10.3,0,"a"],[1,-240,1198,240,10.3,0,"a"],[2,-1740,560,125,5.9,0,"a"],[3,-2395,746,105,4.7,0,"a"]]}
+{"t":139.9,"ev":"ai","k":"target","msg":"TB S-10 (S-1) [germany]: torpedo run-in to a bow launch station (0.7 km from BB 1890 Pochatok (1890 Pochatok) [russia]), own speed 12.9 vs target 9.9, 75 s to the launch point"}
+{"t":140.9,"s":[[0,667,1269,271,13.5,0,"a"],[1,-318,1147,234,13.7,0,"a"],[2,-1698,529,128,7.7,0,"a"],[3,-2354,734,107,6.2,0,"a"]]}
+{"t":145.9,"s":[[0,586,1269,269,9.9,0,"a"],[1,-385,1095,230,10.4,0,"a"],[2,-1662,500,130,5.7,0,"a"],[3,-2319,723,108,4.6,0,"a"]]}
+{"t":148.4,"ev":"ai","k":"charge","msg":"TB S-10 (S-1) [germany]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":151.4,"s":[[0,498,1266,267,14.6,0,"a"],[1,-454,1031,225,15.7,0,"a"],[2,-1624,465,133,8.5,0,"a"],[3,-2280,710,110,6.8,0,"a"]]}
+{"t":156.9,"s":[[0,408,1260,265,10.1,0,"a"],[1,-518,962,221,10.4,0,"a"],[2,-1588,431,136,5.4,0,"a"],[3,-2243,696,111,4.4,0,"a"]]}
+{"t":161.9,"s":[[0,328,1251,263,9.8,0,"a"],[1,-570,895,217,10.4,0,"a"],[2,-1558,398,139,5.5,0,"a"],[3,-2210,683,113,4.4,0,"a"]]}
+{"t":167.9,"s":[[0,234,1236,260,6.5,0,"a"],[1,-627,812,212,6.8,0,"a"],[2,-1525,356,143,3.6,0,"a"],[3,-2170,665,114,2.9,0,"a"]]}
+{"t":173.4,"s":[[0,151,1218,257,9.3,0,"a"],[1,-673,735,211,9.9,0,"a"],[2,-1497,317,146,5.3,0,"a"],[3,-2135,649,116,4.2,0,"a"]]}
+{"t":178.9,"s":[[0,73,1197,253,8.9,0,"a"],[1,-718,662,213,9.5,0,"a"],[2,-1472,277,149,5.3,0,"a"],[3,-2102,632,118,4.3,0,"a"]]}
+{"t":179.9,"ev":"ai","k":"charge","msg":"TB S-10 (S-1) [germany]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":184.9,"s":[[0,-12,1169,250,6.2,0,"a"],[1,-770,587,215,6.2,0,"a"],[2,-1446,230,153,3.6,0,"a"],[3,-2064,612,119,2.9,0,"a"]]}
+{"t":190.4,"s":[[0,-86,1139,247,13.3,0,"a"],[1,-817,523,219,13.2,0,"a"],[2,-1425,186,155,8.3,0,"a"],[3,-2030,592,121,6.6,0,"a"]]}
+{"t":195.4,"s":[[0,-155,1108,244,9.3,0,"a"],[1,-864,468,220,8.8,0,"a"],[2,-1407,144,158,5.5,0,"a"],[3,-1999,573,123,4.4,0,"a"]]}
+{"t":201.4,"s":[[0,-232,1067,241,8.8,0,"a"],[1,-917,402,218,8.6,0,"a"],[2,-1390,95,164,5.2,0,"a"],[3,-1964,549,124,4.2,0,"a"]]}
+{"t":206.9,"s":[[0,-299,1027,238,13.0,0,"a"],[1,-961,340,213,12.7,0,"a"],[2,-1380,51,170,7.4,0,"a"],[3,-1935,529,126,6.0,0,"a"]]}
+{"t":211.4,"ev":"ai","k":"charge","msg":"TB S-10 (S-1) [germany]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":212.4,"s":[[0,-364,984,235,8.6,0,"a"],[1,-998,272,204,8.6,0,"a"],[2,-1376,8,177,4.9,0,"a"],[3,-1907,507,128,3.9,0,"a"]]}
+{"t":217.9,"s":[[0,-424,940,233,11.1,0,"a"],[1,-1024,196,196,11.9,0,"a"],[2,-1377,-34,184,6.1,0,"a"],[3,-1880,486,129,5.0,0,"a"]],"tp":[[-1032,210,0]]}
+{"t":223.4,"s":[[0,-480,895,230,7.9,0,"a"],[1,-1041,117,188,8.9,0,"a"],[2,-1382,-73,190,4.4,0,"a"],[3,-1855,465,131,3.7,0,"a"]],"tp":[[-1202,31,0]]}
+{"t":229.4,"s":[[0,-536,844,227,7.7,0,"a"],[1,-1043,30,176,8.8,0,"a"],[2,-1392,-114,197,4.3,0,"a"],[3,-1829,441,134,3.7,0,"a"]],"tp":[[-1371,-148,0]]}
+{"t":234.4,"s":[[0,-580,801,224,11.3,0,"a"],[1,-1029,-39,165,12.9,0,"a"],[2,-1403,-146,201,6.2,0,"a"],[3,-1808,420,135,5.3,0,"a"]],"tp":[[-1498,-282,0]]}
+{"t":239.9,"s":[[0,-628,748,221,11.1,0,"a"],[1,-1003,-108,156,10.9,0,"a"],[2,-1419,-181,206,5.7,0,"a"],[3,-1787,398,137,4.5,0,"a"]],"tp":[[-1668,-460,0]]}
+{"t":244.4,"ev":"ai","k":"charge","msg":"TB S-10 (S-1) [germany]: group losses 0% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":244.9,"s":[[0,-671,695,218,5.5,0,"a"],[1,-972,-165,148,5.3,0,"a"],[2,-1436,-212,210,2.9,0,"a"],[3,-1768,377,139,2.3,0,"a"]]}
+{"t":249.4,"ev":"ai","k":"smoke","msg":"TB S-11 (S-1) [germany]: hit during the approach to BB 1890 Pochatok (1890 Pochatok) [russia] at 1166 m (division damage 0.00 -> 0.01) - smoke"}
+{"t":250.9,"s":[[0,-718,628,213,8.5,0,"a"],[1,-929,-223,140,7.2,0,"a"],[2,-1461,-249,215,4.5,0,"a"],[3,-1746,350,141,3.6,0,"a"]]}
+{"t":254.9,"ev":"ai","k":"target","msg":"TB S-11 (S-1) [germany]: torpedo run-in to the nearest launch point (0.4 km from BB 1890 Pochatok (1890 Pochatok) [russia]), own speed 8.8 vs target 6.8, 441 s to the launch point"}
+{"t":256.4,"s":[[0,-758,558,207,9.0,0,"a"],[1,-888,-264,132,6.4,0,"a"],[2,-1486,-282,220,4.6,0,"a"],[3,-1725,324,143,3.7,0,"a"]]}
+{"t":262.9,"ev":"sunk","id":1}
+{"t":262.9,"s":[[0,-797,464,199,9.7,0,"a"],[1,-878,-272,130,0.3,0,"x"],[2,-1520,-319,224,4.8,0,"a"],[3,-1702,291,146,3.8,0,"a"]]}
+{"t":264.4,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for germany: enemy combat tonnage 25751 t vs own 258 t, 1 torpedo craft vs 2 targets (needed 3 per target at night) - too few to get through, ships faster than the enemy withdraw"}
+{"t":264.4,"ev":"ai","k":"withdraw","msg":"TB S-11 (S-1) [germany] (tb): enemy force too strong and too few torpedo craft for a massed attack - withdraws (can get away: faster than every visible enemy (9.7 vs 7.4))"}
+{"t":264.4,"ev":"ai","k":"withdraw","msg":"TB S-11 (S-1) [germany]: withdrawing - outmatched"}
+{"t":268.4,"ev":"withdraw","id":0}
+{"t":268.4,"s":[[0,-820,382,193,14.3,0,"r"],[1,-875,-275,130,0.5,0,"x"],[2,-1551,-349,228,7.3,0,"a"],[3,-1684,262,148,5.8,0,"a"]]}
+{"t":273.4,"s":[[0,-832,303,185,9.8,0,"r"],[1,-872,-278,130,0.5,0,"x"],[2,-1582,-376,231,4.9,0,"a"],[3,-1667,234,151,3.9,0,"a"]]}
+{"t":279.4,"s":[[0,-828,209,172,12.6,0,"r"],[1,-870,-279,130,0.2,0,"x"],[2,-1621,-406,234,6.8,0,"a"],[3,-1649,199,154,5.4,0,"a"]]}
+{"t":284.9,"s":[[0,-808,132,161,9.0,0,"r"],[1,-870,-279,130,0.1,0,"x"],[2,-1659,-432,237,5.1,0,"a"],[3,-1634,166,157,4.1,0,"a"]]}
+{"t":290.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 7.5, (ttt) 20.8, (tff) 11.7, (ftf) 7.5, (fft) 9.7, moving 14.0; target 7.4"}
+{"t":290.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 1056 m, torpedo range 1000 m, start distance 3223 m"}
+{"t":290.9,"s":[[0,-770,57,148,8.5,0,"a"],[1,-869,-280,131,0.0,0,"x"],[2,-1703,-459,240,5.2,0,"a"],[3,-1620,128,161,4.2,0,"a"]],"tp":[[-1067,108,0]]}
+{"t":296.4,"s":[[0,-724,-3,139,16.5,0,"a"],[1,-869,-280,131,0.0,0,"x"],[2,-1744,-482,242,10.6,0,"a"],[3,-1609,92,166,8.3,0,"a"]],"tp":[[-1244,79,0]]}
+{"t":299.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":299.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 6.5, (ttt) 20.8, (tff) 9.5, (ftf) 6.5, (fft) 9.7, moving 12.7; target 7.4"}
+{"t":299.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 1160 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":301.9,"ev":"withdraw","id":0}
+{"t":301.9,"s":[[0,-675,-51,132,7.4,0,"r"],[1,-869,-280,131,0.0,0,"x"],[2,-1787,-504,244,5.4,0,"a"],[3,-1603,57,171,3.8,0,"a"]],"tp":[[-1481,41,0]]}
+{"t":307.9,"s":[[0,-622,-93,125,6.9,0,"a"],[1,-869,-280,131,0.0,0,"x"],[2,-1836,-526,246,5.4,0,"a"],[3,-1599,21,177,3.6,0,"a"]]}
+{"t":308.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 20.8, (tff) 9.3, (ftf) 6.4, (fft) 9.7, moving 11.1; target 7.4"}
+{"t":308.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 1289 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":313.4,"s":[[0,-573,-124,121,8.3,0,"a"],[1,-869,-280,131,0.0,0,"x"],[2,-1880,-544,248,7.0,0,"a"],[3,-1599,-12,181,4.9,0,"a"]]}
+{"t":317.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 20.8, (tff) 9.3, (ftf) 6.4, (fft) 9.7, moving 8.9; target 7.4"}
+{"t":317.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 1430 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":319.4,"ev":"withdraw","id":0}
+{"t":319.4,"s":[[0,-526,-151,119,3.5,0,"r"],[1,-869,-280,131,0.0,0,"x"],[2,-1926,-561,250,3.3,0,"a"],[3,-1602,-49,185,2.5,0,"a"]]}
+{"t":324.9,"s":[[0,-484,-174,117,7.1,0,"a"],[1,-869,-280,132,0.0,0,"x"],[2,-1967,-575,252,6.4,0,"a"],[3,-1606,-83,188,5.1,0,"a"]]}
+{"t":328.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 20.8, (tff) 9.3, (ftf) 6.4, (fft) 9.7, moving 8.8; target 7.4"}
+{"t":328.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 1572 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":330.4,"ev":"withdraw","id":0}
+{"t":330.4,"s":[[0,-442,-194,115,5.1,0,"r"],[1,-869,-280,132,0.0,0,"x"],[2,-2006,-587,254,4.6,0,"a"],[3,-1611,-116,190,3.7,0,"a"]]}
+{"t":332.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":335.4,"s":[[0,-403,-211,112,2.5,0,"a"],[1,-869,-280,133,0.0,0,"x"],[2,-2041,-597,255,2.2,0,"a"],[3,-1617,-144,193,1.7,0,"a"]]}
+{"t":337.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 20.8, (tff) 9.3, (ftf) 6.4, (fft) 9.7, moving 8.3; target 7.4"}
+{"t":337.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 1704 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":340.4,"ev":"ai","k":"target","msg":"TB S-11 (S-1) [germany] main guns (127 mm): target BB Rostislav (1890 Pochatok) [russia] (bb, dmg 0.08) instead of BB 1890 Pochatok (1890 Pochatok) [russia] [1 changes]"}
+{"t":341.4,"ev":"withdraw","id":0}
+{"t":341.4,"s":[[0,-358,-228,110,4.8,0,"r"],[1,-869,-280,133,0.0,0,"x"],[2,-2082,-608,255,4.3,0,"a"],[3,-1627,-176,196,3.4,0,"a"]]}
+{"t":346.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 20.8, (tff) 9.3, (ftf) 6.4, (fft) 9.7, moving 8.4; target 7.4"}
+{"t":346.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 1821 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":346.9,"s":[[0,-315,-242,107,2.6,0,"r"],[1,-869,-280,134,0.0,0,"x"],[2,-2118,-618,254,2.1,0,"a"],[3,-1637,-205,198,1.7,0,"a"]]}
+{"t":352.9,"s":[[0,-268,-256,105,5.1,0,"a"],[1,-869,-280,136,0.0,0,"x"],[2,-2156,-630,251,4.1,0,"a"],[3,-1648,-235,201,3.3,0,"a"]]}
+{"t":355.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 20.8, (tff) 9.3, (ftf) 6.4, (fft) 9.7, moving 8.5; target 7.4"}
+{"t":355.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 1960 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":358.9,"ev":"withdraw","id":0}
+{"t":358.9,"s":[[0,-222,-267,103,4.7,0,"r"],[1,-869,-280,137,0.0,0,"x"],[2,-2193,-645,246,4.1,0,"a"],[3,-1661,-265,204,3.3,0,"a"]]}
+{"t":364.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":364.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 20.8, (tff) 9.3, (ftf) 6.4, (fft) 9.7, moving 8.8; target 7.4"}
+{"t":364.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 2077 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":364.9,"s":[[0,-173,-277,101,5.4,0,"r"],[1,-869,-280,140,0.0,0,"x"],[2,-2228,-664,239,4.0,0,"a"],[3,-1675,-293,206,3.2,0,"a"]]}
+{"t":370.4,"s":[[0,-125,-285,99,3.6,0,"a"],[1,-869,-280,143,0.0,0,"x"],[2,-2257,-683,233,2.6,0,"a"],[3,-1688,-318,208,2.1,0,"a"]]}
+{"t":372.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 20.8, (tff) 9.3, (ftf) 6.4, (fft) 9.7, moving 8.9; target 7.4"}
+{"t":372.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 2190 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":375.9,"ev":"withdraw","id":0}
+{"t":375.9,"s":[[0,-80,-292,99,4.8,0,"r"],[1,-869,-280,149,0.0,0,"x"],[2,-2283,-705,227,3.6,0,"a"],[3,-1701,-342,211,3.0,0,"a"]]}
+{"t":381.4,"s":[[0,-32,-298,97,3.5,0,"a"],[1,-869,-280,159,0.0,0,"x"],[2,-2304,-727,222,2.2,0,"a"],[3,-1713,-363,212,1.8,0,"a"]]}
+{"t":382.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 20.8, (tff) 9.3, (ftf) 6.4, (fft) 9.7, moving 8.7; target 7.4"}
+{"t":382.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 2312 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":387.4,"s":[[0,19,-304,96,2.6,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2325,-753,216,1.8,0,"a"],[3,-1728,-385,214,1.4,0,"a"]]}
+{"t":391.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 5.9, (ttt) 20.8, (tff) 8.4, (ftf) 5.9, (fft) 9.7, moving 8.8; target 7.4"}
+{"t":391.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 2438 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":393.4,"ev":"withdraw","id":0}
+{"t":393.4,"s":[[0,71,-308,95,2.6,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2345,-783,211,1.8,0,"a"],[3,-1745,-408,216,1.4,0,"a"]]}
+{"t":395.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":398.4,"s":[[0,111,-311,94,3.2,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2360,-809,208,2.5,0,"a"],[3,-1760,-427,218,2.0,0,"a"]]}
+{"t":399.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 5.2, (ttt) 20.8, (tff) 7.3, (ftf) 5.2, (fft) 9.7, moving 7.7; target 7.4"}
+{"t":399.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 2526 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":403.9,"ev":"withdraw","id":0}
+{"t":403.9,"s":[[0,150,-313,92,6.4,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2375,-840,205,5.7,0,"a"],[3,-1777,-448,219,4.6,0,"a"]]}
+{"t":413.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.9, (ttt) 20.8, (tff) 6.8, (ftf) 4.9, (fft) 9.7, moving 6.6; target 7.4"}
+{"t":413.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 2610 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":413.4,"s":[[0,205,-314,91,0.9,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2401,-898,205,0.9,0,"a"],[3,-1810,-485,222,0.7,0,"a"]]}
+{"t":418.9,"s":[[0,231,-314,91,2.0,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2417,-931,206,3.1,0,"a"],[3,-1830,-507,223,2.5,0,"a"]]}
+{"t":423.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.7, (ttt) 20.8, (tff) 6.4, (ftf) 4.7, (fft) 9.7, moving 6.4; target 7.4"}
+{"t":423.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 2761 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":424.9,"ev":"withdraw","id":0}
+{"t":424.9,"s":[[0,269,-315,90,2.5,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2436,-968,209,2.9,0,"a"],[3,-1853,-531,224,2.3,0,"a"]]}
+{"t":427.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":430.4,"s":[[0,302,-314,89,3.7,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2456,-1002,213,4.4,0,"a"],[3,-1875,-553,224,3.5,0,"a"]]}
+{"t":431.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.5, (ttt) 20.8, (tff) 6.2, (ftf) 4.5, (fft) 9.7, moving 6.0; target 7.4"}
+{"t":431.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 2855 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":435.9,"ev":"withdraw","id":0}
+{"t":435.9,"s":[[0,334,-313,88,3.4,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2479,-1034,219,4.3,0,"a"],[3,-1898,-576,224,3.6,0,"a"]]}
+{"t":440.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.4, (ttt) 20.8, (tff) 6.0, (ftf) 4.4, (fft) 9.7, moving 5.8; target 7.4"}
+{"t":440.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 2949 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":440.9,"s":[[0,362,-311,87,3.4,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2502,-1058,225,4.0,0,"a"],[3,-1919,-598,223,3.8,0,"a"]]}
+{"t":446.4,"s":[[0,390,-309,86,3.3,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2528,-1081,231,3.8,0,"a"],[3,-1943,-623,223,3.8,0,"a"]]}
+{"t":448.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.4, (ttt) 20.8, (tff) 5.9, (ftf) 4.4, (fft) 9.7, moving 5.7; target 7.4"}
+{"t":448.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3040 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":451.4,"ev":"withdraw","id":0}
+{"t":451.4,"s":[[0,415,-307,85,3.9,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2552,-1099,236,5.4,0,"a"],[3,-1965,-646,223,5.9,0,"a"]]}
+{"t":456.9,"s":[[0,432,-306,84,2.2,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2579,-1115,242,3.4,0,"a"],[3,-1990,-672,223,4.0,0,"a"]]}
+{"t":457.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.4, (ttt) 20.8, (tff) 5.9, (ftf) 4.4, (fft) 9.7, moving 4.2; target 7.4"}
+{"t":457.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3122 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":461.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":462.4,"s":[[0,458,-303,84,3.2,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2606,-1128,247,3.4,0,"a"],[3,-2015,-698,223,4.1,0,"a"]]}
+{"t":466.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.4, (ttt) 20.8, (tff) 5.9, (ftf) 4.4, (fft) 9.7, moving 5.9; target 7.4"}
+{"t":466.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3212 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":467.9,"ev":"withdraw","id":0}
+{"t":467.9,"s":[[0,487,-299,84,3.2,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2635,-1139,252,3.5,0,"a"],[3,-2041,-725,223,4.1,0,"a"]]}
+{"t":472.9,"s":[[0,507,-297,83,2.5,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2663,-1146,257,3.6,0,"a"],[3,-2064,-749,223,4.1,0,"a"]]}
+{"t":474.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.4, (ttt) 20.8, (tff) 5.9, (ftf) 4.4, (fft) 9.7, moving 5.2; target 7.4"}
+{"t":474.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3298 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":478.4,"ev":"withdraw","id":0}
+{"t":478.4,"s":[[0,532,-293,83,2.5,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2696,-1153,261,3.7,0,"a"],[3,-2089,-776,223,4.1,0,"a"]]}
+{"t":483.9,"s":[[0,557,-290,83,2.8,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2730,-1156,266,3.8,0,"a"],[3,-2115,-803,223,4.1,0,"a"]]}
+{"t":484.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.4, (ttt) 20.8, (tff) 5.9, (ftf) 4.4, (fft) 9.7, moving 4.7; target 7.4"}
+{"t":484.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3399 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":488.9,"s":[[0,580,-286,82,1.8,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2761,-1157,270,2.5,0,"a"],[3,-2138,-827,223,2.7,0,"a"]]}
+{"t":495.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":495.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.1, (ttt) 20.8, (tff) 5.6, (ftf) 4.1, (fft) 9.7, moving 5.5; target 7.4"}
+{"t":495.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3494 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":495.4,"ev":"withdraw","id":0}
+{"t":495.4,"s":[[0,611,-282,82,1.0,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2803,-1154,275,1.1,0,"a"],[3,-2168,-859,223,1.2,0,"a"]]}
+{"t":500.4,"s":[[0,624,-280,82,0.7,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2837,-1150,279,2.1,0,"a"],[3,-2191,-884,223,2.1,0,"a"]]}
+{"t":503.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.1, (ttt) 20.8, (tff) 5.6, (ftf) 4.1, (fft) 9.7, moving 2.9; target 7.4"}
+{"t":503.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3595 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":505.9,"ev":"withdraw","id":0}
+{"t":505.9,"s":[[0,639,-277,82,0.7,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2874,-1142,283,2.1,0,"a"],[3,-2216,-911,223,2.1,0,"a"]]}
+{"t":510.9,"s":[[0,662,-274,82,2.9,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2908,-1133,287,4.3,0,"a"],[3,-2240,-935,223,4.1,0,"a"]]}
+{"t":515.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.0, (ttt) 20.8, (tff) 5.5, (ftf) 4.0, (fft) 9.7, moving 5.2; target 7.4"}
+{"t":515.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3688 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":516.9,"ev":"withdraw","id":0}
+{"t":516.9,"s":[[0,690,-270,82,6.7,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-2948,-1119,291,10.3,0,"a"],[3,-2268,-964,223,9.6,0,"a"]]}
+{"t":522.4,"s":[[0,709,-267,82,1.0,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-2987,-1103,294,2.3,0,"a"],[3,-2293,-991,223,2.1,0,"a"]]}
+{"t":523.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.0, (ttt) 20.8, (tff) 5.4, (ftf) 4.0, (fft) 9.7, moving 4.8; target 7.4"}
+{"t":523.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3794 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":527.4,"ev":"withdraw","id":0}
+{"t":527.4,"s":[[0,734,-263,82,3.3,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3022,-1086,297,4.8,0,"a"],[3,-2316,-1016,223,4.1,0,"a"]]}
+{"t":527.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":532.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 3.9, (ttt) 20.8, (tff) 5.2, (ftf) 3.9, (fft) 9.7, moving 5.2; target 7.4"}
+{"t":532.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3895 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":533.4,"s":[[0,763,-259,82,1.5,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3063,-1063,300,2.4,0,"a"],[3,-2344,-1045,223,2.1,0,"a"]]}
+{"t":538.9,"s":[[0,789,-255,81,4.7,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3102,-1039,303,7.6,0,"a"],[3,-2369,-1072,223,6.2,0,"a"]]}
+{"t":541.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 3.8, (ttt) 20.8, (tff) 5.1, (ftf) 3.8, (fft) 9.7, moving 5.1; target 7.4"}
+{"t":541.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 3997 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":543.9,"ev":"withdraw","id":0}
+{"t":543.9,"s":[[0,812,-251,81,2.3,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3136,-1015,305,5.1,0,"a"],[3,-2392,-1095,223,3.9,0,"a"]]}
+{"t":549.4,"s":[[0,836,-247,80,4.5,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3173,-987,308,7.8,0,"a"],[3,-2414,-1119,221,5.2,0,"a"]]}
+{"t":550.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: charge on BB 1890 Pochatok (1890 Pochatok) [russia] not started - 4082 m beyond start distance 3200 m at 3.7 vs 7.4 (under half its speed) - fighting with guns"}
+{"t":554.4,"s":[[0,860,-243,80,2.2,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3207,-960,310,3.9,0,"a"],[3,-2431,-1139,219,2.4,0,"a"]]}
+{"t":558.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":560.4,"s":[[0,888,-238,81,2.9,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3246,-926,312,5.4,0,"a"],[3,-2447,-1160,215,2.5,0,"a"]]}
+{"t":565.9,"s":[[0,913,-234,82,2.8,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3283,-892,314,5.6,0,"a"],[3,-2459,-1178,213,2.4,0,"a"]]}
+{"t":571.4,"s":[[0,937,-231,84,1.3,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3318,-856,316,2.8,0,"a"],[3,-2471,-1196,210,1.2,0,"a"]]}
+{"t":576.4,"s":[[0,957,-229,87,3.8,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3350,-823,317,8.5,0,"a"],[3,-2481,-1214,207,3.8,0,"a"]]}
+{"t":582.9,"s":[[0,983,-228,91,1.8,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3391,-777,319,4.3,0,"a"],[3,-2492,-1239,204,2.0,0,"a"]]}
+{"t":586.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.2, (ttt) 20.8, (tff) 5.7, (ftf) 4.2, (fft) 9.7, moving 4.0; target 7.4"}
+{"t":586.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 4440 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":588.4,"s":[[0,1007,-229,95,1.8,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3424,-737,320,3.9,0,"a"],[3,-2501,-1261,201,1.8,0,"a"]]}
+{"t":591.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":593.4,"s":[[0,1030,-232,99,2.8,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3454,-700,322,5.9,0,"a"],[3,-2509,-1282,199,2.7,0,"a"]]}
+{"t":596.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 3.9, (ttt) 20.8, (tff) 5.2, (ftf) 3.9, (fft) 9.7, moving 4.5; target 7.4"}
+{"t":596.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 4528 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":598.9,"ev":"withdraw","id":0}
+{"t":598.9,"s":[[0,1054,-237,104,2.6,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3487,-657,323,6.0,0,"a"],[3,-2516,-1306,197,2.8,0,"a"]]}
+{"t":604.4,"s":[[0,1079,-245,108,4.4,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3519,-614,325,9.0,0,"a"],[3,-2523,-1331,194,4.3,0,"a"]]}
+{"t":605.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.1, (ttt) 20.8, (tff) 5.5, (ftf) 4.1, (fft) 9.7, moving 4.8; target 7.4"}
+{"t":605.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 4618 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":609.4,"s":[[0,1100,-252,112,4.3,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3544,-574,329,8.6,0,"a"],[3,-2529,-1354,192,4.4,0,"a"]]}
+{"t":614.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.1, (ttt) 20.8, (tff) 5.6, (ftf) 4.1, (fft) 9.7, moving 5.0; target 7.4"}
+{"t":614.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 4690 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":614.9,"ev":"withdraw","id":0}
+{"t":614.9,"s":[[0,1125,-263,115,1.5,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3569,-530,334,2.8,0,"a"],[3,-2534,-1380,189,1.5,0,"a"]]}
+{"t":620.4,"s":[[0,1149,-275,118,3.1,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3588,-484,340,5.5,0,"a"],[3,-2538,-1407,187,3.0,0,"a"]]}
+{"t":622.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (86% of 1.0 km)"}
+{"t":622.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: speed check at the charge - SpeedMax(fff) 4.1, (ttt) 20.8, (tff) 5.6, (ftf) 4.1, (fft) 9.7, moving 5.2; target 7.4"}
+{"t":622.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany] (tb) charges BB 1890 Pochatok (1890 Pochatok) [russia] (bb) at 4755 m, torpedo range 1000 m, start distance 3200 m"}
+{"t":625.9,"ev":"withdraw","id":0}
+{"t":625.9,"s":[[0,1172,-288,121,1.2,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3602,-439,345,2.1,0,"a"],[3,-2541,-1434,185,1.2,0,"a"]]}
+{"t":631.4,"s":[[0,1192,-300,123,1.4,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3611,-394,350,2.5,0,"a"],[3,-2543,-1461,183,1.5,0,"a"]]}
+{"t":632.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: charge on BB 1890 Pochatok (1890 Pochatok) [russia] not feasible (4804 m, start distance 3200 m, speed 4.1 vs 7.4) - fighting with guns"}
+{"t":632.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: charge not feasible - guns"}
+{"t":636.9,"s":[[0,1216,-316,124,2.1,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3617,-351,355,3.2,0,"a"],[3,-2544,-1490,181,2.1,0,"a"]]}
+{"t":642.4,"s":[[0,1239,-333,127,3.1,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3619,-309,359,4.7,0,"a"],[3,-2544,-1519,179,3.2,0,"a"]]}
+{"t":647.4,"s":[[0,1259,-348,130,3.1,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3617,-270,3,4.8,0,"a"],[3,-2543,-1545,177,3.3,0,"a"]]}
+{"t":653.4,"s":[[0,1281,-368,134,2.0,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3613,-223,7,3.2,0,"a"],[3,-2541,-1577,175,2.2,0,"a"]]}
+{"t":654.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (86% of 1.0 km)"}
+{"t":658.9,"s":[[0,1299,-387,139,4.4,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3606,-179,11,7.5,0,"a"],[3,-2539,-1607,173,5.0,0,"a"]]}
+{"t":664.4,"s":[[0,1315,-407,145,2.8,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3595,-134,14,5.2,0,"a"],[3,-2535,-1638,171,3.4,0,"a"]]}
+{"t":669.9,"s":[[0,1328,-428,151,2.7,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3582,-89,17,5.2,0,"a"],[3,-2530,-1668,170,3.4,0,"a"]]}
+{"t":675.4,"s":[[0,1339,-450,158,2.7,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3567,-43,20,5.3,0,"a"],[3,-2524,-1698,168,3.5,0,"a"]]}
+{"t":680.9,"s":[[0,1346,-473,165,1.4,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3549,2,23,2.7,0,"a"],[3,-2518,-1729,166,1.8,0,"a"]]}
+{"t":685.4,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: group losses 50% since the charge began - launch at 0.9 km (86% of 1.0 km)"}
+{"t":686.4,"s":[[0,1351,-497,171,2.8,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3528,48,25,5.7,0,"a"],[3,-2511,-1760,165,3.5,0,"a"]]}
+{"t":689.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: charge on BB 1890 Pochatok (1890 Pochatok) [russia] not started - 4904 m beyond start distance 3200 m at 1.8 vs 7.4 (under half its speed) - fighting with guns"}
+{"t":691.9,"s":[[0,1354,-518,177,1.5,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3505,94,28,3.8,0,"a"],[3,-2503,-1791,164,2.4,0,"a"]]}
+{"t":696.9,"s":[[0,1355,-531,181,2.1,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3483,135,29,7.7,0,"a"],[3,-2495,-1819,162,4.8,0,"a"]]}
+{"t":702.4,"s":[[0,1355,-539,184,0.7,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3456,180,31,5.8,0,"a"],[3,-2485,-1850,161,3.6,0,"a"]]}
+{"t":707.9,"ev":"ai","k":"charge","msg":"TB S-11 (S-1) [germany]: damaged beyond the charge limit - escapes on its own bearing (+20 deg off straight away) under smoke"}
+{"t":707.9,"ev":"ai","k":"smoke","msg":"TB S-11 (S-1) [germany]: too damaged - escaping under smoke"}
+{"t":707.9,"s":[[0,1356,-541,185,0.2,0,"a"],[1,-869,-280,169,0.0,0,"x"],[2,-3428,225,33,5.9,0,"a"],[3,-2474,-1881,160,3.7,0,"a"]]}
+{"t":712.4,"ev":"ai","k":"withdraw","msg":"TB S-11 (S-1) [germany] (tb): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":712.4,"ev":"ai","k":"withdraw","msg":"TB S-11 (S-1) [germany]: withdrawing under cover"}
+{"t":713.9,"ev":"withdraw","id":0}
+{"t":713.9,"s":[[0,1357,-542,185,0.1,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3395,273,35,4.0,0,"a"],[3,-2462,-1915,159,2.5,0,"a"]]}
+{"t":719.4,"s":[[0,1357,-544,185,0.2,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3363,317,37,6.1,0,"a"],[3,-2450,-1946,157,3.7,0,"a"]]}
+{"t":724.4,"s":[[0,1357,-545,186,0.1,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3332,358,38,6.2,0,"a"],[3,-2438,-1974,157,3.7,0,"a"]]}
+{"t":729.4,"s":[[0,1358,-545,186,0.1,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3300,398,39,6.3,0,"a"],[3,-2426,-2003,156,3.8,0,"a"]]}
+{"t":734.9,"s":[[0,1358,-546,186,0.3,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3263,442,41,9.6,0,"a"],[3,-2412,-2033,155,5.7,0,"a"]]}
+{"t":740.4,"s":[[0,1359,-548,186,0.1,0,"r"],[1,-869,-280,169,0.0,0,"x"],[2,-3225,485,42,6.4,0,"a"],[3,-2398,-2064,154,3.8,0,"a"]]}
+{"t":745.4,"ev":"surrender","id":0}
+{"t":745.4,"s":[[0,1359,-548,186,0.1,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-3189,524,43,6.5,0,"a"],[3,-2384,-2092,153,3.8,0,"a"]]}
+{"t":750.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-3149,567,44,6.5,0,"a"],[3,-2368,-2123,152,3.8,0,"a"]]}
+{"t":756.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-3108,609,45,6.6,0,"a"],[3,-2352,-2154,151,3.9,0,"a"]]}
+{"t":761.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-3070,647,46,6.6,0,"a"],[3,-2337,-2181,151,3.9,0,"a"]]}
+{"t":766.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-3027,688,46,6.6,0,"a"],[3,-2320,-2212,150,3.9,0,"a"]]}
+{"t":772.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2983,729,47,6.7,0,"a"],[3,-2303,-2242,149,3.9,0,"a"]]}
+{"t":777.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2939,770,48,6.7,0,"a"],[3,-2285,-2273,149,3.9,0,"a"]]}
+{"t":783.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2894,810,49,6.7,0,"a"],[3,-2267,-2303,148,3.9,0,"a"]]}
+{"t":788.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2853,846,49,6.7,0,"a"],[3,-2251,-2331,148,3.9,0,"a"]]}
+{"t":793.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2806,886,50,6.8,0,"a"],[3,-2232,-2361,147,4.0,0,"a"]]}
+{"t":799.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2760,925,50,6.8,0,"a"],[3,-2213,-2391,147,4.0,0,"a"]]}
+{"t":804.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2713,964,51,6.8,0,"a"],[3,-2193,-2421,146,4.0,0,"a"]]}
+{"t":809.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2669,999,51,6.8,0,"a"],[3,-2175,-2448,146,4.0,0,"a"]]}
+{"t":815.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2621,1038,51,6.9,0,"a"],[3,-2156,-2478,145,4.0,0,"a"]]}
+{"t":820.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2577,1073,52,6.9,0,"a"],[3,-2138,-2505,145,4.0,0,"a"]]}
+{"t":825.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2528,1111,52,6.9,0,"a"],[3,-2117,-2535,145,4.0,0,"a"]]}
+{"t":831.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2479,1150,52,7.0,0,"a"],[3,-2096,-2565,144,4.1,0,"a"]]}
+{"t":836.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2429,1189,52,7.0,0,"a"],[3,-2075,-2595,144,4.1,0,"a"]]}
+{"t":842.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2379,1227,52,7.0,0,"a"],[3,-2054,-2625,144,4.1,0,"a"]]}
+{"t":847.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2334,1262,52,7.0,0,"a"],[3,-2035,-2653,144,4.1,0,"a"]]}
+{"t":852.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2284,1301,52,7.0,0,"a"],[3,-2014,-2683,144,4.1,0,"a"]]}
+{"t":858.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2234,1340,52,7.0,0,"a"],[3,-1993,-2714,144,4.1,0,"a"]]}
+{"t":864.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2179,1382,52,2.3,0,"a"],[3,-1969,-2747,144,1.4,0,"a"]]}
+{"t":869.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2129,1420,52,7.0,0,"a"],[3,-1948,-2777,144,4.1,0,"a"]]}
+{"t":874.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2083,1455,52,7.0,0,"a"],[3,-1928,-2804,144,4.1,0,"a"]]}
+{"t":880.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-2033,1494,52,7.0,0,"a"],[3,-1906,-2834,144,4.1,0,"a"]]}
+{"t":885.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1983,1532,52,7.0,0,"a"],[3,-1885,-2864,144,4.1,0,"a"]]}
+{"t":891.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1933,1571,52,7.0,0,"a"],[3,-1863,-2895,144,4.1,0,"a"]]}
+{"t":896.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1883,1610,52,7.0,0,"a"],[3,-1842,-2925,144,4.1,0,"a"]]}
+{"t":901.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1838,1645,52,9.4,0,"a"],[3,-1822,-2952,144,5.5,0,"a"]]}
+{"t":907.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1788,1683,52,7.0,0,"a"],[3,-1801,-2982,144,4.1,0,"a"]]}
+{"t":912.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1742,1718,52,7.0,0,"a"],[3,-1781,-3010,144,4.1,0,"a"]]}
+{"t":917.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1697,1753,52,7.0,0,"a"],[3,-1762,-3037,144,4.1,0,"a"]]}
+{"t":922.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1647,1792,52,7.0,0,"a"],[3,-1740,-3068,144,4.1,0,"a"]]}
+{"t":927.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1601,1827,52,7.0,0,"a"],[3,-1722,-3096,144,4.1,0,"a"]]}
+{"t":933.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1551,1865,52,7.0,0,"a"],[3,-1700,-3126,144,4.1,0,"a"]]}
+{"t":938.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1501,1904,52,7.0,0,"a"],[3,-1679,-3156,144,4.1,0,"a"]]}
+{"t":943.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1455,1939,52,7.0,0,"a"],[3,-1659,-3183,144,4.1,0,"a"]]}
+{"t":949.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1405,1977,52,10.5,0,"a"],[3,-1638,-3214,144,6.2,0,"a"]]}
+{"t":954.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1355,2016,52,7.0,0,"a"],[3,-1617,-3244,144,4.1,0,"a"]]}
+{"t":959.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1310,2051,52,7.0,0,"a"],[3,-1597,-3272,144,4.1,0,"a"]]}
+{"t":965.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1260,2089,52,7.0,0,"a"],[3,-1576,-3302,144,4.1,0,"a"]]}
+{"t":971.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1205,2131,52,4.7,0,"a"],[3,-1552,-3335,144,2.7,0,"a"]]}
+{"t":976.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1155,2170,52,7.0,0,"a"],[3,-1531,-3365,144,4.1,0,"a"]]}
+{"t":981.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1109,2205,52,7.0,0,"a"],[3,-1511,-3393,144,4.1,0,"a"]]}
+{"t":988.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1046,2254,52,2.8,0,"a"],[3,-1484,-3431,144,1.6,0,"a"]]}
+{"t":993.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-1000,2289,52,7.0,0,"a"],[3,-1464,-3458,144,4.1,0,"a"]]}
+{"t":999.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-950,2327,52,7.0,0,"a"],[3,-1443,-3489,144,4.1,0,"a"]]}
+{"t":1004.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-900,2366,52,7.0,0,"a"],[3,-1421,-3519,144,4.1,0,"a"]]}
+{"t":1010.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-850,2404,52,7.0,0,"a"],[3,-1400,-3549,144,4.1,0,"a"]]}
+{"t":1015.9,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-800,2443,52,3.5,0,"a"],[3,-1378,-3579,144,2.1,0,"a"]]}
+{"t":1021.4,"s":[[0,1359,-548,186,0.0,0,"s"],[1,-869,-280,169,0.0,0,"x"],[2,-750,2481,52,17.6,0,"a"],[3,-1357,-3610,144,10.3,0,"a"]]}
+{"t":1022.9,"ev":"end"}
