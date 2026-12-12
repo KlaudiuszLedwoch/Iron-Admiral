@@ -1,4 +1,4 @@
-1.2.78-beta.972
-DIP_GG_Fixes 1.11.2229
-2026-12-12 16:03
-Oil shortage lays up ships
+1.2.78-beta.973
+DIP_GG_Fixes 1.11.2230
+2026-12-12 17:13
+Fuel freight
