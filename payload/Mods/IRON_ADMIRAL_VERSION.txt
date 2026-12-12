@@ -1,4 +1,4 @@
-1.2.78-beta.975
-DIP_GG_Fixes 1.11.2232
-2026-12-12 19:43
-Battle performance fixes
+1.2.78-beta.976
+DIP_GG_Fixes 1.11.2233
+2026-12-12 21:07
+Synthetic oil
