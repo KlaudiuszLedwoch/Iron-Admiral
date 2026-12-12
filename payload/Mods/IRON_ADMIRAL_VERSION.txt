@@ -1,4 +1,4 @@
-1.2.78-beta.979
-DIP_GG_Fixes 1.11.2236
-2026-12-12 22:11
-Synthetic oil needs oil firing
+1.2.78-beta.980
+DIP_GG_Fixes 1.11.2237
+2026-12-12 22:54
+AI designs skip missing parts
