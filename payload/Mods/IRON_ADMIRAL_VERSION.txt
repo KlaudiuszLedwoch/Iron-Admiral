@@ -1,4 +1,4 @@
-1.2.78-beta.986
-DIP_GG_Fixes 1.11.2243
-2026-12-13 08:55
-Designs of other mods removed, aircraft speed diagnostics
+1.2.78-beta.987
+DIP_GG_Fixes 1.11.2246
+2026-12-13 12:42
+New sea, aircraft at ship speed scale, torpedo aim at drifting targets
