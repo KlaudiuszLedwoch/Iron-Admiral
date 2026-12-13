@@ -1,5 +1,12 @@
 [
     {
+        "file":  "42a73bb7_1912-11_20261213_014821_battle.jsonl",
+        "who":  "Anonymous tester 42a73b",
+        "title":  "1912 USA vs Denmark - 2 sunk",
+        "date":  "2026-12-13",
+        "ver":  "1.2.78-beta.985"
+    },
+    {
         "file":  "d7d2d21c_1911-05_20261213_092033_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1911 USA vs Russia - 49 sunk",
