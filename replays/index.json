@@ -9296,13 +9296,6 @@
         "ver":  "1.2.78-beta.857 (Citadel row above the other rows)"
     },
     {
-        "file":  "88df318b_1901-03_20261206_220119_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1901 Japan vs China - 11 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "12a0ca2e_1897-06_20261207_130750_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1897 USA vs France - 1 sunk",
@@ -9334,41 +9327,6 @@
         "file":  "987b09b0_1897-09_20261206_221314_battle.jsonl",
         "who":  "Anonymous tester 987b09",
         "title":  "1897 Italy vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "f7f37bd1_1898-06_20261206_214825_battle.jsonl",
-        "who":  "Anonymous tester f7f37b",
-        "title":  "1898 Germany vs Denmark - 5 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "987b09b0_1897-08_20261206_220423_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1897 Ottoman Empire vs Italy - 6 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "987b09b0_1897-08_20261206_220200_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1897 Ottoman Empire vs Italy - 1 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "987b09b0_1897-07_20261206_215451_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1897 Ottoman Empire vs Italy - 1 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "6f280f63_1894-03_20261206_214747_battle.jsonl",
-        "who":  "Anonymous tester 6f280f",
-        "title":  "1894 Denmark vs USA - 3 sunk",
         "date":  "2026-12-07",
         "ver":  "1.2.78-beta.857"
     },
@@ -9513,13 +9471,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "674ef793_1893-04_20261206_214803_battle.jsonl",
-        "who":  "Anonymous tester 674ef7",
-        "title":  "1893 Germany vs Denmark - 3 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "44f0e660_1947-10_20261207_004323_battle.jsonl",
         "who":  "Anonymous tester 44f0e6",
         "title":  "1947 China vs Russia - 6 sunk",
@@ -9537,13 +9488,6 @@
         "file":  "44f0e660_1947-09_20261207_001258_battle.jsonl",
         "who":  "Anonymous tester 44f0e6",
         "title":  "1947 Russia vs China - 2 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "37753399_1911-04_20261206_214539_battle.jsonl",
-        "who":  "Anonymous tester 377533",
-        "title":  "1911 France vs USA - 1 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
     },
@@ -9586,20 +9530,6 @@
         "file":  "12a0ca2e_1894-02_20261207_030651_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1894 USA vs France - 27 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "44f0e660_1947-06_20261206_220328_battle.jsonl",
-        "who":  "Anonymous tester 44f0e6",
-        "title":  "1947 Russia vs China - 1 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "44f0e660_1947-06_20261206_215849_battle.jsonl",
-        "who":  "Anonymous tester 44f0e6",
-        "title":  "1947 China vs Russia - 3 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
     },
@@ -9698,13 +9628,6 @@
         "file":  "b7976e6b_1928-11_20261206_221455_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1928 France vs Russia - 1 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "b7976e6b_1928-11_20261206_215926_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1928 France vs Russia - 3 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
     },
