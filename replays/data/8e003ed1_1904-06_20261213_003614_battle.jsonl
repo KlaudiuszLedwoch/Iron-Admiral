@@ -1,0 +1,21 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"TB Clyde (Bainbridge (Sep. 1903)) [usa]","type":"tb","nation":"usa","player":true,"tons":504},{"id":1,"name":"TB Flambeau (Bainbridge (Sep. 1903)) [usa]","type":"tb","nation":"usa","player":true,"tons":504},{"id":2,"name":"TB Hunchback (Bainbridge (Sep. 1903)) [usa]","type":"tb","nation":"usa","player":true,"tons":504},{"id":3,"name":"TB Truxton (Oct. 1901) T-15 (Truxton (Oct. 1901)) [france]","type":"tb","nation":"france","player":false,"tons":700}]}
+{"t":0.0,"s":[[0,-9669,6796,113,0.0,0,"a"],[1,-9276,6645,110,0.0,0,"a"],[2,-9482,6721,112,0.0,0,"a"],[3,9325,-4752,290,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for france: enemy combat tonnage 1511 t vs own 700 t, 1 torpedo craft vs 0 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":0.0,"ev":"ai","k":"target","msg":"TB Truxton (Oct. 1901) T-15 (Truxton (Oct. 1901)) [france]: no visible capital target"}
+{"t":5.0,"s":[[0,-9602,6768,112,9.7,0,"a"],[1,-9169,6606,110,15.1,0,"a"],[2,-9398,6688,110,12.1,0,"a"],[3,-8380,6026,292,16.4,0,"a"]]}
+{"t":10.0,"s":[[0,-9531,6740,111,9.2,0,"a"],[1,-9057,6565,110,14.4,0,"a"],[2,-9309,6656,110,11.5,0,"a"],[3,-8500,6079,296,15.9,0,"a"]]}
+{"t":15.0,"s":[[0,-9463,6715,111,8.8,0,"a"],[1,-8950,6527,109,13.8,0,"a"],[2,-9223,6625,110,11.0,0,"a"],[3,-8611,6138,300,15.4,0,"a"]]}
+{"t":18.3,"ev":"ai","k":"charge","msg":"TB Flambeau (Bainbridge (Sep. 1903)) [usa]: speed check at the charge - SpeedMax(fff) 10.3, (ttt) 23.4, (tff) 23.4, (ftf) 10.3, (fft) 10.3, moving 21.7; target 10.7"}
+{"t":18.3,"ev":"ai","k":"charge","msg":"TB Flambeau (Bainbridge (Sep. 1903)) [usa] (tb) charges TB Truxton (Oct. 1901) T-15 (Truxton (Oct. 1901)) [france] (tb) at 384 m, torpedo range 1006 m, ordered - goes in at once"}
+{"t":18.3,"ev":"ai","k":"charge","msg":"TB Clyde (Bainbridge (Sep. 1903)) [usa]: speed check at the charge - SpeedMax(fff) 10.3, (ttt) 23.4, (tff) 23.4, (ftf) 10.3, (fft) 10.3, moving 13.9; target 10.7"}
+{"t":18.3,"ev":"ai","k":"charge","msg":"TB Clyde (Bainbridge (Sep. 1903)) [usa] (tb) charges TB Truxton (Oct. 1901) T-15 (Truxton (Oct. 1901)) [france] (tb) at 905 m, torpedo range 1006 m, ordered - goes in at once"}
+{"t":18.3,"ev":"ai","k":"charge","msg":"TB Flambeau (Bainbridge (Sep. 1903)) [usa]: speed check at the charge - SpeedMax(fff) 10.3, (ttt) 23.4, (tff) 23.4, (ftf) 10.3, (fft) 10.3, moving 21.7; target 10.7"}
+{"t":18.3,"ev":"ai","k":"charge","msg":"TB Flambeau (Bainbridge (Sep. 1903)) [usa] (tb) charges TB Truxton (Oct. 1901) T-15 (Truxton (Oct. 1901)) [france] (tb) at 384 m, torpedo range 1006 m, ordered - goes in at once"}
+{"t":20.1,"s":[[0,-9397,6690,110,9.0,0,"a"],[1,-8846,6494,105,14.0,0,"a"],[2,-9140,6595,109,11.2,0,"a"],[3,-8717,6202,301,15.9,0,"a"]],"tp":[[-9127,6553,1],[-9114,6553,1],[-8872,6438,1],[-8857,6431,1]]}
+{"t":25.1,"ev":"sunk","id":3}
+{"t":25.1,"s":[[0,-9335,6669,107,8.0,0,"a"],[1,-8744,6469,102,12.9,0,"a"],[2,-9061,6570,106,10.2,0,"a"],[3,-8821,6262,299,14.9,0,"x"]],"tp":[[-8737,6329,0],[-8736,6366,1],[-8725,6367,1],[-8968,6388,1],[-8965,6401,1]]}
+{"t":30.1,"ev":"sunk","id":1}
+{"t":30.1,"s":[[0,-9277,6655,100,7.2,0,"a"],[1,-8648,6451,100,11.8,0,"x"],[2,-8986,6553,99,9.3,0,"a"],[3,-8918,6317,299,13.7,0,"x"]],"tp":[[-8816,6252,1]]}
+{"t":35.1,"s":[[0,-9221,6649,90,6.9,0,"a"],[1,-8556,6434,100,11.4,0,"x"],[2,-8912,6547,90,9.0,0,"a"],[3,-9012,6370,299,13.2,0,"x"]],"tp":[[-8668,6102,1]]}
+{"t":40.1,"s":[[0,-9165,6655,78,6.7,0,"a"],[1,-8470,6419,100,10.6,0,"x"],[2,-8839,6553,80,8.8,0,"a"],[3,-9100,6420,299,12.3,0,"x"]],"tp":[[-8520,5952,1]]}
+{"t":40.5,"ev":"end"}
