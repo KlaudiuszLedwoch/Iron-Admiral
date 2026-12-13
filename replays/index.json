@@ -9394,13 +9394,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "102120f7_1908-07_20261206_032335_battle.jsonl",
-        "who":  "Anonymous tester 102120",
-        "title":  "1908 China vs Russia - 3 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "94df9bcc_1898-01_20261206_161231_battle.jsonl",
         "who":  "Anonymous tester 94df9b",
         "title":  "1898 Japan vs Britain - 8 sunk",
@@ -9476,12 +9469,5 @@
         "title":  "1897 Japan vs Britain - 2 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.849 (Casemate gun diagnostics)"
-    },
-    {
-        "file":  "60da428f_1921-09_20261206_031714_battle.jsonl",
-        "who":  "Anonymous tester 60da42",
-        "title":  "1921 China vs Japan - 2 sunk",
-        "date":  "2026-12-05",
-        "ver":  "1.2.78-beta.857"
     }
 ]
