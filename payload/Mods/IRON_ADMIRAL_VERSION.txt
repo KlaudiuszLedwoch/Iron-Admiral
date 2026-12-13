@@ -1,4 +1,4 @@
-1.2.78-beta.983
-DIP_GG_Fixes 1.11.2240
-2026-12-13 06:37
-Fuel panel, AI pays for imports
+1.2.78-beta.984
+DIP_GG_Fixes 1.11.2241
+2026-12-13 06:45
+AI fuel imports priced like yours
