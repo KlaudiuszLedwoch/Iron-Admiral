@@ -9772,13 +9772,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "852b6b83_1956-08_20261206_160329_battle.jsonl",
-        "who":  "Anonymous tester 852b6b",
-        "title":  "1956 Britain vs Japan - 6 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "9f023193_1897-04_20261206_212611_battle.jsonl",
         "who":  "Anonymous tester 9f0231",
         "title":  "1897 China vs Japan - 5 sunk",
@@ -9859,13 +9852,6 @@
         "file":  "94df9bcc_1898-01_20261206_161231_battle.jsonl",
         "who":  "Anonymous tester 94df9b",
         "title":  "1898 Japan vs Britain - 8 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.849 (Casemate gun diagnostics)"
-    },
-    {
-        "file":  "94df9bcc_1897-11_20261206_160056_battle.jsonl",
-        "who":  "Anonymous tester 94df9b",
-        "title":  "1897 Japan vs Britain - 9 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.849 (Casemate gun diagnostics)"
     }
