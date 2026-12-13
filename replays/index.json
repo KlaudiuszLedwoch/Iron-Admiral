@@ -9345,20 +9345,6 @@
         "ver":  "1.2.78-beta.857 (Citadel row above the other rows)"
     },
     {
-        "file":  "88df318b_1900-05_20261206_121631_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1900 Japan vs China - 1 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "88df318b_1900-05_20261206_120906_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1900 Japan vs China - 1 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "44f0e660_1947-06_20261206_220328_battle.jsonl",
         "who":  "Anonymous tester 44f0e6",
         "title":  "1947 Russia vs China - 1 sunk",
@@ -9751,20 +9737,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "5b32118e_1894-10_20261206_122423_battle.jsonl",
-        "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
-        "title":  "1894 Japan vs Russia - 2 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857 (Citadel row above the other rows)"
-    },
-    {
-        "file":  "cdf1055b_1919-04_20261206_123031_battle.jsonl",
-        "who":  "Anonymous tester cdf105",
-        "title":  "1919 Britain vs Netherlands - 5 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "47fe17ae_1890-07_20261206_132836_battle.jsonl",
         "who":  "Anonymous tester 47fe17",
         "title":  "1890 Austria vs Ottoman Empire - 2 sunk",
@@ -9782,13 +9754,6 @@
         "file":  "60da428f_1940-12_20261206_200440_battle.jsonl",
         "who":  "Anonymous tester 60da42",
         "title":  "1940 Germany vs Netherlands - 7 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "cdf1055b_1918-11_20261206_120903_battle.jsonl",
-        "who":  "Anonymous tester cdf105",
-        "title":  "1918 Britain vs Ottoman Empire - 3 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
     },
@@ -9831,13 +9796,6 @@
         "file":  "7f800f80_1922-02_20261206_132343_battle.jsonl",
         "who":  "Anonymous tester 7f800f",
         "title":  "1922 Russia vs China - 6 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "d7d2d21c_1898-08_20261206_122926_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1898 France vs USA - 4 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
     },
