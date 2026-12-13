@@ -1,4 +1,4 @@
-1.2.78-beta.987
-DIP_GG_Fixes 1.11.2246
-2026-12-13 12:42
-New sea, aircraft at ship speed scale, torpedo aim at drifting targets
+1.2.78-beta.988
+DIP_GG_Fixes 1.11.2248
+2026-12-13 14:24
+Riveted and welded hull plating
