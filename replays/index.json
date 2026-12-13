@@ -9569,13 +9569,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "7705db8d_1891-05_20261206_103451_battle.jsonl",
-        "who":  "Anonymous tester 7705db",
-        "title":  "1891 Germany vs Britain - 17 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "b7976e6b_1928-12_20261206_223343_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1928 France vs Russia - 20 sunk",
@@ -9590,30 +9583,9 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "102120f7_1908-11_20261206_103118_battle.jsonl",
-        "who":  "Anonymous tester 102120",
-        "title":  "1908 China vs Russia - 3 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "50337415_1908-07_20261206_160621_battle.jsonl",
         "who":  "Anonymous tester 503374",
         "title":  "1908 Germany vs Russia - 20 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "7705db8d_1891-04_20261206_102717_battle.jsonl",
-        "who":  "Anonymous tester 7705db",
-        "title":  "1891 Germany vs Britain - 9 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "102120f7_1908-09_20261206_101859_battle.jsonl",
-        "who":  "Anonymous tester 102120",
-        "title":  "1908 China vs Russia - 3 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
     },
@@ -9875,13 +9847,6 @@
         "title":  "1922 Russia vs China - 6 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "674ef793_1892-02_20261206_101919_battle.jsonl",
-        "who":  "Anonymous tester 674ef7",
-        "title":  "1892 Germany vs Sweden vs Netherlands - 2 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.849"
     },
     {
         "file":  "d7d2d21c_1898-08_20261206_122926_battle.jsonl",
