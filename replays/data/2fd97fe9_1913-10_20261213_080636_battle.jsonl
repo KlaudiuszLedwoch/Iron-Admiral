@@ -1,0 +1,531 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Rus (Matsushima) [russia]","type":"cl","nation":"russia","player":false,"tons":4938},{"id":1,"name":"DD Dzhigit (V-1) [russia]","type":"dd","nation":"russia","player":false,"tons":850},{"id":2,"name":"CL Profintern (Matsushima) [russia]","type":"cl","nation":"russia","player":false,"tons":4938},{"id":3,"name":"CL Kuban (Matsushima) [russia]","type":"cl","nation":"russia","player":false,"tons":4938},{"id":4,"name":"BB North Carolina (North Dakota (Dec. 1909)) [usa]","type":"bb","nation":"usa","player":true,"tons":15669}]}
+{"t":0.0,"s":[[0,16105,-252,278,0.0,0,"a"],[1,16232,-3285,278,0.0,0,"a"],[2,17160,-358,279,0.0,0,"a"],[3,16631,-323,274,0.0,0,"a"],[4,-17340,-1542,74,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for russia: enemy combat tonnage 15669 t vs own 15665 t, 4 torpedo craft vs 1 targets (needed 4 per target by day)"}
+{"t":5.0,"s":[[0,-7906,-1273,278,10.6,0,"a"],[1,-5189,-1256,275,11.1,0,"a"],[2,-6690,-1423,277,6.8,0,"a"],[3,-7296,-1348,277,8.5,0,"a"],[4,-17282,-1525,73,8.2,0,"a"]]}
+{"t":10.1,"s":[[0,-8024,-1257,277,14.8,0,"a"],[1,-5292,-1252,270,12.6,0,"a"],[2,-6766,-1413,277,9.4,0,"a"],[3,-7390,-1336,277,11.8,0,"a"],[4,-17206,-1501,73,9.6,0,"a"]]}
+{"t":12.5,"ev":"ai","k":"target","msg":"[SideCheck] TR Cincinnati (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":12.7,"ev":"ai","k":"target","msg":"[SideCheck] TR Twiggs (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":12.7,"ev":"ai","k":"target","msg":"[SideCheck] TR Willis A. Lee (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":13.7,"ev":"ai","k":"target","msg":"[SideCheck] TR Hulbert (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 4 match, 0 opposite)"}
+{"t":13.8,"ev":"ai","k":"target","msg":"[SideCheck] TR Buchanan (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 5 match, 0 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] TR Bat (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 6 match, 0 opposite)"}
+{"t":14.1,"ev":"ai","k":"target","msg":"[SideCheck] TR Charlotte (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 7 match, 0 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] TR Sproston (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 8 match, 0 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] BB North Carolina (North Dakota (Dec. 1909)) [usa] enemies (203 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 9 match, 0 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] BB North Carolina (North Dakota (Dec. 1909)) [usa] enemies (330 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 10 match, 0 opposite)"}
+{"t":15.1,"s":[[0,-8142,-1242,277,14.3,0,"a"],[1,-5398,-1254,268,12.8,0,"a"],[2,-6842,-1404,277,9.2,0,"a"],[3,-7485,-1325,277,11.5,0,"a"],[4,-17131,-1478,73,9.4,0,"a"]]}
+{"t":20.1,"s":[[0,-8259,-1227,278,13.9,0,"a"],[1,-5511,-1261,264,13.7,0,"a"],[2,-6917,-1395,277,8.9,0,"a"],[3,-7579,-1313,277,11.1,0,"a"],[4,-17057,-1456,74,9.1,0,"a"]]}
+{"t":24.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Profintern (Matsushima) [russia] enemies (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - OPPOSITE (so far 10 match, 1 opposite)"}
+{"t":24.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Kuban (Matsushima) [russia] enemies (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - OPPOSITE (so far 10 match, 2 opposite)"}
+{"t":24.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Rus (Matsushima) [russia] enemies (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - OPPOSITE (so far 10 match, 3 opposite)"}
+{"t":25.1,"s":[[0,-8375,-1212,276,14.2,0,"a"],[1,-5633,-1276,262,15.1,0,"a"],[2,-6991,-1386,277,9.1,0,"a"],[3,-7671,-1301,277,11.4,0,"a"],[4,-16983,-1435,74,9.4,0,"a"]]}
+{"t":25.9,"ev":"ai","k":"target","msg":"TR Buchanan (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [1 changes]"}
+{"t":26.1,"ev":"ai","k":"target","msg":"CL Profintern (Matsushima) [russia] secondary guns (102 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of none [2 changes]"}
+{"t":26.1,"ev":"ai","k":"target","msg":"CL Profintern (Matsushima) [russia] main guns (178 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of TR Bat (Sproston) [usa] [3 changes]"}
+{"t":26.1,"ev":"ai","k":"target","msg":"CL Profintern (Matsushima) [russia] secondary guns (102 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of none [4 changes]"}
+{"t":26.5,"ev":"ai","k":"target","msg":"CL Kuban (Matsushima) [russia] secondary guns (102 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of none [5 changes]"}
+{"t":26.5,"ev":"ai","k":"target","msg":"CL Kuban (Matsushima) [russia] main guns (178 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of TR Bat (Sproston) [usa] [6 changes]"}
+{"t":26.5,"ev":"ai","k":"target","msg":"CL Kuban (Matsushima) [russia] secondary guns (102 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of none [7 changes]"}
+{"t":27.5,"ev":"ai","k":"target","msg":"CL Rus (Matsushima) [russia] secondary guns (102 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of none [8 changes]"}
+{"t":27.5,"ev":"ai","k":"target","msg":"CL Rus (Matsushima) [russia] main guns (178 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of TR Bat (Sproston) [usa] [9 changes]"}
+{"t":27.5,"ev":"ai","k":"target","msg":"CL Rus (Matsushima) [russia] secondary guns (102 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of none [10 changes]"}
+{"t":28.0,"ev":"ai","k":"target","msg":"[SideCheck] DD Dzhigit (V-1) [russia] enemies (127 mm): the game's own target BB North Carolina (North Dakota (Dec. 1909)) [usa] is on her starboard - matches (so far 11 match, 3 opposite)"}
+{"t":30.1,"s":[[0,-8489,-1201,275,13.3,0,"a"],[1,-5758,-1300,256,14.9,0,"a"],[2,-7064,-1377,277,8.5,0,"a"],[3,-7762,-1290,277,10.6,0,"a"],[4,-16910,-1414,73,8.8,0,"a"]]}
+{"t":32.2,"ev":"ai","k":"target","msg":"TR Hulbert (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [11 changes]"}
+{"t":35.1,"s":[[0,-8602,-1190,277,13.8,0,"a"],[1,-5881,-1347,242,16.3,0,"a"],[2,-7136,-1368,277,8.8,0,"a"],[3,-7852,-1279,277,11.0,0,"a"],[4,-16839,-1391,71,9.2,0,"a"]]}
+{"t":38.9,"ev":"ai","k":"target","msg":"TR Sproston (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [12 changes]"}
+{"t":39.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Kuban (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target BB North Carolina (North Dakota (Dec. 1909)) [usa] is on her port - matches (so far 12 match, 3 opposite)"}
+{"t":39.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Rus (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target BB North Carolina (North Dakota (Dec. 1909)) [usa] is on her port - matches (so far 13 match, 3 opposite)"}
+{"t":40.2,"s":[[0,-8713,-1171,282,12.3,0,"a"],[1,-5986,-1428,223,14.5,0,"a"],[2,-7207,-1359,277,7.9,0,"a"],[3,-7942,-1268,277,9.8,0,"a"],[4,-16768,-1365,68,8.2,0,"a"]]}
+{"t":41.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Profintern (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target BB North Carolina (North Dakota (Dec. 1909)) [usa] is on her port - matches (so far 14 match, 3 opposite)"}
+{"t":45.0,"ev":"ai","k":"target","msg":"TR Charlotte (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [13 changes]"}
+{"t":45.2,"s":[[0,-8821,-1142,288,13.3,0,"a"],[1,-6059,-1537,204,15.7,0,"a"],[2,-7278,-1350,277,8.5,0,"a"],[3,-8030,-1257,278,10.7,0,"a"],[4,-16700,-1336,66,8.9,0,"a"]]}
+{"t":50.3,"s":[[0,-8922,-1101,296,13.2,0,"a"],[1,-6091,-1661,185,15.6,0,"a"],[2,-7348,-1341,277,8.5,0,"a"],[3,-8117,-1244,279,10.6,0,"a"],[4,-16633,-1304,64,8.9,0,"a"]]}
+{"t":52.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Kuban (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - matches (so far 15 match, 3 opposite)"}
+{"t":52.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Rus (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - matches (so far 16 match, 3 opposite)"}
+{"t":53.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Profintern (Matsushima) [russia] enemies (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - OPPOSITE (so far 16 match, 4 opposite)"}
+{"t":53.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Profintern (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - matches (so far 17 match, 4 opposite)"}
+{"t":54.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Kuban (Matsushima) [russia] enemies (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - OPPOSITE (so far 17 match, 5 opposite)"}
+{"t":54.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Kuban (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - matches (so far 18 match, 5 opposite)"}
+{"t":55.3,"s":[[0,-9015,-1049,302,13.7,0,"a"],[1,-6083,-1789,170,16.6,0,"a"],[2,-7416,-1333,277,8.8,0,"a"],[3,-8202,-1230,281,10.9,0,"a"],[4,-16569,-1271,62,9.2,0,"a"]]}
+{"t":55.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Rus (Matsushima) [russia] enemies (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - OPPOSITE (so far 18 match, 6 opposite)"}
+{"t":55.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Rus (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - matches (so far 19 match, 6 opposite)"}
+{"t":56.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Profintern (Matsushima) [russia] enemies (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - OPPOSITE (so far 19 match, 7 opposite)"}
+{"t":56.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Profintern (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - matches (so far 20 match, 7 opposite)"}
+{"t":57.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Kuban (Matsushima) [russia] enemies (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - OPPOSITE (so far 20 match, 8 opposite)"}
+{"t":57.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Kuban (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - matches (so far 21 match, 8 opposite)"}
+{"t":58.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Rus (Matsushima) [russia] enemies (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - OPPOSITE (so far 21 match, 9 opposite)"}
+{"t":58.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Rus (Matsushima) [russia] enemiesLeftSide (178 mm): the game's own target TR Bat (Sproston) [usa] is on her port - matches (so far 22 match, 9 opposite)"}
+{"t":60.3,"s":[[0,-9103,-989,306,12.9,0,"a"],[1,-6049,-1920,162,16.4,0,"a"],[2,-7483,-1324,278,8.3,0,"a"],[3,-8285,-1212,283,10.3,0,"a"],[4,-16506,-1236,60,8.7,0,"a"]]}
+{"t":65.3,"s":[[0,-9188,-927,306,12.7,0,"a"],[1,-6003,-2052,161,17.2,0,"a"],[2,-7550,-1315,278,8.1,0,"a"],[3,-8366,-1192,285,10.1,0,"a"],[4,-16445,-1199,58,8.6,0,"a"]]}
+{"t":70.4,"s":[[0,-9273,-868,303,12.5,0,"a"],[1,-5963,-2191,168,17.9,0,"a"],[2,-7616,-1305,279,8.0,0,"a"],[3,-8446,-1168,288,10.0,0,"a"],[4,-16386,-1160,56,8.5,0,"a"]]}
+{"t":75.4,"s":[[0,-9360,-815,300,11.8,0,"a"],[1,-5947,-2336,181,17.0,0,"a"],[2,-7680,-1295,279,7.5,0,"a"],[3,-8523,-1142,289,9.4,0,"a"],[4,-16329,-1121,54,8.1,0,"a"]]}
+{"t":80.4,"s":[[0,-9449,-768,296,12.1,0,"a"],[1,-5974,-2479,200,17.6,0,"a"],[2,-7743,-1284,280,7.8,0,"a"],[3,-8598,-1114,291,9.7,0,"a"],[4,-16273,-1080,53,8.4,0,"a"]]}
+{"t":85.5,"s":[[0,-9539,-727,292,11.4,0,"a"],[1,-6042,-2605,217,16.5,0,"a"],[2,-7806,-1272,281,7.3,0,"a"],[3,-8672,-1085,291,9.1,0,"a"],[4,-16219,-1038,51,7.9,0,"a"]]}
+{"t":90.5,"s":[[0,-9630,-693,289,13.6,0,"a"],[1,-6140,-2704,232,19.6,0,"a"],[2,-7867,-1259,282,8.7,0,"a"],[3,-8744,-1057,292,10.9,0,"a"],[4,-16167,-995,50,9.4,0,"a"]]}
+{"t":95.5,"s":[[0,-9722,-663,287,11.9,0,"a"],[1,-6257,-2777,245,17.0,0,"a"],[2,-7927,-1246,283,7.6,0,"a"],[3,-8816,-1028,292,9.5,0,"a"],[4,-16117,-952,49,8.1,0,"a"]]}
+{"t":100.6,"s":[[0,-9817,-635,286,12.5,0,"a"],[1,-6392,-2824,256,18.2,0,"a"],[2,-7989,-1232,283,8.0,0,"a"],[3,-8890,-998,292,10.0,0,"a"],[4,-16066,-907,49,8.6,0,"a"]]}
+{"t":105.6,"s":[[0,-9912,-611,283,12.4,0,"a"],[1,-6533,-2843,267,18.3,0,"a"],[2,-8050,-1217,284,8.0,0,"a"],[3,-8962,-969,292,10.0,0,"a"],[4,-16016,-863,48,8.6,0,"a"]]}
+{"t":110.7,"s":[[0,-10009,-589,281,12.0,0,"a"],[1,-6683,-2838,276,18.1,0,"a"],[2,-8112,-1201,285,7.7,0,"a"],[3,-9037,-940,291,9.6,0,"a"],[4,-15965,-817,48,8.2,0,"a"]]}
+{"t":115.7,"s":[[0,-10106,-570,281,12.0,0,"a"],[1,-6831,-2816,279,18.6,0,"a"],[2,-8172,-1185,285,7.7,0,"a"],[3,-9110,-912,291,9.6,0,"a"],[4,-15915,-771,47,8.2,0,"a"]]}
+{"t":120.9,"s":[[0,-10206,-552,280,13.1,0,"a"],[1,-6990,-2794,277,20.6,0,"a"],[2,-8235,-1168,286,8.4,0,"a"],[3,-9187,-883,290,10.5,0,"a"],[4,-15864,-723,47,8.9,0,"a"]]}
+{"t":125.9,"s":[[0,-10306,-536,279,11.2,0,"a"],[1,-7153,-2778,274,18.3,0,"a"],[2,-8297,-1150,286,7.2,0,"a"],[3,-9263,-856,289,9.0,0,"a"],[4,-15814,-676,46,7.6,0,"a"]]}
+{"t":131.0,"s":[[0,-10406,-521,278,14.0,0,"a"],[1,-7318,-2771,270,22.5,0,"a"],[2,-8360,-1132,286,8.9,0,"a"],[3,-9339,-829,289,11.2,0,"a"],[4,-15764,-629,46,9.5,0,"a"]]}
+{"t":136.1,"s":[[0,-10507,-507,277,12.2,0,"a"],[1,-7481,-2776,268,19.7,0,"a"],[2,-8424,-1114,286,8.2,0,"a"],[3,-9418,-803,288,10.4,0,"a"],[4,-15714,-580,46,8.3,0,"a"]]}
+{"t":141.2,"s":[[0,-10608,-496,275,12.1,0,"a"],[1,-7645,-2778,270,19.7,0,"a"],[2,-8491,-1094,287,8.4,0,"a"],[3,-9503,-777,287,10.6,0,"a"],[4,-15664,-532,46,8.4,0,"a"]]}
+{"t":146.3,"s":[[0,-10708,-488,274,12.1,0,"a"],[1,-7809,-2775,272,19.8,0,"a"],[2,-8561,-1073,287,9.0,0,"a"],[3,-9591,-751,286,11.2,0,"a"],[4,-15615,-483,46,8.4,0,"a"]]}
+{"t":151.5,"s":[[0,-10811,-481,275,10.7,0,"a"],[1,-7977,-2772,270,17.3,0,"a"],[2,-8634,-1051,287,7.9,0,"a"],[3,-9683,-726,285,9.9,0,"a"],[4,-15564,-434,46,7.3,0,"a"]]}
+{"t":153.0,"ev":"ai","k":"target","msg":"[SideCheck] BB North Carolina (North Dakota (Dec. 1909)) [usa] enemies (203 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 23 match, 9 opposite)"}
+{"t":153.0,"ev":"ai","k":"target","msg":"[SideCheck] BB North Carolina (North Dakota (Dec. 1909)) [usa] enemies (330 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 24 match, 9 opposite)"}
+{"t":153.0,"ev":"ai","k":"target","msg":"[SideCheck] TR Charlotte (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 25 match, 9 opposite)"}
+{"t":153.9,"ev":"ai","k":"target","msg":"[SideCheck] TR Hulbert (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 26 match, 9 opposite)"}
+{"t":154.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Profintern (Matsushima) [russia] enemies (102 mm): the game's own target BB North Carolina (North Dakota (Dec. 1909)) [usa] is on her port - OPPOSITE (so far 26 match, 10 opposite)"}
+{"t":154.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Profintern (Matsushima) [russia] enemies (178 mm): the game's own target BB North Carolina (North Dakota (Dec. 1909)) [usa] is on her port - OPPOSITE (so far 26 match, 11 opposite)"}
+{"t":154.3,"ev":"ai","k":"target","msg":"CL Profintern (Matsushima) [russia] secondary guns (76 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of none [14 changes]"}
+{"t":154.3,"ev":"ai","k":"target","msg":"CL Profintern (Matsushima) [russia] secondary guns (76 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of none [15 changes]"}
+{"t":154.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Sproston (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 27 match, 11 opposite)"}
+{"t":154.6,"ev":"ai","k":"target","msg":"[SideCheck] TR Twiggs (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 28 match, 11 opposite)"}
+{"t":154.6,"ev":"ai","k":"target","msg":"[SideCheck] TR Willis A. Lee (Sproston) [usa] enemies (102 mm): the game's own target CL Rus (Matsushima) [russia] is on her starboard - matches (so far 29 match, 11 opposite)"}
+{"t":155.6,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":155.6,"ev":"ai","k":"massattack","msg":"CL Rus (Matsushima) [russia] (cl): massed torpedo attack - charges BB North Carolina (North Dakota (Dec. 1909)) [usa] from 4634 m (torpedoes 5969 m, night); alone it would not get through, part of the attack will"}
+{"t":155.6,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: speed check at the charge - SpeedMax(fff) 9.7, (ttt) 20.9, (tff) 20.9, (ftf) 9.7, (fft) 9.7, moving 20.0; target 8.8"}
+{"t":155.6,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia] (cl) charges BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb) at 4634 m, torpedo range 5969 m, massed attack"}
+{"t":155.6,"ev":"ai","k":"target","msg":"CL Rus (Matsushima) [russia]: sector starboard bow of BB North Carolina (North Dakota (Dec. 1909)) [usa] (division 1 on this target)"}
+{"t":155.6,"ev":"ai","k":"target","msg":"CL Rus (Matsushima) [russia]: torpedo run-in to a bow launch station (4.0 km from BB North Carolina (North Dakota (Dec. 1909)) [usa]), own speed 19.6 vs target 17.7, 53 s to the launch point"}
+{"t":155.6,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: group losses 0% since the charge began - launch at 2.4 km (75% of 3.2 km)"}
+{"t":155.6,"ev":"ai","k":"massattack","msg":"DD Dzhigit (V-1) [russia] (dd): massed torpedo attack - charges BB North Carolina (North Dakota (Dec. 1909)) [usa] from 7790 m (torpedoes 3180 m, night); alone it would not get through, part of the attack will"}
+{"t":155.6,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: speed check at the charge - SpeedMax(fff) 12.6, (ttt) 34.0, (tff) 34.0, (ftf) 12.6, (fft) 12.6, moving 32.5; target 8.8"}
+{"t":155.6,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia] (dd) charges BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb) at 7790 m, torpedo range 3180 m, massed attack"}
+{"t":155.6,"ev":"ai","k":"target","msg":"DD Dzhigit (V-1) [russia]: sector port bow of BB North Carolina (North Dakota (Dec. 1909)) [usa] (division 2 on this target)"}
+{"t":155.6,"ev":"ai","k":"target","msg":"DD Dzhigit (V-1) [russia]: torpedo run-in to a bow launch station (2.1 km from BB North Carolina (North Dakota (Dec. 1909)) [usa]), own speed 25.2 vs target 17.7, 235 s to the launch point"}
+{"t":156.5,"s":[[0,-10912,-471,276,14.3,0,"a"],[1,-8142,-2774,268,23.2,0,"a"],[2,-8710,-1028,287,11.3,0,"a"],[3,-9775,-702,284,13.4,0,"a"],[4,-15514,-385,46,9.8,0,"a"]],"tp":[[-11048,-440,0]]}
+{"t":157.3,"ev":"ai","k":"target","msg":"CL Kuban (Matsushima) [russia] secondary guns (76 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of none [16 changes]"}
+{"t":157.3,"ev":"ai","k":"target","msg":"CL Kuban (Matsushima) [russia] secondary guns (76 mm): target BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb, dmg 0.00) instead of none [17 changes]"}
+{"t":161.6,"ev":"ai","k":"smoke","msg":"DD Dzhigit (V-1) [russia]: 1 ship(s) lay a smoke screen"}
+{"t":161.6,"s":[[0,-11012,-456,281,13.0,0,"a"],[1,-8308,-2778,269,21.5,0,"a"],[2,-8785,-1005,287,10.2,0,"a"],[3,-9868,-679,283,12.5,0,"a"],[4,-15464,-336,46,9.0,0,"a"]],"tp":[[-11281,-384,0]]}
+{"t":166.7,"s":[[0,-11109,-434,285,11.9,0,"a"],[1,-8474,-2784,267,20.0,0,"a"],[2,-8867,-980,287,10.4,0,"a"],[3,-9963,-658,283,11.6,0,"a"],[4,-15414,-287,45,8.4,0,"a"]],"tp":[[-11514,-327,0]]}
+{"t":171.8,"s":[[0,-11203,-404,289,11.7,0,"a"],[1,-8638,-2804,259,19.8,0,"a"],[2,-8950,-955,287,10.5,0,"a"],[3,-10057,-637,282,11.6,0,"a"],[4,-15365,-238,45,8.4,0,"a"]],"tp":[[-11759,-268,0]]}
+{"t":177.0,"s":[[0,-11295,-369,293,10.7,0,"a"],[1,-8795,-2853,248,18.0,0,"a"],[2,-9037,-929,287,10.1,0,"a"],[3,-10153,-616,282,10.7,0,"a"],[4,-15314,-188,45,7.7,0,"a"]],"tp":[[-11992,-212,0]]}
+{"t":182.0,"s":[[0,-11379,-328,298,12.4,0,"a"],[1,-8938,-2922,240,20.9,0,"a"],[2,-9123,-903,286,11.9,0,"a"],[3,-10246,-596,282,12.5,0,"a"],[4,-15265,-140,45,9.1,0,"a"]],"tp":[[-12226,-155,0]]}
+{"t":186.0,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":186.0,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: group losses 0% since the charge began - launch at 2.4 km (75% of 3.2 km)"}
+{"t":187.0,"s":[[0,-11459,-281,302,12.3,0,"a"],[1,-9070,-3005,237,20.7,0,"a"],[2,-9213,-877,286,12.4,0,"a"],[3,-10337,-575,283,12.4,0,"a"],[4,-15216,-92,45,9.1,0,"a"]],"tp":[[-12459,-99,0]]}
+{"t":189.6,"ev":"ai","k":"target","msg":"TR Charlotte (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [18 changes]"}
+{"t":192.0,"s":[[0,-11538,-229,304,13.4,0,"a"],[1,-9204,-3088,240,22.2,0,"a"],[2,-9303,-852,286,13.2,0,"a"],[3,-10428,-554,284,13.2,0,"a"],[4,-15167,-44,45,9.6,0,"a"]],"tp":[[-12692,-42,0]]}
+{"t":195.7,"ev":"ai","k":"target","msg":"TR Twiggs (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [19 changes]"}
+{"t":197.0,"s":[[0,-11615,-174,307,12.4,0,"a"],[1,-9343,-3159,247,20.5,0,"a"],[2,-9393,-827,286,12.3,0,"a"],[3,-10520,-531,285,12.4,0,"a"],[4,-15120,5,44,8.9,0,"a"]],"tp":[[-12925,15,0]]}
+{"t":202.0,"s":[[0,-11688,-116,310,10.5,0,"a"],[1,-9489,-3212,253,17.5,0,"a"],[2,-9483,-802,285,10.5,0,"a"],[3,-10610,-507,286,10.5,0,"a"],[4,-15074,54,42,7.6,0,"a"]],"tp":[[-13170,74,0]]}
+{"t":204.3,"ev":"ai","k":"target","msg":"TR Hulbert (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [20 changes]"}
+{"t":207.1,"s":[[0,-11758,-54,312,11.0,0,"a"],[1,-9647,-3254,256,19.8,0,"a"],[2,-9574,-777,285,11.2,0,"a"],[3,-10700,-481,287,11.1,0,"a"],[4,-15023,111,41,9.5,0,"a"]],"tp":[[-13403,130,0]]}
+{"t":211.5,"ev":"ai","k":"target","msg":"TR Cincinnati (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [21 changes]"}
+{"t":212.1,"s":[[0,-11823,5,313,11.6,0,"a"],[1,-9804,-3296,254,21.4,0,"a"],[2,-9661,-753,285,11.8,0,"a"],[3,-10786,-454,288,11.8,0,"a"],[4,-14973,171,39,10.2,0,"a"]],"tp":[[-13637,187,0]]}
+{"t":216.2,"ev":"ai","k":"charge","msg":"CL Kuban (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":216.2,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: group losses 0% since the charge began - launch at 2.4 km (75% of 3.2 km)"}
+{"t":216.2,"ev":"ai","k":"target","msg":"DD Dzhigit (V-1) [russia]: torpedo run-in to the nearest launch point (2.1 km from BB North Carolina (North Dakota (Dec. 1909)) [usa]), own speed 20.0 vs target 14.0, 255 s to the launch point"}
+{"t":217.1,"s":[[0,-11884,65,317,20.8,0,"a"],[1,-9960,-3342,254,39.8,0,"a"],[2,-9748,-730,285,22.1,0,"a"],[3,-10872,-423,292,22.4,0,"a"],[4,-14924,232,38,19.1,0,"a"]],"tp":[[-13870,243,0]]}
+{"t":217.5,"ev":"ai","k":"target","msg":"TR Willis A. Lee (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [22 changes]"}
+{"t":222.2,"s":[[0,-11939,131,324,9.4,0,"a"],[1,-10119,-3388,253,18.4,0,"a"],[2,-9838,-705,285,10.4,0,"a"],[3,-10958,-384,297,10.4,0,"a"],[4,-14876,295,37,8.9,0,"a"]],"tp":[[-14103,300,0]]}
+{"t":227.1,"ev":"ai","k":"target","msg":"TR Buchanan (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [23 changes]"}
+{"t":227.3,"s":[[0,-11981,201,334,9.0,0,"a"],[1,-10279,-3435,254,18.5,0,"a"],[2,-9930,-680,286,10.6,0,"a"],[3,-11041,-338,300,10.6,0,"a"],[4,-14829,359,35,8.8,0,"a"]],"tp":[[-14348,359,0]]}
+{"t":232.3,"s":[[0,-12007,272,345,9.5,0,"a"],[1,-10432,-3476,258,19.9,0,"a"],[2,-10017,-655,286,11.5,0,"a"],[3,-11119,-290,304,11.5,0,"a"],[4,-14788,421,32,9.4,0,"a"]],"tp":[[-14581,416,0]]}
+{"t":234.3,"ev":"ai","k":"target","msg":"TR Sproston (Sproston) [usa] main guns (102 mm): target CL Kuban (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [24 changes]"}
+{"t":237.3,"s":[[0,-12019,349,356,9.5,0,"a"],[1,-10592,-3504,263,19.8,0,"a"],[2,-10107,-629,287,11.4,0,"a"],[3,-11194,-234,309,11.4,0,"a"],[4,-14750,488,28,9.3,0,"a"]]}
+{"t":239.0,"ev":"ai","k":"target","msg":"TR Bat (Sproston) [usa] main guns (102 mm): target CL Profintern (Matsushima) [russia] (cl, dmg 0.00) instead of CL Rus (Matsushima) [russia] [25 changes]"}
+{"t":242.3,"s":[[0,-12016,427,7,9.4,0,"a"],[1,-10752,-3520,265,19.4,0,"a"],[2,-10195,-601,288,11.2,0,"a"],[3,-11264,-172,313,11.3,0,"a"],[4,-14717,556,23,9.1,0,"a"]]}
+{"t":246.2,"ev":"ai","k":"charge","msg":"CL Kuban (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":246.2,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: group losses 0% since the charge began - launch at 2.4 km (75% of 3.2 km)"}
+{"t":247.3,"s":[[0,-11998,503,19,9.4,0,"a"],[1,-10913,-3537,262,19.4,0,"a"],[2,-10285,-571,289,11.4,0,"a"],[3,-11332,-106,315,11.4,0,"a"],[4,-14692,627,16,9.0,0,"a"]]}
+{"t":252.3,"s":[[0,-11965,574,30,9.4,0,"a"],[1,-11073,-3561,262,19.4,0,"a"],[2,-10375,-539,290,11.4,0,"a"],[3,-11398,-37,318,11.4,0,"a"],[4,-14675,700,10,8.9,0,"a"]]}
+{"t":257.3,"s":[[0,-11919,638,41,9.5,0,"a"],[1,-11234,-3581,264,19.7,0,"a"],[2,-10464,-505,292,11.6,0,"a"],[3,-11459,36,322,11.6,0,"a"],[4,-14665,773,4,9.0,0,"a"]]}
+{"t":262.4,"s":[[0,-11862,692,52,9.5,0,"a"],[1,-11398,-3598,265,19.8,0,"a"],[2,-10554,-468,293,11.7,0,"a"],[3,-11518,114,323,11.7,0,"a"],[4,-14663,847,359,8.9,0,"a"]]}
+{"t":267.4,"ev":"withdraw","id":1}
+{"t":267.4,"s":[[0,-11796,735,62,10.5,0,"a"],[1,-11559,-3613,265,21.6,0,"r"],[2,-10642,-429,295,12.9,0,"a"],[3,-11575,192,324,12.9,0,"a"],[4,-14667,919,355,9.6,0,"a"]]}
+{"t":272.4,"s":[[0,-11725,765,71,9.1,0,"a"],[1,-11719,-3630,262,18.6,0,"a"],[2,-10729,-387,296,11.2,0,"a"],[3,-11630,271,327,11.3,0,"a"],[4,-14676,990,352,8.3,0,"a"]]}
+{"t":276.3,"ev":"ai","k":"charge","msg":"CL Kuban (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":277.5,"s":[[0,-11647,784,80,9.1,0,"a"],[1,-11879,-3660,256,18.5,0,"a"],[2,-10815,-342,298,11.1,0,"a"],[3,-11683,355,328,11.4,0,"a"],[4,-14687,1062,350,8.2,0,"a"]]}
+{"t":282.5,"s":[[0,-11570,792,89,10.0,0,"a"],[1,-12029,-3707,249,20.1,0,"a"],[2,-10898,-296,300,12.1,0,"a"],[3,-11735,439,328,12.6,0,"a"],[4,-14700,1131,349,9.1,0,"a"]]}
+{"t":287.6,"s":[[0,-11491,788,96,9.5,0,"a"],[1,-12169,-3777,237,18.9,0,"a"],[2,-10979,-247,302,11.3,0,"a"],[3,-11787,524,329,12.1,0,"a"],[4,-14713,1202,350,8.8,0,"a"]]}
+{"t":292.6,"s":[[0,-11414,775,104,9.4,0,"a"],[1,-12284,-3879,220,18.5,0,"a"],[2,-11057,-196,304,11.2,0,"a"],[3,-11838,609,330,12.0,0,"a"],[4,-14725,1273,351,8.6,0,"a"]]}
+{"t":297.6,"s":[[0,-11339,752,111,9.7,0,"a"],[1,-12364,-4007,204,18.7,0,"a"],[2,-11132,-143,306,11.4,0,"a"],[3,-11887,696,330,12.4,0,"a"],[4,-14735,1343,354,8.7,0,"a"]]}
+{"t":302.6,"s":[[0,-11268,719,119,9.4,0,"a"],[1,-12408,-4150,190,18.0,0,"a"],[2,-11206,-87,308,11.1,0,"a"],[3,-11937,783,330,12.1,0,"a"],[4,-14741,1412,357,8.4,0,"a"]]}
+{"t":306.4,"ev":"ai","k":"charge","msg":"CL Kuban (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":307.6,"s":[[0,-11202,677,127,9.7,0,"a"],[1,-12418,-4297,178,18.2,0,"a"],[2,-11277,-29,310,11.4,0,"a"],[3,-11986,872,331,12.6,0,"a"],[4,-14743,1481,360,8.6,0,"a"]]}
+{"t":312.6,"s":[[0,-11144,626,136,9.4,0,"a"],[1,-12397,-4441,166,17.5,0,"a"],[2,-11345,30,312,10.9,0,"a"],[3,-12034,961,332,12.2,0,"a"],[4,-14741,1550,3,8.2,0,"a"]]}
+{"t":317.6,"s":[[0,-11094,566,145,9.5,0,"a"],[1,-12352,-4580,158,18.0,0,"a"],[2,-11412,93,314,11.2,0,"a"],[3,-12082,1051,332,12.5,0,"a"],[4,-14736,1617,6,8.2,0,"a"]]}
+{"t":320.1,"ev":"ai","k":"target","msg":"player order: BB North Carolina (North Dakota (Dec. 1909)) [usa] all guns fire at CL Kuban (Matsushima) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":322.7,"s":[[0,-11055,498,155,9.5,0,"a"],[1,-12293,-4719,157,18.5,0,"a"],[2,-11477,158,316,11.2,0,"a"],[3,-12130,1142,333,12.5,0,"a"],[4,-14728,1684,8,8.2,0,"a"]],"tp":[[-12211,1174,0]]}
+{"t":327.7,"s":[[0,-11028,425,165,9.7,0,"a"],[1,-12237,-4862,159,19.3,0,"a"],[2,-11540,225,318,11.6,0,"a"],[3,-12175,1233,334,12.6,0,"a"],[4,-14717,1749,11,8.2,0,"a"]],"tp":[[-12424,1288,0]]}
+{"t":332.7,"s":[[0,-11016,347,176,9.5,0,"a"],[1,-12180,-5012,159,19.5,0,"a"],[2,-11602,296,320,11.5,0,"a"],[3,-12219,1325,335,12.5,0,"a"],[4,-14703,1814,13,8.0,0,"a"]],"tp":[[-12638,1401,0]]}
+{"t":336.5,"ev":"ai","k":"charge","msg":"CL Kuban (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":337.7,"s":[[0,-11019,269,188,9.2,0,"a"],[1,-12124,-5160,159,18.8,0,"a"],[2,-11663,369,321,11.2,0,"a"],[3,-12263,1418,335,12.1,0,"a"],[4,-14687,1878,15,7.9,0,"a"]],"tp":[[-12853,1516,0]]}
+{"t":342.7,"s":[[0,-11037,193,199,9.4,0,"a"],[1,-12069,-5310,160,19.1,0,"a"],[2,-11721,444,323,11.4,0,"a"],[3,-12305,1512,336,12.3,0,"a"],[4,-14668,1947,15,9.1,0,"a"]],"tp":[[-13066,1629,0]]}
+{"t":347.7,"s":[[0,-11070,122,210,9.5,0,"a"],[1,-12015,-5460,160,19.5,0,"a"],[2,-11778,521,324,11.7,0,"a"],[3,-12345,1606,337,12.5,0,"a"],[4,-14647,2026,16,10.0,0,"a"]],"tp":[[-13280,1742,0]]}
+{"t":352.7,"s":[[0,-11115,59,221,9.7,0,"a"],[1,-11961,-5610,160,19.9,0,"a"],[2,-11833,600,326,12.0,0,"a"],[3,-12383,1700,339,12.6,0,"a"],[4,-14624,2105,16,10.3,0,"a"]],"tp":[[-13493,1856,0]]}
+{"t":357.7,"s":[[0,-11172,5,232,9.4,0,"a"],[1,-11907,-5762,161,19.3,0,"a"],[2,-11886,681,327,11.7,0,"a"],[3,-12420,1796,340,12.2,0,"a"],[4,-14601,2186,16,10.0,0,"a"]],"tp":[[-13706,1969,0]]}
+{"t":362.8,"s":[[0,-11238,-38,242,9.7,0,"a"],[1,-11855,-5916,161,20.0,0,"a"],[2,-11938,765,329,12.1,0,"a"],[3,-12454,1892,341,12.5,0,"a"],[4,-14578,2266,16,10.3,0,"a"]],"tp":[[-13924,2085,0]]}
+{"t":366.5,"ev":"ai","k":"charge","msg":"CL Profintern (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":367.8,"s":[[0,-11310,-69,251,9.5,0,"a"],[1,-11803,-6069,162,19.7,0,"a"],[2,-11987,850,332,11.9,0,"a"],[3,-12483,1988,345,12.2,0,"a"],[4,-14557,2346,14,10.1,0,"a"]],"tp":[[-14137,2198,0]]}
+{"t":372.8,"s":[[0,-11386,-88,260,9.5,0,"a"],[1,-11752,-6221,161,19.6,0,"a"],[2,-12028,937,336,11.7,0,"a"],[3,-12503,2085,352,12.0,0,"a"],[4,-14538,2426,12,9.9,0,"a"]],"tp":[[-14350,2312,0]]}
+{"t":377.8,"s":[[0,-11464,-96,268,9.5,0,"a"],[1,-11701,-6375,162,19.7,0,"a"],[2,-12062,1026,342,11.5,0,"a"],[3,-12509,2182,2,11.9,0,"a"],[4,-14523,2506,9,9.9,0,"a"]]}
+{"t":382.8,"s":[[0,-11542,-93,276,9.5,0,"a"],[1,-11652,-6529,162,19.8,0,"a"],[2,-12086,1115,348,11.3,0,"a"],[3,-12496,2277,13,11.7,0,"a"],[4,-14514,2585,4,9.8,0,"a"]]}
+{"t":387.9,"s":[[0,-11619,-78,284,9.9,0,"a"],[1,-11603,-6684,162,20.5,0,"a"],[2,-12102,1207,352,11.7,0,"a"],[3,-12465,2367,25,11.9,0,"a"],[4,-14511,2665,359,10.0,0,"a"]]}
+{"t":392.9,"s":[[0,-11693,-55,291,9.5,0,"a"],[1,-11553,-6840,162,19.9,0,"a"],[2,-12112,1301,355,11.5,0,"a"],[3,-12417,2447,37,11.3,0,"a"],[4,-14515,2744,356,9.6,0,"a"]]}
+{"t":396.7,"ev":"ai","k":"charge","msg":"CL Profintern (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":398.0,"s":[[0,-11766,-23,297,9.5,0,"a"],[1,-11503,-6998,163,20.0,0,"a"],[2,-12121,1397,355,11.6,0,"a"],[3,-12353,2516,49,11.2,0,"a"],[4,-14523,2824,353,9.5,0,"a"]]}
+{"t":403.1,"s":[[0,-11834,17,304,9.5,0,"a"],[1,-11454,-7157,163,20.0,0,"a"],[2,-12129,1494,356,11.7,0,"a"],[3,-12278,2569,60,11.1,0,"a"],[4,-14533,2902,352,9.6,0,"a"]],"tp":[[-12226,1558,0]]}
+{"t":408.3,"s":[[0,-11900,66,310,10.3,0,"a"],[1,-11403,-7322,163,21.7,0,"a"],[2,-12135,1595,357,12.8,0,"a"],[3,-12192,2607,71,11.8,0,"a"],[4,-14546,2987,351,10.9,0,"a"]],"tp":[[-12415,1739,0]]}
+{"t":413.5,"s":[[0,-11960,120,315,9.5,0,"a"],[1,-11352,-7484,162,20.2,0,"a"],[2,-12139,1695,358,11.9,0,"a"],[3,-12104,2630,79,10.7,0,"a"],[4,-14558,3072,352,10.1,0,"a"]],"tp":[[-12604,1920,0]]}
+{"t":418.5,"s":[[0,-12012,178,320,8.9,0,"a"],[1,-11302,-7642,163,18.9,0,"a"],[2,-12143,1792,357,11.1,0,"a"],[3,-12018,2641,87,9.9,0,"a"],[4,-14568,3153,354,9.3,0,"a"]],"tp":[[-12784,2093,0]]}
+{"t":423.5,"s":[[0,-12060,240,325,9.5,0,"a"],[1,-11253,-7800,163,20.3,0,"a"],[2,-12147,1890,358,12.0,0,"a"],[3,-11932,2635,98,10.4,0,"a"],[4,-14576,3234,356,9.9,0,"a"]],"tp":[[-12963,2265,0]]}
+{"t":426.9,"ev":"ai","k":"charge","msg":"CL Profintern (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":428.5,"s":[[0,-12103,305,329,9.5,0,"a"],[1,-11205,-7960,163,20.3,0,"a"],[2,-12149,1989,359,12.1,0,"a"],[3,-11850,2615,109,10.3,0,"a"],[4,-14581,3315,357,9.8,0,"a"]],"tp":[[-13143,2438,0]]}
+{"t":433.6,"s":[[0,-12141,375,333,8.9,0,"a"],[1,-11156,-8122,163,18.9,0,"a"],[2,-12151,2090,359,11.3,0,"a"],[3,-11774,2580,119,9.3,0,"a"],[4,-14584,3396,359,9.1,0,"a"]],"tp":[[-13323,2610,0]]}
+{"t":438.7,"s":[[0,-12175,447,336,9.5,0,"a"],[1,-11107,-8285,163,20.4,0,"a"],[2,-12154,2191,358,12.2,0,"a"],[3,-11706,2535,128,9.8,0,"a"],[4,-14585,3477,0,9.7,0,"a"]],"tp":[[-13512,2791,0]]}
+{"t":443.7,"s":[[0,-12204,519,340,9.5,0,"a"],[1,-11058,-8445,163,20.5,0,"a"],[2,-12157,2292,358,12.3,0,"a"],[3,-11648,2483,136,9.4,0,"a"],[4,-14584,3555,1,9.6,0,"a"]],"tp":[[-13691,2964,0]]}
+{"t":448.8,"s":[[0,-12230,594,343,9.5,0,"a"],[1,-11010,-8608,164,20.5,0,"a"],[2,-12159,2394,359,12.3,0,"a"],[3,-11599,2424,144,9.2,0,"a"],[4,-14581,3634,3,9.5,0,"a"]],"tp":[[-13871,3136,0]]}
+{"t":453.8,"s":[[0,-12252,671,346,10.3,0,"a"],[1,-10962,-8773,164,22.3,0,"a"],[2,-12161,2496,358,13.2,0,"a"],[3,-11559,2360,151,9.7,0,"a"],[4,-14576,3713,4,10.4,0,"a"]],"tp":[[-14060,3317,0]]}
+{"t":457.2,"ev":"ai","k":"charge","msg":"CL Profintern (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":458.9,"s":[[0,-12269,747,348,8.8,0,"a"],[1,-10913,-8934,163,18.9,0,"a"],[2,-12164,2594,358,11.1,0,"a"],[3,-11529,2296,158,8.0,0,"a"],[4,-14569,3794,5,9.2,0,"a"]],"tp":[[-14240,3490,0]]}
+{"t":463.9,"s":[[0,-12284,823,350,9.5,0,"a"],[1,-10865,-9094,164,20.5,0,"a"],[2,-12166,2692,360,11.8,0,"a"],[3,-11506,2230,164,8.4,0,"a"],[4,-14563,3876,4,10.0,0,"a"]],"tp":[[-14417,3665,0]]}
+{"t":469.0,"s":[[0,-12296,903,352,8.8,0,"a"],[1,-10817,-9261,164,18.9,0,"a"],[2,-12162,2790,4,10.7,0,"a"],[3,-11491,2162,170,7.4,0,"a"],[4,-14559,3960,2,9.1,0,"a"]],"tp":[[-14582,3851,0]]}
+{"t":474.1,"s":[[0,-12305,982,355,8.8,0,"a"],[1,-10770,-9427,164,19.0,0,"a"],[2,-12150,2885,11,10.6,0,"a"],[3,-11484,2097,176,7.3,0,"a"],[4,-14559,4042,359,9.1,0,"a"]],"tp":[[-14753,4049,0]]}
+{"t":479.1,"s":[[0,-12311,1060,357,9.5,0,"a"],[1,-10724,-9589,164,20.7,0,"a"],[2,-12124,2974,21,11.3,0,"a"],[3,-11483,2034,182,7.7,0,"a"],[4,-14563,4122,356,9.8,0,"a"]],"tp":[[-14916,4238,0]]}
+{"t":484.1,"s":[[0,-12313,1138,359,10.3,0,"a"],[1,-10677,-9751,164,22.3,0,"a"],[2,-12082,3055,33,11.9,0,"a"],[3,-11487,1973,187,8.0,0,"a"],[4,-14571,4200,353,10.4,0,"a"]],"tp":[[-15078,4427,0]]}
+{"t":487.4,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 0% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":489.1,"s":[[0,-12314,1216,1,8.8,0,"a"],[1,-10632,-9913,164,19.1,0,"a"],[2,-12027,3124,44,10.0,0,"a"],[3,-11497,1915,192,6.7,0,"a"],[4,-14581,4279,352,9.0,0,"a"]],"tp":[[-15241,4615,0]]}
+{"t":494.1,"s":[[0,-12310,1294,3,8.3,0,"a"],[1,-10586,-10077,164,17.9,0,"a"],[2,-11960,3179,56,9.0,0,"a"],[3,-11512,1860,197,6.0,0,"a"],[4,-14592,4361,352,8.8,0,"a"]],"tp":[[-15403,4804,0]]}
+{"t":499.2,"s":[[0,-12304,1374,5,8.8,0,"a"],[1,-10542,-10242,165,19.0,0,"a"],[2,-11886,3218,67,9.2,0,"a"],[3,-11531,1807,203,6.1,0,"a"],[4,-14603,4444,353,9.3,0,"a"]],"tp":[[-15565,4993,0]]}
+{"t":504.4,"s":[[0,-12295,1454,8,9.5,0,"a"],[1,-10496,-10410,165,20.6,0,"a"],[2,-11806,3241,79,9.8,0,"a"],[3,-11555,1758,209,6.4,0,"a"],[4,-14611,4528,356,10.0,0,"a"]],"tp":[[-11596,1773,0],[-15736,5192,0]]}
+{"t":509.5,"s":[[0,-12283,1532,10,8.7,0,"a"],[1,-10451,-10576,165,18.9,0,"a"],[2,-11729,3248,89,8.4,0,"a"],[3,-11583,1715,215,5.6,0,"a"],[4,-14615,4611,359,9.1,0,"a"]],"tp":[[-11736,1983,0],[-15898,5381,0]]}
+{"t":514.6,"s":[[0,-12268,1610,12,10.2,0,"a"],[1,-10406,-10742,165,22.2,0,"a"],[2,-11654,3244,95,9.6,0,"a"],[3,-11613,1676,222,6.3,0,"a"],[4,-14613,4693,4,10.5,0,"a"]],"tp":[[-11876,2193,0],[-16061,5569,0]]}
+{"t":517.6,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 0% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":519.6,"s":[[0,-12250,1685,14,8.5,0,"a"],[1,-10364,-10905,166,18.8,0,"a"],[2,-11585,3235,99,7.8,0,"a"],[3,-11646,1644,229,5.1,0,"a"],[4,-14604,4772,8,8.9,0,"a"]],"tp":[[-12016,2403,0],[-16223,5758,0]]}
+{"t":524.6,"s":[[0,-12231,1757,15,8.4,0,"a"],[1,-10322,-11067,165,19.0,0,"a"],[2,-11518,3224,99,7.5,0,"a"],[3,-11681,1618,237,4.9,0,"a"],[4,-14590,4850,14,8.9,0,"a"]],"tp":[[-12339,1921,0],[-12156,2612,0],[-16386,5947,0]]}
+{"t":529.6,"s":[[0,-12212,1827,16,8.9,0,"a"],[1,-10278,-11230,165,20.5,0,"a"],[2,-11454,3212,102,7.9,0,"a"],[3,-11718,1597,244,5.1,0,"a"],[4,-14567,4925,20,9.6,0,"a"]],"tp":[[-12431,2135,0],[-12296,2822,0],[-16548,6136,0]]}
+{"t":534.6,"s":[[0,-12192,1896,16,8.6,0,"a"],[1,-10235,-11393,165,20.6,0,"a"],[2,-11394,3196,108,7.5,0,"a"],[3,-11755,1583,253,4.8,0,"a"],[4,-14537,4997,26,9.5,0,"a"]],"tp":[[-12523,2348,0],[-12436,3032,0],[-16710,6325,0]]}
+{"t":539.6,"s":[[0,-12173,1963,15,8.5,0,"a"],[1,-10193,-11556,166,20.6,0,"a"],[2,-11339,3172,117,7.3,0,"a"],[3,-11792,1574,261,4.6,0,"a"],[4,-14500,5064,32,9.4,0,"a"]],"tp":[[-12616,2562,0],[-12576,3241,0]]}
+{"t":544.8,"s":[[0,-12155,2031,14,8.2,0,"a"],[1,-10150,-11728,166,20.6,0,"a"],[2,-11288,3138,128,7.1,0,"a"],[3,-11829,1571,270,4.3,0,"a"],[4,-14454,5130,38,9.4,0,"a"]],"tp":[[-11431,3274,0],[-12712,2787,0],[-12723,3462,0]]}
+{"t":548.1,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 0% since the charge began - launch at 4.5 km (75% of 6.0 km)"}
+{"t":549.9,"s":[[0,-12139,2096,13,7.8,0,"a"],[1,-10108,-11894,166,20.6,0,"a"],[2,-11246,3101,137,6.6,0,"a"],[3,-11863,1574,278,3.9,0,"a"],[4,-14403,5189,44,9.2,0,"a"]],"tp":[[-11600,3477,0],[-12809,3011,0],[-12870,3682,0]]}
+{"t":555.0,"s":[[0,-12125,2158,12,7.6,0,"a"],[1,-10066,-12061,166,20.7,0,"a"],[2,-11213,3060,145,6.2,0,"a"],[3,-11893,1580,286,3.6,0,"a"],[4,-14347,5240,50,9.2,0,"a"]],"tp":[[-11761,3670,0],[-12901,3225,0],[-13010,3891,0]]}
+{"t":560.0,"s":[[0,-12113,2217,11,7.3,0,"a"],[1,-10026,-12226,166,20.8,0,"a"],[2,-11189,3019,152,5.7,0,"a"],[3,-11918,1590,294,3.3,0,"a"],[4,-14287,5285,56,9.1,0,"a"]],"tp":[[-11922,3864,0],[-12994,3439,0],[-13150,4101,0]]}
+{"t":565.1,"s":[[0,-12103,2275,10,7.0,0,"a"],[1,-9987,-12393,167,20.7,0,"a"],[2,-11170,2977,159,5.4,0,"a"],[3,-11941,1602,301,3.1,0,"a"],[4,-14223,5323,62,9.0,0,"a"]],"tp":[[-12091,4067,0],[-13090,3663,0],[-13297,4321,0]]}
+{"t":570.2,"s":[[0,-12093,2330,10,6.7,0,"a"],[1,-9947,-12561,167,20.7,0,"a"],[2,-11158,2938,166,5.0,0,"a"],[3,-11960,1615,308,2.7,0,"a"],[4,-14155,5354,69,8.9,0,"a"]],"tp":[[-12252,4261,0],[-13182,3877,0],[-13437,4531,0]]}
+{"t":572.4,"ev":"ai","k":"smoke","msg":"CL Kuban (Matsushima) [russia]: 1 ship(s) lay a smoke screen"}
+{"t":572.4,"ev":"ai","k":"withdraw","msg":"CL Rus (Matsushima) [russia]: badly damaged ship(s) CL Kuban (Matsushima) [russia] 48% leave the division and withdraw"}
+{"t":572.4,"ev":"ai","k":"charge","msg":"CL Kuban (Matsushima) [russia] (cl): damage 0.52 over the charge limit, but it cannot get away and BB North Carolina (North Dakota (Dec. 1909)) [usa] is at 4322 m (torpedoes 5969 m) - presses the attack to fire the loade"}
+{"t":572.4,"ev":"ai","k":"charge","msg":"CL Kuban (Matsushima) [russia]: group losses 25% since the charge began - launch at 4.6 km (77% of 6.0 km)"}
+{"t":572.4,"ev":"ai","k":"massattack","msg":"CL Kuban (Matsushima) [russia] (cl): massed torpedo attack - charges BB North Carolina (North Dakota (Dec. 1909)) [usa] from 4322 m (torpedoes 5969 m, night); alone it would not get through, part of the attack will"}
+{"t":572.4,"ev":"ai","k":"charge","msg":"CL Kuban (Matsushima) [russia]: speed check at the charge - SpeedMax(fff) 2.3, (ttt) 20.9, (tff) 3.0, (ftf) 2.3, (fft) 9.7, moving 3.9; target 8.8"}
+{"t":572.4,"ev":"ai","k":"charge","msg":"CL Kuban (Matsushima) [russia] (cl) charges BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb) at 4322 m, torpedo range 5969 m, massed attack"}
+{"t":575.2,"s":[[0,-12084,2381,10,7.1,0,"a"],[1,-9908,-12726,167,23.9,0,"a"],[2,-11150,2897,172,5.9,0,"a"],[3,-11975,1627,314,2.6,0,"a"],[4,-14086,5377,75,10.2,0,"a"]],"tp":[[-12413,4454,0],[-13275,4091,0],[-13577,4741,0]]}
+{"t":578.4,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 25% since the charge began - launch at 4.6 km (77% of 6.0 km)"}
+{"t":578.4,"ev":"ai","k":"target","msg":"TR Sproston (Sproston) [usa] main guns (102 mm): target CL Profintern (Matsushima) [russia] (cl, dmg 0.15) instead of CL Rus (Matsushima) [russia] [26 changes]"}
+{"t":579.3,"ev":"ai","k":"target","msg":"player order: BB North Carolina (North Dakota (Dec. 1909)) [usa] - CL Kuban (Matsushima) [russia] is out of the fight, the mod picks targets again"}
+{"t":580.2,"ev":"sunk","id":3}
+{"t":580.2,"s":[[0,-12075,2428,12,6.6,0,"a"],[1,-9870,-12892,167,24.0,0,"a"],[2,-11148,2855,181,6.0,0,"a"],[3,-11983,1635,315,1.1,0,"x"],[4,-14016,5392,80,10.1,0,"a"]],"tp":[[-12574,4647,0],[-13367,4305,0],[-13717,4950,0]]}
+{"t":585.2,"ev":"ai","k":"target","msg":"TR Hulbert (Sproston) [usa] main guns (102 mm): target CL Profintern (Matsushima) [russia] (cl, dmg 0.15) instead of CL Rus (Matsushima) [russia] [27 changes]"}
+{"t":585.2,"s":[[0,-12065,2471,13,5.1,0,"a"],[1,-9833,-13058,168,20.7,0,"a"],[2,-11151,2812,189,5.3,0,"a"],[3,-11987,1640,315,0.7,0,"x"],[4,-13946,5402,84,8.6,0,"a"]],"tp":[[-12735,4841,0],[-13459,4518,0],[-13857,5160,0]]}
+{"t":590.3,"s":[[0,-12055,2511,16,4.9,0,"a"],[1,-9797,-13226,168,20.7,0,"a"],[2,-11162,2769,197,5.3,0,"a"],[3,-11990,1642,315,0.4,0,"x"],[4,-13874,5408,87,8.8,0,"a"]],"tp":[[-12896,5034,0],[-13551,4732,0],[-13997,5370,0]]}
+{"t":592.9,"ev":"ai","k":"target","msg":"TR Charlotte (Sproston) [usa] main guns (102 mm): target CL Profintern (Matsushima) [russia] (cl, dmg 0.15) instead of CL Rus (Matsushima) [russia] [28 changes]"}
+{"t":595.4,"s":[[0,-12043,2550,19,4.5,0,"a"],[1,-9760,-13395,168,19.2,0,"a"],[2,-11177,2728,205,4.9,0,"a"],[3,-11991,1643,315,0.1,0,"x"],[4,-13799,5410,89,8.4,0,"a"]],"tp":[[-13065,5238,0],[-13648,4957,0],[-14143,5590,0]]}
+{"t":600.2,"ev":"ai","k":"target","msg":"TR Buchanan (Sproston) [usa] main guns (102 mm): target CL Profintern (Matsushima) [russia] (cl, dmg 0.15) instead of CL Rus (Matsushima) [russia] [29 changes]"}
+{"t":600.4,"s":[[0,-12029,2587,22,4.9,0,"a"],[1,-9724,-13561,168,20.8,0,"a"],[2,-11198,2690,212,5.3,0,"a"],[3,-11991,1643,315,0.0,0,"x"],[4,-13720,5411,90,9.9,0,"a"]],"tp":[[-13226,5431,0],[-13740,5170,0],[-14277,5804,0]]}
+{"t":605.5,"s":[[0,-12012,2624,25,5.3,0,"a"],[1,-9690,-13730,169,22.4,0,"a"],[2,-11224,2654,219,5.8,0,"a"],[3,-11991,1643,315,0.0,0,"x"],[4,-13637,5411,89,10.9,0,"a"]],"tp":[[-13387,5625,0],[-13832,5384,0],[-14409,6019,0]]}
+{"t":608.5,"ev":"ai","k":"target","msg":"TR Twiggs (Sproston) [usa] main guns (102 mm): target CL Profintern (Matsushima) [russia] (cl, dmg 0.12) instead of CL Rus (Matsushima) [russia] [30 changes]"}
+{"t":608.6,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 25% since the charge began - launch at 4.6 km (77% of 6.0 km)"}
+{"t":610.6,"s":[[0,-11994,2660,29,4.9,0,"a"],[1,-9656,-13899,169,20.7,0,"a"],[2,-11254,2621,227,5.4,0,"a"],[3,-11991,1643,315,0.0,0,"x"],[4,-13554,5413,88,10.0,0,"a"]],"tp":[[-13548,5818,0],[-13924,5598,0],[-14539,6235,0]]}
+{"t":615.0,"ev":"ai","k":"target","msg":"TR Cincinnati (Sproston) [usa] main guns (102 mm): target CL Profintern (Matsushima) [russia] (cl, dmg 0.12) instead of CL Rus (Matsushima) [russia] [31 changes]"}
+{"t":615.7,"s":[[0,-11972,2696,33,5.3,0,"a"],[1,-9622,-14071,169,22.4,0,"a"],[2,-11290,2592,234,5.9,0,"a"],[3,-11991,1643,315,0.0,0,"x"],[4,-13470,5418,85,10.7,0,"a"]],"tp":[[-13717,6021,0],[-14021,5822,0],[-14677,6461,0]]}
+{"t":620.8,"s":[[0,-11949,2730,37,5.4,0,"a"],[1,-9588,-14241,169,22.5,0,"a"],[2,-11328,2567,241,6.0,0,"a"],[3,-11991,1643,316,0.0,0,"x"],[4,-13389,5427,82,10.6,0,"a"]],"tp":[[-13878,6215,0],[-14113,6036,0],[-14807,6677,0]]}
+{"t":625.6,"ev":"ai","k":"target","msg":"TR Willis A. Lee (Sproston) [usa] main guns (102 mm): target CL Profintern (Matsushima) [russia] (cl, dmg 0.12) instead of CL Rus (Matsushima) [russia] [32 changes]"}
+{"t":625.9,"s":[[0,-11922,2763,40,4.6,0,"a"],[1,-9556,-14410,170,19.0,0,"a"],[2,-11369,2547,248,5.0,0,"a"],[3,-11991,1643,316,0.0,0,"x"],[4,-13309,5442,77,8.9,0,"a"]],"tp":[[-14048,6418,0],[-14210,6261,0],[-14944,6903,0]]}
+{"t":630.9,"s":[[0,-11896,2792,45,4.6,0,"a"],[1,-9526,-14577,170,20.7,0,"a"],[2,-11412,2534,256,5.5,0,"a"],[3,-11991,1643,316,0.0,0,"x"],[4,-13233,5464,71,9.6,0,"a"]],"tp":[[-14209,6611,0],[-14302,6474,0],[-15075,7119,0]]}
+{"t":636.0,"s":[[0,-11870,2816,49,4.6,0,"a"],[1,-9495,-14747,170,22.5,0,"a"],[2,-11457,2526,263,6.0,0,"a"],[3,-11991,1643,317,0.0,0,"x"],[4,-13159,5494,65,10.4,0,"a"]],"tp":[[-14370,6805,0],[-14394,6688,0]]}
+{"t":639.1,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 25% since the charge began - launch at 4.6 km (77% of 6.0 km)"}
+{"t":641.1,"s":[[0,-11843,2837,54,3.7,0,"a"],[1,-9464,-14917,170,19.1,0,"a"],[2,-11503,2523,271,5.0,0,"a"],[3,-11991,1643,317,0.0,0,"x"],[4,-13090,5531,59,8.7,0,"a"]],"tp":[[-14531,6998,0]]}
+{"t":646.2,"s":[[0,-11815,2856,58,4.3,0,"a"],[1,-9438,-15089,174,22.2,0,"a"],[2,-11549,2527,279,6.0,0,"a"],[3,-11991,1643,318,0.0,0,"x"],[4,-13024,5576,53,10.1,0,"a"]],"tp":[[-14700,7202,0]]}
+{"t":651.3,"s":[[0,-11788,2871,64,3.9,0,"a"],[1,-9436,-15258,185,22.0,0,"a"],[2,-11593,2538,287,6.0,0,"a"],[3,-11991,1643,318,0.0,0,"x"],[4,-12965,5626,47,10.1,0,"a"]],"tp":[[-14861,7395,0]]}
+{"t":656.3,"s":[[0,-11762,2882,69,3.4,0,"a"],[1,-9475,-15418,203,20.0,0,"a"],[2,-11635,2553,295,5.4,0,"a"],[3,-11991,1643,319,0.0,0,"x"],[4,-12913,5681,41,9.2,0,"a"]],"tp":[[-15022,7589,0]]}
+{"t":661.4,"s":[[0,-11736,2890,76,3.3,0,"a"],[1,-9565,-15555,223,19.9,0,"a"],[2,-11674,2575,304,5.2,0,"a"],[3,-11991,1643,320,0.0,0,"x"],[4,-12867,5741,34,9.1,0,"a"]],"tp":[[-15191,7792,0]]}
+{"t":666.4,"s":[[0,-11709,2895,82,3.3,0,"a"],[1,-9693,-15652,242,19.6,0,"a"],[2,-11708,2601,312,5.2,0,"a"],[3,-11991,1643,321,0.0,0,"x"],[4,-12829,5805,28,9.0,0,"a"]],"tp":[[-15352,7985,0]]}
+{"t":669.3,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 25% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":671.5,"s":[[0,-11682,2897,87,3.0,0,"a"],[1,-9846,-15699,262,17.9,0,"a"],[2,-11735,2629,321,4.1,0,"a"],[3,-11991,1643,322,0.0,0,"x"],[4,-12797,5872,22,8.3,0,"a"]],"tp":[[-15513,8179,0]]}
+{"t":676.5,"s":[[0,-11656,2898,92,3.5,0,"a"],[1,-10003,-15697,278,20.7,0,"a"],[2,-11755,2658,330,4.5,0,"a"],[3,-11991,1643,323,0.0,0,"x"],[4,-12773,5941,16,9.6,0,"a"]]}
+{"t":681.6,"s":[[0,-11629,2896,96,3.2,0,"a"],[1,-10154,-15655,293,18.8,0,"a"],[2,-11767,2684,340,3.3,0,"a"],[3,-11991,1643,324,0.0,0,"x"],[4,-12757,6012,10,8.7,0,"a"]]}
+{"t":686.6,"s":[[0,-11603,2892,100,3.2,0,"a"],[1,-10286,-15578,306,18.7,0,"a"],[2,-11774,2708,349,2.9,0,"a"],[3,-11991,1643,326,0.0,0,"x"],[4,-12748,6083,4,8.7,0,"a"]]}
+{"t":691.7,"s":[[0,-11577,2887,103,3.4,0,"a"],[1,-10399,-15474,319,19.8,0,"a"],[2,-11778,2732,358,3.0,0,"a"],[3,-11991,1643,327,0.0,0,"x"],[4,-12747,6154,358,9.3,0,"a"]]}
+{"t":696.8,"s":[[0,-11551,2880,105,2.9,0,"a"],[1,-10487,-15350,330,16.8,0,"a"],[2,-11777,2755,7,2.6,0,"a"],[3,-11991,1643,329,0.0,0,"x"],[4,-12754,6225,352,7.9,0,"a"]]}
+{"t":699.7,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 25% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":701.9,"s":[[0,-11526,2872,107,3.0,0,"a"],[1,-10547,-15213,342,16.6,0,"a"],[2,-11772,2778,17,2.6,0,"a"],[3,-11991,1643,331,0.0,0,"x"],[4,-12768,6294,346,7.8,0,"a"]]}
+{"t":707.0,"s":[[0,-11504,2865,109,2.4,0,"a"],[1,-10578,-15069,354,16.3,0,"a"],[2,-11765,2797,25,2.1,0,"a"],[3,-11991,1643,333,0.0,0,"x"],[4,-12789,6360,339,7.7,0,"a"]]}
+{"t":712.1,"s":[[0,-11484,2856,110,2.3,0,"a"],[1,-10580,-14920,4,16.3,0,"a"],[2,-11756,2813,33,2.0,0,"a"],[3,-11991,1643,335,0.0,0,"x"],[4,-12817,6424,333,7.5,0,"a"]]}
+{"t":717.4,"s":[[0,-11466,2850,110,1.7,0,"a"],[1,-10559,-14766,10,14.4,0,"a"],[2,-11746,2827,39,1.5,0,"a"],[3,-11991,1643,338,0.0,0,"x"],[4,-12852,6485,327,6.4,0,"a"]]}
+{"t":722.4,"s":[[0,-11451,2843,110,2.1,0,"a"],[1,-10535,-14614,8,18.9,0,"a"],[2,-11736,2839,45,1.8,0,"a"],[3,-11991,1643,341,0.0,0,"x"],[4,-12891,6538,321,8.1,0,"a"]]}
+{"t":724.3,"ev":"ai","k":"smoke","msg":"CL Rus (Matsushima) [russia]: 1 ship(s) lay a smoke screen"}
+{"t":724.3,"ev":"ai","k":"withdraw","msg":"CL Rus (Matsushima) [russia]: badly damaged ship(s) CL Rus (Matsushima) [russia] 35% leave the division and withdraw"}
+{"t":724.4,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia] (cl): damage 0.65 over the charge limit, but it cannot get away and BB North Carolina (North Dakota (Dec. 1909)) [usa] is at 3994 m (torpedoes 5969 m) - presses the attack to fire the loaded "}
+{"t":724.4,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 50% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":724.4,"ev":"ai","k":"massattack","msg":"CL Rus (Matsushima) [russia] (cl): massed torpedo attack - charges BB North Carolina (North Dakota (Dec. 1909)) [usa] from 3994 m (torpedoes 5969 m, night); alone it would not get through, part of the attack will"}
+{"t":724.4,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: speed check at the charge - SpeedMax(fff) 2.5, (ttt) 20.9, (tff) 3.3, (ftf) 2.5, (fft) 9.7, moving 3.2; target 8.8"}
+{"t":724.4,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia] (cl) charges BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb) at 3994 m, torpedo range 5969 m, massed attack"}
+{"t":724.4,"ev":"ai","k":"target","msg":"CL Rus (Matsushima) [russia]: sector port beam of BB North Carolina (North Dakota (Dec. 1909)) [usa] (division 3 on this target)"}
+{"t":727.4,"s":[[0,-11435,2837,110,2.0,0,"a"],[1,-10516,-14456,6,19.8,0,"a"],[2,-11712,2860,52,4.8,0,"a"],[3,-11991,1643,343,0.0,0,"x"],[4,-12935,6586,315,7.9,0,"a"]]}
+{"t":729.5,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: group losses 50% since the charge began - launch at 2.7 km (86% of 3.2 km)"}
+{"t":729.5,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: speed check at the charge - SpeedMax(fff) 12.6, (ttt) 34.0, (tff) 34.0, (ftf) 12.6, (fft) 12.6, moving 32.5; target 8.8"}
+{"t":729.5,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia] (dd) charges BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb) at 21139 m, torpedo range 3180 m, massed attack"}
+{"t":730.4,"ev":"ai","k":"charge","msg":"CL Profintern (Matsushima) [russia]: group losses 50% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":732.5,"ev":"withdraw","id":1}
+{"t":732.5,"s":[[0,-11420,2831,109,2.0,0,"a"],[1,-10501,-14292,5,19.7,0,"r"],[2,-11677,2884,57,5.2,0,"a"],[3,-11991,1643,346,0.0,0,"x"],[4,-12984,6630,309,7.9,0,"a"]]}
+{"t":737.5,"s":[[0,-11405,2825,108,1.9,0,"a"],[1,-10484,-14132,8,19.6,0,"a"],[2,-11640,2906,58,5.3,0,"a"],[3,-11991,1643,349,0.0,0,"x"],[4,-13036,6667,303,7.8,0,"a"]]}
+{"t":742.6,"s":[[0,-11390,2820,107,2.1,0,"a"],[1,-10461,-13970,7,21.2,0,"a"],[2,-11603,2930,57,5.7,0,"a"],[3,-11991,1643,352,0.0,0,"x"],[4,-13091,6698,296,8.3,0,"a"]]}
+{"t":747.7,"s":[[0,-11374,2815,105,2.1,0,"a"],[1,-10450,-13807,2,21.2,0,"a"],[2,-11567,2955,55,5.7,0,"a"],[3,-11991,1643,356,0.0,0,"x"],[4,-13149,6723,290,8.2,0,"a"]]}
+{"t":752.7,"s":[[0,-11359,2811,103,2.1,0,"a"],[1,-10442,-13647,4,21.1,0,"a"],[2,-11533,2981,52,5.7,0,"a"],[3,-11991,1643,359,0.0,0,"x"],[4,-13208,6741,284,8.1,0,"a"]]}
+{"t":754.5,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 50% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":757.7,"ev":"withdraw","id":0}
+{"t":757.7,"s":[[0,-11344,2808,102,1.8,0,"r"],[1,-10426,-13487,8,17.9,0,"a"],[2,-11501,3010,48,4.8,0,"a"],[3,-11991,1643,3,0.0,0,"x"],[4,-13268,6753,278,6.8,0,"a"]]}
+{"t":760.5,"ev":"ai","k":"charge","msg":"CL Profintern (Matsushima) [russia]: group losses 50% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":760.5,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: group losses 50% since the charge began - launch at 2.7 km (86% of 3.2 km)"}
+{"t":760.5,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: speed check at the charge - SpeedMax(fff) 12.6, (ttt) 34.0, (tff) 34.0, (ftf) 12.6, (fft) 12.6, moving 31.7; target 8.8"}
+{"t":760.5,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia] (dd) charges BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb) at 20366 m, torpedo range 3180 m, massed attack"}
+{"t":762.7,"ev":"withdraw","id":1}
+{"t":762.7,"s":[[0,-11329,2804,101,1.8,0,"a"],[1,-10396,-13331,14,17.8,0,"r"],[2,-11471,3040,44,4.8,0,"a"],[3,-11991,1643,6,0.0,0,"x"],[4,-13327,6758,272,6.7,0,"a"]]}
+{"t":767.7,"s":[[0,-11313,2800,99,1.9,0,"a"],[1,-10354,-13179,17,19.3,0,"r"],[2,-11443,3072,39,5.0,0,"a"],[3,-11991,1643,10,0.0,0,"x"],[4,-13387,6757,266,7.2,0,"a"]]}
+{"t":772.7,"s":[[0,-11298,2798,97,1.9,0,"a"],[1,-10296,-13035,27,19.0,0,"r"],[2,-11420,3102,34,4.6,0,"a"],[3,-11991,1643,14,0.0,0,"x"],[4,-13445,6750,260,7.1,0,"a"]]}
+{"t":777.8,"s":[[0,-11283,2796,96,1.7,0,"a"],[1,-10205,-12907,44,17.2,0,"r"],[2,-11401,3134,30,4.0,0,"a"],[3,-11991,1643,18,0.0,0,"x"],[4,-13502,6737,254,6.5,0,"a"]]}
+{"t":782.9,"s":[[0,-11267,2794,94,1.9,0,"a"],[1,-10079,-12819,64,18.6,0,"r"],[2,-11385,3164,26,4.1,0,"a"],[3,-11991,1643,22,0.0,0,"x"],[4,-13558,6718,248,7.1,0,"a"]]}
+{"t":784.8,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 75% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":784.8,"ev":"ai","k":"withdraw","msg":"CL Profintern (Matsushima) [russia] (cl): every ship badly damaged (CL Profintern (Matsushima) [russia] 41%) - the division withdraws"}
+{"t":784.8,"ev":"ai","k":"withdraw","msg":"CL Profintern (Matsushima) [russia]: withdrawing - badly damaged"}
+{"t":787.9,"ev":"sunk","id":2}
+{"t":787.9,"s":[[0,-11252,2793,92,2.3,0,"a"],[1,-9934,-12776,82,23.1,0,"r"],[2,-11375,3186,24,2.5,0,"x"],[3,-11991,1643,27,0.0,0,"x"],[4,-13610,6693,242,8.8,0,"a"]]}
+{"t":792.9,"s":[[0,-11237,2792,90,1.7,0,"a"],[1,-9785,-12778,98,16.7,0,"r"],[2,-11369,3199,24,1.8,0,"x"],[3,-11991,1643,31,0.0,0,"x"],[4,-13659,6663,236,6.5,0,"a"]]}
+{"t":797.9,"s":[[0,-11222,2792,89,2.0,0,"a"],[1,-9644,-12817,112,19.3,0,"r"],[2,-11365,3209,24,1.3,0,"x"],[3,-11991,1643,36,0.0,0,"x"],[4,-13705,6628,230,7.7,0,"a"]]}
+{"t":802.9,"s":[[0,-11207,2792,88,1.8,0,"a"],[1,-9518,-12887,125,17.6,0,"r"],[2,-11362,3215,24,0.8,0,"x"],[3,-11991,1643,41,0.0,0,"x"],[4,-13752,6585,226,7.9,0,"a"]]}
+{"t":808.0,"s":[[0,-11192,2792,86,1.5,0,"a"],[1,-9409,-12983,137,14.5,0,"r"],[2,-11360,3219,24,0.5,0,"x"],[3,-11991,1643,46,0.0,0,"x"],[4,-13800,6535,222,7.1,0,"a"]]}
+{"t":813.2,"s":[[0,-11176,2794,85,1.7,0,"a"],[1,-9316,-13103,146,16.2,0,"r"],[2,-11359,3221,23,0.2,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-13849,6478,219,8.1,0,"a"]]}
+{"t":815.0,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 75% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":818.2,"s":[[0,-11161,2795,84,1.7,0,"a"],[1,-9236,-13230,148,16.9,0,"a"],[2,-11359,3222,23,0.1,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-13895,6420,217,8.2,0,"a"]]}
+{"t":823.4,"s":[[0,-11146,2796,82,1.6,0,"a"],[1,-9154,-13368,151,17.6,0,"a"],[2,-11359,3222,23,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-13939,6358,215,8.3,0,"a"]]}
+{"t":828.4,"s":[[0,-11132,2797,81,1.8,0,"a"],[1,-9090,-13510,161,18.9,0,"a"],[2,-11359,3222,23,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-13982,6295,213,9.4,0,"a"]]}
+{"t":833.4,"s":[[0,-11117,2800,80,1.9,0,"a"],[1,-9054,-13659,172,20.4,0,"a"],[2,-11359,3222,23,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14025,6228,212,10.7,0,"a"]]}
+{"t":834.2,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: group losses 75% since the charge began - launch at 2.9 km (90% of 3.2 km)"}
+{"t":834.2,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: speed check at the charge - SpeedMax(fff) 12.6, (ttt) 34.0, (tff) 34.0, (ftf) 12.6, (fft) 12.6, moving 30.6; target 8.8"}
+{"t":834.2,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia] (dd) charges BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb) at 20511 m, torpedo range 3180 m, massed attack"}
+{"t":834.2,"ev":"ai","k":"target","msg":"DD Dzhigit (V-1) [russia]: torpedo run-in to the nearest launch point (2.6 km from BB North Carolina (North Dakota (Dec. 1909)) [usa]), own speed 22.8 vs target 16.0, 579 s to the launch point"}
+{"t":838.6,"s":[[0,-11102,2802,80,1.8,0,"a"],[1,-9050,-13816,186,18.4,0,"a"],[2,-11359,3222,23,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14069,6156,212,9.9,0,"a"]]}
+{"t":843.6,"s":[[0,-11088,2804,79,1.6,0,"a"],[1,-9091,-13959,205,16.7,0,"a"],[2,-11359,3222,23,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14111,6087,211,9.1,0,"a"]]}
+{"t":845.2,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 75% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":848.7,"s":[[0,-11074,2806,78,1.6,0,"a"],[1,-9179,-14080,225,16.5,0,"a"],[2,-11359,3222,22,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14154,6016,211,9.1,0,"a"]]}
+{"t":853.7,"s":[[0,-11060,2809,78,1.5,0,"a"],[1,-9298,-14162,245,15.4,0,"a"],[2,-11359,3222,22,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14194,5946,210,8.6,0,"a"]]}
+{"t":858.7,"s":[[0,-11046,2812,77,1.7,0,"a"],[1,-9437,-14199,264,17.4,0,"a"],[2,-11359,3222,22,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14233,5875,208,9.8,0,"a"]]}
+{"t":863.8,"s":[[0,-11031,2814,76,1.6,0,"a"],[1,-9582,-14190,282,15.9,0,"a"],[2,-11359,3222,21,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14271,5802,206,9.0,0,"a"]]}
+{"t":864.6,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: group losses 75% since the charge began - launch at 2.9 km (90% of 3.2 km)"}
+{"t":868.9,"s":[[0,-11017,2817,76,1.7,0,"a"],[1,-9715,-14141,298,17.0,0,"a"],[2,-11359,3222,21,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14306,5729,205,9.6,0,"a"]]}
+{"t":874.0,"ev":"withdraw","id":1}
+{"t":874.0,"s":[[0,-11003,2820,76,1.8,0,"a"],[1,-9829,-14060,311,18.1,0,"r"],[2,-11359,3222,21,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14339,5657,204,10.3,0,"a"]]}
+{"t":875.5,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 75% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":879.0,"s":[[0,-10990,2823,76,1.8,0,"a"],[1,-9931,-13961,316,18.9,0,"a"],[2,-11359,3222,20,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14368,5585,202,10.3,0,"a"]]}
+{"t":884.2,"s":[[0,-10976,2826,75,1.6,0,"a"],[1,-10034,-13850,317,16.9,0,"a"],[2,-11359,3222,19,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14397,5511,200,8.7,0,"a"]]}
+{"t":885.1,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia]: speed check at the charge - SpeedMax(fff) 12.6, (ttt) 34.0, (tff) 34.0, (ftf) 12.6, (fft) 12.6, moving 30.0; target 8.8"}
+{"t":885.1,"ev":"ai","k":"charge","msg":"DD Dzhigit (V-1) [russia] (dd) charges BB North Carolina (North Dakota (Dec. 1909)) [usa] (bb) at 19817 m, torpedo range 3180 m, massed attack"}
+{"t":889.3,"s":[[0,-10962,2829,75,2.0,0,"a"],[1,-10139,-13737,317,21.8,0,"a"],[2,-11359,3222,19,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14422,5437,198,11.0,0,"a"]]}
+{"t":894.4,"s":[[0,-10949,2832,75,1.7,0,"a"],[1,-10241,-13614,325,19.2,0,"a"],[2,-11359,3222,18,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14446,5362,197,9.4,0,"a"]]}
+{"t":897.1,"ev":"ai","k":"target","msg":"DD Dzhigit (V-1) [russia]: torpedo run-in to the nearest launch point (1.1 km from BB North Carolina (North Dakota (Dec. 1909)) [usa]), own speed 20.2 vs target 14.2, 577 s to the launch point"}
+{"t":899.4,"s":[[0,-10936,2835,75,1.2,0,"a"],[1,-10317,-13479,336,14.2,0,"a"],[2,-11359,3222,17,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14467,5288,195,7.1,0,"a"]]}
+{"t":904.4,"s":[[0,-10922,2838,75,1.6,0,"a"],[1,-10365,-13333,347,18.7,0,"a"],[2,-11359,3222,17,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14487,5212,194,9.5,0,"a"]]}
+{"t":905.8,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 75% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":909.5,"s":[[0,-10909,2841,76,1.6,0,"a"],[1,-10385,-13181,358,18.4,0,"a"],[2,-11359,3222,16,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14505,5136,192,9.4,0,"a"]]}
+{"t":914.5,"s":[[0,-10896,2844,76,1.8,0,"a"],[1,-10381,-13027,4,20.1,0,"a"],[2,-11359,3222,15,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14520,5059,190,10.0,0,"a"]]}
+{"t":919.5,"s":[[0,-10883,2847,76,1.5,0,"a"],[1,-10370,-12871,3,17.8,0,"a"],[2,-11359,3222,14,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14532,4985,188,8.5,0,"a"]]}
+{"t":924.5,"s":[[0,-10870,2850,76,1.7,0,"a"],[1,-10371,-12714,355,20.8,0,"a"],[2,-11359,3222,13,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14541,4907,187,10.5,0,"a"]]}
+{"t":929.6,"s":[[0,-10857,2852,76,1.6,0,"a"],[1,-10393,-12557,350,19.0,0,"a"],[2,-11359,3222,12,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14551,4823,187,10.2,0,"a"]]}
+{"t":934.8,"s":[[0,-10848,2854,76,0.8,0,"a"],[1,-10422,-12398,350,20.7,0,"a"],[2,-11359,3222,11,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14561,4738,187,11.0,0,"a"]]}
+{"t":936.1,"ev":"ai","k":"charge","msg":"CL Rus (Matsushima) [russia]: group losses 75% since the charge began - launch at 5.4 km (90% of 6.0 km)"}
+{"t":939.8,"s":[[0,-10843,2855,77,0.6,0,"a"],[1,-10450,-12244,350,17.7,0,"a"],[2,-11359,3222,10,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14571,4656,186,9.3,0,"a"]]}
+{"t":944.8,"s":[[0,-10837,2855,77,0.7,0,"a"],[1,-10478,-12089,350,19.2,0,"a"],[2,-11359,3222,8,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14578,4574,184,10.0,0,"a"]]}
+{"t":949.7,"ev":"ai","k":"target","msg":"player order: BB North Carolina (North Dakota (Dec. 1909)) [usa] all guns fire at CL Rus (Matsushima) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":949.8,"s":[[0,-10832,2855,77,0.5,0,"a"],[1,-10501,-11933,354,18.9,0,"a"],[2,-11359,3222,7,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14582,4492,181,9.8,0,"a"]]}
+{"t":954.0,"ev":"ai","k":"target","msg":"player order: BB North Carolina (North Dakota (Dec. 1909)) [usa] - CL Rus (Matsushima) [russia] is out of the fight, the mod picks targets again"}
+{"t":954.8,"ev":"sunk","id":0}
+{"t":954.8,"s":[[0,-10829,2853,77,0.6,0,"x"],[1,-10508,-11777,0,19.4,0,"a"],[2,-11359,3222,6,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14581,4411,177,10.0,0,"a"]]}
+{"t":957.5,"ev":"ai","k":"withdraw","msg":"DD Dzhigit (V-1) [russia]: withdrawing - no heavy ships left to escort"}
+{"t":959.9,"ev":"withdraw","id":1}
+{"t":959.9,"s":[[0,-10827,2854,77,0.3,0,"x"],[1,-10506,-11619,1,19.1,0,"r"],[2,-11359,3222,5,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14574,4331,173,9.7,0,"a"]]}
+{"t":964.9,"s":[[0,-10827,2854,77,0.0,0,"x"],[1,-10500,-11463,4,19.1,0,"r"],[2,-11359,3222,4,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14562,4253,170,9.7,0,"a"]]}
+{"t":969.9,"s":[[0,-10827,2854,77,0.0,0,"x"],[1,-10477,-11311,14,18.1,0,"r"],[2,-11359,3222,2,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14546,4176,167,9.3,0,"a"]]}
+{"t":974.9,"s":[[0,-10827,2854,77,0.0,0,"x"],[1,-10420,-11169,31,18.2,0,"r"],[2,-11359,3222,1,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14527,4099,166,9.5,0,"a"]]}
+{"t":980.0,"s":[[0,-10827,2854,77,0.0,0,"x"],[1,-10318,-11056,51,18.3,0,"r"],[2,-11359,3222,360,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14506,4019,165,10.1,0,"a"]]}
+{"t":985.2,"s":[[0,-10827,2854,77,0.0,0,"x"],[1,-10183,-10983,70,18.1,0,"r"],[2,-11359,3222,359,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14485,3936,166,10.1,0,"a"]]}
+{"t":990.2,"s":[[0,-10827,2854,77,0.0,0,"x"],[1,-10040,-10956,87,17.8,0,"r"],[2,-11359,3222,357,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14466,3856,168,10.0,0,"a"]]}
+{"t":995.2,"s":[[0,-10827,2854,77,0.0,0,"x"],[1,-9896,-10970,102,20.5,0,"r"],[2,-11359,3222,356,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14451,3776,171,11.6,0,"a"]]}
+{"t":1000.3,"s":[[0,-10827,2854,76,0.0,0,"x"],[1,-9757,-11020,116,23.2,0,"r"],[2,-11359,3222,356,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14440,3693,174,13.1,0,"a"]]}
+{"t":1005.5,"s":[[0,-10827,2854,76,0.0,0,"x"],[1,-9635,-11098,128,17.2,0,"r"],[2,-11359,3222,356,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14434,3611,177,9.8,0,"a"]]}
+{"t":1010.5,"s":[[0,-10827,2854,76,0.0,0,"x"],[1,-9532,-11197,139,17.7,0,"r"],[2,-11359,3222,2,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14431,3531,179,9.7,0,"a"]]}
+{"t":1015.9,"s":[[0,-10827,2854,76,0.0,0,"x"],[1,-9435,-11321,144,15.5,0,"r"],[2,-11359,3222,129,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14432,3447,182,8.2,0,"a"]]}
+{"t":1021.0,"s":[[0,-10827,2854,75,0.0,0,"x"],[1,-9340,-11449,142,18.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14437,3367,184,9.4,0,"a"]]}
+{"t":1026.4,"s":[[0,-10827,2854,75,0.0,0,"x"],[1,-9233,-11582,141,17.1,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14444,3286,186,8.0,0,"a"]]}
+{"t":1031.5,"s":[[0,-10827,2854,74,0.0,0,"x"],[1,-9127,-11713,141,15.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14455,3208,188,7.2,0,"a"]]}
+{"t":1036.7,"s":[[0,-10827,2854,74,0.0,0,"x"],[1,-9021,-11845,141,20.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14468,3131,190,9.2,0,"a"]]}
+{"t":1041.9,"s":[[0,-10827,2854,73,0.0,0,"x"],[1,-8914,-11977,141,20.1,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14483,3054,192,9.3,0,"a"]]}
+{"t":1047.1,"s":[[0,-10827,2854,73,0.0,0,"x"],[1,-8808,-12110,141,16.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14501,2977,194,7.7,0,"a"]]}
+{"t":1052.4,"s":[[0,-10827,2854,72,0.0,0,"x"],[1,-8698,-12248,141,17.3,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14521,2900,195,7.8,0,"a"]]}
+{"t":1057.6,"s":[[0,-10827,2854,71,0.0,0,"x"],[1,-8591,-12382,142,23.7,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14543,2826,197,10.6,0,"a"]]}
+{"t":1062.6,"s":[[0,-10827,2854,70,0.0,0,"x"],[1,-8487,-12513,142,20.4,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14565,2756,198,8.9,0,"a"]]}
+{"t":1067.7,"s":[[0,-10827,2854,69,0.0,0,"x"],[1,-8380,-12648,142,23.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14589,2685,199,10.3,0,"a"]]}
+{"t":1072.9,"s":[[0,-10827,2854,67,0.0,0,"x"],[1,-8273,-12784,142,17.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14614,2615,201,7.3,0,"a"]]}
+{"t":1077.9,"s":[[0,-10827,2854,66,0.0,0,"x"],[1,-8169,-12916,142,20.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14640,2549,202,8.7,0,"a"]]}
+{"t":1083.1,"s":[[0,-10827,2854,65,0.0,0,"x"],[1,-8062,-13053,142,15.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14668,2482,203,6.5,0,"a"]]}
+{"t":1088.1,"s":[[0,-10827,2854,63,0.0,0,"x"],[1,-7958,-13186,142,20.6,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14695,2418,204,8.5,0,"a"]]}
+{"t":1093.3,"s":[[0,-10827,2854,61,0.0,0,"x"],[1,-7850,-13324,142,20.7,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14725,2353,205,8.4,0,"a"]]}
+{"t":1098.4,"s":[[0,-10827,2854,59,0.0,0,"x"],[1,-7742,-13463,142,24.3,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14754,2289,205,9.7,0,"a"]]}
+{"t":1103.4,"s":[[0,-10827,2854,57,0.0,0,"x"],[1,-7638,-13597,142,17.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14784,2228,206,7.0,0,"a"]]}
+{"t":1108.4,"s":[[0,-10827,2854,54,0.0,0,"x"],[1,-7534,-13732,142,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14814,2169,207,8.2,0,"a"]]}
+{"t":1113.4,"s":[[0,-10827,2854,51,0.0,0,"x"],[1,-7430,-13867,143,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14844,2110,208,8.1,0,"a"]]}
+{"t":1118.6,"s":[[0,-10827,2854,48,0.0,0,"x"],[1,-7323,-14007,143,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14876,2050,208,8.0,0,"a"]]}
+{"t":1123.6,"s":[[0,-10827,2854,45,0.0,0,"x"],[1,-7221,-14143,143,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14907,1993,209,7.9,0,"a"]]}
+{"t":1128.8,"s":[[0,-10827,2854,41,0.0,0,"x"],[1,-7114,-14284,143,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14939,1936,210,7.8,0,"a"]]}
+{"t":1134.0,"s":[[0,-10827,2854,37,0.0,0,"x"],[1,-7009,-14424,143,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-14972,1879,210,7.7,0,"a"]]}
+{"t":1139.1,"s":[[0,-10827,2854,33,0.0,0,"x"],[1,-6903,-14565,143,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15004,1823,211,7.6,0,"a"]]}
+{"t":1144.8,"s":[[0,-10827,2854,28,0.0,0,"x"],[1,-6788,-14720,143,12.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15040,1763,211,4.5,0,"a"]]}
+{"t":1149.8,"s":[[0,-10827,2854,24,0.0,0,"x"],[1,-6687,-14857,144,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15072,1711,212,7.4,0,"a"]]}
+{"t":1155.1,"s":[[0,-10827,2854,19,0.0,0,"x"],[1,-6579,-15003,144,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15105,1657,212,7.3,0,"a"]]}
+{"t":1160.3,"s":[[0,-10827,2854,14,0.0,0,"x"],[1,-6475,-15145,144,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15138,1605,212,7.3,0,"a"]]}
+{"t":1165.5,"s":[[0,-10827,2854,9,0.0,0,"x"],[1,-6371,-15287,144,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15171,1554,213,7.1,0,"a"]]}
+{"t":1170.6,"s":[[0,-10827,2854,3,0.0,0,"x"],[1,-6267,-15429,144,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15203,1503,213,7.0,0,"a"]]}
+{"t":1175.8,"s":[[0,-10827,2854,358,0.0,0,"x"],[1,-6164,-15572,144,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15235,1454,213,6.9,0,"a"]]}
+{"t":1180.8,"s":[[0,-10827,2854,354,0.0,0,"x"],[1,-6064,-15710,144,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15266,1407,213,6.8,0,"a"]]}
+{"t":1186.0,"s":[[0,-10827,2854,349,0.0,0,"x"],[1,-5961,-15852,144,17.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15297,1359,213,5.8,0,"a"]]}
+{"t":1191.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-5862,-15991,144,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15327,1313,213,6.6,0,"a"]]}
+{"t":1196.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-5756,-16139,144,17.3,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15358,1265,213,5.4,0,"a"]]}
+{"t":1201.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-5654,-16282,145,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15388,1220,213,6.4,0,"a"]]}
+{"t":1206.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-5552,-16425,145,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15417,1175,213,6.3,0,"a"]]}
+{"t":1211.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-5453,-16564,145,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15445,1132,213,6.3,0,"a"]]}
+{"t":1216.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-5355,-16703,145,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15473,1090,213,6.2,0,"a"]]}
+{"t":1221.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-5257,-16843,145,17.3,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15500,1048,213,5.0,0,"a"]]}
+{"t":1226.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-5159,-16982,145,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15527,1007,213,6.0,0,"a"]]}
+{"t":1231.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-5061,-17121,145,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15554,966,213,5.9,0,"a"]]}
+{"t":1236.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4963,-17261,145,17.3,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15580,927,213,4.8,0,"a"]]}
+{"t":1241.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4866,-17401,145,29.7,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15606,888,213,8.1,0,"a"]]}
+{"t":1246.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4768,-17540,145,20.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15631,849,213,5.6,0,"a"]]}
+{"t":1251.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4671,-17680,145,24.3,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15656,812,214,6.4,0,"a"]]}
+{"t":1256.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4574,-17820,146,24.3,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15681,775,215,6.3,0,"a"]]}
+{"t":1261.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4484,-17963,149,17.1,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15706,740,217,4.4,0,"a"]]}
+{"t":1266.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4398,-18107,149,18.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15733,707,221,4.5,0,"a"]]}
+{"t":1271.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4311,-18251,149,20.6,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15762,676,225,5.1,0,"a"]]}
+{"t":1277.1,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4217,-18405,149,15.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15794,646,229,3.8,0,"a"]]}
+{"t":1282.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4126,-18555,149,20.7,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15827,620,233,4.9,0,"a"]]}
+{"t":1287.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-4038,-18701,149,17.3,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15860,597,237,4.1,0,"a"]]}
+{"t":1292.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3946,-18851,148,17.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15894,576,240,4.0,0,"a"]]}
+{"t":1297.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3856,-18997,148,18.3,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15928,558,243,4.0,0,"a"]]}
+{"t":1302.6,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3763,-19148,148,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15962,542,246,4.5,0,"a"]]}
+{"t":1307.6,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3673,-19294,148,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-15996,527,248,4.4,0,"a"]]}
+{"t":1312.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3579,-19445,148,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16030,514,251,4.4,0,"a"]]}
+{"t":1318.1,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3482,-19600,148,18.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16065,503,253,3.6,0,"a"]]}
+{"t":1323.1,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3391,-19746,148,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16098,493,255,4.1,0,"a"]]}
+{"t":1328.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3297,-19896,148,24.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16131,485,257,4.6,0,"a"]]}
+{"t":1333.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3202,-20046,148,18.4,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16164,478,259,3.5,0,"a"]]}
+{"t":1338.6,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3108,-20197,148,28.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16196,472,260,5.1,0,"a"]]}
+{"t":1343.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-3013,-20347,148,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16227,467,262,3.7,0,"a"]]}
+{"t":1348.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-2921,-20492,148,24.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16256,463,263,4.1,0,"a"]]}
+{"t":1353.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-2829,-20636,148,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16283,460,264,3.4,0,"a"]]}
+{"t":1358.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-2736,-20781,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16311,457,264,3.3,0,"a"]]}
+{"t":1364.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-2641,-20931,147,24.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16338,454,265,3.7,0,"a"]]}
+{"t":1369.1,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-2545,-21080,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16364,452,265,3.1,0,"a"]]}
+{"t":1374.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-2449,-21230,147,10.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16390,450,266,1.5,0,"a"]]}
+{"t":1379.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-2353,-21379,147,17.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16413,448,266,2.3,0,"a"]]}
+{"t":1384.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-2254,-21533,147,18.4,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16437,447,267,2.3,0,"a"]]}
+{"t":1390.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-2158,-21682,147,24.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16458,446,267,2.9,0,"a"]]}
+{"t":1396.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-2034,-21874,147,7.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16484,445,268,0.8,0,"a"]]}
+{"t":1401.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-1941,-22019,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16503,444,268,2.2,0,"a"]]}
+{"t":1407.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-1838,-22177,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16522,444,269,2.2,0,"a"]]}
+{"t":1412.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-1744,-22321,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16539,444,269,2.0,0,"a"]]}
+{"t":1417.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-1651,-22465,147,31.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16554,444,269,2.9,0,"a"]]}
+{"t":1422.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-1557,-22609,147,15.7,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16569,443,270,1.4,0,"a"]]}
+{"t":1427.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-1454,-22767,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16584,443,270,1.6,0,"a"]]}
+{"t":1432.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-1360,-22911,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16596,443,270,1.5,0,"a"]]}
+{"t":1438.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-1257,-23069,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16609,444,271,1.4,0,"a"]]}
+{"t":1443.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-1163,-23213,147,20.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16621,444,271,1.4,0,"a"]]}
+{"t":1448.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-1060,-23371,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16633,444,271,1.4,0,"a"]]}
+{"t":1455.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-938,-23558,147,10.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16646,444,271,0.6,0,"a"]]}
+{"t":1460.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-844,-23702,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16655,444,271,1.1,0,"a"]]}
+{"t":1465.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-750,-23846,147,26.2,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16665,445,272,1.4,0,"a"]]}
+{"t":1470.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-656,-23989,147,14.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16675,445,272,0.9,0,"a"]]}
+{"t":1475.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-552,-24147,147,31.4,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16690,445,272,2.4,0,"a"]]}
+{"t":1480.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-458,-24291,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16703,446,272,1.6,0,"a"]]}
+{"t":1485.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-364,-24434,147,15.7,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16717,446,273,1.2,0,"a"]]}
+{"t":1491.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-260,-24592,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16731,447,273,1.6,0,"a"]]}
+{"t":1496.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-156,-24750,147,20.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16746,448,273,1.6,0,"a"]]}
+{"t":1503.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,-33,-24936,147,10.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16764,449,273,0.8,0,"a"]]}
+{"t":1508.2,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,61,-25080,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16777,450,274,1.7,0,"a"]]}
+{"t":1513.7,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,165,-25238,147,12.6,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16792,451,274,1.0,0,"a"]]}
+{"t":1519.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,279,-25410,147,14.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16808,452,274,1.1,0,"a"]]}
+{"t":1525.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,383,-25567,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16823,453,274,1.7,0,"a"]]}
+{"t":1530.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,478,-25710,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16837,454,275,1.7,0,"a"]]}
+{"t":1535.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,582,-25868,147,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16851,455,275,1.7,0,"a"]]}
+{"t":1541.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,686,-26025,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16866,457,275,1.7,0,"a"]]}
+{"t":1546.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,781,-26169,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16880,458,275,1.7,0,"a"]]}
+{"t":1551.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,876,-26312,146,14.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16893,459,276,1.1,0,"a"]]}
+{"t":1556.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,971,-26455,146,28.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16907,461,276,2.2,0,"a"]]}
+{"t":1561.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,1066,-26598,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16920,462,276,1.7,0,"a"]]}
+{"t":1567.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,1180,-26770,146,20.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16936,464,276,1.7,0,"a"]]}
+{"t":1572.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,1275,-26912,146,14.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16950,465,277,1.1,0,"a"]]}
+{"t":1577.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,1380,-27070,146,27.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16964,467,277,2.2,0,"a"]]}
+{"t":1582.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,1475,-27213,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16978,469,277,1.7,0,"a"]]}
+{"t":1588.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,1580,-27370,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-16993,471,277,1.7,0,"a"]]}
+{"t":1593.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,1685,-27527,146,28.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17007,473,278,2.2,0,"a"]]}
+{"t":1600.3,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,1808,-27713,146,12.6,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17025,475,278,1.0,0,"a"]]}
+{"t":1605.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,1913,-27870,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17040,477,278,1.7,0,"a"]]}
+{"t":1610.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2009,-28013,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17053,479,278,1.7,0,"a"]]}
+{"t":1615.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2104,-28155,146,10.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17067,481,279,0.8,0,"a"]]}
+{"t":1620.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2200,-28298,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17080,483,279,1.7,0,"a"]]}
+{"t":1625.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2295,-28441,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17093,485,279,1.7,0,"a"]]}
+{"t":1630.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2391,-28583,146,10.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17107,488,279,0.8,0,"a"]]}
+{"t":1635.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2487,-28726,146,8.4,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17120,490,279,0.7,0,"a"]]}
+{"t":1640.8,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2582,-28869,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17134,492,280,1.7,0,"a"]]}
+{"t":1646.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2688,-29025,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17148,495,280,1.7,0,"a"]]}
+{"t":1651.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2783,-29168,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17162,497,280,1.7,0,"a"]]}
+{"t":1656.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2879,-29310,146,10.5,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17175,499,280,0.8,0,"a"]]}
+{"t":1661.9,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,2985,-29467,146,28.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17190,502,281,2.2,0,"a"]]}
+{"t":1666.9,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,3081,-29610,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17203,505,281,1.7,0,"a"]]}
+{"t":1672.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,3186,-29766,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17218,507,281,1.7,0,"a"]]}
+{"t":1677.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,3282,-29909,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17233,510,281,2.0,0,"a"]]}
+{"t":1682.9,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,3388,-30065,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17252,514,281,2.2,0,"a"]]}
+{"t":1688.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,3493,-30222,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17275,519,282,2.8,0,"a"]]}
+{"t":1694.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,3609,-30393,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17305,525,282,3.2,0,"a"]]}
+{"t":1699.9,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,3715,-30549,146,20.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17336,532,283,3.6,0,"a"]]}
+{"t":1705.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,3820,-30706,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17370,540,283,3.9,0,"a"]]}
+{"t":1710.9,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,3926,-30862,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17406,549,284,4.1,0,"a"]]}
+{"t":1716.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,4033,-31018,146,41.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17446,559,284,9.0,0,"a"]]}
+{"t":1721.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,4129,-31160,146,7.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17483,568,285,1.6,0,"a"]]}
+{"t":1726.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,4226,-31302,146,14.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17523,579,285,3.4,0,"a"]]}
+{"t":1731.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,4323,-31444,146,26.2,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17564,591,286,6.5,0,"a"]]}
+{"t":1737.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,4439,-31614,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17615,605,286,5.4,0,"a"]]}
+{"t":1742.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,4536,-31756,146,28.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17658,618,287,7.3,0,"a"]]}
+{"t":1747.4,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,4633,-31898,146,31.4,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17704,632,287,8.8,0,"a"]]}
+{"t":1752.9,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,4740,-32053,146,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17755,648,288,5.9,0,"a"]]}
+{"t":1757.9,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,4837,-32195,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17800,663,288,5.9,0,"a"]]}
+{"t":1763.9,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,4954,-32364,145,15.7,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17855,681,289,4.4,0,"a"]]}
+{"t":1769.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,5052,-32506,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17901,697,289,5.9,0,"a"]]}
+{"t":1774.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,5149,-32647,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17948,714,290,6.2,0,"a"]]}
+{"t":1779.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,5247,-32788,145,26.2,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-17996,731,290,7.8,0,"a"]]}
+{"t":1784.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,5345,-32929,145,20.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18044,748,290,6.2,0,"a"]]}
+{"t":1789.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,5453,-33085,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18096,768,291,6.2,0,"a"]]}
+{"t":1794.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,5551,-33226,145,20.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18144,786,291,6.2,0,"a"]]}
+{"t":1800.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,5668,-33395,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18201,808,291,6.3,0,"a"]]}
+{"t":1806.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,5776,-33550,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18254,829,291,6.3,0,"a"]]}
+{"t":1811.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,5885,-33704,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18307,849,292,6.3,0,"a"]]}
+{"t":1817.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,5993,-33859,145,20.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18359,870,292,6.3,0,"a"]]}
+{"t":1822.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,6101,-34014,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18412,891,292,6.3,0,"a"]]}
+{"t":1828.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,6220,-34182,145,16.8,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18469,914,292,5.0,0,"a"]]}
+{"t":1834.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,6328,-34337,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18521,936,292,6.3,0,"a"]]}
+{"t":1839.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,6427,-34477,145,27.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18569,955,292,8.4,0,"a"]]}
+{"t":1844.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,6536,-34632,145,20.9,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18622,977,292,6.3,0,"a"]]}
+{"t":1849.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,6635,-34772,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18669,997,293,6.3,0,"a"]]}
+{"t":1855.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,6744,-34926,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18721,1018,293,6.3,0,"a"]]}
+{"t":1860.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,6854,-35080,145,15.7,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18774,1040,293,4.7,0,"a"]]}
+{"t":1866.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,6963,-35235,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18826,1062,293,6.3,0,"a"]]}
+{"t":1871.5,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,7072,-35388,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18878,1085,293,6.3,0,"a"]]}
+{"t":1877.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,7182,-35542,145,21.0,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18930,1107,293,6.3,0,"a"]]}
+{"t":1882.0,"s":[[0,-10827,2854,348,0.0,0,"x"],[1,7281,-35682,145,20.3,0,"r"],[2,-11359,3222,152,0.0,0,"x"],[3,-11991,1643,48,0.0,0,"x"],[4,-18978,1127,293,6.1,0,"a"]]}
+{"t":1886.3,"ev":"end"}
