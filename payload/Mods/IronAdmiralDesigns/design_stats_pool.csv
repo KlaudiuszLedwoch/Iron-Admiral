@@ -162,7 +162,7 @@ fcb42a42-0576-4745-b7b6-ce4866beee0d,Tripoli,greece,bb,1,0,0,1,1,0,0,6989,1
 6f31491f-59d3-452d-a7b7-fd530d53ece2,Wittelsbach,germany,bb,3,0,2,1,1,2,1104,11774,3
 e742e4e5-ecac-437e-82ce-15aad5d8c386,Wuhan,germany,bb,1,0,0,1,1,0,0,7389,1
 d13ad6a6-48ec-45fe-a6ca-1fa2e1d92fc2,Zexu,china,bb,1,1,0,0,0,0,0,10900,1
-84d05989-dc5f-4e1a-8936-64604d454633,1907 Istok,spain,bc,20,5,10,5,3,7,72580,17500,20
+84d05989-dc5f-4e1a-8936-64604d454633,1907 Istok,spain,bc,23,5,10,8,6,7,72580,17500,23
 a7730112-c2c8-419d-bd69-3d3c4072945a,Amagi,japan,bc,3,3,0,0,0,2,7003,40566,3
 b755cadd-8be4-481b-9b2a-38c64892ffe9,Cerere,italy,bc,1,1,0,0,0,,,,
 12b3063f-5693-42ab-9a21-d4ad99f31225,Courageous,britain,bc,1,1,0,0,0,2,6317,21000,1
@@ -321,7 +321,7 @@ f8d2ce99-ab75-43fb-93ca-38beeb6d3525,Tengu,usa,ca,7,0,2,5,5,0,0,6000,7
 edef7859-a5ae-48ef-9532-b011247d54d0,TRA 1893,russia,ca,1,0,0,1,0,0,0,6500,1
 4d64b201-41f7-4ae6-99d4-a30225f8f088,TRA 1896,russia,ca,4,0,4,0,1,1,903,7500,4
 8f44abfc-9a1d-43a4-8bd5-3abd4618b292,TRA 1899,greece,ca,2,0,0,2,2,0,0,8000,2
-9d5d93e2-3ecf-4de3-8c66-8e27e403fe03,TRA 1899,romania,ca,7,0,0,7,7,0,0,8000,7
+9d5d93e2-3ecf-4de3-8c66-8e27e403fe03,TRA 1899,romania,ca,9,0,0,9,9,0,0,8000,9
 31cf15a0-a203-4ebf-bfa5-47990488aa44,TRA 1900,venezuela,ca,19,0,16,3,3,3,14100,12500,19
 b63ef6b3-d76d-415c-ac63-ebd112c77cbd,Trento,italy,ca,4,0,0,4,4,,,,
 1fe78142-4b3f-421a-b6f2-af1ef3324ed1,Tristão Vaz Teixeira,portugal,ca,1,0,0,1,1,,,,
@@ -402,7 +402,7 @@ a3c7e6ac-d709-4376-893e-84977a60405e,Hirado,britain,cl,18,9,7,2,2,2,5700,3500,3
 c66d3388-ac29-48cf-b299-fc723eb837e9,Holland,netherlands,cl,5,0,5,0,0,0,0,3970,5
 beda06b9-b60c-419b-89a9-fb3ffa704d8e,Izumi,korean_empire,cl,3,0,3,0,2,0,0,3000,3
 8624f5b9-e526-4805-8133-b85330391cda,Izumi,greece,cl,3,0,3,0,1,1,174,3000,3
-c52b97fa-c862-40e4-9faa-19b9c7be0216,Izumi,britain,cl,14,0,9,5,4,0,0,3000,14
+c52b97fa-c862-40e4-9faa-19b9c7be0216,Izumi,britain,cl,17,0,9,8,6,0,0,3000,17
 79f2b3fe-778d-46c9-a40a-825eead5d2b9,Izumi,spain,cl,37,0,11,26,14,0,0,3000,37
 22d98d84-ea82-41c0-b02a-00e6649dde16,Izumi,italy,cl,7,0,7,0,0,0,0,3000,7
 1a02f527-6826-48e7-b616-918dbb7aaffb,Izumi,britain,cl,34,0,5,29,29,0,0,3000,9
@@ -519,7 +519,7 @@ ed08e778-a27f-407f-a5ad-b7cd107522bf,Vezir Iznogoud,greece,cl,6,3,3,0,3,,,,
 55d34c81-d44c-44b0-a898-0c6f38d12bba,Viking,scandinavia,cl,10,3,5,2,4,0,0,1120,3
 c42eb72a-d335-4110-a530-cabef75d661c,Vitiaz,netherlands,cl,9,0,9,0,0,1,740,3665,9
 5d21d6b5-1eb3-4478-a2a3-3019343a6eab,Wiesbaden,france,cl,38,0,20,18,37,1,250,3000,18
-11989d53-5816-4941-8d56-203c18c0af14,Wiesbaden,russia,cl,23,0,11,12,14,4,2600,3000,23
+11989d53-5816-4941-8d56-203c18c0af14,Wiesbaden,russia,cl,25,0,11,14,16,4,2600,3000,25
 6ba765dd-a3b5-40f0-abea-59f3f154e285,Wiesbaden,netherlands,cl,3,1,1,1,2,0,0,3000,2
 a2966339-6d28-48e2-96b3-0d0f332dd5b9,Wiesbaden,russia,cl,6,0,6,0,2,0,0,3000,6
 b9366a5c-8aaa-43c7-a8d1-937c43f31781,Wiesbaden,germany,cl,3,0,0,3,0,0,0,5199,3
