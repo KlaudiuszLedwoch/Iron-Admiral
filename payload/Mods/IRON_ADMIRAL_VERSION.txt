@@ -1,4 +1,4 @@
-1.2.78-beta.984
-DIP_GG_Fixes 1.11.2241
-2026-12-13 06:45
-AI fuel imports priced like yours
+1.2.78-beta.985
+DIP_GG_Fixes 1.11.2242
+2026-12-13 07:53
+Torpedo craft fire on short settings, hour window placement
