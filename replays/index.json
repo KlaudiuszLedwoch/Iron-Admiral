@@ -9359,13 +9359,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "370d70ce_1924-07_20261206_231525_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1924 USA vs Italy - 3 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "d7d2d21c_1898-10_20261207_090356_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1898 USA vs France - 1 sunk",
@@ -9399,13 +9392,6 @@
         "title":  "1897 Britain vs USA - 3 sunk",
         "date":  "2026-12-07",
         "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "ec8e0527_1895-04_20261206_230552_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1895 Russia vs Italy - 2 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857 (Citadel row above the other rows)"
     },
     {
         "file":  "12a0ca2e_1897-06_20261207_130750_battle.jsonl",
@@ -9509,13 +9495,6 @@
         "file":  "44f0e660_1947-10_20261207_005926_battle.jsonl",
         "who":  "Anonymous tester 44f0e6",
         "title":  "1947 Russia vs Netherlands - 5 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "7ca66714_1905-04_20261206_230935_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1905 Mexico vs USA vs Britain - 2 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
     },
