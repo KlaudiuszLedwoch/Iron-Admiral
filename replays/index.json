@@ -9317,20 +9317,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "e3af4faf_1911-02_20261206_193142_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1911 Japan vs China - 2 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "e3af4faf_1911-01_20261206_192713_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1911 Japan vs China - 1 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "987b09b0_1896-02_20261206_201421_battle.jsonl",
         "who":  "Anonymous tester 987b09",
         "title":  "1896 Germany vs Italy - 8 sunk",
@@ -9348,13 +9334,6 @@
         "file":  "987b09b0_1896-02_20261206_195803_battle.jsonl",
         "who":  "Anonymous tester 987b09",
         "title":  "1896 Britain vs Italy - 21 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "987b09b0_1896-01_20261206_193517_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1896 Italy vs Britain - 58 sunk",
         "date":  "2026-12-07",
         "ver":  "1.2.78-beta.857"
     },
