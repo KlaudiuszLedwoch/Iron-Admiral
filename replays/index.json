@@ -1,5 +1,12 @@
 [
     {
+        "file":  "42a73bb7_1914-06_20261213_030809_battle.jsonl",
+        "who":  "Anonymous tester 42a73b",
+        "title":  "1914 USA vs Denmark - 1 sunk",
+        "date":  "2026-12-13",
+        "ver":  "1.2.78-beta.985"
+    },
+    {
         "file":  "42a73bb7_1914-03_20261213_030000_battle.jsonl",
         "who":  "Anonymous tester 42a73b",
         "title":  "1914 Denmark vs USA - 10 sunk",
