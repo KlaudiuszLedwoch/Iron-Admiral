@@ -9366,13 +9366,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "370d70ce_1924-08_20261206_233424_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1924 USA vs Italy - 19 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "b37536ad_1938-04_20261207_081045_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1938 Germany vs Spain - 3 sunk",
@@ -9499,27 +9492,6 @@
         "ver":  "1.2.78-beta.748"
     },
     {
-        "file":  "7ca66714_1905-07_20261206_233646_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1905 USA vs Britain - 48 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "f2e813ae_1891-04_20261206_234219_battle.jsonl",
-        "who":  "Anonymous tester f2e813",
-        "title":  "1891 USA vs France - 1 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.748"
-    },
-    {
-        "file":  "f2e813ae_1891-04_20261206_233044_battle.jsonl",
-        "who":  "Anonymous tester f2e813",
-        "title":  "1891 Russia vs China - 3 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.748"
-    },
-    {
         "file":  "44f0e660_1947-10_20261207_005926_battle.jsonl",
         "who":  "Anonymous tester 44f0e6",
         "title":  "1947 Russia vs Netherlands - 5 sunk",
@@ -9642,13 +9614,6 @@
         "file":  "12a0ca2e_1892-01_20261207_003921_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1892 USA vs Spain - 1 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "b7976e6b_1929-02_20261206_232947_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1929 Russia vs France - 1 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
     },
