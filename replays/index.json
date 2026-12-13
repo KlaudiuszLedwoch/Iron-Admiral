@@ -9380,13 +9380,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "987b09b0_1896-02_20261206_195803_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1896 Britain vs Italy - 21 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "7705db8d_1892-12_20261206_202549_battle.jsonl",
         "who":  "Anonymous tester 7705db",
         "title":  "1892 Britain vs Germany - 13 sunk",
@@ -9810,13 +9803,6 @@
         "file":  "60da428f_1941-02_20261206_202437_battle.jsonl",
         "who":  "Anonymous tester 60da42",
         "title":  "1941 Netherlands vs Germany - 2 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "60da428f_1940-12_20261206_200440_battle.jsonl",
-        "who":  "Anonymous tester 60da42",
-        "title":  "1940 Germany vs Netherlands - 7 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
     },
