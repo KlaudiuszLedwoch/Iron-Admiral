@@ -1,5 +1,12 @@
 [
     {
+        "file":  "42a73bb7_1913-02_20261213_020837_battle.jsonl",
+        "who":  "Anonymous tester 42a73b",
+        "title":  "1913 USA vs Denmark - 7 sunk",
+        "date":  "2026-12-13",
+        "ver":  "1.2.78-beta.985"
+    },
+    {
         "file":  "42a73bb7_1913-01_20261213_020048_battle.jsonl",
         "who":  "Anonymous tester 42a73b",
         "title":  "1913 USA vs China - 1 sunk",
