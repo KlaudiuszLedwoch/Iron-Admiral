@@ -1,5 +1,12 @@
 [
     {
+        "file":  "42a73bb7_1913-03_20261213_021613_battle.jsonl",
+        "who":  "Anonymous tester 42a73b",
+        "title":  "1913 USA vs Japan - 1 sunk",
+        "date":  "2026-12-13",
+        "ver":  "1.2.78-beta.985"
+    },
+    {
         "file":  "370d70ce_1904-07_20261212_235700_battle.jsonl",
         "who":  "Anonymous tester 370d70",
         "title":  "1904 USA vs China - 41 sunk",
