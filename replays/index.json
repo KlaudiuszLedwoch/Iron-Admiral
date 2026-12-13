@@ -1,5 +1,12 @@
 [
     {
+        "file":  "42a73bb7_1913-01_20261213_020048_battle.jsonl",
+        "who":  "Anonymous tester 42a73b",
+        "title":  "1913 USA vs China - 1 sunk",
+        "date":  "2026-12-13",
+        "ver":  "1.2.78-beta.985"
+    },
+    {
         "file":  "102120f7_1912-01_20261213_011504_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1912 China vs Germany - 102 sunk",
