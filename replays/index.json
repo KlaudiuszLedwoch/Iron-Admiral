@@ -9303,13 +9303,6 @@
         "ver":  "1.2.78-beta.857 (Citadel row above the other rows)"
     },
     {
-        "file":  "88df318b_1901-02_20261206_214132_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1901 Japan vs China - 14 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "ec8e0527_1894-06_20261206_222216_battle.jsonl",
         "who":  "Anonymous tester ec8e05",
         "title":  "1894 France vs Italy - 1 sunk",
@@ -9516,13 +9509,6 @@
         "file":  "44f0e660_1947-10_20261207_004323_battle.jsonl",
         "who":  "Anonymous tester 44f0e6",
         "title":  "1947 China vs Russia - 6 sunk",
-        "date":  "2026-12-06",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "674ef793_1893-02_20261206_213603_battle.jsonl",
-        "who":  "Anonymous tester 674ef7",
-        "title":  "1893 China vs Germany - 5 sunk",
         "date":  "2026-12-06",
         "ver":  "1.2.78-beta.857"
     },
