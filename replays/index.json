@@ -9149,13 +9149,6 @@
         "ver":  "1.2.78-beta.849"
     },
     {
-        "file":  "65e147a0_1911-04_20261207_190504_battle.jsonl",
-        "who":  "Anonymous tester 65e147",
-        "title":  "1911 Japan vs China - 4 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.878"
-    },
-    {
         "file":  "51ca567d_1891-10_20261207_200052_battle.jsonl",
         "who":  "Anonymous tester 51ca56",
         "title":  "1891 France vs Italy - 1 sunk",
@@ -9558,13 +9551,6 @@
         "file":  "b7976e6b_1921-08_20261207_190807_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1921 Russia vs USA - 2 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.861"
-    },
-    {
-        "file":  "b7976e6b_1921-07_20261207_185804_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1921 USA vs Russia - 4 sunk",
         "date":  "2026-12-07",
         "ver":  "1.2.78-beta.861"
     }
