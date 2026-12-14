@@ -9212,20 +9212,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "370d70ce_1924-12_20261207_161234_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1924 France vs USA - 3 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "370d70ce_1924-11_20261207_155924_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1924 USA vs Ottoman Empire - 35 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "12567dc3_1898-10_20261208_013624_battle.jsonl",
         "who":  "Anonymous tester 12567d",
         "title":  "1898 Austria vs Britain - 21 sunk",
@@ -9259,13 +9245,6 @@
         "title":  "1909 Italy vs Britain - 2 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
-    },
-    {
-        "file":  "65e147a0_1914-06_20261207_161217_battle.jsonl",
-        "who":  "Anonymous tester 65e147",
-        "title":  "1914 China vs Japan - 5 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.878"
     },
     {
         "file":  "74ff0780_1897-05_20261208_000031_battle.jsonl",
