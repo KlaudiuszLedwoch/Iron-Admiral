@@ -9268,20 +9268,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "102120f7_1909-05_20261207_212529_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1909 Britain vs China - 17 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.884"
-    },
-    {
-        "file":  "7705db8d_1893-09_20261207_212049_battle.jsonl",
-        "who":  "Anonymous tester 7705db",
-        "title":  "1893 Russia vs Germany - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "12567dc3_1901-06_20261208_040346_battle.jsonl",
         "who":  "Anonymous tester 12567d",
         "title":  "1901 Austria vs Britain - 11 sunk",
@@ -9488,13 +9474,6 @@
         "file":  "046b060e_1901-07_20261207_224732_battle.jsonl",
         "who":  "Anonymous tester 046b06",
         "title":  "1901 Ottoman Empire vs Italy - 19 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.861"
-    },
-    {
-        "file":  "046b060e_1900-12_20261207_211639_battle.jsonl",
-        "who":  "Anonymous tester 046b06",
-        "title":  "1900 Italy vs Austria - 9 sunk",
         "date":  "2026-12-07",
         "ver":  "1.2.78-beta.861"
     },
