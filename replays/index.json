@@ -9219,13 +9219,6 @@
         "ver":  "1.2.78-beta.849"
     },
     {
-        "file":  "370d70ce_1924-10_20261207_154238_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1924 USA vs Italy - 3 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "102120f7_1909-04_20261207_175712_battle.jsonl",
         "who":  "Anonymous tester 102120",
         "title":  "1909 Britain vs China - 30 sunk",
@@ -9467,13 +9460,6 @@
         "file":  "b37536ad_1939-09_20261207_155142_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1939 Germany vs Spain - 3 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.861"
-    },
-    {
-        "file":  "b37536ad_1939-09_20261207_154409_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1939 Germany vs Spain - 5 sunk",
         "date":  "2026-12-07",
         "ver":  "1.2.78-beta.861"
     },
