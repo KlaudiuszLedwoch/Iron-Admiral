@@ -9429,13 +9429,6 @@
         "ver":  "1.2.78-beta.861"
     },
     {
-        "file":  "1909d19c_1907-05_20261207_115959_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1907 USA vs Britain - 29 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857 (Citadel row above the other rows)"
-    },
-    {
         "file":  "102120f7_1909-02_20261207_140216_battle.jsonl",
         "who":  "Anonymous tester 102120",
         "title":  "1909 China vs Russia - 1 sunk",
@@ -9462,13 +9455,6 @@
         "title":  "1897 Germany vs Bulgaria - 4 sunk",
         "date":  "2026-12-07",
         "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "1909d19c_1906-11_20261207_113751_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1906 USA vs Britain - 14 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857 (Citadel row above the other rows)"
     },
     {
         "file":  "102120f7_1908-12_20261207_132130_battle.jsonl",
@@ -9744,13 +9730,6 @@
         "ver":  "1.2.78-beta.861"
     },
     {
-        "file":  "cdf1055b_1923-03_20261207_113702_battle.jsonl",
-        "who":  "Anonymous tester cdf105",
-        "title":  "1923 Ottoman Empire vs Britain - 7 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "86eeee1d_1908-09_20261207_121645_battle.jsonl",
         "who":  "Anonymous tester 86eeee",
         "title":  "1908 Britain vs Italy - 2 sunk",
@@ -9765,60 +9744,11 @@
         "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
     },
     {
-        "file":  "86eeee1d_1908-08_20261207_121153_battle.jsonl",
-        "who":  "Anonymous tester 86eeee",
-        "title":  "1908 Britain vs Italy - 1 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
-    },
-    {
-        "file":  "86eeee1d_1908-07_20261207_120359_battle.jsonl",
-        "who":  "Anonymous tester 86eeee",
-        "title":  "1908 Italy vs Britain - 2 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
-    },
-    {
-        "file":  "852b6b83_1956-10_20261207_120440_battle.jsonl",
-        "who":  "Anonymous tester 852b6b",
-        "title":  "1956 Japan vs Britain - 1 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "852b6b83_1956-10_20261207_120235_battle.jsonl",
-        "who":  "Anonymous tester 852b6b",
-        "title":  "1956 Japan vs Britain - 1 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "852b6b83_1956-10_20261207_115206_battle.jsonl",
-        "who":  "Anonymous tester 852b6b",
-        "title":  "1956 Britain vs Japan - 8 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "b7976e6b_1921-05_20261207_174051_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1921 USA vs Russia - 2 sunk",
         "date":  "2026-12-07",
         "ver":  "1.2.78-beta.861"
-    },
-    {
-        "file":  "86eeee1d_1908-03_20261207_113509_battle.jsonl",
-        "who":  "Anonymous tester 86eeee",
-        "title":  "1908 Italy vs Britain - 1 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
-    },
-    {
-        "file":  "86eeee1d_1908-03_20261207_112556_battle.jsonl",
-        "who":  "Anonymous tester 86eeee",
-        "title":  "1908 Britain vs Italy - 7 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
     },
     {
         "file":  "b7976e6b_1921-03_20261207_163405_battle.jsonl",
