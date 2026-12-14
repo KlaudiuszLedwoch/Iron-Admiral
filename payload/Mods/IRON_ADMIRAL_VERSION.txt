@@ -1,4 +1,4 @@
-1.2.78-beta.996
-DIP_GG_Fixes 1.11.2262
-2026-12-14 22:07
-Smoke, fires and explosions by what burns
+1.2.78-beta.997
+DIP_GG_Fixes 1.11.2263
+2026-12-14 23:37
+Effects memory fix
