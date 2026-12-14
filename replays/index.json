@@ -8946,20 +8946,6 @@
         "ver":  "1.2.78-beta.895"
     },
     {
-        "file":  "370d70ce_1891-08_20261208_001236_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1891 USA vs Netherlands - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.893"
-    },
-    {
-        "file":  "370d70ce_1891-06_20261208_000659_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1891 USA vs Colombia - 9 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.893"
-    },
-    {
         "file":  "102120f7_1909-10_20261208_023359_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1909 China vs Britain - 1 sunk",
@@ -9040,13 +9026,6 @@
         "file":  "ec8e0527_1896-02_20261208_005848_battle.jsonl",
         "who":  "Anonymous tester ec8e05",
         "title":  "1896 Italy vs Portugal - 4 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.890"
-    },
-    {
-        "file":  "65e147a0_1917-08_20261208_000810_battle.jsonl",
-        "who":  "Anonymous tester 65e147",
-        "title":  "1917 Japan vs China - 4 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.890"
     },
@@ -9168,13 +9147,6 @@
         "title":  "1903 Austria vs Britain - 4 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.849"
-    },
-    {
-        "file":  "206af8f5_1922-01_20261208_000604_battle.jsonl",
-        "who":  "Anonymous tester 206af8",
-        "title":  "1922 Portugal vs Germany - 9 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.890"
     },
     {
         "file":  "12567dc3_1903-04_20261208_081025_battle.jsonl",
@@ -9476,13 +9448,6 @@
         "title":  "1898 Austria vs Britain - 1 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.849"
-    },
-    {
-        "file":  "86eeee1d_1909-09_20261208_001125_battle.jsonl",
-        "who":  "Anonymous tester 86eeee",
-        "title":  "1909 Italy vs Britain - 2 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
     },
     {
         "file":  "046b060e_1902-11_20261208_010021_battle.jsonl",
