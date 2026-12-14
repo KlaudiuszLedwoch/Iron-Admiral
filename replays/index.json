@@ -9415,20 +9415,6 @@
         "ver":  "1.2.78-beta.872"
     },
     {
-        "file":  "1909d19c_1907-10_20261207_123938_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1907 USA vs Denmark - 6 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857 (Citadel row above the other rows)"
-    },
-    {
-        "file":  "1909d19c_1907-09_20261207_123730_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1907 USA vs Denmark - 1 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.857 (Citadel row above the other rows)"
-    },
-    {
         "file":  "752d8c1b_1893-10_20261207_202432_battle.jsonl",
         "who":  "Anonymous tester 752d8c",
         "title":  "1893 Germany vs Britain - 1 sunk",
@@ -9742,20 +9728,6 @@
         "title":  "1921 USA vs Russia - 4 sunk",
         "date":  "2026-12-07",
         "ver":  "1.2.78-beta.861"
-    },
-    {
-        "file":  "86eeee1d_1908-09_20261207_121645_battle.jsonl",
-        "who":  "Anonymous tester 86eeee",
-        "title":  "1908 Britain vs Italy - 2 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
-    },
-    {
-        "file":  "86eeee1d_1908-09_20261207_121542_battle.jsonl",
-        "who":  "Anonymous tester 86eeee",
-        "title":  "1908 Italy vs Britain - 1 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
     },
     {
         "file":  "b7976e6b_1921-05_20261207_174051_battle.jsonl",
