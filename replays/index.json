@@ -9079,13 +9079,6 @@
         "ver":  "1.2.78-beta.857"
     },
     {
-        "file":  "370d70ce_1925-05_20261207_174518_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1925 USA vs Italy - 37 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "7705db8d_1893-02_20261207_205623_battle.jsonl",
         "who":  "Anonymous tester 7705db",
         "title":  "1893 Germany vs Netherlands - 1 sunk",
@@ -9523,13 +9516,6 @@
         "file":  "b7976e6b_1921-07_20261207_185804_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1921 USA vs Russia - 4 sunk",
-        "date":  "2026-12-07",
-        "ver":  "1.2.78-beta.861"
-    },
-    {
-        "file":  "b7976e6b_1921-05_20261207_174051_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1921 USA vs Russia - 2 sunk",
         "date":  "2026-12-07",
         "ver":  "1.2.78-beta.861"
     }
