@@ -1,4 +1,4 @@
-1.2.78-beta.992
-DIP_GG_Fixes 1.11.2255
-2026-12-14 15:20
-No white superstructure after switching hull looks
+1.2.78-beta.993
+DIP_GG_Fixes 1.11.2256
+2026-12-14 17:27
+Designer clears ships left behind by AI design generation
