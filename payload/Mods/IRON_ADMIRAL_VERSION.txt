@@ -1,4 +1,4 @@
-1.2.78-beta.991
-DIP_GG_Fixes 1.11.2254
-2026-12-14 13:26
-Hull plating lit by gun flashes and fires
+1.2.78-beta.992
+DIP_GG_Fixes 1.11.2255
+2026-12-14 15:20
+No white superstructure after switching hull looks
