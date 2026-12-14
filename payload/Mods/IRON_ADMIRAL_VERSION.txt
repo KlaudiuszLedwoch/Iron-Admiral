@@ -1,4 +1,4 @@
-1.2.78-beta.990
-DIP_GG_Fixes 1.11.2252
-2026-12-14 12:42
-Smoke at night and in fog, no blue band at low camera
+1.2.78-beta.991
+DIP_GG_Fixes 1.11.2254
+2026-12-14 13:26
+Hull plating lit by gun flashes and fires
