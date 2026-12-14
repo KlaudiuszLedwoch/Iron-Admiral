@@ -50,7 +50,7 @@ dfd24588-4343-41e9-9d95-98461d283491,España,spain,bb,1,0,0,1,1,0,0,16450,1
 31a676e3-881b-4edf-867c-c8fcd206b11e,Hildebrand,germany,bb,1,1,0,0,0,2,65874,140555,1
 8b199511-4a66-4563-b7c0-a65f970da1bd,Hizen,japan,bb,1,1,0,0,0,0,0,236000,1
 54aa4bcc-58f4-4dc1-814a-3e7f5fabf2a6,HMS Imperial,britain,bb,2,2,0,0,0,1,211000,211000,1
-8fdfcf28-2ddf-4172-9d32-23b0f5faf7f5,Hoche,france,bb,24,2,15,7,10,1,3000,10820,8
+8fdfcf28-2ddf-4172-9d32-23b0f5faf7f5,Hoche,france,bb,25,2,16,7,10,1,3000,10820,9
 72f1454c-d676-4592-bb97-c26c96915fae,Hogi,britain,bb,21,0,7,14,13,0,0,11000,21
 341ad730-6510-4ff1-a0b0-2a9d7ad0e714,Honshu II,china,bb,1,0,0,1,0,0,0,13700,1
 2abce0df-d951-4308-89c5-bba42649f6b6,Hōshō,spain,bb,2,0,2,0,0,0,0,35000,2
@@ -122,7 +122,7 @@ fad7cf47-31bd-45b8-af35-3abaabb3e780,Nanjing,spain,bb,4,0,4,0,0,0,0,7389,4
 3ddb4dfd-b47c-46b7-99a0-9a388a99f709,Nanjing,austria,bb,1,0,0,1,1,0,0,7389,1
 fd0f08bc-c224-4f3a-a2d4-9e01fc7da4e8,Nanjing,china,bb,3,0,2,1,2,0,0,7389,3
 34cd3eb7-2c9a-46de-85a8-2e3691c3a333,Nassau,germany,bb,7,0,5,2,4,6,12500,18691,7
-c119630d-311f-4bfc-a882-567b7b266b47,Nelson,britain,bb,7,0,7,0,3,0,0,38400,7
+c119630d-311f-4bfc-a882-567b7b266b47,Nelson,britain,bb,8,0,7,1,4,0,0,38400,8
 d64f7e28-6db3-4b63-8156-a8b88855cb3c,Nisshin,japan,bb,11,10,0,1,1,3,9177,35000,11
 8cdf55f1-e445-46c4-a951-e21397a05193,North Carolina,usa,bb,1,1,0,0,0,2,67415,272319,1
 237b1eef-2328-4b17-9c08-6f037ffe4bd1,North Carolina (BB-55),usa,bb,6,0,0,6,0,0,0,36600,6
@@ -287,8 +287,8 @@ db95d07a-b5bb-481f-adb1-8816ffbc9a7a,Milford,britain,ca,9,0,7,2,3,0,0,6000,8
 026be71a-c442-4536-adc6-b2e58b9d1298,Milford,china,ca,1,0,1,0,0,0,0,6000,1
 e64d9cdc-a7f1-4b87-baec-2844d56e672f,Minotaur,britain,ca,10,2,8,0,0,0,0,10708,2
 faa6c074-8b32-4f77-8e45-299f664b6482,Monmouth,japan,ca,41,0,15,26,23,1,850,9352,41
-f197d8a3-91e4-49be-a54b-1f746d04362c,Navarinon,britain,ca,31,2,21,8,7,2,4348,13300,31
-866d837a-1f95-4bb1-b420-a40d3f46d333,Navarinon,greece,ca,32,0,20,12,15,0,0,13300,32
+f197d8a3-91e4-49be-a54b-1f746d04362c,Navarinon,britain,ca,32,2,21,9,8,2,4348,13300,32
+866d837a-1f95-4bb1-b420-a40d3f46d333,Navarinon,greece,ca,33,0,20,13,16,0,0,13300,33
 194d5784-ad33-468f-b831-0739f26941ee,Nokogiri,spain,ca,8,0,6,2,2,2,8300,6000,8
 b2b04931-3970-43f0-8a96-50ef69aed82c,Nokogiri,russia,ca,1,0,1,0,0,0,0,6000,1
 8d47197b-01c7-4d37-9fb7-f9c3781a285e,Nokogiri,britain,ca,16,0,0,16,16,0,0,6000,16
