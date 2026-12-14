@@ -938,3 +938,5 @@ Thank you to everyone who shared their designs.
 2026-12-14 - 370d70ce3cd44ab1: 1 design(s): 1914 usa Mississippi [c2e6b36c]
 2026-12-14 - 370d70ce3cd44ab1: 1 design(s): 1914 greece Wilmington [319a1818]
 2026-12-14 - 42a73bb7255847ce: 1 design(s): 1893 netherlands Newport [5bcfea19]
+2026-12-14 - Fabyanskifab: 4 design(s): 1920 scandinavia 1920 [c2806d46]; 1922 greece 1922 Stillet [2541373d]; 1923 greece 1923 [10d4574b]; 1924 russia 1924 Kresalo [cfbfdfa9]
+2026-12-14 - 99d33e1719d54dfd: 1 design(s): 1919 portugal Duquesne [a9dec85b]
