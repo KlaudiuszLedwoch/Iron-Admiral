@@ -1,4 +1,4 @@
-1.2.78-beta.994
-DIP_GG_Fixes 1.11.2257
-2026-12-14 18:08
-Designer cleanup of AI generator ships now active
+1.2.78-beta.995
+DIP_GG_Fixes 1.11.2260
+2026-12-14 19:39
+Reload parts and barrel length count again
