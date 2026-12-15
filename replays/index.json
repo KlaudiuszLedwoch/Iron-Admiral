@@ -9030,13 +9030,6 @@
         "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
     },
     {
-        "file":  "88df318b_1932-02_20261208_151554_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1932 USA vs China - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.906"
-    },
-    {
         "file":  "a937f03e_1893-07_20261208_225408_battle.jsonl",
         "who":  "Anonymous tester a937f0",
         "title":  "1893 Austria vs Ottoman Empire - 18 sunk",
@@ -9112,13 +9105,6 @@
         "title":  "1898 Germany vs USA - 6 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.910"
-    },
-    {
-        "file":  "ec8e0527_1897-08_20261208_151608_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1897 Italy vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.892"
     },
     {
         "file":  "7ca66714_1905-01_20261208_220749_battle.jsonl",
@@ -9317,13 +9303,6 @@
         "ver":  "1.2.78-beta.896"
     },
     {
-        "file":  "74ff0780_1897-09_20261208_152339_battle.jsonl",
-        "who":  "Anonymous tester 74ff07",
-        "title":  "1897 Germany vs USA - 3 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.896"
-    },
-    {
         "file":  "4f704432_1892-12_20261208_205000_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1892 Japan vs Korean_Empire - 3 sunk",
@@ -9399,12 +9378,5 @@
         "title":  "1894 Germany vs Britain - 6 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.890"
-    },
-    {
-        "file":  "3bf2a350_1894-03_20261208_152234_battle.jsonl",
-        "who":  "Anonymous tester 3bf2a3",
-        "title":  "1894 Britain vs Germany - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.861"
     }
 ]
