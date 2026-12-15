@@ -9037,13 +9037,6 @@
         "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
     },
     {
-        "file":  "f7ff43e8_1896-11_20261208_125446_battle.jsonl",
-        "who":  "Anonymous tester f7ff43",
-        "title":  "1896 Britain vs USA - 14 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.898"
-    },
-    {
         "file":  "7ca66714_1905-08_20261208_225953_battle.jsonl",
         "who":  "Gronus",
         "title":  "1905 Portugal vs Italy - 2 sunk",
@@ -9208,13 +9201,6 @@
         "file":  "e3af4faf_1914-09_20261208_130702_battle.jsonl",
         "who":  "Anonymous tester e3af4f",
         "title":  "1914 Japan vs Germany - 2 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.895"
-    },
-    {
-        "file":  "e3af4faf_1914-08_20261208_125252_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1914 Japan vs Germany - 9 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.895"
     },
@@ -9399,13 +9385,6 @@
         "title":  "1912 Britain vs Germany - 1 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.860"
-    },
-    {
-        "file":  "b37536ad_1940-04_20261208_125436_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1940 Germany vs Austria - 9 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.895"
     },
     {
         "file":  "06f43639_1912-07_20261208_132838_battle.jsonl",
