@@ -8981,20 +8981,6 @@
         "ver":  "1.2.78-beta.914"
     },
     {
-        "file":  "e3af4faf_1915-08_20261208_161952_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1915 Japan vs Germany - 7 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.914"
-    },
-    {
-        "file":  "e3af4faf_1915-07_20261208_161648_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1915 Japan vs Germany - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.914"
-    },
-    {
         "file":  "0d09c497_1900-01_20261209_000452_battle.jsonl",
         "who":  "Anonymous tester 0d09c4",
         "title":  "1900 Germany vs Ottoman Empire - 1 sunk",
@@ -9038,13 +9024,6 @@
     },
     {
         "file":  "f7f37bd1_1898-11_20261208_163335_battle.jsonl",
-        "who":  "Anonymous tester f7f37b",
-        "title":  "1898 Denmark vs Germany - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.872"
-    },
-    {
-        "file":  "f7f37bd1_1898-10_20261208_162208_battle.jsonl",
         "who":  "Anonymous tester f7f37b",
         "title":  "1898 Denmark vs Germany - 1 sunk",
         "date":  "2026-12-08",
@@ -9324,13 +9303,6 @@
         "ver":  "1.2.78-beta.833"
     },
     {
-        "file":  "74ff0780_1897-10_20261208_160748_battle.jsonl",
-        "who":  "Anonymous tester 74ff07",
-        "title":  "1897 Germany vs Portugal - 6 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.896"
-    },
-    {
         "file":  "4f704432_1892-12_20261208_205000_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1892 Japan vs Korean_Empire - 3 sunk",
@@ -9397,13 +9369,6 @@
         "file":  "3bf2a350_1895-10_20261208_165608_battle.jsonl",
         "who":  "Anonymous tester 3bf2a3",
         "title":  "1895 Germany vs China - 2 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.890"
-    },
-    {
-        "file":  "3bf2a350_1894-11_20261208_161802_battle.jsonl",
-        "who":  "Anonymous tester 3bf2a3",
-        "title":  "1894 Germany vs Britain - 6 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.890"
     }
