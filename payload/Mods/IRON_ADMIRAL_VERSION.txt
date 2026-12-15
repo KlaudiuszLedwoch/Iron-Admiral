@@ -1,4 +1,4 @@
-1.2.78-beta.1001
-DIP_GG_Fixes 1.11.2267
-2026-12-15 04:09
-No freeze when battle diagnostics end
+1.2.78-beta.1002
+DIP_GG_Fixes 1.11.2269
+2026-12-15 06:33
+Load Game no longer overwrites saves
