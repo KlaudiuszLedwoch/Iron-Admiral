@@ -1,4 +1,4 @@
-1.2.78-beta.1004
-DIP_GG_Fixes 1.11.2271
-2026-12-15 07:59
-Load Game lists your campaigns at once
+1.2.78-beta.1005
+DIP_GG_Fixes 1.11.2272
+2026-12-15 08:36
+Rivets follow the hull plates
