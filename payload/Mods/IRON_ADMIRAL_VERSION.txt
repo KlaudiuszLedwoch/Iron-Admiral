@@ -1,4 +1,4 @@
-1.2.78-beta.999
-DIP_GG_Fixes 1.11.2265
-2026-12-15 01:21
-Smoother large battles
+1.2.78-beta.1000
+DIP_GG_Fixes 1.11.2266
+2026-12-15 02:19
+Fewer frame spikes in battle
