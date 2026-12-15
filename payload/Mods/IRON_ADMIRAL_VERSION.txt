@@ -1,4 +1,4 @@
-1.2.78-beta.1006
-DIP_GG_Fixes 1.11.2273
-2026-12-15 09:37
-Less memory churn in battle
+1.2.78-beta.1007
+DIP_GG_Fixes 1.11.2275
+2026-12-15 10:48
+No map stutter while you click
