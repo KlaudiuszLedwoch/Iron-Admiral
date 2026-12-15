@@ -1,4 +1,4 @@
-1.2.78-beta.998
-DIP_GG_Fixes 1.11.2264
-2026-12-15 00:23
-Hull reflections prepared
+1.2.78-beta.999
+DIP_GG_Fixes 1.11.2265
+2026-12-15 01:21
+Smoother large battles
