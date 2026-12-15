@@ -9240,13 +9240,6 @@
         "ver":  "1.2.78-beta.900"
     },
     {
-        "file":  "88df318b_1913-10_20261208_111328_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1913 Japan vs Germany - 34 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.884"
-    },
-    {
         "file":  "b7976e6b_1924-03_20261209_013201_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1924 Italy vs Russia - 2 sunk",
@@ -9259,13 +9252,6 @@
         "title":  "1924 Russia vs Bulgaria - 3 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.898"
-    },
-    {
-        "file":  "e3af4faf_1913-11_20261208_111737_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1913 Japan vs China - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.895"
     },
     {
         "file":  "a937f03e_1926-01_20261208_191004_battle.jsonl",
@@ -9457,13 +9443,6 @@
         "ver":  "1.2.78-beta.895"
     },
     {
-        "file":  "74eca2bd_1894-04_20261208_111015_battle.jsonl",
-        "who":  "Anonymous tester 74eca2",
-        "title":  "1894 Britain vs Portugal - 2 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.893 (Held torpedoes say why)"
-    },
-    {
         "file":  "06f43639_1912-06_20261208_114438_battle.jsonl",
         "who":  "Anonymous tester 06f436",
         "title":  "1912 Britain vs Germany - 11 sunk",
@@ -9479,13 +9458,6 @@
     },
     {
         "file":  "b37536ad_1940-02_20261208_113344_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1940 Sweden vs Germany vs Russia - 2 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.895"
-    },
-    {
-        "file":  "b37536ad_1940-01_20261208_112457_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1940 Sweden vs Germany vs Russia - 2 sunk",
         "date":  "2026-12-08",
