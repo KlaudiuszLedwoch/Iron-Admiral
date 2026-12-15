@@ -9065,13 +9065,6 @@
         "ver":  "1.2.78-beta.915"
     },
     {
-        "file":  "6159feef_1929-12_20261208_192309_battle.jsonl",
-        "who":  "Anonymous tester 6159fe",
-        "title":  "1929 USA vs Britain - 42 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.707 (Battle log - AI battle line speed check)"
-    },
-    {
         "file":  "51ca567d_1902-05_20261208_211533_battle.jsonl",
         "who":  "Anonymous tester 51ca56",
         "title":  "1902 Italy vs Britain - 3 sunk",
@@ -9142,13 +9135,6 @@
         "ver":  "1.2.78-beta.884"
     },
     {
-        "file":  "51ca567d_1901-09_20261208_192903_battle.jsonl",
-        "who":  "Anonymous tester 51ca56",
-        "title":  "1901 Britain vs Italy - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.880"
-    },
-    {
         "file":  "92823ec5_1890-11_20261209_032648_battle.jsonl",
         "who":  "Anonymous tester 92823e",
         "title":  "1890 Spain vs Denmark - 4 sunk",
@@ -9168,13 +9154,6 @@
         "title":  "1894 Britain vs Germany - 17 sunk",
         "date":  "2026-12-09",
         "ver":  "1.2.78-beta.884"
-    },
-    {
-        "file":  "8e003ed1_1901-04_20261208_192316_battle.jsonl",
-        "who":  "Anonymous tester 8e003e",
-        "title":  "1901 USA vs Portugal - 2 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.915"
     },
     {
         "file":  "7705db8d_1894-06_20261208_195009_battle.jsonl",
@@ -9373,25 +9352,11 @@
         "ver":  "1.2.78-beta.903 (Player nicknames on carrier decks)"
     },
     {
-        "file":  "b37536ad_1940-08_20261208_191640_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1940 Germany vs Denmark - 21 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.896"
-    },
-    {
         "file":  "74ff0780_1898-02_20261208_193821_battle.jsonl",
         "who":  "Anonymous tester 74ff07",
         "title":  "1898 Germany vs USA - 29 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.901"
-    },
-    {
-        "file":  "752d8c1b_1891-06_20261208_192422_battle.jsonl",
-        "who":  "Anonymous tester 752d8c",
-        "title":  "1891 USA vs Venezuela - 3 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.900"
     },
     {
         "file":  "b7976e6b_1924-03_20261209_013201_battle.jsonl",
@@ -9460,13 +9425,6 @@
         "file":  "b661e3ae_1891-05_20261208_194704_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1891 China vs Japan - 3 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.894"
-    },
-    {
-        "file":  "b661e3ae_1890-12_20261208_192424_battle.jsonl",
-        "who":  "Anonymous tester b661e3",
-        "title":  "1890 China vs Japan - 4 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.894"
     }
