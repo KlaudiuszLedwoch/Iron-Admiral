@@ -9394,13 +9394,6 @@
         "ver":  "1.2.78-beta.897"
     },
     {
-        "file":  "8e003ed1_1901-10_20261208_224156_battle.jsonl",
-        "who":  "Anonymous tester 8e003e",
-        "title":  "1901 USA vs Portugal - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.915"
-    },
-    {
         "file":  "92823ec5_1890-11_20261209_032648_battle.jsonl",
         "who":  "Anonymous tester 92823e",
         "title":  "1890 Spain vs Denmark - 4 sunk",
@@ -9488,13 +9481,6 @@
         "file":  "7ca66714_1905-07_20261208_224704_battle.jsonl",
         "who":  "Gronus",
         "title":  "1905 Italy vs Portugal - 2 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.906"
-    },
-    {
-        "file":  "7ca66714_1905-05_20261208_223700_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1905 Italy vs France - 2 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.906"
     },
