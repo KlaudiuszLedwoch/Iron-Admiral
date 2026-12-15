@@ -37,6 +37,7 @@ Press F10 anywhere: every feature with an ON/OFF switch, update channel (stable 
 
 ## Install
 Download the installer package from Releases, extract, run `Install.bat`. It backs up your `Mods` folder, installs MelonLoader 0.6.6 if missing and copies everything the mod needs. Then start a new campaign. Details: [Installation](https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Installation).
+Video guide: [How to install Iron Admiral (with only a vanilla 1.7 to start with)](https://www.youtube.com/watch?v=BFPT2m2GOTk) (by the YouTube channel Ultimate Admiral Dreadnoughts Carriers 1.7).
 
 ## Battle replays
 
