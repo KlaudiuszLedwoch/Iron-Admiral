@@ -1,4 +1,4 @@
-1.2.78-beta.1002
-DIP_GG_Fixes 1.11.2269
-2026-12-15 06:33
-Load Game no longer overwrites saves
+1.2.78-beta.1003
+DIP_GG_Fixes 1.11.2270
+2026-12-15 07:03
+Sun glints on hull sides by default
