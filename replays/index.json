@@ -9450,13 +9450,6 @@
         "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
     },
     {
-        "file":  "a937f03e_1893-07_20261208_225408_battle.jsonl",
-        "who":  "Anonymous tester a937f0",
-        "title":  "1893 Austria vs Ottoman Empire - 18 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.901"
-    },
-    {
         "file":  "86eeee1d_1911-07_20261208_231006_battle.jsonl",
         "who":  "Anonymous tester 86eeee",
         "title":  "1911 Italy vs France - 1 sunk",
@@ -9490,13 +9483,6 @@
         "title":  "1911 Italy vs France - 5 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
-    },
-    {
-        "file":  "7ca66714_1905-07_20261208_224704_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1905 Italy vs Portugal - 2 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.906"
     },
     {
         "file":  "71b8737a_1940-01_20261208_234038_battle.jsonl",
