@@ -9072,13 +9072,6 @@
         "ver":  "1.2.78-beta.893"
     },
     {
-        "file":  "102120f7_1909-10_20261208_021447_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1909 Britain vs China - 2 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.884"
-    },
-    {
         "file":  "06f43639_1911-09_20261208_075141_battle.jsonl",
         "who":  "Anonymous tester 06f436",
         "title":  "1911 Germany vs France - 3 sunk",
@@ -9406,13 +9399,6 @@
         "title":  "1898 Italy vs Germany - 1 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.882"
-    },
-    {
-        "file":  "86eeee1d_1911-03_20261208_021428_battle.jsonl",
-        "who":  "Anonymous tester 86eeee",
-        "title":  "1911 France vs Italy - 5 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.773 (DIAGNOSTICS: TIME FROM FIRST HIT)"
     },
     {
         "file":  "b7976e6b_1925-02_20261208_073609_battle.jsonl",
