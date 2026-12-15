@@ -1,0 +1,155 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"BC Xueqi (Xueqi) [china]","type":"bc","nation":"china","player":true,"tons":48000},{"id":1,"name":"BC Nizhny Novgorod (Nizhny Novgorod) [russia]","type":"bc","nation":"russia","player":false,"tons":47931}]}
+{"t":0.0,"s":[[0,773,773,344,0.0,0,"a"],[1,-145,11749,53,0.0,0,"a"]]}
+{"t":1.9,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Nizhny Novgorod (Nizhny Novgorod) [russia] enemies (406 mm): the game's own target BC Xueqi (Xueqi) [china] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Nizhny Novgorod (Nizhny Novgorod) [russia] enemies (76 mm): the game's own target BC Xueqi (Xueqi) [china] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Nizhny Novgorod (Nizhny Novgorod) [russia] enemies (51 mm): the game's own target BC Xueqi (Xueqi) [china] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Nizhny Novgorod (Nizhny Novgorod) [russia] enemies (178 mm): the game's own target BC Xueqi (Xueqi) [china] is on her starboard - matches (so far 4 match, 0 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Nizhny Novgorod (Nizhny Novgorod) [russia] enemies (178 mm): the game's own target BC Xueqi (Xueqi) [china] is on her starboard - matches (so far 5 match, 0 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Nizhny Novgorod (Nizhny Novgorod) [russia] enemies (76 mm): the game's own target BC Xueqi (Xueqi) [china] is on her starboard - matches (so far 6 match, 0 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Nizhny Novgorod (Nizhny Novgorod) [russia] enemies (51 mm): the game's own target BC Xueqi (Xueqi) [china] is on her starboard - matches (so far 7 match, 0 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Nizhny Novgorod (Nizhny Novgorod) [russia] enemies (203 mm): the game's own target BC Xueqi (Xueqi) [china] is on her starboard - matches (so far 8 match, 0 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Nizhny Novgorod (Nizhny Novgorod) [russia] enemies (102 mm): the game's own target BC Xueqi (Xueqi) [china] is on her starboard - matches (so far 9 match, 0 opposite)"}
+{"t":5.0,"s":[[0,712,984,344,30.5,0,"a"],[1,-38,11829,53,20.4,0,"a"]]}
+{"t":10.0,"s":[[0,644,1227,344,30.7,0,"a"],[1,100,11930,55,20.9,0,"a"]]}
+{"t":15.1,"s":[[0,573,1474,344,31.4,0,"a"],[1,247,12030,57,21.8,0,"a"]]}
+{"t":19.8,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":20.1,"s":[[0,505,1716,344,31.9,0,"a"],[1,397,12122,60,22.4,0,"a"]]}
+{"t":25.2,"s":[[0,436,1958,344,30.6,0,"a"],[1,555,12205,64,21.8,0,"a"]]}
+{"t":30.2,"s":[[0,367,2200,344,32.0,0,"a"],[1,721,12277,69,23.0,0,"a"]]}
+{"t":35.2,"s":[[0,299,2443,344,31.5,0,"a"],[1,894,12333,75,22.8,0,"a"]]}
+{"t":40.2,"s":[[0,230,2685,344,32.3,0,"a"],[1,1072,12370,81,23.4,0,"a"]]}
+{"t":45.2,"s":[[0,162,2926,344,30.8,0,"a"],[1,1253,12389,87,22.3,0,"a"]]}
+{"t":50.2,"s":[[0,96,3169,345,30.7,0,"a"],[1,1435,12388,93,22.3,0,"a"]]}
+{"t":55.2,"s":[[0,35,3410,346,31.1,0,"a"],[1,1617,12369,99,22.8,0,"a"]]}
+{"t":60.2,"s":[[0,-22,3651,347,30.2,0,"a"],[1,1796,12333,104,22.5,0,"a"]]}
+{"t":65.2,"s":[[0,-74,3892,348,29.8,0,"a"],[1,1974,12280,109,22.4,0,"a"]]}
+{"t":70.2,"s":[[0,-123,4134,349,29.9,0,"a"],[1,2148,12213,114,22.7,0,"a"]]}
+{"t":75.2,"s":[[0,-167,4375,350,31.5,0,"a"],[1,2317,12130,118,24.3,0,"a"]]}
+{"t":80.3,"s":[[0,-206,4615,351,29.5,0,"a"],[1,2480,12035,123,23.0,0,"a"]]}
+{"t":85.3,"s":[[0,-242,4855,352,29.5,0,"a"],[1,2637,11926,127,23.3,0,"a"]]}
+{"t":90.3,"s":[[0,-272,5094,353,29.4,0,"a"],[1,2785,11805,131,23.4,0,"a"]]}
+{"t":95.3,"s":[[0,-297,5335,355,29.5,0,"a"],[1,2927,11672,135,23.8,0,"a"]]}
+{"t":100.3,"s":[[0,-317,5573,356,28.9,0,"a"],[1,3059,11530,139,23.5,0,"a"]]}
+{"t":105.4,"s":[[0,-331,5810,358,28.0,0,"a"],[1,3182,11380,142,22.8,0,"a"]]}
+{"t":107.5,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":110.4,"s":[[0,-336,6049,360,30.4,0,"a"],[1,3298,11223,145,24.9,0,"a"]]}
+{"t":115.5,"s":[[0,-332,6291,2,27.7,0,"a"],[1,3409,11057,148,23.0,0,"a"]]}
+{"t":119.3,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":120.6,"s":[[0,-318,6524,5,30.0,0,"a"],[1,3511,10890,149,25.2,0,"a"]]}
+{"t":125.6,"s":[[0,-294,6756,7,26.8,0,"a"],[1,3610,10719,151,22.8,0,"a"]]}
+{"t":130.6,"s":[[0,-258,6985,10,28.5,0,"a"],[1,3705,10544,152,24.5,0,"a"]]}
+{"t":135.6,"s":[[0,-211,7211,13,28.0,0,"a"],[1,3796,10364,154,24.6,0,"a"]]}
+{"t":140.6,"s":[[0,-152,7433,16,27.6,0,"a"],[1,3885,10178,155,24.8,0,"a"]]}
+{"t":145.7,"s":[[0,-83,7652,19,27.6,0,"a"],[1,3971,9988,156,25.2,0,"a"]]}
+{"t":150.7,"s":[[0,-3,7866,22,28.2,0,"a"],[1,4054,9795,157,26.0,0,"a"]]}
+{"t":155.7,"s":[[0,88,8073,25,28.3,0,"a"],[1,4133,9600,158,26.4,0,"a"]]}
+{"t":160.7,"s":[[0,192,8271,30,27.0,0,"a"],[1,4211,9405,159,25.5,0,"a"]]}
+{"t":165.7,"s":[[0,310,8460,35,29.0,0,"a"],[1,4287,9209,159,27.4,0,"a"]]}
+{"t":170.8,"s":[[0,448,8638,40,26.8,0,"a"],[1,4362,9009,159,25.4,0,"a"]]}
+{"t":175.8,"s":[[0,598,8800,46,25.2,0,"a"],[1,4437,8812,160,24.2,0,"a"]]}
+{"t":180.9,"s":[[0,763,8948,51,26.2,0,"a"],[1,4511,8611,160,25.4,0,"a"]]}
+{"t":185.9,"s":[[0,940,9079,56,26.5,0,"a"],[1,4585,8411,160,25.7,0,"a"]]}
+{"t":190.9,"s":[[0,1126,9193,61,27.7,0,"a"],[1,4659,8212,160,27.0,0,"a"]]}
+{"t":196.0,"s":[[0,1320,9292,65,28.3,0,"a"],[1,4733,8013,160,27.6,0,"a"]]}
+{"t":201.0,"s":[[0,1520,9374,70,26.7,0,"a"],[1,4807,7815,159,26.1,0,"a"]]}
+{"t":201.4,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":206.1,"s":[[0,1724,9440,75,25.7,0,"a"],[1,4881,7619,159,25.1,0,"a"]]}
+{"t":211.1,"s":[[0,1931,9488,79,23.4,0,"a"],[1,4956,7424,159,22.9,0,"a"]]}
+{"t":216.1,"s":[[0,2140,9520,84,27.2,0,"a"],[1,5031,7229,159,26.8,0,"a"]]}
+{"t":221.2,"s":[[0,2350,9534,88,27.0,0,"a"],[1,5107,7036,159,26.7,0,"a"]]}
+{"t":226.2,"s":[[0,2559,9532,93,24.7,0,"a"],[1,5181,6843,159,24.4,0,"a"]]}
+{"t":231.2,"s":[[0,2765,9513,98,25.1,0,"a"],[1,5254,6651,159,25.0,0,"a"]]}
+{"t":236.2,"s":[[0,2966,9477,102,24.9,0,"a"],[1,5325,6460,160,24.9,0,"a"]]}
+{"t":241.2,"s":[[0,3162,9427,107,24.9,0,"a"],[1,5394,6269,161,25.0,0,"a"]]}
+{"t":246.3,"s":[[0,3356,9362,111,19.3,0,"a"],[1,5461,6074,161,19.4,0,"a"]]}
+{"t":251.3,"s":[[0,3540,9284,115,24.4,0,"a"],[1,5524,5883,162,24.7,0,"a"]]}
+{"t":256.3,"s":[[0,3718,9195,119,24.0,0,"a"],[1,5583,5689,164,24.5,0,"a"]]}
+{"t":261.3,"s":[[0,3886,9094,123,23.5,0,"a"],[1,5638,5496,165,24.0,0,"a"]]}
+{"t":266.3,"s":[[0,4047,8981,127,23.8,0,"a"],[1,5687,5301,167,24.4,0,"a"]]}
+{"t":271.4,"s":[[0,4197,8859,131,23.4,0,"a"],[1,5731,5107,168,24.3,0,"a"]]}
+{"t":276.4,"s":[[0,4336,8730,135,18.7,0,"a"],[1,5769,4913,170,19.6,0,"a"]]}
+{"t":281.5,"s":[[0,4468,8591,139,25.5,0,"a"],[1,5799,4714,172,26.7,0,"a"]]}
+{"t":286.5,"s":[[0,4588,8447,142,22.7,0,"a"],[1,5822,4519,175,23.9,0,"a"]]}
+{"t":291.0,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":291.8,"s":[[0,4701,8292,146,22.6,0,"a"],[1,5838,4316,177,24.1,0,"a"]]}
+{"t":296.8,"s":[[0,4800,8141,148,21.2,0,"a"],[1,5843,4122,180,22.6,0,"a"]]}
+{"t":301.9,"s":[[0,4894,7982,151,24.6,0,"a"],[1,5840,3925,183,26.4,0,"a"]]}
+{"t":306.9,"s":[[0,4977,7825,154,24.8,0,"a"],[1,5827,3733,186,27.0,0,"a"]]}
+{"t":308.0,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":312.0,"s":[[0,5054,7662,156,18.6,0,"a"],[1,5804,3540,189,20.2,0,"a"]]}
+{"t":317.1,"s":[[0,5122,7502,158,24.1,0,"a"],[1,5770,3353,192,26.2,0,"a"]]}
+{"t":322.1,"s":[[0,5185,7339,160,20.4,0,"a"],[1,5725,3170,195,22.1,0,"a"]]}
+{"t":327.1,"s":[[0,5245,7176,161,20.0,0,"a"],[1,5670,2990,199,21.7,0,"a"]]}
+{"t":332.1,"s":[[0,5299,7014,162,22.2,0,"a"],[1,5604,2816,203,24.0,0,"a"]]}
+{"t":337.1,"s":[[0,5350,6850,164,20.4,0,"a"],[1,5526,2647,207,22.1,0,"a"]]}
+{"t":342.2,"s":[[0,5396,6686,165,20.4,0,"a"],[1,5437,2484,211,22.2,0,"a"]]}
+{"t":346.3,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":347.3,"s":[[0,5439,6519,167,18.8,0,"a"],[1,5334,2328,216,20.5,0,"a"]]}
+{"t":352.3,"s":[[0,5476,6355,168,20.3,0,"a"],[1,5222,2183,220,22.2,0,"a"]]}
+{"t":357.4,"s":[[0,5508,6191,170,20.6,0,"a"],[1,5100,2049,225,22.4,0,"a"]]}
+{"t":362.4,"s":[[0,5537,6027,171,21.4,0,"a"],[1,4966,1926,230,23.3,0,"a"]]}
+{"t":367.4,"s":[[0,5561,5865,173,19.4,0,"a"],[1,4824,1818,236,21.2,0,"a"]]}
+{"t":369.4,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":372.4,"s":[[0,5580,5704,174,20.1,0,"a"],[1,4670,1728,243,22.0,0,"a"]]}
+{"t":377.4,"s":[[0,5596,5544,176,19.4,0,"a"],[1,4507,1660,251,21.3,0,"a"]]}
+{"t":382.4,"s":[[0,5608,5385,177,18.5,0,"a"],[1,4338,1615,259,20.4,0,"a"]]}
+{"t":387.5,"s":[[0,5613,5228,179,19.6,0,"a"],[1,4165,1593,267,21.7,0,"a"]]}
+{"t":388.9,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":392.6,"s":[[0,5613,5069,182,18.7,0,"a"],[1,3988,1596,275,20.8,0,"a"]]}
+{"t":397.6,"s":[[0,5607,4914,184,17.5,0,"a"],[1,3818,1622,283,19.5,0,"a"]]}
+{"t":402.6,"s":[[0,5598,4766,186,18.0,0,"a"],[1,3655,1669,290,20.8,0,"a"]]}
+{"t":403.6,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":407.7,"s":[[0,5582,4620,188,17.3,0,"a"],[1,3500,1738,298,20.3,0,"a"]]}
+{"t":412.7,"s":[[0,5561,4477,190,17.7,0,"a"],[1,3356,1825,305,20.7,0,"a"]]}
+{"t":417.0,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":417.8,"s":[[0,5534,4334,193,17.1,0,"a"],[1,3223,1931,313,19.9,0,"a"]]}
+{"t":422.8,"s":[[0,5502,4196,195,17.3,0,"a"],[1,3108,2050,320,20.1,0,"a"]]}
+{"t":427.8,"s":[[0,5466,4062,197,16.8,0,"a"],[1,3008,2181,327,20.0,0,"a"]]}
+{"t":432.9,"s":[[0,5425,3931,199,16.4,0,"a"],[1,2925,2323,333,19.6,0,"a"]]}
+{"t":437.9,"s":[[0,5379,3803,201,15.8,0,"a"],[1,2859,2471,339,19.0,0,"a"]]}
+{"t":442.9,"s":[[0,5331,3679,203,14.8,0,"a"],[1,2810,2623,345,17.8,0,"a"]]}
+{"t":446.7,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":448.0,"s":[[0,5279,3556,206,15.2,0,"a"],[1,2777,2780,351,18.2,0,"a"]]}
+{"t":453.0,"s":[[0,5231,3436,208,17.5,0,"a"],[1,2758,2937,356,21.6,0,"a"]]}
+{"t":456.2,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":458.0,"s":[[0,5182,3321,210,15.5,0,"a"],[1,2752,3093,1,19.2,0,"a"]]}
+{"t":460.2,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":463.1,"s":[[0,5128,3212,212,15.3,0,"a"],[1,2758,3246,4,19.5,0,"a"]]}
+{"t":468.1,"s":[[0,5076,3105,214,14.2,0,"a"],[1,2773,3398,8,18.4,0,"a"]]}
+{"t":473.1,"s":[[0,5017,3004,216,15.2,0,"a"],[1,2797,3547,11,19.4,0,"a"]]}
+{"t":478.1,"s":[[0,4959,2911,219,13.8,0,"a"],[1,2827,3691,14,18.4,0,"a"]]}
+{"t":479.4,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":483.1,"s":[[0,4898,2822,221,11.6,0,"a"],[1,2865,3832,17,15.6,0,"a"]]}
+{"t":488.1,"s":[[0,4835,2737,223,11.4,0,"a"],[1,2910,3969,20,15.6,0,"a"]]}
+{"t":491.5,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":493.2,"s":[[0,4777,2651,225,12.1,0,"a"],[1,2960,4102,23,16.6,0,"a"]]}
+{"t":498.2,"s":[[0,4719,2572,227,11.9,0,"a"],[1,3015,4229,25,16.8,0,"a"]]}
+{"t":498.8,"ev":"ai","k":"target","msg":"player order: BC Xueqi (Xueqi) [china] all guns fire at BC Nizhny Novgorod (Nizhny Novgorod) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":503.2,"s":[[0,4658,2498,229,12.2,0,"a"],[1,3073,4352,27,17.6,0,"a"]]}
+{"t":508.2,"s":[[0,4597,2429,231,11.3,0,"a"],[1,3136,4473,29,16.7,0,"a"]]}
+{"t":513.2,"s":[[0,4533,2366,233,10.9,0,"a"],[1,3200,4589,30,16.4,0,"a"]]}
+{"t":518.2,"s":[[0,4475,2307,235,9.6,0,"a"],[1,3264,4702,31,15.8,0,"a"]]}
+{"t":523.2,"s":[[0,4419,2253,237,9.9,0,"a"],[1,3330,4813,33,16.0,0,"a"]]}
+{"t":528.2,"s":[[0,4360,2202,239,10.0,0,"a"],[1,3401,4920,36,16.1,0,"a"]]}
+{"t":533.2,"s":[[0,4304,2151,241,8.6,0,"a"],[1,3478,5022,40,14.8,0,"a"]]}
+{"t":538.3,"s":[[0,4254,2101,243,7.7,0,"a"],[1,3561,5116,45,13.8,0,"a"]]}
+{"t":543.3,"s":[[0,4206,2047,246,7.8,0,"a"],[1,3651,5201,50,13.5,0,"a"]]}
+{"t":548.3,"s":[[0,4155,1999,248,8.4,0,"a"],[1,3748,5278,55,15.0,0,"a"]]}
+{"t":553.3,"s":[[0,4105,1956,251,7.8,0,"a"],[1,3850,5344,61,14.6,0,"a"]]}
+{"t":558.3,"s":[[0,4059,1918,253,6.7,0,"a"],[1,3956,5400,66,13.7,0,"a"]]}
+{"t":563.3,"s":[[0,4013,1885,256,5.8,0,"a"],[1,4067,5445,72,12.7,0,"a"]]}
+{"t":568.3,"s":[[0,3966,1858,259,6.8,0,"a"],[1,4181,5480,77,14.7,0,"a"]]}
+{"t":573.3,"s":[[0,3925,1835,261,5.6,0,"a"],[1,4299,5506,82,14.7,0,"a"]]}
+{"t":578.4,"s":[[0,3887,1815,264,5.4,0,"a"],[1,4419,5520,87,14.9,0,"a"]]}
+{"t":583.4,"s":[[0,3845,1803,266,5.3,0,"a"],[1,4541,5523,92,14.9,0,"a"]]}
+{"t":588.4,"s":[[0,3804,1787,269,5.3,0,"a"],[1,4662,5516,96,14.2,0,"a"]]}
+{"t":593.5,"s":[[0,3765,1759,272,5.8,0,"a"],[1,4784,5499,101,15.1,0,"a"]]}
+{"t":598.6,"s":[[0,3732,1732,274,5.0,0,"a"],[1,4906,5473,106,15.0,0,"a"]]}
+{"t":603.7,"s":[[0,3701,1709,276,4.0,0,"a"],[1,5026,5436,110,13.0,0,"a"]]}
+{"t":608.7,"s":[[0,3671,1691,279,4.3,0,"a"],[1,5139,5390,115,15.2,0,"a"]]}
+{"t":611.7,"ev":"ai","k":"target","msg":"BC Nizhny Novgorod (Nizhny Novgorod) [russia]: no visible capital target"}
+{"t":613.7,"ev":"sunk","id":0}
+{"t":613.7,"s":[[0,3640,1690,279,4.5,0,"x"],[1,5249,5336,119,15.2,0,"a"]]}
+{"t":618.8,"s":[[0,3608,1695,279,3.8,0,"x"],[1,5356,5275,123,14.9,0,"a"]]}
+{"t":621.5,"ev":"end"}
