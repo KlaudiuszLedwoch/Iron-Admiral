@@ -1,4 +1,4 @@
-1.2.78-beta.1009
-DIP_GG_Fixes 1.11.2281
-2026-12-15 16:56
-Smoke hides in fog like the ships
+1.2.78-beta.1010
+DIP_GG_Fixes 1.11.2282
+2026-12-15 18:16
+Hull sun glints off by default
