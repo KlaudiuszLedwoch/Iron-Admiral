@@ -1,5 +1,12 @@
 [
     {
+        "file":  "6ae4fb32_1940-01_20261215_184758_battle.jsonl",
+        "who":  "oblo",
+        "title":  "1940 Italy vs Britain - 1 sunk",
+        "date":  "2026-12-15",
+        "ver":  "1.2.78-beta.1010"
+    },
+    {
         "file":  "b37536ad_1945-10_20261215_183344_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1945 Germany vs Denmark - 1 sunk",
