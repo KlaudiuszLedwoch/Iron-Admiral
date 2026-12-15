@@ -9191,13 +9191,6 @@
         "ver":  "1.2.78-beta.884"
     },
     {
-        "file":  "7705db8d_1894-06_20261208_195009_battle.jsonl",
-        "who":  "Anonymous tester 7705db",
-        "title":  "1894 Britain vs Germany - 2 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.884"
-    },
-    {
         "file":  "7ca66714_1920-01_20261209_011907_battle.jsonl",
         "who":  "Gronus",
         "title":  "1920 France vs Russia - 1 sunk",
@@ -9366,27 +9359,6 @@
         "ver":  "1.2.78-beta.901"
     },
     {
-        "file":  "74ff0780_1898-02_20261208_195201_battle.jsonl",
-        "who":  "Anonymous tester 74ff07",
-        "title":  "1898 Germany vs USA - 36 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.901"
-    },
-    {
-        "file":  "a937f03e_1891-12_20261208_195112_battle.jsonl",
-        "who":  "Anonymous tester a937f0",
-        "title":  "1891 USA vs Spain - 33 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.896"
-    },
-    {
-        "file":  "5b32118e_1942-11_20261208_195135_battle.jsonl",
-        "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
-        "title":  "1942 Germany vs France - 6 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.903 (Player nicknames on carrier decks)"
-    },
-    {
         "file":  "b7976e6b_1924-03_20261209_013201_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1924 Italy vs Russia - 2 sunk",
@@ -9446,13 +9418,6 @@
         "file":  "b661e3ae_1891-06_20261208_200333_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1891 China vs Japan - 16 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.894"
-    },
-    {
-        "file":  "b661e3ae_1891-05_20261208_194704_battle.jsonl",
-        "who":  "Anonymous tester b661e3",
-        "title":  "1891 China vs Japan - 3 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.894"
     }
