@@ -1,0 +1,102 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"BC Barnaul (Barnaul) [russia]","type":"bc","nation":"russia","player":true,"tons":28000},{"id":1,"name":"BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia]","type":"bc","nation":"scandinavia","player":false,"tons":25000}]}
+{"t":0.0,"s":[[0,771,771,162,0.0,0,"a"],[1,1496,11587,238,0.0,0,"a"]]}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] enemies (330 mm): the game's own target BC Barnaul (Barnaul) [russia] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] enemies (152 mm): the game's own target BC Barnaul (Barnaul) [russia] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BC Barnaul (Barnaul) [russia] enemies (305 mm): the game's own target BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] is on her port - OPPOSITE (so far 0 match, 3 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BC Barnaul (Barnaul) [russia] enemies (229 mm): the game's own target BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] is on her port - OPPOSITE (so far 0 match, 4 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BC Barnaul (Barnaul) [russia] enemies (102 mm): the game's own target BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] is on her port - OPPOSITE (so far 0 match, 5 opposite)"}
+{"t":5.0,"s":[[0,791,709,162,8.7,0,"a"],[1,1441,11552,237,8.5,0,"a"]]}
+{"t":10.0,"s":[[0,815,634,162,10.6,0,"a"],[1,1378,11510,235,10.3,0,"a"]]}
+{"t":15.0,"s":[[0,844,544,162,10.9,0,"a"],[1,1304,11454,231,10.8,0,"a"]]}
+{"t":20.0,"s":[[0,874,449,162,12.4,0,"a"],[1,1229,11389,227,12.3,0,"a"]]}
+{"t":25.1,"s":[[0,906,350,162,12.7,0,"a"],[1,1156,11316,223,12.7,0,"a"]]}
+{"t":30.1,"s":[[0,939,251,161,12.6,0,"a"],[1,1084,11235,221,13.3,0,"a"]]}
+{"t":35.2,"s":[[0,975,156,158,12.0,0,"a"],[1,1012,11150,220,13.4,0,"a"]]}
+{"t":40.2,"s":[[0,1015,64,155,12.2,0,"a"],[1,937,11061,220,14.3,0,"a"]]}
+{"t":45.2,"s":[[0,1061,-24,150,12.2,0,"a"],[1,859,10970,221,14.7,0,"a"]]}
+{"t":50.2,"s":[[0,1114,-108,145,12.0,0,"a"],[1,779,10878,221,14.9,0,"a"]]}
+{"t":55.2,"s":[[0,1175,-185,139,11.8,0,"a"],[1,698,10783,220,15.0,0,"a"]]}
+{"t":60.2,"s":[[0,1243,-254,133,11.7,0,"a"],[1,619,10687,219,15.2,0,"a"]]}
+{"t":65.3,"s":[[0,1317,-315,127,11.6,0,"a"],[1,541,10590,218,15.1,0,"a"]]}
+{"t":70.3,"s":[[0,1396,-367,121,11.6,0,"a"],[1,464,10492,218,15.2,0,"a"]]}
+{"t":75.3,"s":[[0,1478,-411,115,10.8,0,"a"],[1,388,10392,217,14.7,0,"a"]]}
+{"t":80.3,"s":[[0,1564,-445,109,11.2,0,"a"],[1,313,10290,216,15.6,0,"a"]]}
+{"t":85.3,"s":[[0,1652,-470,103,11.1,0,"a"],[1,236,10183,215,16.0,0,"a"]]}
+{"t":90.3,"s":[[0,1742,-486,97,11.1,0,"a"],[1,159,10073,215,16.6,0,"a"]]}
+{"t":95.3,"s":[[0,1832,-492,91,10.9,0,"a"],[1,80,9959,214,17.1,0,"a"]]}
+{"t":100.3,"s":[[0,1920,-489,85,10.8,0,"a"],[1,-0,9839,214,17.7,0,"a"]]}
+{"t":105.3,"s":[[0,2007,-477,79,10.8,0,"a"],[1,-82,9716,213,18.4,0,"a"]]}
+{"t":110.3,"s":[[0,2092,-456,73,10.7,0,"a"],[1,-164,9590,213,18.5,0,"a"]]}
+{"t":115.4,"s":[[0,2173,-427,67,10.4,0,"a"],[1,-246,9461,212,18.7,0,"a"]]}
+{"t":120.4,"s":[[0,2248,-390,61,10.2,0,"a"],[1,-327,9331,212,18.8,0,"a"]]}
+{"t":125.4,"s":[[0,2319,-346,55,10.2,0,"a"],[1,-408,9200,212,18.8,0,"a"]]}
+{"t":130.4,"s":[[0,2385,-295,49,10.2,0,"a"],[1,-489,9069,211,18.8,0,"a"]]}
+{"t":135.4,"s":[[0,2445,-239,43,10.0,0,"a"],[1,-568,8937,211,18.9,0,"a"]]}
+{"t":140.4,"s":[[0,2497,-177,37,9.8,0,"a"],[1,-649,8803,211,19.1,0,"a"]]}
+{"t":145.4,"s":[[0,2542,-112,32,9.7,0,"a"],[1,-730,8667,211,19.4,0,"a"]]}
+{"t":150.4,"s":[[0,2581,-43,27,9.6,0,"a"],[1,-812,8528,211,19.9,0,"a"]]}
+{"t":155.4,"s":[[0,2612,29,22,9.5,0,"a"],[1,-897,8385,211,20.4,0,"a"]]}
+{"t":160.4,"s":[[0,2637,101,16,9.3,0,"a"],[1,-984,8239,211,20.9,0,"a"]]}
+{"t":165.4,"s":[[0,2655,174,11,9.2,0,"a"],[1,-1073,8088,211,21.5,0,"a"]]}
+{"t":170.4,"s":[[0,2667,249,7,9.2,0,"a"],[1,-1165,7935,211,21.9,0,"a"]]}
+{"t":175.4,"s":[[0,2673,323,3,8.9,0,"a"],[1,-1258,7780,211,22.0,0,"a"]]}
+{"t":178.3,"ev":"ai","k":"target","msg":"[SideCheck] BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] enemies (76 mm): the game's own target BC Barnaul (Barnaul) [russia] is on her port - OPPOSITE (so far 0 match, 6 opposite)"}
+{"t":180.5,"s":[[0,2676,395,1,8.7,0,"a"],[1,-1352,7623,211,22.0,0,"a"]]}
+{"t":185.5,"s":[[0,2675,467,359,8.7,0,"a"],[1,-1447,7466,211,22.4,0,"a"]]}
+{"t":189.0,"ev":"ai","k":"target","msg":"[SideCheck] BC Barnaul (Barnaul) [russia] enemies (76 mm): the game's own target BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] is on her port - OPPOSITE (so far 0 match, 7 opposite)"}
+{"t":190.5,"s":[[0,2672,538,356,8.5,0,"a"],[1,-1543,7309,211,22.0,0,"a"]]}
+{"t":194.1,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":195.5,"s":[[0,2666,608,354,8.7,0,"a"],[1,-1640,7152,212,22.9,0,"a"]]}
+{"t":200.5,"s":[[0,2658,677,352,8.7,0,"a"],[1,-1737,6995,212,23.4,0,"a"]]}
+{"t":205.5,"s":[[0,2647,743,350,8.2,0,"a"],[1,-1835,6837,212,22.8,0,"a"]]}
+{"t":210.5,"s":[[0,2634,809,347,8.1,0,"a"],[1,-1935,6676,212,22.8,0,"a"]]}
+{"t":215.5,"s":[[0,2618,874,345,8.1,0,"a"],[1,-2036,6512,212,23.5,0,"a"]],"tp":[[-6920,5783,0],[-6912,5776,0]]}
+{"t":220.5,"s":[[0,2598,936,341,8.2,0,"a"],[1,-2135,6347,210,24.1,0,"a"]],"tp":[[-6710,5670,0],[-6688,5651,0]]}
+{"t":225.5,"s":[[0,2577,996,338,7.7,0,"a"],[1,-2226,6181,207,23.2,0,"a"]],"tp":[[-6499,5557,0],[-6463,5525,0]]}
+{"t":230.5,"s":[[0,2552,1054,337,7.8,0,"a"],[1,-2306,6010,203,23.4,0,"a"]],"tp":[[-6289,5444,0],[-6238,5400,0]]}
+{"t":235.6,"s":[[0,2527,1111,335,7.6,0,"a"],[1,-2372,5832,198,22.9,0,"a"]],"tp":[[-6077,5331,0],[-6011,5273,0]]}
+{"t":240.6,"s":[[0,2501,1167,334,7.5,0,"a"],[1,-2422,5651,193,23.0,0,"a"]],"tp":[[-5866,5218,0],[-5787,5148,0]]}
+{"t":245.6,"s":[[0,2473,1223,333,8.0,0,"a"],[1,-2456,5469,188,22.6,0,"a"]],"tp":[[-5656,5105,0],[-5562,5023,0]]}
+{"t":250.6,"s":[[0,2441,1284,332,8.6,0,"a"],[1,-2475,5286,184,22.5,0,"a"]],"tp":[[-5446,4992,0],[-5337,4898,0]]}
+{"t":255.6,"s":[[0,2406,1349,331,9.4,0,"a"],[1,-2479,5101,179,22.8,0,"a"]],"tp":[[-5233,4878,0],[-5110,4771,0]]}
+{"t":259.7,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":260.6,"s":[[0,2365,1422,330,10.6,0,"a"],[1,-2469,4919,175,22.2,0,"a"]],"tp":[[-5023,4765,0],[-4886,4646,0]]}
+{"t":265.6,"s":[[0,2322,1496,329,10.5,0,"a"],[1,-2446,4739,170,21.9,0,"a"]],"tp":[[-4812,4653,0],[-4661,4520,0]]}
+{"t":266.4,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":267.6,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":268.5,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":270.6,"s":[[0,2277,1570,328,10.5,0,"a"],[1,-2409,4563,166,21.9,0,"a"]],"tp":[[-4602,4540,0],[-4436,4395,0]]}
+{"t":275.7,"s":[[0,2230,1643,327,10.5,0,"a"],[1,-2364,4389,163,21.7,0,"a"]],"tp":[[-4390,4426,0],[-4210,4269,0]]}
+{"t":277.2,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":278.4,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":279.9,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":280.7,"s":[[0,2183,1715,326,10.6,0,"a"],[1,-2315,4218,161,21.7,0,"a"]],"tp":[[-4180,4313,0],[-3985,4143,0]]}
+{"t":285.7,"s":[[0,2134,1786,325,10.5,0,"a"],[1,-2262,4049,160,21.7,0,"a"]],"tp":[[-3970,4199,0],[-3760,4018,0]]}
+{"t":286.7,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":288.0,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":290.7,"s":[[0,2084,1857,324,10.5,0,"a"],[1,-2205,3880,159,21.7,0,"a"]],"tp":[[-3757,4085,0],[-3533,3891,0]]}
+{"t":295.7,"s":[[0,2032,1926,323,10.5,0,"a"],[1,-2148,3711,159,21.6,0,"a"]],"tp":[[-3547,3972,0],[-3309,3766,0]]}
+{"t":300.7,"s":[[0,1980,1995,322,10.9,0,"a"],[1,-2090,3542,159,22.5,0,"a"]],"tp":[[-3337,3859,0],[-3084,3641,0]]}
+{"t":305.7,"s":[[0,1926,2061,320,10.4,0,"a"],[1,-2034,3375,159,21.5,0,"a"]],"tp":[[-3127,3745,0],[-2859,3516,0]]}
+{"t":310.0,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":310.8,"s":[[0,1871,2125,318,9.6,0,"a"],[1,-1982,3208,159,19.8,0,"a"]],"tp":[[-2915,3631,0],[-2632,3389,0]]}
+{"t":315.8,"s":[[0,1813,2187,316,10.2,0,"a"],[1,-1936,3039,159,21.2,0,"a"]],"tp":[[-2705,3518,0],[-2408,3264,0]]}
+{"t":320.8,"s":[[0,1753,2245,313,10.2,0,"a"],[1,-1889,2872,158,21.2,0,"a"]],"tp":[[-2495,3404,0],[-2183,3138,0]]}
+{"t":325.8,"s":[[0,1691,2302,312,10.4,0,"a"],[1,-1837,2707,158,21.0,0,"a"]],"tp":[[-2283,3290,0],[-1956,3012,0]]}
+{"t":330.8,"s":[[0,1627,2357,310,10.3,0,"a"],[1,-1790,2542,158,20.9,0,"a"]],"tp":[[-2072,3177,0],[-1732,2887,0]]}
+{"t":335.8,"s":[[0,1561,2410,308,10.3,0,"a"],[1,-1743,2377,157,21.0,0,"a"]],"tp":[[-1862,3063,0],[-1507,2761,0]]}
+{"t":340.9,"s":[[0,1494,2461,306,9.8,0,"a"],[1,-1694,2212,157,20.2,0,"a"]],"tp":[[-1650,2949,0],[-1280,2635,0]]}
+{"t":345.4,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] all guns fire at BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":345.9,"s":[[0,1426,2508,304,10.1,0,"a"],[1,-1649,2051,157,20.2,0,"a"]],"tp":[[-1483,2187,0],[-1496,2243,0],[-1476,2280,0],[-1438,2835,0],[-1053,2508,0]]}
+{"t":350.9,"s":[[0,1357,2552,302,10.2,0,"a"],[1,-1624,1890,156,20.2,0,"a"]],"tp":[[-1240,2277,0],[-1266,2340,0],[-1243,2364,0],[-828,2383,0]]}
+{"t":355.9,"s":[[0,1287,2593,299,10.0,0,"a"],[1,-1606,1729,156,20.0,0,"a"]],"tp":[[-998,2368,0],[-1038,2440,0],[-1011,2447,0]]}
+{"t":361.0,"s":[[0,1215,2630,296,9.8,0,"a"],[1,-1596,1567,157,19.6,0,"a"]],"tp":[[-753,2459,0],[-807,2540,0],[-777,2531,0]]}
+{"t":361.3,"ev":"ai","k":"withdraw","msg":"BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] (bc): every ship badly damaged (BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] 36%) - the division withdraws"}
+{"t":361.3,"ev":"ai","k":"withdraw","msg":"BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia]: withdrawing - badly damaged"}
+{"t":366.0,"s":[[0,1142,2663,293,9.4,0,"a"],[1,-1579,1412,157,18.5,0,"a"]],"tp":[[-510,2549,0],[-545,2614,0]]}
+{"t":369.8,"ev":"ai","k":"target","msg":"player order: BC Barnaul (Barnaul) [russia] - BC Henning von Holtzendorff (Henning von Holtzendorff) [scandinavia] is out of the fight, the mod picks targets again"}
+{"t":371.0,"ev":"sunk","id":1}
+{"t":371.0,"s":[[0,1070,2692,290,9.7,0,"a"],[1,-1530,1269,157,18.5,0,"x"]],"tp":[[-268,2639,0],[-312,2697,0]]}
+{"t":376.0,"s":[[0,996,2718,289,9.4,0,"a"],[1,-1472,1132,157,18.2,0,"x"]],"tp":[[-25,2729,0],[-94,2809,0]]}
+{"t":381.0,"s":[[0,923,2742,288,8.9,0,"a"],[1,-1418,1005,157,16.9,0,"x"]],"tp":[[217,2820,0],[103,2957,0]]}
+{"t":381.3,"ev":"end"}
