@@ -1,5 +1,12 @@
 [
     {
+        "file":  "370d70ce_1918-05_20261215_123310_battle.jsonl",
+        "who":  "Aidan",
+        "title":  "1918 Netherlands vs USA - 1 sunk",
+        "date":  "2026-12-15",
+        "ver":  "1.2.78-beta.1001"
+    },
+    {
         "file":  "370d70ce_1918-05_20261215_123043_battle.jsonl",
         "who":  "Aidan",
         "title":  "1918 USA vs Germany - 1 sunk",
