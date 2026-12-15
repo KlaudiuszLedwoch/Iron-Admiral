@@ -1,5 +1,12 @@
 [
     {
+        "file":  "102120f7_1912-03_20261215_004534_battle.jsonl",
+        "who":  "Maelstrom Vortex",
+        "title":  "1912 China vs Denmark - 2 sunk",
+        "date":  "2026-12-15",
+        "ver":  "1.2.78-beta.1001"
+    },
+    {
         "file":  "f0527bbb_1898-06_20261214_230543_battle.jsonl",
         "who":  "Anonymous tester f0527b",
         "title":  "1898 Britain vs USA - 10 sunk",
