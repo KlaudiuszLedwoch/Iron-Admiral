@@ -1,4 +1,4 @@
-1.2.78-beta.1008
-DIP_GG_Fixes 1.11.2276
-2026-12-15 11:59
-Lighter hull plating pass
+1.2.78-beta.1009
+DIP_GG_Fixes 1.11.2281
+2026-12-15 16:56
+Smoke hides in fog like the ships
