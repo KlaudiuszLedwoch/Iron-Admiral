@@ -1,4 +1,4 @@
-1.2.78-beta.1005
-DIP_GG_Fixes 1.11.2272
-2026-12-15 08:36
-Rivets follow the hull plates
+1.2.78-beta.1006
+DIP_GG_Fixes 1.11.2273
+2026-12-15 09:37
+Less memory churn in battle
