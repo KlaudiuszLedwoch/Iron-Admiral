@@ -1,4 +1,4 @@
-1.2.78-beta.1000
-DIP_GG_Fixes 1.11.2266
-2026-12-15 02:19
-Fewer frame spikes in battle
+1.2.78-beta.1001
+DIP_GG_Fixes 1.11.2267
+2026-12-15 04:09
+No freeze when battle diagnostics end
