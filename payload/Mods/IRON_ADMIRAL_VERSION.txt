@@ -1,4 +1,4 @@
-1.2.78-beta.1010
-DIP_GG_Fixes 1.11.2282
-2026-12-15 18:16
-Hull sun glints off by default
+1.2.78-beta.1011
+DIP_GG_Fixes 1.11.2283
+2026-12-15 18:55
+Funnel smoke visible over the sea again
