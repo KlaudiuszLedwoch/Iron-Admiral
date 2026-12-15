@@ -9289,13 +9289,6 @@
         "ver":  "1.2.78-beta.896"
     },
     {
-        "file":  "6c80bc81_1900-11_20261208_100320_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1900 Austria vs USA - 4 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.896"
-    },
-    {
         "file":  "74ff0780_1897-12_20261208_172223_battle.jsonl",
         "who":  "Anonymous tester 74ff07",
         "title":  "1897 Germany vs Portugal - 11 sunk",
@@ -9527,25 +9520,11 @@
         "ver":  "1.2.78-beta.896"
     },
     {
-        "file":  "06f43639_1912-05_20261208_100708_battle.jsonl",
-        "who":  "Anonymous tester 06f436",
-        "title":  "1912 Germany vs France - 4 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.860"
-    },
-    {
         "file":  "b661e3ae_1891-06_20261208_200333_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1891 China vs Japan - 16 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.894"
-    },
-    {
-        "file":  "0223e177_1911-08_20261208_101328_battle.jsonl",
-        "who":  "Anonymous tester 0223e1",
-        "title":  "1911 Italy vs Portugal - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.872"
     },
     {
         "file":  "b661e3ae_1891-05_20261208_194704_battle.jsonl",
@@ -9558,20 +9537,6 @@
         "file":  "b661e3ae_1890-12_20261208_192424_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1890 China vs Japan - 4 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.894"
-    },
-    {
-        "file":  "d7d2d21c_1905-01_20261208_100923_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1905 USA vs France - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.895"
-    },
-    {
-        "file":  "d7d2d21c_1904-12_20261208_095111_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1904 USA vs France - 2 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.894"
     },
@@ -9602,13 +9567,6 @@
         "title":  "1895 China vs Germany - 11 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.890"
-    },
-    {
-        "file":  "7888e876_1895-09_20261208_095138_battle.jsonl",
-        "who":  "Anonymous tester 7888e8",
-        "title":  "1895 France vs Ottoman Empire - 4 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.849"
     },
     {
         "file":  "3bf2a350_1895-10_20261208_165608_battle.jsonl",
