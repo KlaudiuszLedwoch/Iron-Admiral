@@ -9303,13 +9303,6 @@
         "ver":  "1.2.78-beta.896"
     },
     {
-        "file":  "b37536ad_1940-06_20261208_170128_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1940 Italy vs Germany - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.896"
-    },
-    {
         "file":  "8f18c77c_1896-08_20261209_002437_battle.jsonl",
         "who":  "Anonymous tester 8f18c7",
         "title":  "1896 Russia vs Japan - 1 sunk",
@@ -9376,13 +9369,6 @@
         "file":  "3bf2a350_1895-11_20261208_171727_battle.jsonl",
         "who":  "Anonymous tester 3bf2a3",
         "title":  "1895 China vs Germany - 11 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.890"
-    },
-    {
-        "file":  "3bf2a350_1895-10_20261208_165608_battle.jsonl",
-        "who":  "Anonymous tester 3bf2a3",
-        "title":  "1895 Germany vs China - 2 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.890"
     }
