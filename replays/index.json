@@ -9072,13 +9072,6 @@
         "ver":  "1.2.78-beta.860"
     },
     {
-        "file":  "102120f7_1909-10_20261208_022522_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1909 China vs Britain - 3 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.884"
-    },
-    {
         "file":  "d7d2d21c_1904-08_20261208_085913_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1904 USA vs Spain - 1 sunk",
@@ -9404,13 +9397,6 @@
         "file":  "7ca66714_1898-04_20261208_023340_battle.jsonl",
         "who":  "Gronus",
         "title":  "1898 Italy vs France - 2 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.882"
-    },
-    {
-        "file":  "7ca66714_1898-01_20261208_021614_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1898 Italy vs Germany - 1 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.882"
     },
