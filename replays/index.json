@@ -9387,13 +9387,6 @@
         "ver":  "1.2.78-beta.915"
     },
     {
-        "file":  "f5c4e446_1903-02_20261209_001216_battle.jsonl",
-        "who":  "Anonymous tester f5c4e4",
-        "title":  "1903 Britain vs China - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.915"
-    },
-    {
         "file":  "8f18c77c_1897-08_20261209_151118_battle.jsonl",
         "who":  "Anonymous tester 8f18c7",
         "title":  "1897 Japan vs Russia - 1 sunk",
@@ -9525,12 +9518,5 @@
         "title":  "1923 Italy vs Russia - 25 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.898"
-    },
-    {
-        "file":  "8f18c77c_1896-08_20261209_002437_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1896 Russia vs Japan - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.833"
     }
 ]
