@@ -8890,13 +8890,6 @@
         "ver":  "1.2.78-beta.915"
     },
     {
-        "file":  "980ff16d_1945-01_20261208_173346_battle.jsonl",
-        "who":  "Anonymous tester 980ff1",
-        "title":  "1945 Britain vs Japan - 5 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.915 (Submarine switch shown in F10)"
-    },
-    {
         "file":  "6159feef_1929-12_20261208_192309_battle.jsonl",
         "who":  "Anonymous tester 6159fe",
         "title":  "1929 USA vs Britain - 42 sunk",
@@ -9294,20 +9287,6 @@
         "title":  "1923 Italy vs Russia - 25 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.898"
-    },
-    {
-        "file":  "74ff0780_1897-12_20261208_173059_battle.jsonl",
-        "who":  "Anonymous tester 74ff07",
-        "title":  "1897 Germany vs Portugal - 32 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.896"
-    },
-    {
-        "file":  "b37536ad_1940-08_20261208_172705_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1940 Russia vs Germany - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.896"
     },
     {
         "file":  "8f18c77c_1896-08_20261209_002437_battle.jsonl",
