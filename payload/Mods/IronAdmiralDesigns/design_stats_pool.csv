@@ -64,7 +64,7 @@ df1c763a-9be1-4875-bd72-fdc5c6e9dab7,Imperatritsa Mariya,russia,bb,1,0,0,1,1,0,0
 507ff81b-fdd7-4f68-85bc-e00e91cabb77,Indiana,usa,bb,22,1,13,8,9,3,49000,40000,22
 568c2547-a498-438b-9ab5-4c5f4189b021,Indiana,usa,bb,2,0,0,2,0,0,0,32605,2
 36b6aded-0860-46ca-9b15-5f865254fb6d,Iron Duke,britain,bb,1,1,0,0,0,,,,
-446d7e58-ae81-4f18-aa3b-87bb64d8c606,Iron Duke,britain,bb,52,31,0,21,4,34,422187,29500,52
+446d7e58-ae81-4f18-aa3b-87bb64d8c606,Iron Duke,britain,bb,54,33,0,21,4,36,424587,29500,54
 cce939f4-3726-4c23-a0e9-23c4f8013937,Kaiser,germany,bb,17,15,0,2,2,3,515279,243591,4
 4adf56c1-e54e-4366-9254-405ca474cb7e,Kaiser,germany,bb,85,63,0,22,17,11,32757,27417,85
 37e2e85c-d943-4499-bcf8-79fdf3defd13,Kaiser Barbarossa,germany,bb,2,0,2,0,1,0,0,12623,2
@@ -79,7 +79,7 @@ bb9e6ace-1f46-4c7d-a16c-a7410d6a6c34,King George V (1940),britain,bb,27,4,12,11,
 63fec280-dc68-46b3-a8d4-19b7414a6de1,Lord Nelson,britain,bb,3,1,0,2,0,1,11097,16500,3
 02c60b83-19dc-464c-9108-de3972ae0319,Louisiana,netherlands,bb,6,0,6,0,1,0,0,8500,6
 25d84446-b57e-48d1-aa1e-a39152f17c79,Louisiana,usa,bb,5,0,3,2,2,2,520,8500,5
-84939c4e-6cb0-406b-9c9a-4b6f41ebbc7e,Louisiana,scandinavia,bb,5,2,3,0,1,7,15866,8500,4
+84939c4e-6cb0-406b-9c9a-4b6f41ebbc7e,Louisiana,scandinavia,bb,12,2,8,2,1,7,15866,8500,11
 d1be2ad5-e498-4b25-90cf-51187f15a59a,Madonna della Vigna,italy,bb,9,6,0,3,3,7,406100,65000,9
 f62397dc-efb6-4356-8ab5-9067a10ff816,Magnanime,france,bb,8,0,3,5,5,3,3267,31202,3
 c6e8b61f-9ce2-46bc-95de-73e74b5a7ee5,Maine,greece,bb,6,1,0,5,5,0,0,13000,6
@@ -478,7 +478,7 @@ bff6bbc5-09e8-447e-819e-fd13b3e0cadf,MHMW Navas de Tolosa,spain,cl,69,0,64,5,7,0
 881936a4-96b1-4892-9322-ffc4c4f88e1f,MHMW Troude,france,cl,8,6,0,2,2,0,0,9283,8
 7b747fbc-50fe-457f-adf7-436fdb12d8db,MHMW Yuzhou,china,cl,2,0,0,2,2,,,,
 a42da3b3-7ba5-4796-b692-7758b47edf8b,Miyako,china,cl,10,0,4,6,7,0,0,9000,10
-d8ebcba1-6267-435f-8447-fcf5350c87f1,Mogami,japan,cl,8,0,1,7,5,0,0,9000,8
+d8ebcba1-6267-435f-8447-fcf5350c87f1,Mogami,japan,cl,12,0,1,11,9,0,0,9000,12
 2d707951-2457-415b-957c-b5fa61e3815a,Mülheim,netherlands,cl,3,0,0,3,3,0,0,8717,3
 cdcaa4e6-15dc-4158-ba3e-9acb08873e11,Nagara,spain,cl,1,0,1,0,0,0,0,2450,1
 e1151c53-7756-463b-b666-304fde0725d2,Nagara,britain,cl,31,0,14,17,17,0,0,2450,31
@@ -497,7 +497,7 @@ d5055818-c1dd-4e25-901c-8d090246a92e,Niitaka,spain,cl,8,0,0,8,8,0,0,3000,5
 e12b091c-3420-4f02-a759-ce9e8df737c6,Niitaka,usa,cl,10,0,7,3,9,1,4000,3000,10
 22166a92-9db3-43d8-bf27-ebed376beb77,Niyodo,china,cl,4,0,1,3,4,0,0,3500,4
 115ec79f-7370-4d68-b19f-0821eec1077a,O bacalhau,portugal,cl,1,1,0,0,0,,,,
-d8a4048c-020b-4f66-95c6-b0fdd88f847f,Oakland,scandinavia,cl,8,1,7,0,1,0,0,2833,8
+d8a4048c-020b-4f66-95c6-b0fdd88f847f,Oakland,scandinavia,cl,23,1,15,7,9,0,0,2833,23
 c72d206b-0268-42d2-b66d-bbab50aab95d,Oakland,greece,cl,9,4,3,2,6,3,1455,3500,9
 8e1da671-cc67-422e-ad2d-cba6682f7d83,Oliveira da Figueira,portugal,cl,3,0,0,3,3,,,,
 38f3bf86-1215-4705-97e6-f7ba9f66db42,Oliveira da Figueira,portugal,cl,1,1,0,0,0,,,,
