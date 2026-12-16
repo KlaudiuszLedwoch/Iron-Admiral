@@ -566,8 +566,14 @@ Your crews are holding a shot that cannot reach: the target is beyond torpedo ra
 **Why is the weather so often bad?**
 The weather of each battle is drawn from a table by sea area and month. Winter in the North Atlantic, the Baltic, southern and polar waters, and the monsoon season give storms far more often than summer or the tropics. The log line "[Climate] battle at ..." in MelonLoader\Latest.log shows the sea area, month and weather drawn for each battle. If nearly every battle is stormy outside those seas, please send that log.
 
-**The enemy appeared only 5 km away.**
-The starting distance follows reconnaissance and speed. A faster enemy with better scouting can open the battle close to you. If your fleet was the faster one or had the better reconnaissance, it is a bug; please send the log of that battle.
+**The enemy appeared at knife-fighting distance.**
+Most battles open at the game's own distance. The mod opens some campaign battles closer, as such actions were fought:
+- A night battle opens at about 8 km (about 6 km before 1910, 12 km from 1940). Lookouts, searchlights and star shells found the enemy only a few kilometres away. Switches: F10 > Campaign AI > NightShortRange (245) and NightRangeKm (246).
+- An ambush opens at 10 km. That is a dusk or night battle chosen by a faster side with much better scouting.
+- When the AI side has only light ships, one day battle in three opens with its nearest ship at 1.2 times its longest torpedo range (0.8 times at night), unless those ships are outgunned and outranged and will withdraw at once.
+- Battles with carriers open far, at about 50 km.
+
+Which hour the battle is fought at is chosen by the faster side, or the side that made the contact (F10 > Campaign AI > BattleHourChoice, 163). If a day battle opened close outside these cases, send MelonLoader\Latest.log; the [BattleHour] lines show which rule moved the ships.
 
 **My casemate guns are never knocked out.**
 They are, about as often as turret guns. In 187 battles from 22 players, 8.6% of casemate guns were ruined by the end of the battle, against 7.5% of secondary turret guns and 8.7% of main turret guns. In one battle out of three no casemate gun was lost, so a single battle can give that impression.
