@@ -1,0 +1,71 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Congreso (Ancona) [spain]","type":"cl","nation":"spain","player":false,"tons":3000},{"id":1,"name":"BB West Virginia (Illinois) [usa]","type":"bb","nation":"usa","player":true,"tons":8377},{"id":2,"name":"BB Kearsarge (Illinois) [usa]","type":"bb","nation":"usa","player":true,"tons":8377},{"id":3,"name":"BB Oregon (Illinois) [usa]","type":"bb","nation":"usa","player":true,"tons":8377},{"id":4,"name":"BB Belknap (Illinois) [usa]","type":"bb","nation":"usa","player":true,"tons":8377},{"id":5,"name":"BB Illinois (Illinois) [usa]","type":"bb","nation":"usa","player":true,"tons":8377}]}
+{"t":0.0,"s":[[0,-5328,1895,110,0.0,0,"a"],[1,5265,-294,290,0.0,0,"a"],[2,5951,33,294,0.0,0,"a"],[3,5425,-352,287,0.0,0,"a"],[4,5604,-407,288,0.0,0,"a"],[5,6085,-28,303,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for spain: enemy combat tonnage 41884 t vs own 3000 t, 1 torpedo craft vs 5 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Congreso (Ancona) [spain]: no visible capital target"}
+{"t":5.0,"s":[[0,4546,-2,109,5.6,0,"a"],[1,5235,-283,290,3.9,0,"a"],[2,5923,46,295,3.9,0,"a"],[3,5398,-344,287,3.2,0,"a"],[4,5577,-398,288,3.2,0,"a"],[5,6061,-13,302,3.2,0,"a"]]}
+{"t":10.1,"s":[[0,4598,-17,104,10.0,0,"a"],[1,5201,-271,290,6.8,0,"a"],[2,5890,61,296,6.8,0,"a"],[3,5370,-335,289,5.4,0,"a"],[4,5553,-390,287,4.5,0,"a"],[5,6036,2,300,5.4,0,"a"]]}
+{"t":16.2,"s":[[0,4665,-31,99,6.4,0,"a"],[1,5156,-253,291,4.5,0,"a"],[2,5846,82,295,4.5,0,"a"],[3,5334,-321,292,3.5,0,"a"],[4,5523,-381,287,2.8,0,"a"],[5,6003,20,297,3.5,0,"a"]]}
+{"t":18.2,"ev":"ai","k":"withdraw","msg":"CL Congreso (Ancona) [spain] (cl): enemy force too strong and too few torpedo craft for a massed attack - withdraws (can get away: faster than every visible enemy (8.9 vs 7.4))"}
+{"t":18.2,"ev":"ai","k":"withdraw","msg":"CL Congreso (Ancona) [spain]: withdrawing - outmatched"}
+{"t":18.2,"ev":"ai","k":"target","msg":"[SideCheck] BB West Virginia (Illinois) [usa] enemies (305 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":18.2,"ev":"ai","k":"target","msg":"[SideCheck] BB West Virginia (Illinois) [usa] enemies (152 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":18.2,"ev":"ai","k":"target","msg":"[SideCheck] BB West Virginia (Illinois) [usa] enemies (76 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":18.2,"ev":"ai","k":"target","msg":"[SideCheck] BB West Virginia (Illinois) [usa] enemies (76 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 4 match, 0 opposite)"}
+{"t":18.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Belknap (Illinois) [usa] enemies (305 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 5 match, 0 opposite)"}
+{"t":18.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Belknap (Illinois) [usa] enemies (152 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 6 match, 0 opposite)"}
+{"t":18.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Belknap (Illinois) [usa] enemies (76 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 7 match, 0 opposite)"}
+{"t":18.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Belknap (Illinois) [usa] enemies (76 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 8 match, 0 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Congreso (Ancona) [spain] enemies (76 mm): the game's own target BB West Virginia (Illinois) [usa] is on her starboard - matches (so far 9 match, 0 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Congreso (Ancona) [spain] enemies (152 mm): the game's own target BB West Virginia (Illinois) [usa] is on her starboard - matches (so far 10 match, 0 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"CL Congreso (Ancona) [spain] secondary guns (76 mm): target BB Kearsarge (Illinois) [usa] (bb, dmg 0.00) instead of BB West Virginia (Illinois) [usa] [1 changes]"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Kearsarge (Illinois) [usa] enemies (305 mm): the game's own target CL Congreso (Ancona) [spain] is on her port - OPPOSITE (so far 10 match, 1 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Kearsarge (Illinois) [usa] enemies (152 mm): the game's own target CL Congreso (Ancona) [spain] is on her port - OPPOSITE (so far 10 match, 2 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Kearsarge (Illinois) [usa] enemies (76 mm): the game's own target CL Congreso (Ancona) [spain] is on her port - OPPOSITE (so far 10 match, 3 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Kearsarge (Illinois) [usa] enemies (76 mm): the game's own target CL Congreso (Ancona) [spain] is on her port - OPPOSITE (so far 10 match, 4 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Illinois (Illinois) [usa] enemies (305 mm): the game's own target CL Congreso (Ancona) [spain] is on her port - OPPOSITE (so far 10 match, 5 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Illinois (Illinois) [usa] enemies (152 mm): the game's own target CL Congreso (Ancona) [spain] is on her port - OPPOSITE (so far 10 match, 6 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Illinois (Illinois) [usa] enemies (76 mm): the game's own target CL Congreso (Ancona) [spain] is on her port - OPPOSITE (so far 10 match, 7 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Illinois (Illinois) [usa] enemies (76 mm): the game's own target CL Congreso (Ancona) [spain] is on her port - OPPOSITE (so far 10 match, 8 opposite)"}
+{"t":23.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Oregon (Illinois) [usa] enemies (305 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 11 match, 8 opposite)"}
+{"t":23.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Oregon (Illinois) [usa] enemies (152 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 12 match, 8 opposite)"}
+{"t":23.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Oregon (Illinois) [usa] enemies (76 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 13 match, 8 opposite)"}
+{"t":23.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Oregon (Illinois) [usa] enemies (76 mm): the game's own target CL Congreso (Ancona) [spain] is on her starboard - matches (so far 14 match, 8 opposite)"}
+{"t":23.8,"ev":"withdraw","id":0}
+{"t":23.8,"s":[[0,4752,-34,89,2.8,0,"r"],[1,5094,-229,292,2.1,0,"a"],[2,5785,107,292,2.1,0,"a"],[3,5287,-302,292,1.7,0,"a"],[4,5485,-370,286,1.3,0,"a"],[5,5956,40,292,1.7,0,"a"]]}
+{"t":26.2,"ev":"ai","k":"smoke","msg":"CL Congreso (Ancona) [spain]: 1 ship(s) lay a smoke screen"}
+{"t":28.8,"s":[[0,4808,-28,80,8.4,0,"r"],[1,5053,-213,292,6.4,0,"a"],[2,5744,123,290,6.4,0,"a"],[3,5255,-289,291,5.0,0,"a"],[4,5459,-363,286,4.0,0,"a"],[5,5924,52,289,4.9,0,"a"]]}
+{"t":33.9,"s":[[0,4860,-14,70,6.4,0,"r"],[1,5012,-195,293,5.5,0,"a"],[2,5701,137,288,5.5,0,"a"],[3,5222,-276,290,4.3,0,"a"],[4,5431,-355,287,3.5,0,"a"],[5,5891,63,287,4.3,0,"a"]],"tp":[[4941,-127,1]]}
+{"t":38.9,"s":[[0,4907,8,60,4.9,0,"r"],[1,4969,-176,292,4.5,0,"a"],[2,5656,151,286,4.6,0,"a"],[3,5187,-263,291,3.6,0,"a"],[4,5403,-345,289,2.9,0,"a"],[5,5855,74,287,3.7,0,"a"]]}
+{"t":44.2,"s":[[0,4952,39,51,6.5,0,"r"],[1,4926,-159,291,5.4,0,"a"],[2,5608,165,285,5.8,0,"a"],[3,5152,-250,292,4.4,0,"a"],[4,5375,-335,292,3.5,0,"a"],[5,5817,85,287,4.7,0,"a"]]}
+{"t":49.2,"s":[[0,4994,77,45,7.2,0,"r"],[1,4884,-145,289,5.4,0,"a"],[2,5561,176,283,6.0,0,"a"],[3,5119,-237,292,4.4,0,"a"],[4,5349,-324,293,3.5,0,"a"],[5,5780,97,289,4.8,0,"a"]]}
+{"t":54.4,"s":[[0,5036,122,41,7.1,0,"r"],[1,4844,-130,286,4.8,0,"a"],[2,5515,187,283,5.4,0,"a"],[3,5088,-224,292,3.9,0,"a"],[4,5324,-313,294,3.1,0,"a"],[5,5745,110,290,4.2,0,"a"]],"tp":[[4970,48,0]]}
+{"t":59.5,"s":[[0,5078,171,40,6.6,0,"r"],[1,4805,-122,281,3.9,0,"a"],[2,5471,197,283,4.5,0,"a"],[3,5058,-212,290,3.1,0,"a"],[4,5301,-303,293,2.5,0,"a"],[5,5713,122,291,3.4,0,"a"]],"tp":[[4826,-91,0]]}
+{"t":64.8,"s":[[0,5122,222,41,7.7,0,"r"],[1,4767,-118,276,4.4,0,"a"],[2,5425,208,282,5.5,0,"a"],[3,5029,-202,288,3.5,0,"a"],[4,5278,-293,292,2.8,0,"a"],[5,5678,135,290,4.3,0,"a"]]}
+{"t":66.6,"ev":"ai","k":"target","msg":"CL Congreso (Ancona) [spain]: the group's main target is BB Kearsarge (Illinois) [usa] - leaves BB Illinois (Illinois) [usa]"}
+{"t":66.6,"ev":"ai","k":"charge","msg":"CL Congreso (Ancona) [spain]: speed check at the charge - SpeedMax(fff) 4.0, (ttt) 16.8, (tff) 5.4, (ftf) 4.0, (fft) 8.8, moving 12.4; target 7.4"}
+{"t":66.6,"ev":"ai","k":"charge","msg":"CL Congreso (Ancona) [spain] (cl) charges BB Kearsarge (Illinois) [usa] (bb) at 276 m, torpedo range 670 m, start distance 2969 m"}
+{"t":66.6,"ev":"ai","k":"target","msg":"CL Congreso (Ancona) [spain]: sector port bow of BB Kearsarge (Illinois) [usa] (division 1 on this target)"}
+{"t":69.8,"s":[[0,5162,268,41,7.8,0,"a"],[1,4735,-117,270,4.0,0,"a"],[2,5379,217,281,6.1,0,"a"],[3,5004,-194,287,3.3,0,"a"],[4,5258,-285,290,2.6,0,"a"],[5,5643,147,289,4.8,0,"a"]]}
+{"t":74.8,"s":[[0,5202,315,39,6.6,0,"a"],[1,4706,-121,263,2.9,0,"a"],[2,5330,226,280,5.4,0,"a"],[3,4980,-188,285,2.6,0,"a"],[4,5239,-279,289,2.1,0,"a"],[5,5606,159,287,4.4,0,"a"]]}
+{"t":79.4,"ev":"ai","k":"target","msg":"CL Congreso (Ancona) [spain] main guns (152 mm): target BB Kearsarge (Illinois) [usa] (bb, dmg 0.00) instead of BB West Virginia (Illinois) [usa] [2 changes]"}
+{"t":80.0,"s":[[0,5238,364,34,7.3,0,"a"],[1,4682,-126,258,2.9,0,"a"],[2,5280,234,278,6.0,0,"a"],[3,4953,-181,283,3.4,0,"a"],[4,5219,-272,288,2.7,0,"a"],[5,5566,170,284,4.8,0,"a"]]}
+{"t":85.0,"s":[[0,5268,415,28,7.1,0,"a"],[1,4666,-137,255,2.3,0,"a"],[2,5233,240,277,5.8,0,"a"],[3,4922,-175,279,3.8,0,"a"],[4,5195,-264,288,3.1,0,"a"],[5,5529,178,282,4.5,0,"a"]]}
+{"t":90.1,"s":[[0,5292,468,23,7.0,0,"a"],[1,4647,-144,252,2.5,0,"a"],[2,5186,246,277,5.6,0,"a"],[3,4890,-171,275,3.9,0,"a"],[4,5171,-256,288,3.1,0,"a"],[5,5493,185,280,4.4,0,"a"]]}
+{"t":90.9,"ev":"ai","k":"charge","msg":"CL Congreso (Ancona) [spain]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":95.2,"s":[[0,5312,520,19,6.5,0,"a"],[1,4624,-146,250,3.0,0,"a"],[2,5138,252,277,5.8,0,"a"],[3,4860,-170,269,3.5,0,"a"],[4,5147,-249,287,2.8,0,"a"],[5,5456,192,279,4.6,0,"a"]]}
+{"t":100.2,"s":[[0,5326,570,14,6.3,0,"a"],[1,4594,-134,249,3.9,0,"a"],[2,5089,258,276,6.1,0,"a"],[3,4832,-172,263,3.4,0,"a"],[4,5126,-243,285,2.7,0,"a"],[5,5417,198,279,4.9,0,"a"]]}
+{"t":105.3,"s":[[0,5336,618,9,5.3,0,"a"],[1,4563,-127,249,3.8,0,"a"],[2,5038,262,275,5.7,0,"a"],[3,4806,-176,256,2.8,0,"a"],[4,5106,-238,283,2.3,0,"a"],[5,5377,205,280,4.5,0,"a"]]}
+{"t":109.5,"ev":"ai","k":"target","msg":"CL Congreso (Ancona) [spain] main guns (152 mm): target BB Illinois (Illinois) [usa] (bb, dmg 0.00) instead of BB Kearsarge (Illinois) [usa] [3 changes]"}
+{"t":110.3,"s":[[0,5340,662,3,5.3,0,"a"],[1,4529,-119,248,4.2,0,"a"],[2,4989,267,275,6.0,0,"a"],[3,4784,-183,251,2.9,0,"a"],[4,5087,-234,281,2.3,0,"a"],[5,5339,212,281,4.7,0,"a"]]}
+{"t":115.3,"s":[[0,5339,701,355,5.8,0,"a"],[1,4495,-116,248,5.2,0,"a"],[2,4939,271,274,7.8,0,"a"],[3,4763,-191,247,3.2,0,"a"],[4,5070,-231,279,2.6,0,"a"],[5,5299,220,281,6.2,0,"a"]]}
+{"t":120.5,"s":[[0,5332,739,345,4.6,0,"a"],[1,4458,-115,248,4.5,0,"a"],[2,4884,275,274,6.8,0,"a"],[3,4741,-201,243,3.3,0,"a"],[4,5051,-228,277,2.6,0,"a"],[5,5256,228,280,5.5,0,"a"]]}
+{"t":121.5,"ev":"ai","k":"target","msg":"CL Congreso (Ancona) [spain] main guns (152 mm): target BB West Virginia (Illinois) [usa] (bb, dmg 0.17) instead of BB Illinois (Illinois) [usa] [4 changes]"}
+{"t":123.1,"ev":"ai","k":"withdraw","msg":"CL Congreso (Ancona) [spain] (cl): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":123.1,"ev":"ai","k":"withdraw","msg":"CL Congreso (Ancona) [spain]: withdrawing under cover"}
+{"t":125.7,"ev":"withdraw","id":0}
+{"t":125.7,"s":[[0,5322,766,336,3.5,0,"r"],[1,4425,-120,249,4.2,0,"a"],[2,4831,278,273,6.9,0,"a"],[3,4717,-215,240,3.6,0,"a"],[4,5029,-225,275,2.9,0,"a"],[5,5214,235,278,5.5,0,"a"]]}
+{"t":130.7,"s":[[0,5312,785,329,2.2,0,"r"],[1,4397,-134,249,3.6,0,"a"],[2,4778,280,272,6.2,0,"a"],[3,4691,-231,238,3.7,0,"a"],[4,5004,-224,272,3.0,0,"a"],[5,5173,240,275,4.8,0,"a"]]}
+{"t":135.7,"s":[[0,5304,796,326,1.5,0,"r"],[1,4371,-149,250,3.7,0,"a"],[2,4725,282,272,6.6,0,"a"],[3,4663,-249,237,4.2,0,"a"],[4,4978,-224,269,3.3,0,"a"],[5,5131,243,274,5.2,0,"a"]]}
+{"t":140.7,"ev":"sunk","id":0}
+{"t":140.7,"s":[[0,5299,803,326,1.1,0,"x"],[1,4345,-166,251,3.6,0,"a"],[2,4670,284,272,6.4,0,"a"],[3,4632,-269,237,4.4,0,"a"],[4,4949,-225,266,3.5,0,"a"],[5,5087,246,274,5.2,0,"a"]]}
+{"t":145.3,"ev":"end"}
