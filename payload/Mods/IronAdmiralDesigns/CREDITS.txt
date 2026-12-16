@@ -980,3 +980,5 @@ Thank you to everyone who shared their designs.
 2026-12-16 - Aidan: 1 design(s): 1922 greece Halsey Powell [604c25dc]
 2026-12-16 - Aidan: 1 design(s): 1923 usa Minneapolis [d31e06f3]
 2026-12-16 - Onix: 1 design(s): 1890 scandinavia Illinois [c9b29523]
+2026-12-16 - 2139723e26384f59: 1 design(s): 1916 scandinavia Chogei [f412a4bf]
+2026-12-16 - 2139723e26384f59: 1 design(s): 1917 china Kashiwara [07a9d53c]
