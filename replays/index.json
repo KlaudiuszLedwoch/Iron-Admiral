@@ -10626,48 +10626,6 @@
         "ver":  "1.2.78-beta.915"
     },
     {
-        "file":  "06f43639_1915-03_20261209_142610_battle.jsonl",
-        "who":  "Anonymous tester 06f436",
-        "title":  "1915 USA vs Japan - 2 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.915"
-    },
-    {
-        "file":  "817333e0_1921-02_20261209_142722_battle.jsonl",
-        "who":  "Anonymous tester 817333",
-        "title":  "1921 China vs Japan - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.918"
-    },
-    {
-        "file":  "817333e0_1921-01_20261209_142130_battle.jsonl",
-        "who":  "Anonymous tester 817333",
-        "title":  "1921 China vs Japan - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.918"
-    },
-    {
-        "file":  "7ca66714_1908-05_20261209_141759_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1908 France vs Italy - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.924"
-    },
-    {
-        "file":  "817333e0_1920-11_20261209_141511_battle.jsonl",
-        "who":  "Anonymous tester 817333",
-        "title":  "1920 China vs Japan - 2 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.918"
-    },
-    {
-        "file":  "817333e0_1920-09_20261209_140333_battle.jsonl",
-        "who":  "Anonymous tester 817333",
-        "title":  "1920 China vs Japan - 2 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.918"
-    },
-    {
         "file":  "8f18c77c_1898-02_20261209_213035_battle.jsonl",
         "who":  "Anonymous tester 8f18c7",
         "title":  "1898 Japan vs China - 7 sunk",
@@ -10764,12 +10722,5 @@
         "title":  "1891 Japan vs China - 10 sunk",
         "date":  "2026-12-09",
         "ver":  "1.2.78-beta.896"
-    },
-    {
-        "file":  "8f18c77c_1897-04_20261209_135146_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1897 Japan vs Russia - 10 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.897"
     }
 ]
