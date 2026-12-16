@@ -72,6 +72,7 @@ Ships are cheaper when you build them in series – but only after the first one
 - **Sister ships are cheaper to keep in service.**
 - **Do not pause too long.** After years without a new ship of a design the yards forget the experience.
 - **Watch shipyard workload.** An idle yard takes orders on better terms; an overloaded one charges more and delivers late. Refits follow the same rules.
+- **Build new ships from a refit (beta 1019).** When you save a refit design, a copy named "<name> (new build)" appears in your designs. Build new ships of the improved class from that copy; keep the refit design for the ships already afloat. Switch RefitBuildNew (F10 #552).
 
 **Example – 30 destroyers of 850 t (author's campaign, 1910–1911):**
 - *All 30 at once:* one expensive prototype plus 29 ships at full price and full time.
