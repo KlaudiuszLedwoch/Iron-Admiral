@@ -10822,20 +10822,6 @@
         "ver":  "1.2.78-beta.932"
     },
     {
-        "file":  "ec8e0527_1895-05_20261209_234258_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1895 Italy vs Spain - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
-        "file":  "ec8e0527_1895-05_20261209_234021_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1895 Netherlands vs Italy - 2 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "b7976e6b_1924-01_20261210_121139_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1924 Russia vs Italy - 33 sunk",
@@ -10878,20 +10864,6 @@
         "ver":  "1.2.78-beta.932"
     },
     {
-        "file":  "43659720_1893-12_20261209_233124_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1893 USA vs Denmark - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.915"
-    },
-    {
-        "file":  "8e003ed1_1902-05_20261209_233658_battle.jsonl",
-        "who":  "Anonymous tester 8e003e",
-        "title":  "1902 USA vs France - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "12567dc3_1910-08_20261210_063553_battle.jsonl",
         "who":  "Anonymous tester 12567d",
         "title":  "1910 Britain vs Austria - 12 sunk",
@@ -10899,25 +10871,11 @@
         "ver":  "1.2.78-beta.932 (Camera follows the submarine)"
     },
     {
-        "file":  "b7976e6b_1924-10_20261209_234231_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1924 Russia vs Italy - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.928"
-    },
-    {
         "file":  "8f18c77c_1898-05_20261210_013343_battle.jsonl",
         "who":  "Anonymous tester 8f18c7",
         "title":  "1898 China vs Japan - 2 sunk",
         "date":  "2026-12-09",
         "ver":  "1.2.78-beta.922"
-    },
-    {
-        "file":  "b7976e6b_1924-08_20261209_230710_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1924 Russia vs Italy - 41 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.928"
     },
     {
         "file":  "8f18c77c_1898-04_20261210_005438_battle.jsonl",
