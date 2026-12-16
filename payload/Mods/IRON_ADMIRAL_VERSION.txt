@@ -1,4 +1,4 @@
-1.2.78-beta.1017
-DIP_GG_Fixes 1.11.2290
-2026-12-16 17:57
-Cheaper carriers, MelonLoader 0.7.3 installer
+1.2.78-beta.1018
+DIP_GG_Fixes 1.11.2291
+2026-12-17 00:06
+Odd designs removed, game file check fix
