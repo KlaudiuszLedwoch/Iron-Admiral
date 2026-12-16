@@ -9380,13 +9380,6 @@
         "ver":  "1.2.78-beta.917"
     },
     {
-        "file":  "f5c4e446_1903-05_20261209_005616_battle.jsonl",
-        "who":  "Anonymous tester f5c4e4",
-        "title":  "1903 Austria vs Britain - 14 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.915"
-    },
-    {
         "file":  "3bf2a350_1895-10_20261209_170945_battle.jsonl",
         "who":  "Anonymous tester 3bf2a3",
         "title":  "1895 Spain vs Austria - 1 sunk",
@@ -9406,13 +9399,6 @@
         "title":  "1913 Germany vs France - 4 sunk",
         "date":  "2026-12-09",
         "ver":  "1.2.78-beta.893"
-    },
-    {
-        "file":  "f5c4e446_1903-03_20261209_002716_battle.jsonl",
-        "who":  "Anonymous tester f5c4e4",
-        "title":  "1903 Britain vs China - 2 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.915"
     },
     {
         "file":  "8f18c77c_1897-08_20261209_151118_battle.jsonl",
@@ -9523,27 +9509,6 @@
         "file":  "b7976e6b_1924-01_20261209_011713_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1924 Russia vs Bulgaria - 3 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.898"
-    },
-    {
-        "file":  "b7976e6b_1923-11_20261209_010239_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1923 Italy vs Russia - 2 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.898"
-    },
-    {
-        "file":  "b7976e6b_1923-11_20261209_005731_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1923 Russia vs China - 1 sunk",
-        "date":  "2026-12-08",
-        "ver":  "1.2.78-beta.898"
-    },
-    {
-        "file":  "b7976e6b_1923-10_20261209_003052_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1923 Italy vs Russia - 25 sunk",
         "date":  "2026-12-08",
         "ver":  "1.2.78-beta.898"
     }
