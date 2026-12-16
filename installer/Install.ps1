@@ -1,5 +1,5 @@
 # Iron Admiral 1.2.77.10 (DIP GG Extended) - installer
-# Installs MelonLoader v0.6.6 (if needed), TweaksAndFixes and the mod data
+# Installs MelonLoader v0.7.3 (if needed; an older MelonLoader is moved to the backup and replaced), TweaksAndFixes and the mod data
 # into Ultimate Admiral: Dreadnoughts. Existing files are backed up first.
 param(
     [string]$GamePath = "",
@@ -10,9 +10,9 @@ $ErrorActionPreference = "Stop"
 $ModName    = "Iron Admiral 1.2.77.10 (DIP GG Extended)"
 $AppId      = "1069660"
 $GameExe    = "Ultimate Admiral Dreadnoughts.exe"
-$MLVersion  = "0.6.6"
-$MLUrl      = "https://github.com/LavaGang/MelonLoader/releases/download/v0.6.6/MelonLoader.x64.zip"
-$MLSha256   = "687b82605606e941cefdc007b880b720922cc319bb70270064590d4038c3c0db"
+$MLVersion  = "0.7.3"
+$MLUrl      = "https://github.com/LavaGang/MelonLoader/releases/download/v0.7.3/MelonLoader.x64.zip"
+$MLSha256   = "5b2b2f3d1cd42b59ec886c5bdc2663edae87a0097a4f4a8f58c0965a99dda416"
 $Root       = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 $Payload    = Join-Path $Root "payload"
 
@@ -82,7 +82,7 @@ if ($mlOk) {
     }
     # MelonLoader archive: bundled (full edition) or downloaded from the official
     # GitHub release (Nexus edition). Either way the SHA-256 must match the
-    # official v0.6.6 MelonLoader.x64.zip before anything is extracted.
+    # official v0.7.3 MelonLoader.x64.zip before anything is extracted.
     $mlZip = Join-Path $Payload "MelonLoader.x64.zip"
     if (-not (Test-Path $mlZip)) {
         $mlZip = Join-Path $env:TEMP ("MelonLoader.x64_" + $MLVersion + ".zip")
@@ -106,7 +106,7 @@ if ($mlOk) {
     $meta.mlInstalled = $true
 }
 
-# --- .NET 6 runtime (MelonLoader 0.6.x runs on .NET 6; without it the game shows a .NET 6.0 runtime error at start)
+# --- .NET 6 runtime (MelonLoader 0.6.x and 0.7.x run on .NET 6; without it the game shows a .NET 6.0 runtime error at start)
 $net6 = @(Get-ChildItem -Path (Join-Path $env:ProgramFiles "dotnet\shared\Microsoft.NETCore.App") -Directory -Filter "6.*" -ErrorAction SilentlyContinue)
 if ($net6.Count -gt 0) {
     Say ".NET 6 runtime obecny ($($net6[-1].Name))." ".NET 6 runtime present ($($net6[-1].Name))."

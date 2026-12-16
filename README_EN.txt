@@ -10,7 +10,7 @@ Project (DIP) "The Great Game": the same data, map and nations, plus dozens of b
 economy and diplomacy changes and a new add-on, DIP_GG_Fixes, that
 improves the campaign AI and the battle AI where CSV files alone cannot
 reach. Data base: DIP The Great Game 1.3.5 (July 2026). The package is
-complete: MelonLoader 0.6.6, TweaksAndFixes 3.21.1, the DIP data with
+complete: MelonLoader 0.7.3, TweaksAndFixes 3.21.1, the DIP data with
 all changes, and the add-on's source code.
 One-click install; uninstalling restores the pre-install state.
 Extension author: Klaudiusz Ledwoch (Steam: Klod76).

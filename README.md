@@ -36,7 +36,7 @@ Penetration from De Marre and Okun's tables, historical shells by generation, re
 Press F10 anywhere: every feature with an ON/OFF switch, update channel (stable / beta), and *Create problem report* for bug reports.
 
 ## Install
-Download the installer package from Releases, extract, run `Install.bat`. It backs up your `Mods` folder, installs MelonLoader 0.6.6 if missing and copies everything the mod needs. Then start a new campaign. Details: [Installation](https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Installation).
+Download the installer package from Releases, extract, run `Install.bat`. It backs up your `Mods` folder, installs MelonLoader 0.7.3 if missing or older and copies everything the mod needs. Then start a new campaign. Details: [Installation](https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Installation).
 Video guide: [How to install Iron Admiral (with only a vanilla 1.7 to start with)](https://www.youtube.com/watch?v=BFPT2m2GOTk) (by the YouTube channel Ultimate Admiral Dreadnoughts Carriers 1.7).
 
 ## Battle replays
@@ -62,21 +62,21 @@ The in-game update check follows the line you installed. To switch, install the 
 
 ## Install in detail
 
-Download `releases/Iron_Admiral_1.2.77.10_Nexus.zip`, extract anywhere, run `Install.bat` (plain PowerShell, no exe). It backs up your `Mods` folder, installs MelonLoader 0.6.6 if missing (downloaded from the official LavaGang release, SHA-256 verified) and copies the mod. `Uninstall.bat` restores the previous state. Start a new campaign.
+Download `releases/Iron_Admiral_1.2.77.10_Nexus.zip`, extract anywhere, run `Install.bat` (plain PowerShell, no exe). It backs up your `Mods` folder, installs MelonLoader 0.7.3 if missing or older (downloaded from the official LavaGang release, SHA-256 verified) and copies the mod. `Uninstall.bat` restores the previous state. Start a new campaign.
 
-Already running MelonLoader 0.6.6? Take `releases/Iron_Admiral_1.2.77.10_Mods_only.zip` and extract it into the game folder, so that you get `<game>/Mods/TweaksAndFixes.dll`, `DIP_GG_Fixes.dll` and the CSV files.
+Already running MelonLoader 0.7.3 (or 0.6.6)? Take `releases/Iron_Admiral_1.2.77.10_Mods_only.zip` and extract it into the game folder, so that you get `<game>/Mods/TweaksAndFixes.dll`, `DIP_GG_Fixes.dll` and the CSV files.
 
-**".NET 6.0 runtime" error at game start:** MelonLoader 0.6.6 runs on .NET 6 - install the [.NET Desktop Runtime 6.0 (x64)](https://dotnet.microsoft.com/download/dotnet/6.0). Back to the unmodded game: `Uninstall.bat` from `<game>/Iron_Admiral_backup`, or delete `version.dll`, `MelonLoader/` and `Mods/` and verify the game files in Steam.
+**".NET 6.0 runtime" error at game start:** MelonLoader 0.7.3 runs on .NET 6 - install the [.NET Desktop Runtime 6.0 (x64)](https://dotnet.microsoft.com/download/dotnet/6.0). Back to the unmodded game: `Uninstall.bat` from `<game>/Iron_Admiral_backup`, or delete `version.dll`, `MelonLoader/` and `Mods/` and verify the game files in Steam.
 
 ### One-file setup script
 
-`Install-IronAdmiral.ps1` installs the .NET 6 runtime, the VC++ Redistributable, MelonLoader 0.6.6 and the latest Iron Admiral in one go (old `Mods` kept as a backup): right-click > Run with PowerShell, or `powershell -ExecutionPolicy Bypass -File .\Install-IronAdmiral.ps1`.
+`Install-IronAdmiral.ps1` installs the .NET 6 runtime, the VC++ Redistributable, MelonLoader 0.7.3 (an older MelonLoader is upgraded) and the latest Iron Admiral in one go (old `Mods` and MelonLoader kept as a backup): right-click > Run with PowerShell, or `powershell -ExecutionPolicy Bypass -File .\Install-IronAdmiral.ps1`.
 
 ### Installing MelonLoader by hand
 
 1. Close the game.
 2. Install the [.NET Desktop Runtime 6.0 (Windows x64)](https://dotnet.microsoft.com/download/dotnet/6.0) and the [Microsoft Visual C++ Redistributable (x64)](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
-3. Download `MelonLoader.x64.zip` from the [official MelonLoader 0.6.6 release](https://github.com/LavaGang/MelonLoader/releases/tag/v0.6.6) (Assets) - only 0.6.6 is tested, TweaksAndFixes 3.21.1 needs it.
+3. Download `MelonLoader.x64.zip` from the [official MelonLoader 0.7.3 release](https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3) (Assets) - 0.7.3 is the tested version (0.6.6 still works).
 4. Unzip it straight into the game folder (Steam: right-click the game > Manage > Browse local files) so that `MelonLoader/`, `version.dll` and `dobby.dll` sit next to `Ultimate Admiral Dreadnoughts.exe`.
 5. Start the game once (a few minutes, internet needed), close it, then unzip the Mods_only package into the game folder so that `Mods/TweaksAndFixes.dll` exists.
 
@@ -91,7 +91,7 @@ Already running MelonLoader 0.6.6? Take `releases/Iron_Admiral_1.2.77.10_Mods_on
 Iron Admiral includes and builds on:
 - **Dreadnought Improvement Project "The Great Game"** 1.3.6 HF1 - Brother Munro and the DIP team. Used under the Apache License 2.0 that Brother Munro published with [DIP on GitHub](https://github.com/brothermunro/Dreadnought-Improvement-Project), with his permission (basis: [licenses/DIP_LICENSE_SOURCE.md](licenses/DIP_LICENSE_SOURCE.md)). Hulls, parts, nations, map and technologies come from DIP; files taken from DIP and changed for Iron Admiral are marked as changed. Comparison: [Differences from DIP](https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Differences-from-DIP).
 - **TweaksAndFixes** 3.21.1 - NathanKell, DukeDagor (MIT): the modding framework Iron Admiral runs on
-- **MelonLoader** 0.6.6 - LavaGang (Apache 2.0)
+- **MelonLoader** 0.7.3 - LavaGang (Apache 2.0)
 - **Ultimate Admiral's Shippack** - Badkapp / MarineWerft (free use with credit, not for paid mods)
 - **CV Barebone Modification** - ChonkE (MIT)
 - **Fleet Operations** - wangchuanyu666 / MaoDDi (MIT)

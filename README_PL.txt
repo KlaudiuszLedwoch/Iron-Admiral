@@ -10,7 +10,7 @@ Iron Admiral to rozszerzona wersja Dreadnought Improvement Project
 balansie, gospodarce i dyplomacji oraz nowy dodatek DIP_GG_Fixes, który
 poprawia AI kampanii i AI bitewne w miejscach, do których sam plik CSV
 nie sięga. Baza danych: DIP The Great Game 1.3.5 (lipiec 2026). Paczka jest
-kompletna: MelonLoader 0.6.6, TweaksAndFixes 3.21.1, dane DIP ze
+kompletna: MelonLoader 0.7.3, TweaksAndFixes 3.21.1, dane DIP ze
 zmianami, kod źródłowy dodatku. Instalacja to jedno
 kliknięcie, odinstalowanie przywraca stan sprzed instalacji.
 Autor rozszerzenia: Klaudiusz Ledwoch (Steam: Klod76).

@@ -64,7 +64,7 @@ Short summary field: DIP "The Great Game" 1.3.5 with a battle AI that fights, ai
 [size=4][b]Installation[/b][/size]
 [list=1]
 [*]Download the installer zip from [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHub releases[/url] (or the Nexus file).
-[*]Unzip it and right-click [i]Install-IronAdmiral.ps1[/i] > Run with PowerShell. It installs .NET 6, the VC++ Redistributable, MelonLoader 0.6.6 and Iron Admiral.
+[*]Unzip it and right-click [i]Install-IronAdmiral.ps1[/i] > Run with PowerShell. It installs .NET 6, the VC++ Redistributable, MelonLoader 0.7.3 and Iron Admiral.
 [*]Start the game. Updates are offered in the game; the beta line can be switched on in F10.
 [/list]
 Manual installation and uninstallation are described on the wiki: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Installation]Installation[/url].
@@ -133,7 +133,7 @@ Logistics: oil, supply and sea routes; carriers in the campaign; crew training a
 [size=4][b]Instalacja[/b][/size]
 [list=1]
 [*]Pobierz zip z instalatorem z [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHub releases[/url] (albo plik z Nexusa).
-[*]Rozpakuj go i kliknij prawym przyciskiem [i]Install-IronAdmiral.ps1[/i] > Uruchom za pomocą PowerShell. Instalator doinstaluje .NET 6, VC++ Redistributable, MelonLoader 0.6.6 i Iron Admiral.
+[*]Rozpakuj go i kliknij prawym przyciskiem [i]Install-IronAdmiral.ps1[/i] > Uruchom za pomocą PowerShell. Instalator doinstaluje .NET 6, VC++ Redistributable, MelonLoader 0.7.3 i Iron Admiral.
 [*]Uruchom grę. Aktualizacje gra proponuje sama; linię beta włącza się w F10.
 [/list]
 Instalacja ręczna i odinstalowanie są opisane na wiki: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Installation]Installation[/url].

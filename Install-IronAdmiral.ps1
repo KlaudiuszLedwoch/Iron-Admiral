@@ -1,12 +1,12 @@
-# Iron Admiral - one-file setup: .NET 6 Desktop Runtime, VC++ Redistributable, MelonLoader 0.6.6, latest Iron Admiral Mods.
+# Iron Admiral - one-file setup: .NET 6 Desktop Runtime, VC++ Redistributable, MelonLoader 0.7.3 (an older MelonLoader is upgraded), latest Iron Admiral Mods.
 # Usage: save as Install-IronAdmiral.ps1, right-click > Run with PowerShell
 #    or: powershell -ExecutionPolicy Bypass -File .\Install-IronAdmiral.ps1 [-GamePath "D:\Games\Ultimate Admiral Dreadnoughts"]
 param([string]$GamePath = "")
 $ErrorActionPreference = "Stop"
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $Exe   = "Ultimate Admiral Dreadnoughts.exe"
-$MLUrl = "https://github.com/LavaGang/MelonLoader/releases/download/v0.6.6/MelonLoader.x64.zip"
-$MLSha = "687b82605606e941cefdc007b880b720922cc319bb70270064590d4038c3c0db"
+$MLUrl = "https://github.com/LavaGang/MelonLoader/releases/download/v0.7.3/MelonLoader.x64.zip"
+$MLSha = "5b2b2f3d1cd42b59ec886c5bdc2663edae87a0097a4f4a8f58c0965a99dda416"
 $VerUrl = "https://raw.githubusercontent.com/KlaudiuszLedwoch/Iron-Admiral/main/VERSION"
 
 # 1. Run as administrator (the Steam folder in Program Files needs it)
@@ -43,15 +43,15 @@ if (-not $haveNet6) {
 if ($winget) { Write-Host "Checking Visual C++ Redistributable..."; winget install --id Microsoft.VCRedist.2015+.x64 -e --accept-source-agreements | Out-Null }
 else { Write-Host "If the game fails to start, install the VC++ Redistributable x64: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist" }
 
-# 4. MelonLoader 0.6.6 (official release, SHA-256 checked)
+# 4. MelonLoader 0.7.3 (official release, SHA-256 checked); an older version is replaced
 $mlDll = Join-Path $GamePath "MelonLoader\net6\MelonLoader.dll"
-if ((Test-Path $mlDll) -and ((Get-Item $mlDll).VersionInfo.ProductVersion -like "0.6.6*")) { Write-Host "MelonLoader 0.6.6: present" }
+if ((Test-Path $mlDll) -and ((Get-Item $mlDll).VersionInfo.ProductVersion -like "0.7.3*")) { Write-Host "MelonLoader 0.7.3: present" }
 else {
     $z = Join-Path $tmp "MelonLoader.x64.zip"
-    Write-Host "Downloading MelonLoader 0.6.6..."; Invoke-WebRequest $MLUrl -OutFile $z -UseBasicParsing
+    Write-Host "Downloading MelonLoader 0.7.3..."; Invoke-WebRequest $MLUrl -OutFile $z -UseBasicParsing
     if ((Get-FileHash $z -Algorithm SHA256).Hash.ToLower() -ne $MLSha) { Write-Host "MelonLoader checksum mismatch - stopping."; Read-Host "Enter to exit"; exit 1 }
     Expand-Archive $z -DestinationPath $GamePath -Force
-    Write-Host "MelonLoader 0.6.6 installed."
+    Write-Host "MelonLoader 0.7.3 installed."
 }
 
 # 5. Latest Iron Admiral Mods folder from GitHub (checksum from the VERSION file); old Mods folder kept as a backup
