@@ -10262,13 +10262,6 @@
         "ver":  "1.2.78-beta.928"
     },
     {
-        "file":  "43659720_1892-08_20261209_105233_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1892 Britain vs USA - 34 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.915"
-    },
-    {
         "file":  "8f18c77c_1898-04_20261210_005438_battle.jsonl",
         "who":  "Anonymous tester 8f18c7",
         "title":  "1898 Japan vs China - 12 sunk",
@@ -10433,13 +10426,6 @@
         "file":  "d7d2d21c_1905-07_20261209_113242_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1905 USA vs France - 2 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.918"
-    },
-    {
-        "file":  "d7d2d21c_1905-06_20261209_104857_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1905 USA vs France - 6 sunk",
         "date":  "2026-12-09",
         "ver":  "1.2.78-beta.918"
     },
