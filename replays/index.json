@@ -10850,13 +10850,6 @@
         "ver":  "1.2.78-beta.932"
     },
     {
-        "file":  "ec8e0527_1893-11_20261209_225447_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1893 Italy vs Spain - 3 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "12567dc3_1910-10_20261210_065437_battle.jsonl",
         "who":  "Anonymous tester 12567d",
         "title":  "1910 Britain vs Austria - 19 sunk",
@@ -10874,20 +10867,6 @@
         "file":  "b7976e6b_1923-10_20261210_113919_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1923 Russia vs France - 32 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
-        "file":  "ec8e0527_1893-09_20261209_225022_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1893 Spain vs Italy - 2 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
-        "file":  "ec8e0527_1893-07_20261209_224529_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1893 Spain vs Italy - 1 sunk",
         "date":  "2026-12-10",
         "ver":  "1.2.78-beta.932"
     },
