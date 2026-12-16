@@ -965,3 +965,12 @@ Thank you to everyone who shared their designs.
 2026-12-15 - 99d33e1719d54dfd: 1 design(s): 1910 japan Matsushima [962d4641]
 2026-12-15 - 2139723e26384f59: 1 design(s): 1908 netherlands Kiji [f67808ab]
 2026-12-15 - 5ec9b29594a743e5: 1 design(s): (DIP GG 1.3.5) 1941 United States CL (1941) Atlanta
+2026-12-15 - Aidan: 1 design(s): 1918 china Mobile Bay [1525921a]
+2026-12-15 - LauncesMechanist: 1 design(s): 1901 austria Frundsberg [a4ef398e]
+2026-12-15 - Fabyanskifab: 2 design(s): 1925 netherlands 1925 [a5c55b15]; 1925 russia 1925 Narval [08aa61bb]
+2026-12-15 - adf4611377654d08: 1 design(s): (DIP GG 1.3.5) 1935 German Reich BB Kaiser Friedrich III
+2026-12-16 - adf4611377654d08: 1 design(s): (DIP GG 1.3.5) 1960 United States BB Delaware
+2026-12-16 - 51ca567d7209426c: 1 design(s): 1921 scandinavia Thuringia [f31d5157]
+2026-12-16 - 29df5be858b94b56: 1 design(s): 1925 scandinavia Slange fra Danmark [a2444e4d]
+2026-12-16 - Onix: 1 design(s): 1890 netherlands Cormoran [aa3ea2d3]
+2026-12-16 - Aidan: 1 design(s): 1920 china Lansdale [f88f7d1d]
