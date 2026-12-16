@@ -1,4 +1,4 @@
-1.2.78-beta.1019
-DIP_GG_Fixes 1.11.2292
-2026-12-17 00:23
-New ships from refit designs
+1.2.78-beta.1020
+DIP_GG_Fixes 1.11.2293
+2026-12-17 00:48
+Design check tool
