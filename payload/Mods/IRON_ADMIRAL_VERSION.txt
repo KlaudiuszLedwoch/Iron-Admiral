@@ -1,4 +1,4 @@
-1.2.78-beta.1013
-DIP_GG_Fixes 1.11.2286
-2026-12-16 06:38
-Funnel smoke fades with fog
+1.2.78-beta.1014
+DIP_GG_Fixes 1.11.2287
+2026-12-16 10:16
+Help: catapult spotters and dive bombers
