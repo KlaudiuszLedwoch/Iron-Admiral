@@ -1,4 +1,4 @@
-1.2.78-beta.1014
-DIP_GG_Fixes 1.11.2287
-2026-12-16 10:16
-Help: catapult spotters and dive bombers
+1.2.78-beta.1015
+DIP_GG_Fixes 1.11.2288
+2026-12-16 10:31
+Help: questions from players
