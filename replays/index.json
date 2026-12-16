@@ -10668,13 +10668,6 @@
         "ver":  "1.2.78-beta.917"
     },
     {
-        "file":  "07bd366b_1890-10_20261210_001049_battle.jsonl",
-        "who":  "Anonymous tester 07bd36",
-        "title":  "1890 Spain vs USA - 23 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "d7d2d21c_1905-10_20261210_095832_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1905 USA vs France - 3 sunk",
@@ -10780,46 +10773,11 @@
         "ver":  "1.2.78-beta.932"
     },
     {
-        "file":  "ec8e0527_1896-04_20261210_002346_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1896 Spain vs Italy - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
-        "file":  "ec8e0527_1896-04_20261210_002218_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1896 Spain vs Italy - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
-        "file":  "ec8e0527_1896-01_20261210_001316_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1896 Spain vs Italy - 2 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
-        "file":  "ec8e0527_1896-01_20261210_000924_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1896 Spain vs Italy - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "b7976e6b_1924-01_20261210_121139_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1924 Russia vs Italy - 33 sunk",
         "date":  "2026-12-10",
         "ver":  "1.2.78-beta.932"
-    },
-    {
-        "file":  "43659720_1894-01_20261210_000846_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1894 Spain vs USA - 14 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.915"
     },
     {
         "file":  "b7976e6b_1924-01_20261210_120956_battle.jsonl",
@@ -10879,13 +10837,6 @@
     },
     {
         "file":  "3bf2a350_1923-01_20261210_002712_battle.jsonl",
-        "who":  "Anonymous tester 3bf2a3",
-        "title":  "1923 France vs Italy - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.919"
-    },
-    {
-        "file":  "3bf2a350_1923-01_20261210_002228_battle.jsonl",
         "who":  "Anonymous tester 3bf2a3",
         "title":  "1923 France vs Italy - 1 sunk",
         "date":  "2026-12-09",
