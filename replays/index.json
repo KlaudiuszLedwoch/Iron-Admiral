@@ -1,5 +1,12 @@
 [
     {
+        "file":  "370d70ce_1923-07_20261215_234023_battle.jsonl",
+        "who":  "Aidan",
+        "title":  "1923 USA vs Germany - 2 sunk",
+        "date":  "2026-12-16",
+        "ver":  "1.2.78-beta.1012"
+    },
+    {
         "file":  "d7d2d21c_1919-02_20261216_085334_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1919 USA vs France - 50 sunk",
