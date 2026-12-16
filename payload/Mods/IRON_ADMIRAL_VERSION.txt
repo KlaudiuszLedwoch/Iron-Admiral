@@ -1,4 +1,4 @@
-1.2.78-beta.1015
-DIP_GG_Fixes 1.11.2288
-2026-12-16 10:31
-Help: questions from players
+1.2.78-beta.1016
+DIP_GG_Fixes 1.11.2289
+2026-12-16 12:27
+Cheaper barrel elevation, help answers in place
