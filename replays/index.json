@@ -10696,13 +10696,6 @@
         "ver":  "1.2.78-beta.935"
     },
     {
-        "file":  "07bd366b_1891-06_20261210_005424_battle.jsonl",
-        "who":  "Anonymous tester 07bd36",
-        "title":  "1891 Spain vs USA - 2 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "d7d2d21c_1905-11_20261210_101229_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1905 USA vs France - 12 sunk",
@@ -10787,13 +10780,6 @@
         "ver":  "1.2.78-beta.932"
     },
     {
-        "file":  "ec8e0527_1896-08_20261210_004952_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1896 Spain vs Italy - 2 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "b7976e6b_1924-01_20261210_121139_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1924 Russia vs Italy - 33 sunk",
@@ -10834,19 +10820,5 @@
         "title":  "1898 China vs Japan - 2 sunk",
         "date":  "2026-12-09",
         "ver":  "1.2.78-beta.922"
-    },
-    {
-        "file":  "8f18c77c_1898-04_20261210_005438_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1898 Japan vs China - 12 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.922"
-    },
-    {
-        "file":  "3bf2a350_1923-04_20261210_005229_battle.jsonl",
-        "who":  "Anonymous tester 3bf2a3",
-        "title":  "1923 France vs Italy - 2 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.919"
     }
 ]
