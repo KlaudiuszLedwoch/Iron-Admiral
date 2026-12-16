@@ -15,7 +15,7 @@ d5197642-02e7-4795-b705-e61d95d87698,Andrea Doria,russia,bb,2,2,0,0,0,1,7200,107
 9626d4b9-fbc3-46b0-bcda-8f3e3be43a1b,Arizona 1931 refit,usa,bb,1,0,0,1,1,,,,
 4450db0d-c48b-4577-ba39-a4cd2a24069d,Asahi,japan,bb,2,1,0,1,0,1,647,15200,2
 2988b768-ac93-433b-b28a-41dbfc8e1904,Baden,germany,bb,4,0,3,1,2,,,,
-2fe20bbe-b2b2-47bf-8792-2553c1688b2d,Bainbridge,usa,bb,1,0,0,1,1,0,0,8500,1
+2fe20bbe-b2b2-47bf-8792-2553c1688b2d,Bainbridge,usa,bb,3,0,0,3,3,0,0,8500,3
 23c782e0-ca15-4c12-907e-ef9cc6e0cfa7,Bandi,china,bb,2,0,0,2,2,0,0,9770,2
 299757e5-ad18-4061-9f5d-fbbefc66c947,Bayern,germany,bb,5,0,0,5,5,0,0,32000,5
 3eecdaf4-30c5-4cd9-9982-3519b730378d,Bismarck,netherlands,bb,2,0,0,2,2,0,0,54211,2
@@ -132,7 +132,7 @@ fd0f08bc-c224-4f3a-a2d4-9e01fc7da4e8,Nanjing,china,bb,3,0,2,1,2,0,0,7389,3
 c119630d-311f-4bfc-a882-567b7b266b47,Nelson,britain,bb,13,0,8,5,8,3,5287,38400,13
 d64f7e28-6db3-4b63-8156-a8b88855cb3c,Nisshin,japan,bb,11,10,0,1,1,3,9177,35000,11
 8cdf55f1-e445-46c4-a951-e21397a05193,North Carolina,usa,bb,1,1,0,0,0,2,67415,272319,1
-237b1eef-2328-4b17-9c08-6f037ffe4bd1,North Carolina (BB-55),usa,bb,6,0,0,6,0,0,0,36600,6
+237b1eef-2328-4b17-9c08-6f037ffe4bd1,North Carolina (BB-55),usa,bb,7,1,0,6,0,1,11814,36600,7
 e62c94ec-f943-4d1c-a120-d166dccc9aab,Ocean,britain,bb,3,0,0,3,3,0,0,29500,3
 eabd1048-ecb3-42b0-85a1-a5f0542f02c1,Ohio,usa,bb,2,2,0,0,0,2,80000,125000,2
 9dd986c5-8533-4707-8bd4-8036c78d2ac5,Oldenburg,germany,bb,1,1,0,0,0,1,17741,24011,1
@@ -383,7 +383,7 @@ a08f017f-6a12-4823-819e-e1f8ccbef466,Alger,france,cl,7,1,3,3,1,0,0,3384,7
 951f2bdd-e412-43bc-8737-50a3aa1cee91,Ancona,italy,cl,14,0,14,0,0,0,0,3000,14
 b5d139c3-76ac-4588-8f30-f80dc1b663a8,Ancona,japan,cl,13,0,10,3,9,9,26413,3000,13
 944685e7-36a1-4dda-9650-e0bf012119ee,Ancona,china,cl,18,0,5,13,8,2,3482,3000,8
-2a17607a-86d7-4b68-b5c3-e7334b6f0e5c,Ancona,usa,cl,7,0,0,7,7,1,696,3000,7
+2a17607a-86d7-4b68-b5c3-e7334b6f0e5c,Ancona,usa,cl,13,0,0,13,13,1,696,3000,13
 446c2de5-935d-4976-8e48-2f44d7f48fbb,Anniston,greece,cl,3,0,2,1,1,2,3775,4000,3
 3eca183c-8d35-4772-8043-d05a150e9e5a,António Enes,netherlands,cl,8,0,3,5,5,0,0,3307,8
 b91ec83f-f499-4002-80cd-d008a48acbb8,Arethusa,britain,cl,8,0,2,6,5,4,4000,3512,8
@@ -597,7 +597,7 @@ ccf3c9c8-0e46-4044-9c56-dd1f48168f27,Mikuma,britain,cv,1,0,1,0,0,0,0,9000,1
 7b2d6f8e-b9f3-4375-b1bd-efef3f689928,Mikuma,britain,cv,1,0,1,0,0,0,0,9000,1
 e51c91f8-0d61-45c4-b4e1-66bcd1b50e71,Mikuma,japan,cv,2,1,1,0,0,0,0,9000,2
 29ac538a-0c2d-4526-b8e1-a9a66a9ad0df,Mikuma,italy,cv,1,0,1,0,0,0,0,9000,1
-df2e47e2-5437-47f4-b56d-42589a65c23c,Ranger,usa,cv,38,8,0,30,6,0,0,15597,38
+df2e47e2-5437-47f4-b56d-42589a65c23c,Ranger,usa,cv,39,8,0,31,7,0,0,15597,39
 e2492f99-49d5-4d7a-8feb-ac6b1a1f71e5,Santa Elena,germany,cv,2,1,1,0,0,4,1100,13900,2
 1f15602a-1f70-4c94-85ea-5e84f09da684,Shokaku,japan,cv,15,13,0,2,0,1,4103,14550,10
 3c32061b-caf7-4c93-b7d6-23b78c8a044c,Soryu,japan,cv,6,6,0,0,0,0,0,16200,2
