@@ -41,11 +41,25 @@ Another early tester, thunderspirit2014, singled out exactly this: the base-game
 
 **Refits after the treaties.** If your battleships are already above the Washington Treaty limit, you can still refit them: a refit may add a limited amount of tonnage above the ship's present size, as the treaty itself allowed for anti-aircraft guns, torpedo bulges and deck armour. Since version 1.2.29 such a refit can also be saved. New construction keeps the treaty limit.
 
+**Battles that open at close range.** Most battles open at the game's own distance. The mod opens some campaign battles closer, as such actions were fought:
+- **Night battles** open at about 8 km (about 6 km before 1910, 12 km from 1940). Lookouts, searchlights and star shells found the enemy only a few kilometres away. Switches: F10 > Campaign AI > NightShortRange (245) and NightRangeKm (246).
+- **Ambushes** open at 10 km. An ambush is a dusk or night battle chosen by a faster side with much better scouting.
+- **AI light forces:** when the AI side has only light ships, one day battle in three opens with its nearest ship at 1.2 times its longest torpedo range (0.8 times at night). The exception is when those ships are outgunned and outranged and will withdraw at once.
+- **Carrier battles** open far, at about 50 km.
+
+The hour of the battle is chosen by the faster side, or by the side that made the contact (F10 > Campaign AI > BattleHourChoice, 163). If a day battle opened close outside these cases, please send MelonLoader\Latest.log; its [BattleHour] lines show which rule moved the ships.
+
+**Casemate guns are knocked out like turret guns.** In 187 battles from 22 players, 8.6% of casemate guns were ruined by the end of the battle, against 7.5% of secondary turret guns and 8.7% of main turret guns. In one battle out of three no casemate gun was lost, so a single battle can look as if they never go out.
+
+**Hull bars and rust.** The structure and flotation bars are shown by default. If you see black bars, untick F10 > Graphics > HideHullBars (469). The rust on the hulls is intended: ships weather at sea.
+
 ## 2. Crews, surrender and prizes
 
 - Crew experience matters much more than in the base game. A veteran crew is a different ship; a green one is a liability. Training money is well spent.
 - Green crews break off when badly damaged and surrender sooner; good crews fight on.
 - A ship that surrenders goes to the side that wins the battle. An enemy ship taken as a prize arrives in repair with a green crew and brings its design, so you can build more of the class. One of your own ships that surrendered comes back to you, damaged, when you win – a lost destroyer is not lost if the battle is won.
+
+**What a prize brings.** A prize brings its own design into your build list. Its hulls, turrets and towers are not unlocked for your own designs.
 
 ## 3. Building ships: think in classes, not in single ships
 
@@ -179,6 +193,8 @@ The trade window (F9) has two uses.
 - When your yards are full, order a prototype or a few escorts abroad. Pick a builder you trust.
 - Sell obsolete ships to minors you want as friends. Selling to a power's enemy annoys that power.
 
+**Refusing an order costs relations.** Refusing a shipbuilding order lowers the buyer's relations with you, and accepting one raises them. The order window shows both effects under "Diplomatic effect" before you choose. An alliance needs relations at the top of the scale, so a refusal can end it. To keep an ally, accept the order, or offer a lower price in the trade window (AI orders tab). A discount counts as a gift.
+
 ## 12. Custom battles: where the ships come from
 
 For every ship of a custom battle the game looks in three places, in this order:
@@ -264,6 +280,10 @@ What the 1.2.77 betas add (each with its switch in the F10 panel):
 - A design up to 8% over its displacement can still be built, as many ships of the period were completed overweight.
 - The tonnage bonus from beam and draught is held within +30% of the hull's limit, so a refit can no longer lift a hull far beyond it.
 
+**Why the torpedo button shows Off.** Crews under automatic torpedo fire hold a shot that cannot reach: a target beyond torpedo range, a target faster than the torpedo, or a small ship far off and not closing. While the shot is held, the game's button shows Off and a line above the bottom bar gives the reason. The mode you chose comes back by itself once a shot is possible. Manual shots are never held. Switch: F10 > Battle AI > TorpedoSensePlayer (38).
+
+**Routes through enemy forces.** Enemy task forces do not close the sea for move orders. A route through an enemy force is accepted and leads to a battle with that force. Minefields still block.
+
 ## 16. Economy, armies, nations and fleets (1.2.77 betas 34-78)
 
 What the later 1.2.77 betas add (each with its switch in the F10 panel).
@@ -305,6 +325,8 @@ What the later 1.2.77 betas add (each with its switch in the F10 panel).
 - The technology rank reads as your place among the great powers and the number of technologies researched.
 - Loading-screen and turn tips explain Iron Admiral's mechanics.
 - Every new switch has its number and its ON/OFF description in the in-game Help (chapters "Settings ...").
+
+**Armies.** Army movement and offensives are the game's own AI. The mod only scales army size by economy (F10 > Economy > ArmyByEconomy, 301) and supply by distance (ArmySupplyByDistance, 302).
 
 ## 17. Carrier aviation (1.2.78 betas)
 
@@ -360,6 +382,7 @@ Carrier strike waves include dive bombers where the nation flew them: the United
 
 **Switches.** F10 > Battle AI: CarrierDiveBombers (341) and CarrierFighters (342). F10 > Ship design: CarrierAirMix turns the designer buttons on or off. Pilot training and aces are described in the in-game help topic on pilots.
 
+**Slow carriers in the AI's choice.** AI nations skip historical carrier designs slower than 15 knots: F10 > Campaign AI > AiMinCarrierKnots (509). Set it to 0 for no limit.
 
 ## 18. Battle weather
 
@@ -382,6 +405,8 @@ Spring and autumn lie between. The Arctic and Antarctic seas, the south-west mon
 **Source:** U.S. Navy, *Marine Climatic Atlas of the World*, version 1.1 (1995) - volumes Europe, Mediterranean, North Pacific Ocean and South Pacific Ocean (gales = winds of 34 knots or more, share of ship observations). Where the atlas gives a range (for example 2-5 % in most of the Mediterranean and 10-15 % on the mistral routes in winter), the game uses a value inside it for the whole sea.
 
 F10 switch: *BattleClimateWeather* (on by default) - off gives the game's own weather.
+
+**Where the weather comes from.** The weather of each battle is drawn from a table by sea area and month. Winter in the North Atlantic, the Baltic, southern and polar waters, and the monsoon season give storms far more often than summer or the tropics. The log line "[Climate] battle at ..." in MelonLoader\Latest.log shows the sea area, month and weather drawn for each battle.
 
 ## 19. Gunnery: ranging and scattering
 
@@ -463,6 +488,10 @@ Every battle you fight is recorded on your PC in UserData\IronAdmiral\Replays: s
 - **Submarines.** A submarine design is not built as a ship. With F10 Campaign AI 343 Submarines on (restart needed) the game builds its own submarines in its Submarines window; F10 374 SubmarineDesignNumbers lets them take your design's numbers. With Submarines off (the default) there is no way to get a submarine; the designer says so on the submarine hull. Mines come with the later submarine work.
 - **Battleships alone are prey at night.** Battleships are slow and see little in the dark. A faster enemy with cruisers and destroyers finds them first and picks the range, and a night battle can then open at a few kilometres - an ambush, not a bug. Give every battle group a screen of light cruisers and destroyers: they scout ahead, see the enemy earlier and meet his torpedo craft before they reach your battleships.
 
+**Submarines.** Iron Admiral is built on DIP, and DIP switched submarines off. You can switch them back on at F10 > Campaign AI > Submarines (343); this needs a restart. They are still experimental, and the work to bring them back goes on beta by beta.
+
+**Port growth.** The mod has no rule of its own for natural port growth. A finished paid expansion, however, is a percentage of the capacity the game computes for the port, so an expanded port also gains more from the game's own growth.
+
 ## 22. Changes of early December 2026 (betas 795-827)
 
 **Technology rating.** The World tab shows a line such as *Advanced (2nd/8, 71 techs)*. The word compares the number of technologies your nation has researched with the other active great powers. The bracket gives your place among them, how many great powers are counted, and how many technologies you have researched. A lead of two or three technologies among nearly equal nations reads Average, not Very advanced.
@@ -540,90 +569,5 @@ The same rules apply to the AI. Every part can be switched or tuned in **F10 > E
 
 A nation with coal and the oil-firing technology for ships can build plants that turn coal into oil. In the Fuel panel the row Synthetic oil shows your capacity, the plants being built and the most your coal allows; the button Build plant starts one plant (0.25 million tons a year). A plant takes three years and costs a large sum; every ton it makes costs several times the price of imported crude, but a blockade or an embargo cannot stop it. The plants burn coal - about 1.7 tons for every ton of oil - which is added to your coal need. AI nations with a large oil deficit build plants by the same rules. Historical reference: Germany made 1.6 million tons of synthetic oil in 1938 and 5.7 million in 1943.
 
-## 26. Questions from players
+**Ships in port can still burn oil.** A ship counts as at sea by its role: Sea Control, Protect and Invade count even while the ship is in port, and In Being does not. Set ships you keep in harbour to In Being to cut the need. The same rule applies to the AI.
 
-Answers to questions players asked on Discord, Steam, Nexus and GitHub. Each answer describes the mod as it is now.
-
-### Battle
-
-**A ship at 0% structure or 0% flotation keeps fighting. Why?**
-A ship whose structure is wrecked but whose citadel is still closed stays afloat as a wreck. A ship the game would sink from flooding stays up while the water inside is below her reserve of buoyancy. Either way she is a cripple:
-- her speed is cut to half;
-- her guns hit with about 30% of their usual chance;
-- she settles by the bow or the stern.
-
-She sinks 10 minutes of battle time after she was first held, or earlier when the water passes her reserve. Switch: F10 > Battle AI > CitadelBuoyRule (453).
-
-**My torpedo setting switches back to Off.**
-Your crews are holding a shot that cannot reach: the target is beyond torpedo range, faster than the torpedo, or a small ship far away and not closing. While the shot is held, the game's button shows Off, and a line above the bottom bar gives the reason. The mode you chose comes back by itself once a shot is possible. Manual shots are never held. To turn the holding off for your own ships: F10 > Battle AI > TorpedoSensePlayer (38).
-
-**Which guns fire at aircraft?**
-- **Under 4 in:** fire at aircraft directly, always.
-- **4 to 5.5 in:** fire directly as dual-purpose guns once your navy has the high-angle director technology (campaign: the third anti-aircraft technology; custom battles: from 1930). Before that, they only join the splash barrage.
-- **Over 5.5 in:** never fire at aircraft directly. They only add to the splash barrage against low-flying torpedo planes.
-- **Light guns:** from the light automatic guns technology (campaign: the fifth anti-aircraft technology; custom battles: from 1937), every ship also has light 20-40 mm mountings that are not drawn: one per 4,000 t, at most 12.
-
-**Why is the weather so often bad?**
-The weather of each battle is drawn from a table by sea area and month. Winter in the North Atlantic, the Baltic, southern and polar waters, and the monsoon season give storms far more often than summer or the tropics. The log line "[Climate] battle at ..." in MelonLoader\Latest.log shows the sea area, month and weather drawn for each battle. If nearly every battle is stormy outside those seas, please send that log.
-
-**The enemy appeared at knife-fighting distance.**
-Most battles open at the game's own distance. The mod opens some campaign battles closer, as such actions were fought:
-- A night battle opens at about 8 km (about 6 km before 1910, 12 km from 1940). Lookouts, searchlights and star shells found the enemy only a few kilometres away. Switches: F10 > Campaign AI > NightShortRange (245) and NightRangeKm (246).
-- An ambush opens at 10 km. That is a dusk or night battle chosen by a faster side with much better scouting.
-- When the AI side has only light ships, one day battle in three opens with its nearest ship at 1.2 times its longest torpedo range (0.8 times at night), unless those ships are outgunned and outranged and will withdraw at once.
-- Battles with carriers open far, at about 50 km.
-
-Which hour the battle is fought at is chosen by the faster side, or the side that made the contact (F10 > Campaign AI > BattleHourChoice, 163). If a day battle opened close outside these cases, send MelonLoader\Latest.log; the [BattleHour] lines show which rule moved the ships.
-
-**My casemate guns are never knocked out.**
-They are, about as often as turret guns. In 187 battles from 22 players, 8.6% of casemate guns were ruined by the end of the battle, against 7.5% of secondary turret guns and 8.7% of main turret guns. In one battle out of three no casemate gun was lost, so a single battle can give that impression.
-
-**The structure and flotation bars are black, and my ships are rusty.**
-The bars are shown by default. If you see black bars, untick F10 > Graphics > HideHullBars (469). The rust is intended: ships weather at sea.
-
-### Aircraft
-
-**How do I give my aircraft a target?**
-1. Click the squadron card in the bottom-right row. The squadron strip opens.
-2. Click an enemy ship, on the water or by its icon. Its name appears in the Target cell.
-3. Press Strike. With no enemy selected, the squadron attacks the nearest one.
-
-Return sends the squadron back to its carrier. Fighters also have CAP (a patrol over the carrier) and Escort (one button for each of your strike squadrons). An enemy you cannot see cannot be selected.
-
-**My carriers do not launch.**
-Aircraft do not take off at night, in poor visibility, or in wind above the limit of their period: about Beaufort 4 for the aircraft of the 1910s, Beaufort 6 in the 1920s, and Beaufort 7 from the 1930s. A wave held back by night or weather is tried again when conditions improve. Aircraft already in the air do not turn back when the weather gets worse.
-
-**How do I know a battleship or cruiser has a catapult aircraft? What about dive bombers?**
-See "Spotting aircraft and catapults on battleships and cruisers" and "Dive bombers" in section 17.
-
-### Campaign
-
-**Can I build submarines like in the base game?**
-Iron Admiral is built on DIP, and DIP switched submarines off. You can switch them back on at F10 > Campaign AI > Submarines (343); this needs a restart. They are still experimental, and the work to bring them back goes on beta by beta.
-
-**Are the mod's texts available in German or other languages?**
-Not yet. The mod's own texts (windows, reports, tooltips) are in English. The game itself can stay in your language.
-
-**My ally cancelled the alliance after I refused his shipbuilding order.**
-That is intended. Refusing an order lowers the buyer's relations with you, and accepting one raises them. The order window shows both effects under "Diplomatic effect" before you choose. An alliance needs relations at the top of the scale. To keep the ally, accept the order, or offer a lower price in the trade window (AI orders tab). A discount counts as a gift.
-
-**My fleet in port still burns oil.**
-A ship counts as at sea by its role: Sea Control, Protect and Invade count even while the ship is in port, and In Being does not. Set ships you keep in harbour to In Being to cut the need. The same rule applies to the AI.
-
-**An enemy task force blocks my route.**
-Enemy forces no longer close the sea. A route through an enemy force is accepted, and it leads to a battle with that force. Minefields still block.
-
-**Why does a port grow so fast?**
-The mod has no rule of its own for natural port growth. A finished paid expansion, however, is a percentage of the capacity the game computes for the port, so an expanded port also gains more from the game's own growth.
-
-**Can I control land-based aircraft separately?**
-Not yet. The Naval Aviation slider in the Finances window (0-200% of the historical upkeep) sets the strength of all naval aviation: carriers and shore-based strikes together.
-
-**My armies stand still.**
-Army movement and offensives are the game's own AI. The mod only scales army size by economy (F10 > Economy > ArmyByEconomy, 301) and supply by distance (ArmySupplyByDistance, 302).
-
-**The AI keeps ordering slow, useless carriers.**
-AI nations skip historical carrier designs slower than 15 knots: F10 > Campaign AI > AiMinCarrierKnots (509). Set it to 0 for no limit.
-
-**Do I get the parts of a captured prize?**
-No. A prize brings its own design into your build list. Its hulls, turrets and towers are not unlocked for your own designs.
