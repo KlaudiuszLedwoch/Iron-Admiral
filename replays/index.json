@@ -10696,20 +10696,6 @@
         "ver":  "1.2.78-beta.915"
     },
     {
-        "file":  "8f18c77c_1897-08_20261209_151118_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1897 Japan vs Russia - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.897"
-    },
-    {
-        "file":  "8f18c77c_1897-08_20261209_145628_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1897 Japan vs China - 8 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.897"
-    },
-    {
         "file":  "b661e3ae_1892-09_20261209_170508_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1892 China vs Japan - 2 sunk",
@@ -10717,32 +10703,11 @@
         "ver":  "1.2.78-beta.896"
     },
     {
-        "file":  "8f18c77c_1897-07_20261209_145217_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1897 China vs Japan - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.897"
-    },
-    {
-        "file":  "8f18c77c_1897-07_20261209_144501_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1897 China vs Japan - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.897"
-    },
-    {
         "file":  "b661e3ae_1892-02_20261209_164147_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1892 Japan vs China - 2 sunk",
         "date":  "2026-12-09",
         "ver":  "1.2.78-beta.896"
-    },
-    {
-        "file":  "8f18c77c_1897-07_20261209_143948_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1897 China vs Japan - 1 sunk",
-        "date":  "2026-12-09",
-        "ver":  "1.2.78-beta.897"
     },
     {
         "file":  "b661e3ae_1891-12_20261209_162230_battle.jsonl",
