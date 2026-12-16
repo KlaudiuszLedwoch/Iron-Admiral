@@ -323,6 +323,44 @@ What the later 1.2.77 betas add (each with its switch in the F10 panel).
 All of this can be switched or tuned in the F10 panel (Battle AI tab: carrier dive bombers, carrier fighters, and the time between take-offs).
 **Strike size.** A carrier sends the strike its air group and flight deck allow. A large carrier launches a large strike; there is no fixed cap per wave. A carrier you have given an order keeps it, and a carrier never closes on a distant enemy on its own.
 
+### Spotting aircraft and catapults on battleships and cruisers
+
+There is no catapult part to place in the designer. A ship carries a spotting aircraft by itself when all of these hold:
+
+- it is a battleship, battlecruiser, heavy or light cruiser;
+- it displaces at least 10,000 tons;
+- it was designed in 1922 or later;
+- in a campaign, your nation has researched **Shipboard Catapult** (Naval Aviation); in a custom battle, the battle is in 1922 or later.
+
+Smaller or older ships carry no aircraft.
+
+**How you see it.** In daylight, shortly before the main battery opens fire, the aircraft is fired off the catapult. The dispatch log reports "spotting aircraft catapulted", and the aircraft circles on your side of the target, out of reach of its anti-aircraft guns. At dusk, or when its ship sinks, it lands in the wake and is hoisted in.
+
+**What it does.** While the aircraft is up, it reports the fall of shot beyond what the ship's own control top can see. Hit chance starts to rise at about 12 km and reaches the full bonus at about 18 km: +10% with the catapult, and +25% once **Aerial Gunnery Spotting** is researched (in custom battles from 1925). There is no bonus at night or when no aircraft is up.
+
+**Switches.** F10 > Battle AI: NavalAviationSpotting (183) turns the bonus on or off; NavalAviationSpotterPlanes (185) flies the aircraft (off = the bonus without the aircraft).
+
+### Dive bombers
+
+Carrier strike waves include dive bombers where the nation flew them: the United States, Japan, Germany and Britain in the late 1930s, and the other nations from 1936 with a small share. In a campaign the period follows your newest carrier aircraft type from the Naval Aviation technologies; in a custom battle it follows the battle year.
+
+**Air group.** The shares of fighters and dive bombers follow each navy's historical air groups. For example, the US carriers of 1936 carried about half dive bombers, and Ark Royal in 1939 carried Skuas beside her Swordfish. In the carrier designer, a line of buttons lets you set the shares yourself in tenths; the rest are torpedo bombers. The setting is kept with the design. AI designs keep the historical mix.
+
+**In battle.** Dive bombers fly in high, at about 3,000 m, roll into a steep dive over the target and release at about 600 m. The bomb hits the deck or the upper works: towers, funnels, guns. Accuracy rises from about 15% in the 1920s to about 35% around 1940, and heavy flak lowers it.
+
+**The bomb.** Weight and type follow the nation and year:
+
+- early general-purpose bombs burst on the deck and wreck the upper works;
+- later semi-armour-piercing and armour-piercing bombs can go through a deck and explode inside;
+- an armoured flight deck stops most bombs, and a wooden deck lets them into the hangar;
+- hits often start fires;
+- turrets and barbettes are almost immune.
+
+**What you see.** The dispatch log lists each wave's make-up (torpedo planes, dive bombers, fighters). The battle results list dive bomber hits the same way as torpedo hits.
+
+**Switches.** F10 > Battle AI: CarrierDiveBombers (341) and CarrierFighters (342). F10 > Ship design: CarrierAirMix turns the designer buttons on or off. Pilot training and aces are described in the in-game help topic on pilots.
+
+
 ## 18. Battle weather
 
 **Weather by place and season.** A campaign battle takes its weather and wind from the sea it is fought in and the month: North Sea gales in winter, a calm Mediterranean summer, the Southern Ocean, the monsoon in the Arabian Sea and the Bay of Bengal, tropical cyclone seasons. The battle's hour can be chosen by the side with better speed and scouting (Form IA-24).
