@@ -1,0 +1,66 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CA Lippe (Lippe (Aug. 1897)) [germany]","type":"ca","nation":"germany","player":true,"tons":6500},{"id":1,"name":"CL Huazhou (Newark) [china]","type":"cl","nation":"china","player":false,"tons":3000},{"id":2,"name":"CL Jingzhou (Newark) [china]","type":"cl","nation":"china","player":false,"tons":3000}]}
+{"t":0.0,"s":[[0,-10519,3191,126,0.0,0,"a"],[1,7756,7512,200,0.0,0,"a"],[2,7922,7970,196,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for china: enemy combat tonnage 6500 t vs own 6000 t, 2 torpedo craft vs 1 targets (needed 4 per target by day)"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Huazhou (Newark) [china]: no visible capital target"}
+{"t":5.0,"s":[[0,1919,6239,126,5.8,0,"a"],[1,2426,6131,201,10.3,0,"a"],[2,2599,6600,198,8.3,0,"a"]]}
+{"t":10.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for china: enemy combat tonnage 6500 t vs own 6000 t, 2 torpedo craft vs 1 targets (needed 3 per target at night) - short of the full strength: delaying attack with at least one craft per target "}
+{"t":10.0,"s":[[0,1959,6210,126,6.0,0,"a"],[1,2394,6051,202,10.4,0,"a"],[2,2577,6535,201,8.3,0,"a"]]}
+{"t":15.0,"s":[[0,1997,6182,126,5.9,0,"a"],[1,2363,5974,202,10.3,0,"a"],[2,2552,6474,202,8.2,0,"a"]],"tp":[[2264,6055,0]]}
+{"t":20.0,"s":[[0,2034,6154,126,5.7,0,"a"],[1,2333,5899,202,10.1,0,"a"],[2,2528,6413,201,8.2,0,"a"]],"tp":[[2186,6243,1],[2174,5988,0],[2086,6161,0]]}
+{"t":25.0,"s":[[0,2069,6129,126,5.3,0,"a"],[1,2304,5826,202,9.5,0,"a"],[2,2505,6350,199,8.2,0,"a"]],"tp":[[2380,6301,1],[1907,6266,0]]}
+{"t":30.1,"s":[[0,2103,6104,126,5.0,0,"a"],[1,2276,5755,201,9.3,0,"a"],[2,2486,6287,198,7.9,0,"a"]],"tp":[[1727,6373,0]]}
+{"t":35.1,"s":[[0,2134,6081,126,4.8,0,"a"],[1,2250,5685,199,9.1,0,"a"],[2,2497,6217,198,8.6,0,"a"]],"tp":[[2392,6180,0]]}
+{"t":40.0,"ev":"ai","k":"massattack","msg":"CL Huazhou (Newark) [china] (cl): massed torpedo attack - charges CA Lippe (Lippe (Aug. 1897)) [germany] from 446 m (torpedoes 670 m, night); alone it would not get through, part of the attack will"}
+{"t":40.0,"ev":"ai","k":"charge","msg":"CL Huazhou (Newark) [china]: speed check at the charge - SpeedMax(fff) 4.2, (ttt) 22.5, (tff) 5.7, (ftf) 4.2, (fft) 10.1, moving 14.6; target 9.0"}
+{"t":40.0,"ev":"ai","k":"charge","msg":"CL Huazhou (Newark) [china] (cl) charges CA Lippe (Lippe (Aug. 1897)) [germany] (ca) at 446 m, torpedo range 670 m, massed attack"}
+{"t":40.0,"ev":"ai","k":"target","msg":"CL Huazhou (Newark) [china]: sector starboard bow of CA Lippe (Lippe (Aug. 1897)) [germany] (division 1 on this target)"}
+{"t":40.1,"s":[[0,2167,6057,126,5.2,0,"a"],[1,2228,5615,196,9.0,0,"a"],[2,2522,6146,197,9.6,0,"a"]],"tp":[[2224,6077,0]]}
+{"t":45.1,"s":[[0,2209,6042,126,5.9,0,"a"],[1,2211,5544,192,8.7,0,"a"],[2,2536,6081,198,8.0,0,"a"]]}
+{"t":50.0,"ev":"ai","k":"smoke","msg":"CL Huazhou (Newark) [china]: 1 ship(s) lay a smoke screen"}
+{"t":50.1,"s":[[0,2256,6037,126,5.6,0,"a"],[1,2198,5474,189,8.9,0,"a"],[2,2563,6017,198,8.7,0,"a"]],"tp":[[2200,5846,1]]}
+{"t":55.1,"s":[[0,2298,6027,126,5.4,0,"a"],[1,2190,5407,185,8.4,0,"a"],[2,2584,5959,198,7.2,0,"a"]],"tp":[[2185,5632,1]]}
+{"t":60.1,"ev":"sunk","id":1}
+{"t":60.1,"s":[[0,2346,6029,127,6.0,0,"a"],[1,2185,5342,183,7.6,0,"x"],[2,2606,5906,198,7.2,0,"a"]],"tp":[[2170,5419,1]]}
+{"t":65.1,"s":[[0,2387,6025,127,4.8,0,"a"],[1,2182,5283,183,7.2,0,"x"],[2,2624,5855,198,6.2,0,"a"]],"tp":[[2155,5204,1]]}
+{"t":70.0,"ev":"ai","k":"charge","msg":"CL Jingzhou (Newark) [china]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":70.0,"ev":"ai","k":"massattack","msg":"CL Jingzhou (Newark) [china] (cl): massed torpedo attack - charges CA Lippe (Lippe (Aug. 1897)) [germany] from 303 m (torpedoes 670 m, night); alone it would not get through, part of the attack will"}
+{"t":70.0,"ev":"ai","k":"charge","msg":"CL Jingzhou (Newark) [china]: speed check at the charge - SpeedMax(fff) 4.1, (ttt) 22.5, (tff) 5.6, (ftf) 4.1, (fft) 10.1, moving 7.6; target 2.0"}
+{"t":70.0,"ev":"ai","k":"charge","msg":"CL Jingzhou (Newark) [china] (cl) charges CA Lippe (Lippe (Aug. 1897)) [germany] (ca) at 303 m, torpedo range 670 m, massed attack"}
+{"t":70.0,"ev":"ai","k":"target","msg":"CL Jingzhou (Newark) [china]: sector port bow of CA Lippe (Lippe (Aug. 1897)) [germany] (division 2 on this target)"}
+{"t":70.1,"s":[[0,2418,6011,127,4.0,0,"a"],[1,2179,5230,183,6.5,0,"x"],[2,2644,5808,198,6.9,0,"a"]]}
+{"t":75.1,"s":[[0,2451,6002,127,4.3,0,"a"],[1,2177,5183,183,5.8,0,"x"],[2,2664,5762,198,5.7,0,"a"]]}
+{"t":80.1,"ev":"ai","k":"smoke","msg":"CL Jingzhou (Newark) [china]: 1 ship(s) lay a smoke screen"}
+{"t":80.1,"s":[[0,2482,5997,127,3.7,0,"a"],[1,2175,5145,183,4.6,0,"x"],[2,2679,5721,198,5.4,0,"a"]]}
+{"t":85.1,"s":[[0,2509,5989,127,3.3,0,"a"],[1,2173,5116,183,3.6,0,"x"],[2,2698,5682,198,4.9,0,"a"]]}
+{"t":90.2,"s":[[0,2531,5981,127,2.8,0,"a"],[1,2172,5098,184,2.2,0,"x"],[2,2708,5652,197,3.6,0,"a"]]}
+{"t":95.2,"s":[[0,2551,5974,127,2.6,0,"a"],[1,2172,5087,184,1.3,0,"x"],[2,2721,5626,196,3.4,0,"a"]]}
+{"t":100.1,"ev":"ai","k":"charge","msg":"CL Jingzhou (Newark) [china]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":100.2,"s":[[0,2569,5968,127,2.1,0,"a"],[1,2171,5082,184,0.7,0,"x"],[2,2730,5608,195,2.2,0,"a"]]}
+{"t":105.2,"s":[[0,2583,5962,127,1.7,0,"a"],[1,2171,5079,185,0.3,0,"x"],[2,2739,5591,194,2.1,0,"a"]]}
+{"t":110.2,"s":[[0,2595,5957,127,1.6,0,"a"],[1,2171,5078,186,0.2,0,"x"],[2,2749,5579,193,2.0,0,"a"]]}
+{"t":115.2,"s":[[0,2609,5954,127,1.9,0,"a"],[1,2171,5077,187,0.1,0,"x"],[2,2763,5568,193,1.9,0,"a"]]}
+{"t":120.1,"ev":"ai","k":"withdraw","msg":"CL Jingzhou (Newark) [china] (cl): every ship badly damaged (CL Jingzhou (Newark) [china] 41%) - the division withdraws"}
+{"t":120.1,"ev":"ai","k":"withdraw","msg":"CL Jingzhou (Newark) [china]: withdrawing - badly damaged"}
+{"t":120.2,"ev":"withdraw","id":2}
+{"t":120.2,"s":[[0,2624,5954,127,1.9,0,"a"],[1,2171,5077,188,0.0,0,"x"],[2,2771,5559,192,1.5,0,"r"]]}
+{"t":125.2,"s":[[0,2639,5954,127,1.6,0,"a"],[1,2171,5077,189,0.0,0,"x"],[2,2784,5552,192,2.3,0,"r"]]}
+{"t":130.1,"ev":"ai","k":"charge","msg":"CL Jingzhou (Newark) [china] (cl): damage 0.59 over the charge limit, but it cannot get away and CA Lippe (Lippe (Aug. 1897)) [germany] is at 432 m (torpedoes 670 m) - presses the attack to fire the loaded tubes"}
+{"t":130.1,"ev":"ai","k":"charge","msg":"CL Jingzhou (Newark) [china]: group losses 100% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":130.1,"ev":"ai","k":"charge","msg":"CL Jingzhou (Newark) [china]: speed check at the charge - SpeedMax(fff) 0.9, (ttt) 22.5, (tff) 1.2, (ftf) 0.9, (fft) 10.1, moving 0.9; target 1.9"}
+{"t":130.1,"ev":"ai","k":"charge","msg":"CL Jingzhou (Newark) [china] (cl) charges CA Lippe (Lippe (Aug. 1897)) [germany] (ca) at 432 m, torpedo range 670 m, massed attack"}
+{"t":130.2,"s":[[0,2651,5949,127,1.6,0,"a"],[1,2171,5077,190,0.0,0,"x"],[2,2801,5543,192,1.9,0,"a"]]}
+{"t":135.2,"s":[[0,2665,5947,127,1.8,0,"a"],[1,2171,5077,192,0.0,0,"x"],[2,2812,5536,192,1.7,0,"a"]]}
+{"t":140.3,"s":[[0,2678,5942,127,1.6,0,"a"],[1,2171,5077,194,0.0,0,"x"],[2,2828,5532,192,2.1,0,"a"]]}
+{"t":145.3,"s":[[0,2690,5938,127,1.6,0,"a"],[1,2171,5077,196,0.0,0,"x"],[2,2846,5534,192,2.3,0,"a"]]}
+{"t":150.3,"s":[[0,2702,5934,127,1.7,0,"a"],[1,2171,5077,198,0.0,0,"x"],[2,2860,5536,192,1.5,0,"a"]]}
+{"t":155.3,"s":[[0,2717,5933,127,1.8,0,"a"],[1,2171,5077,201,0.0,0,"x"],[2,2872,5539,192,1.7,0,"a"]]}
+{"t":160.1,"ev":"ai","k":"charge","msg":"CL Jingzhou (Newark) [china]: group losses 100% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":160.3,"s":[[0,2729,5928,127,1.5,0,"a"],[1,2171,5077,203,0.0,0,"x"],[2,2886,5542,192,1.5,0,"a"]]}
+{"t":165.4,"ev":"withdraw","id":2}
+{"t":165.4,"s":[[0,2740,5922,127,1.5,0,"a"],[1,2171,5077,206,0.0,0,"x"],[2,2899,5544,192,1.8,0,"r"]]}
+{"t":170.4,"s":[[0,2755,5920,127,1.9,0,"a"],[1,2171,5077,210,0.0,0,"x"],[2,2917,5549,192,2.4,0,"a"]]}
+{"t":175.4,"s":[[0,2769,5918,127,1.6,0,"a"],[1,2171,5077,213,0.0,0,"x"],[2,2928,5552,191,0.8,0,"a"]]}
+{"t":180.4,"ev":"sunk","id":2}
+{"t":180.4,"s":[[0,2779,5911,127,1.5,0,"a"],[1,2171,5077,217,0.0,0,"x"],[2,2932,5552,191,0.0,0,"x"]]}
+{"t":185.4,"s":[[0,2792,5908,127,1.7,0,"a"],[1,2171,5077,221,0.0,0,"x"],[2,2932,5552,191,0.0,0,"x"]]}
+{"t":190.0,"ev":"end"}
