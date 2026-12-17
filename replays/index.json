@@ -1,5 +1,12 @@
 [
     {
+        "file":  "0b433c71_1900-10_20261217_171531_battle.jsonl",
+        "who":  "Anonymous tester 0b433c",
+        "title":  "1900 USA vs Britain - 1 sunk",
+        "date":  "2026-12-17",
+        "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
+    },
+    {
         "file":  "7ca66714_1900-10_20261217_100500_battle.jsonl",
         "who":  "Gronus",
         "title":  "1900 Germany vs Russia - 3 sunk",
