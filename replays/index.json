@@ -10955,25 +10955,11 @@
         "ver":  "1.2.78-beta.947"
     },
     {
-        "file":  "e3af4faf_1919-02_20261210_214149_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1919 Japan vs France - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "102120f7_1910-11_20261210_232807_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1910 Britain vs China - 16 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "e3af4faf_1919-02_20261210_214014_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1919 Japan vs France - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.932"
     },
     {
         "file":  "8e003ed1_1903-04_20261210_232850_battle.jsonl",
@@ -11229,20 +11215,6 @@
     },
     {
         "file":  "12567dc3_1911-04_20261210_215619_battle.jsonl",
-        "who":  "Anonymous tester 12567d",
-        "title":  "1911 Austria vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932 (Camera follows the submarine)"
-    },
-    {
-        "file":  "12567dc3_1911-03_20261210_214329_battle.jsonl",
-        "who":  "Anonymous tester 12567d",
-        "title":  "1911 Austria vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932 (Camera follows the submarine)"
-    },
-    {
-        "file":  "12567dc3_1911-02_20261210_213814_battle.jsonl",
         "who":  "Anonymous tester 12567d",
         "title":  "1911 Austria vs Ottoman Empire - 1 sunk",
         "date":  "2026-12-10",
