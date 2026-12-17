@@ -10983,13 +10983,6 @@
         "ver":  "1.2.78-beta.946"
     },
     {
-        "file":  "e3af4faf_1918-08_20261210_205052_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1918 Japan vs China - 3 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "102120f7_1910-08_20261210_222645_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1910 Britain vs China - 11 sunk",
@@ -11032,23 +11025,9 @@
         "ver":  "1.2.78-beta.932"
     },
     {
-        "file":  "51ca567d_1902-12_20261210_204626_battle.jsonl",
-        "who":  "Anonymous tester 51ca56",
-        "title":  "1902 USA vs France - 3 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "7705db8d_1898-01_20261210_205847_battle.jsonl",
         "who":  "Anonymous tester 7705db",
         "title":  "1898 Germany vs Netherlands - 3 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "7705db8d_1897-10_20261210_204525_battle.jsonl",
-        "who":  "Anonymous tester 7705db",
-        "title":  "1897 Germany vs Italy - 2 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.947"
     },
@@ -11317,13 +11296,6 @@
         "title":  "1892 Germany vs Spain - 5 sunk",
         "date":  "2026-12-10",
         "ver":  "1.2.78-beta.928"
-    },
-    {
-        "file":  "12567dc3_1910-11_20261210_204758_battle.jsonl",
-        "who":  "Anonymous tester 12567d",
-        "title":  "1910 Austria vs Britain - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932 (Camera follows the submarine)"
     },
     {
         "file":  "b7976e6b_1924-09_20261211_003635_battle.jsonl",
