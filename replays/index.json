@@ -11046,13 +11046,6 @@
         "ver":  "1.2.78-beta.946"
     },
     {
-        "file":  "f5c4e446_1907-08_20261210_180520_battle.jsonl",
-        "who":  "Anonymous tester f5c4e4",
-        "title":  "1907 Britain vs China - 5 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
         "file":  "987b09b0_1904-09_20261210_180856_battle.jsonl",
         "who":  "Anonymous tester 987b09",
         "title":  "1904 France vs Italy - 1 sunk",
@@ -11060,39 +11053,11 @@
         "ver":  "1.2.78-beta.946"
     },
     {
-        "file":  "987b09b0_1904-09_20261210_175602_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1904 France vs Italy - 9 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.946"
-    },
-    {
-        "file":  "2fd97fe9_1896-09_20261210_175116_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1896 USA vs Germany - 12 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
         "file":  "74ff0780_1899-02_20261211_004655_battle.jsonl",
         "who":  "Anonymous tester 74ff07",
         "title":  "1899 Germany vs USA - 5 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.942"
-    },
-    {
-        "file":  "987b09b0_1904-08_20261210_175001_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1904 France vs Italy - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.946"
-    },
-    {
-        "file":  "987b09b0_1904-08_20261210_174744_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1904 France vs Italy - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.946"
     },
     {
         "file":  "7ca66714_1899-10_20261211_002838_battle.jsonl",
@@ -11315,13 +11280,6 @@
         "file":  "0223e177_1914-01_20261210_181725_battle.jsonl",
         "who":  "Anonymous tester 0223e1",
         "title":  "1914 Portugal vs Spain - 2 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
-        "file":  "0223e177_1913-12_20261210_180243_battle.jsonl",
-        "who":  "Anonymous tester 0223e1",
-        "title":  "1913 Portugal vs Netherlands - 1 sunk",
         "date":  "2026-12-10",
         "ver":  "1.2.78-beta.932"
     },
