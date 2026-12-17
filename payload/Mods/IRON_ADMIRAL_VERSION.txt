@@ -1,4 +1,4 @@
-1.2.78-beta.1020
-DIP_GG_Fixes 1.11.2293
-2026-12-17 00:48
-Design check tool
+1.2.78-beta.1021
+DIP_GG_Fixes 1.11.2294
+2026-12-17 09:16
+Naval treaty totals and clear messages
