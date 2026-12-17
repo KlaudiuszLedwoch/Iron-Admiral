@@ -11018,13 +11018,6 @@
         "ver":  "1.2.78-beta.947"
     },
     {
-        "file":  "51ca567d_1903-04_20261210_210845_battle.jsonl",
-        "who":  "Anonymous tester 51ca56",
-        "title":  "1903 France vs USA - 3 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "4f8adc2b_1893-09_20261211_022558_battle.jsonl",
         "who":  "Anonymous tester 4f8adc",
         "title":  "1893 Austria vs Russia - 1 sunk",
@@ -11200,13 +11193,6 @@
         "ver":  "1.2.78-beta.932 (Camera follows the submarine)"
     },
     {
-        "file":  "5b32118e_1942-12_20261210_210825_battle.jsonl",
-        "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
-        "title":  "1942 Germany vs China - 3 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.942 (More submarine classes)"
-    },
-    {
         "file":  "12567dc3_1911-04_20261210_220319_battle.jsonl",
         "who":  "Anonymous tester 12567d",
         "title":  "1911 Austria vs Ottoman Empire - 1 sunk",
@@ -11252,13 +11238,6 @@
         "file":  "12567dc3_1910-12_20261210_211835_battle.jsonl",
         "who":  "Anonymous tester 12567d",
         "title":  "1910 Austria vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932 (Camera follows the submarine)"
-    },
-    {
-        "file":  "12567dc3_1910-11_20261210_210740_battle.jsonl",
-        "who":  "Anonymous tester 12567d",
-        "title":  "1910 Austria vs Ottoman Empire - 2 sunk",
         "date":  "2026-12-10",
         "ver":  "1.2.78-beta.932 (Camera follows the submarine)"
     },
