@@ -1,0 +1,21 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"TB Kasasagi (Sep. 1894) T-24 (Kasasagi (Sep. 1894)) [france]","type":"tb","nation":"france","player":false,"tons":174},{"id":1,"name":"TB Tsubame (Kasasagi (Aug. 1898)) [japan]","type":"tb","nation":"japan","player":true,"tons":175}]}
+{"t":0.0,"s":[[0,3048,-2416,44,0.0,0,"a"],[1,-7033,1447,85,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"target","msg":"TB Kasasagi (Sep. 1894) T-24 (Kasasagi (Sep. 1894)) [france]: no visible capital target"}
+{"t":5.0,"s":[[0,-5892,1117,42,15.1,0,"a"],[1,-6913,1456,87,19.2,0,"a"]]}
+{"t":10.0,"s":[[0,-5815,1212,36,14.7,0,"a"],[1,-6758,1455,94,18.8,0,"a"]]}
+{"t":13.4,"ev":"ai","k":"target","msg":"player order: TB Tsubame (Kasasagi (Aug. 1898)) [japan] all guns fire at TB Kasasagi (Sep. 1894) T-24 (Kasasagi (Sep. 1894)) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":13.6,"ev":"ai","k":"target","msg":"[SideCheck] TR Yashima (Kuzu) [japan] enemies (102 mm): the game's own target TB Kasasagi (Sep. 1894) T-24 (Kasasagi (Sep. 1894)) [france] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] TR Kuzu (Kuzu) [japan] enemies (102 mm): the game's own target TB Kasasagi (Sep. 1894) T-24 (Kasasagi (Sep. 1894)) [france] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":14.1,"ev":"ai","k":"target","msg":"[SideCheck] TB Kasasagi (Sep. 1894) T-24 (Kasasagi (Sep. 1894)) [france] enemies (76 mm): the game's own target TB Tsubame (Kasasagi (Aug. 1898)) [japan] is on her port - OPPOSITE (so far 0 match, 3 opposite)"}
+{"t":15.0,"s":[[0,-5753,1313,27,14.5,0,"a"],[1,-6608,1429,105,18.5,0,"a"]]}
+{"t":20.0,"s":[[0,-5707,1426,18,15.1,0,"a"],[1,-6469,1372,119,18.4,0,"a"]]}
+{"t":25.0,"s":[[0,-5681,1547,7,15.0,0,"a"],[1,-6349,1283,134,18.3,0,"a"]],"tp":[[-6330,1399,1],[-5775,1391,0],[-6321,1425,1],[-5788,1388,0],[-6312,1437,1]]}
+{"t":30.0,"s":[[0,-5676,1670,358,15.3,0,"a"],[1,-6257,1168,148,17.9,0,"a"]],"tp":[[-5769,1372,0],[-6170,1561,1],[-5918,1245,0],[-6162,1580,1],[-5930,1244,0],[-6153,1595,1]]}
+{"t":35.0,"s":[[0,-5686,1796,354,15.5,0,"a"],[1,-6197,1038,163,17.4,0,"a"]],"tp":[[-5845,1183,0],[-6011,1723,1],[-6060,1099,0],[-6005,1733,1],[-6072,1101,0],[-5996,1752,1]]}
+{"t":40.0,"s":[[0,-5702,1922,353,15.5,0,"a"],[1,-6171,899,176,17.3,0,"a"]],"tp":[[-5920,995,0],[-5852,1884,1],[-6202,954,0],[-5847,1887,1],[-6214,959,0],[-5838,1910,1]]}
+{"t":45.0,"ev":"sunk","id":0}
+{"t":45.0,"s":[[0,-5715,2048,355,15.7,0,"x"],[1,-6172,758,184,17.2,0,"a"]],"tp":[[-5995,807,0],[-6345,808,0],[-6356,816,0]]}
+{"t":45.7,"ev":"ai","k":"target","msg":"player order: TB Tsubame (Kasasagi (Aug. 1898)) [japan] - TB Kasasagi (Sep. 1894) T-24 (Kasasagi (Sep. 1894)) [france] is out of the fight, the mod picks targets again"}
+{"t":50.0,"s":[[0,-5726,2171,355,15.0,0,"x"],[1,-6186,617,187,17.3,0,"a"]]}
+{"t":55.0,"s":[[0,-5736,2287,355,14.3,0,"x"],[1,-6205,476,187,17.6,0,"a"]]}
+{"t":55.5,"ev":"end"}
