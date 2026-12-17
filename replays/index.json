@@ -11018,13 +11018,6 @@
         "ver":  "1.2.78-beta.932 (Camera follows the submarine)"
     },
     {
-        "file":  "73d903e0_1915-01_20261210_133457_battle.jsonl",
-        "who":  "Anonymous tester 73d903",
-        "title":  "1915 France vs Germany - 13 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "5b32118e_1942-12_20261210_210102_battle.jsonl",
         "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
         "title":  "1942 Germany vs France - 2 sunk",
@@ -11287,13 +11280,6 @@
         "file":  "c83abdc1_1893-08_20261210_133958_battle.jsonl",
         "who":  "Anonymous tester c83abd",
         "title":  "1893 France vs Japan - 3 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.934"
-    },
-    {
-        "file":  "c83abdc1_1893-07_20261210_133236_battle.jsonl",
-        "who":  "Anonymous tester c83abd",
-        "title":  "1893 Japan vs France - 1 sunk",
         "date":  "2026-12-10",
         "ver":  "1.2.78-beta.934"
     },
