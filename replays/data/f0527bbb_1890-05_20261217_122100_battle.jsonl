@@ -1,0 +1,566 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Shark Reef (Puma) [antilles]","type":"cl","nation":"antilles","player":true,"tons":1200},{"id":1,"name":"CL Luna de Sangre (Puma) [antilles]","type":"cl","nation":"antilles","player":true,"tons":1200},{"id":2,"name":"CL Isla del Tesoro (Puma) [antilles]","type":"cl","nation":"antilles","player":true,"tons":1200},{"id":3,"name":"CL Dead Man's Cay (Puma) [antilles]","type":"cl","nation":"antilles","player":true,"tons":1200},{"id":4,"name":"BB Hanse (Hanse) [confederacy]","type":"bb","nation":"confederacy","player":false,"tons":3673},{"id":5,"name":"CL San Bernard (Curacoa) [confederacy]","type":"cl","nation":"confederacy","player":false,"tons":1200}]}
+{"t":0.0,"s":[[0,-3048,846,89,0.0,0,"a"],[1,-3511,841,91,0.0,0,"a"],[2,-4437,849,88,0.0,0,"a"],[3,-3974,851,90,0.0,0,"a"],[4,982,1637,251,0.0,0,"a"],[5,987,2128,246,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"target","msg":"BB Hanse (Hanse) [confederacy]: no visible capital target"}
+{"t":1.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Luna de Sangre (Puma) [antilles] enemies (178 mm): the game's own target BB Hanse (Hanse) [confederacy] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Shark Reef (Puma) [antilles] enemies (178 mm): the game's own target BB Hanse (Hanse) [confederacy] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] CL San Bernard (Curacoa) [confederacy] enemies (178 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 1 match, 2 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Dead Man's Cay (Puma) [antilles] enemies (178 mm): the game's own target BB Hanse (Hanse) [confederacy] is on her port - OPPOSITE (so far 1 match, 3 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemies (152 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 2 match, 3 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemies (229 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 3 match, 3 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemies (152 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 4 match, 3 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Isla del Tesoro (Puma) [antilles] enemies (178 mm): the game's own target BB Hanse (Hanse) [confederacy] is on her port - OPPOSITE (so far 4 match, 4 opposite)"}
+{"t":5.0,"s":[[0,-3005,847,89,7.1,0,"a"],[1,-3472,840,90,5.4,0,"a"],[2,-4399,850,89,4.5,0,"a"],[3,-3936,851,91,4.6,0,"a"],[4,953,1626,250,3.9,0,"a"],[5,932,2104,247,8.1,0,"a"]]}
+{"t":10.0,"s":[[0,-2911,848,89,12.1,0,"a"],[1,-3397,841,89,9.7,0,"a"],[2,-4351,850,90,6.2,0,"a"],[3,-3876,850,91,7.7,0,"a"],[4,919,1613,248,4.5,0,"a"],[5,843,2067,247,12.2,0,"a"]]}
+{"t":15.0,"s":[[0,-2813,849,89,12.6,0,"a"],[1,-3318,843,89,10.1,0,"a"],[2,-4301,850,90,6.4,0,"a"],[3,-3814,848,91,8.0,0,"a"],[4,884,1598,245,4.9,0,"a"],[5,752,2028,246,12.8,0,"a"]]}
+{"t":16.0,"ev":"ai","k":"target","msg":"BB Hanse (Hanse) [confederacy]: no visible capital target"}
+{"t":20.0,"s":[[0,-2718,850,89,11.4,0,"a"],[1,-3243,844,89,9.1,0,"a"],[2,-4250,850,90,6.3,0,"a"],[3,-3750,848,91,7.8,0,"a"],[4,848,1581,244,4.9,0,"a"],[5,664,1988,245,11.7,0,"a"]]}
+{"t":25.0,"s":[[0,-2628,851,89,10.9,0,"a"],[1,-3170,844,89,8.7,0,"a"],[2,-4197,850,90,6.6,0,"a"],[3,-3683,847,89,8.2,0,"a"],[4,810,1563,245,5.2,0,"a"],[5,579,1949,246,11.3,0,"a"]]}
+{"t":25.9,"ev":"ai","k":"target","msg":"CL Shark Reef (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [1 changes]"}
+{"t":25.9,"ev":"ai","k":"target","msg":"CL Shark Reef (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [2 changes]"}
+{"t":25.9,"ev":"ai","k":"target","msg":"CL Shark Reef (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [3 changes]"}
+{"t":25.9,"ev":"ai","k":"target","msg":"CL Shark Reef (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [4 changes]"}
+{"t":25.9,"ev":"ai","k":"target","msg":"[SideCheck] CL San Bernard (Curacoa) [confederacy] enemies (178 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 5 match, 4 opposite)"}
+{"t":26.6,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemies (102 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 6 match, 4 opposite)"}
+{"t":26.6,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemies (152 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 7 match, 4 opposite)"}
+{"t":26.6,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemies (229 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 8 match, 4 opposite)"}
+{"t":26.6,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemies (152 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 9 match, 4 opposite)"}
+{"t":30.0,"s":[[0,-2542,852,90,10.2,0,"a"],[1,-3102,845,89,8.1,0,"a"],[2,-4145,849,90,6.1,0,"a"],[3,-3619,850,86,7.6,0,"a"],[4,768,1543,245,5.7,0,"a"],[5,498,1913,246,10.6,0,"a"]]}
+{"t":31.9,"ev":"ai","k":"target","msg":"CL Luna de Sangre (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [5 changes]"}
+{"t":31.9,"ev":"ai","k":"target","msg":"CL Luna de Sangre (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [6 changes]"}
+{"t":31.9,"ev":"ai","k":"target","msg":"CL Luna de Sangre (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [7 changes]"}
+{"t":31.9,"ev":"ai","k":"target","msg":"CL Luna de Sangre (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [8 changes]"}
+{"t":35.0,"s":[[0,-2460,852,91,10.0,0,"a"],[1,-3036,846,89,8.0,0,"a"],[2,-4095,849,90,6.1,0,"a"],[3,-3557,855,84,7.7,0,"a"],[4,726,1523,244,5.7,0,"a"],[5,418,1878,246,10.6,0,"a"]]}
+{"t":40.0,"s":[[0,-2380,850,91,9.4,0,"a"],[1,-2972,847,90,7.5,0,"a"],[2,-4045,850,89,6.0,0,"a"],[3,-3494,864,81,7.5,0,"a"],[4,686,1502,241,5.3,0,"a"],[5,342,1842,244,10.0,0,"a"]]}
+{"t":45.0,"s":[[0,-2303,848,92,9.5,0,"a"],[1,-2911,847,90,7.6,0,"a"],[2,-3994,851,88,6.3,0,"a"],[3,-3432,875,79,7.9,0,"a"],[4,649,1480,239,5.3,0,"a"],[5,269,1804,241,10.2,0,"a"]]}
+{"t":45.4,"ev":"ai","k":"target","msg":"CL Dead Man's Cay (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [9 changes]"}
+{"t":45.4,"ev":"ai","k":"target","msg":"CL Dead Man's Cay (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [10 changes]"}
+{"t":45.4,"ev":"ai","k":"target","msg":"CL Dead Man's Cay (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [11 changes]"}
+{"t":45.4,"ev":"ai","k":"target","msg":"CL Dead Man's Cay (Puma) [antilles] secondary guns (76 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [12 changes]"}
+{"t":50.0,"s":[[0,-2228,846,92,9.2,0,"a"],[1,-2850,847,90,7.4,0,"a"],[2,-3943,853,87,6.3,0,"a"],[3,-3369,888,77,7.8,0,"a"],[4,614,1458,236,5.1,0,"a"],[5,198,1763,238,9.9,0,"a"]]}
+{"t":53.7,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] all guns fire at CL San Bernard (Curacoa) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":53.7,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] all guns fire at CL San Bernard (Curacoa) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":55.1,"s":[[0,-2156,844,92,8.3,0,"a"],[1,-2793,847,90,6.7,0,"a"],[2,-3891,857,86,6.1,0,"a"],[3,-3307,904,75,7.7,0,"a"],[4,581,1435,234,4.7,0,"a"],[5,133,1720,234,9.1,0,"a"]]}
+{"t":60.1,"s":[[0,-2085,842,92,8.6,0,"a"],[1,-2736,847,90,6.9,0,"a"],[2,-3839,861,85,6.4,0,"a"],[3,-3243,921,74,8.0,0,"a"],[4,549,1411,231,4.8,0,"a"],[5,74,1675,231,8.9,0,"a"]]}
+{"t":64.6,"ev":"ai","k":"target","msg":"[SideCheck] CL San Bernard (Curacoa) [confederacy] enemies (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 10 match, 4 opposite)"}
+{"t":64.6,"ev":"ai","k":"target","msg":"[SideCheck] CL San Bernard (Curacoa) [confederacy] enemies (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 11 match, 4 opposite)"}
+{"t":64.7,"ev":"ai","k":"target","msg":"CL Shark Reef (Puma) [antilles] secondary guns (51 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [13 changes]"}
+{"t":64.7,"ev":"ai","k":"target","msg":"CL Shark Reef (Puma) [antilles] secondary guns (51 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [14 changes]"}
+{"t":65.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemies (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 12 match, 4 opposite)"}
+{"t":65.1,"s":[[0,-2014,839,92,8.6,0,"a"],[1,-2680,846,91,6.9,0,"a"],[2,-3787,866,84,6.4,0,"a"],[3,-3181,941,72,8.1,0,"a"],[4,519,1385,229,4.9,0,"a"],[5,20,1628,228,8.7,0,"a"]]}
+{"t":70.1,"s":[[0,-1944,836,92,8.6,0,"a"],[1,-2623,846,91,6.9,0,"a"],[2,-3734,872,82,6.4,0,"a"],[3,-3118,962,70,8.0,0,"a"],[4,490,1359,226,4.8,0,"a"],[5,-33,1579,226,9.0,0,"a"]]}
+{"t":71.9,"ev":"ai","k":"target","msg":"CL Luna de Sangre (Puma) [antilles] secondary guns (51 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [15 changes]"}
+{"t":71.9,"ev":"ai","k":"target","msg":"CL Luna de Sangre (Puma) [antilles] secondary guns (51 mm): target CL San Bernard (Curacoa) [confederacy] (cl, dmg 0.00) instead of none [16 changes]"}
+{"t":75.1,"s":[[0,-1875,833,93,8.4,0,"a"],[1,-2568,845,91,6.8,0,"a"],[2,-3683,880,81,6.4,0,"a"],[3,-3058,985,68,8.0,0,"a"],[4,462,1331,224,4.9,0,"a"],[5,-88,1526,227,9.5,0,"a"]]}
+{"t":77.5,"ev":"ai","k":"target","msg":"player order: CL Shark Reef (Puma) [antilles] all guns fire at CL San Bernard (Curacoa) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":77.5,"ev":"ai","k":"target","msg":"player order: CL Luna de Sangre (Puma) [antilles] all guns fire at CL San Bernard (Curacoa) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":80.1,"s":[[0,-1811,828,97,7.5,0,"a"],[1,-2517,844,91,6.0,0,"a"],[2,-3632,888,80,6.3,0,"a"],[3,-2998,1010,67,7.8,0,"a"],[4,435,1302,221,4.7,0,"a"],[5,-143,1476,228,9.1,0,"a"]]}
+{"t":85.1,"s":[[0,-1752,819,101,7.4,0,"a"],[1,-2468,843,92,5.9,0,"a"],[2,-3580,898,79,6.5,0,"a"],[3,-2938,1036,65,8.2,0,"a"],[4,410,1272,219,4.9,0,"a"],[5,-200,1424,228,9.5,0,"a"]]}
+{"t":90.1,"s":[[0,-1694,806,105,7.1,0,"a"],[1,-2421,842,92,5.7,0,"a"],[2,-3528,909,77,6.4,0,"a"],[3,-2878,1065,64,8.0,0,"a"],[4,386,1240,216,4.7,0,"a"],[5,-256,1372,226,9.2,0,"a"]]}
+{"t":95.1,"s":[[0,-1638,788,109,7.2,0,"a"],[1,-2374,839,93,5.8,0,"a"],[2,-3476,921,76,6.5,0,"a"],[3,-2818,1095,63,8.2,0,"a"],[4,364,1208,214,4.8,0,"a"],[5,-309,1318,223,9.1,0,"a"]]}
+{"t":100.1,"s":[[0,-1581,767,112,7.4,0,"a"],[1,-2326,836,94,5.9,0,"a"],[2,-3424,935,75,6.6,0,"a"],[3,-2759,1127,61,8.2,0,"a"],[4,344,1177,210,4.3,0,"a"],[5,-356,1263,218,8.6,0,"a"]]}
+{"t":105.2,"s":[[0,-1525,742,115,7.5,0,"a"],[1,-2277,832,96,6.0,0,"a"],[2,-3372,950,74,6.6,0,"a"],[3,-2700,1160,60,8.2,0,"a"],[4,329,1148,205,3.9,0,"a"],[5,-394,1207,211,8.1,0,"a"]]}
+{"t":110.2,"s":[[0,-1469,715,118,7.5,0,"a"],[1,-2228,827,97,6.0,0,"a"],[2,-3320,966,72,6.5,0,"a"],[3,-2641,1194,59,8.1,0,"a"],[4,318,1120,198,3.6,0,"a"],[5,-424,1149,203,7.8,0,"a"]]}
+{"t":112.5,"ev":"ai","k":"target","msg":"BB Hanse (Hanse) [confederacy]: no visible capital target"}
+{"t":115.2,"s":[[0,-1415,684,120,7.7,0,"a"],[1,-2178,820,99,6.2,0,"a"],[2,-3269,983,71,6.7,0,"a"],[3,-2583,1229,59,8.3,0,"a"],[4,310,1091,192,3.5,0,"a"],[5,-444,1088,194,7.8,0,"a"]]}
+{"t":120.2,"s":[[0,-1359,651,122,8.0,0,"a"],[1,-2127,811,100,6.4,0,"a"],[2,-3217,1001,70,6.7,0,"a"],[3,-2525,1265,58,8.4,0,"a"],[4,306,1063,186,3.5,0,"a"],[5,-454,1027,186,7.4,0,"a"]]}
+{"t":124.7,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemies (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - matches (so far 13 match, 4 opposite)"}
+{"t":125.2,"s":[[0,-1302,615,122,8.5,0,"a"],[1,-2074,801,102,6.8,0,"a"],[2,-3166,1020,69,6.8,0,"a"],[3,-2467,1302,57,8.5,0,"a"],[4,304,1035,180,3.6,0,"a"],[5,-456,970,178,6.9,0,"a"]]}
+{"t":129.5,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] all guns fire at TR Texas Ranger (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":129.5,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] all guns fire at TR Texas Ranger (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":129.5,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] - TR Texas Ranger (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":130.2,"s":[[0,-1244,578,122,8.4,0,"a"],[1,-2020,788,104,6.7,0,"a"],[2,-3114,1040,68,6.8,0,"a"],[3,-2409,1339,57,8.5,0,"a"],[4,305,1006,174,3.5,0,"a"],[5,-450,917,170,6.5,0,"a"]]}
+{"t":131.4,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] - TR Texas Ranger (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":135.2,"s":[[0,-1187,542,123,8.2,0,"a"],[1,-1968,775,105,6.6,0,"a"],[2,-3063,1062,67,6.8,0,"a"],[3,-2351,1378,56,8.5,0,"a"],[4,310,977,169,3.6,0,"a"],[5,-438,865,163,6.4,0,"a"]]}
+{"t":140.2,"s":[[0,-1131,506,123,8.0,0,"a"],[1,-1916,760,107,6.4,0,"a"],[2,-3014,1083,66,6.4,0,"a"],[3,-2296,1416,54,8.0,0,"a"],[4,317,947,163,3.7,0,"a"],[5,-419,816,156,6.5,0,"a"]]}
+{"t":145.2,"s":[[0,-1076,470,123,7.9,0,"a"],[1,-1866,745,108,6.3,0,"a"],[2,-2968,1104,65,6.0,0,"a"],[3,-2246,1454,51,7.5,0,"a"],[4,327,918,158,3.8,0,"a"],[5,-394,766,150,6.8,0,"a"]]}
+{"t":150.3,"s":[[0,-1022,435,123,7.8,0,"a"],[1,-1818,728,109,6.2,0,"a"],[2,-2923,1126,64,6.1,0,"a"],[3,-2198,1494,49,7.6,0,"a"],[4,340,890,153,3.9,0,"a"],[5,-363,719,145,7.1,0,"a"]]}
+{"t":155.3,"s":[[0,-969,401,123,7.6,0,"a"],[1,-1770,712,110,6.1,0,"a"],[2,-2878,1148,63,6.2,0,"a"],[3,-2151,1536,46,7.7,0,"a"],[4,356,862,148,3.9,0,"a"],[5,-327,672,139,7.3,0,"a"]]}
+{"t":160.3,"s":[[0,-918,367,123,7.4,0,"a"],[1,-1724,694,111,5.9,0,"a"],[2,-2833,1172,62,6.4,0,"a"],[3,-2106,1581,44,8.0,0,"a"],[4,374,835,143,4.1,0,"a"],[5,-286,628,135,7.6,0,"a"]]}
+{"t":165.3,"s":[[0,-870,336,123,7.0,0,"a"],[1,-1681,677,112,5.6,0,"a"],[2,-2787,1197,61,6.3,0,"a"],[3,-2062,1628,42,7.9,0,"a"],[4,395,809,139,4.1,0,"a"],[5,-240,585,131,7.7,0,"a"]]}
+{"t":170.3,"s":[[0,-824,305,124,6.6,0,"a"],[1,-1640,661,113,5.3,0,"a"],[2,-2742,1223,59,6.3,0,"a"],[3,-2018,1677,41,7.8,0,"a"],[4,419,784,135,4.1,0,"a"],[5,-190,545,127,7.8,0,"a"]]}
+{"t":175.3,"s":[[0,-779,273,126,6.7,0,"a"],[1,-1600,644,113,5.4,0,"a"],[2,-2697,1250,58,6.4,0,"a"],[3,-1976,1727,39,8.0,0,"a"],[4,444,760,131,4.3,0,"a"],[5,-135,507,124,8.1,0,"a"]]}
+{"t":176.0,"ev":"ai","k":"target","msg":"CL San Bernard (Curacoa) [confederacy] secondary guns (51 mm): target CL Dead Man's Cay (Puma) [antilles] (cl, dmg 0.00) instead of CL Shark Reef (Puma) [antilles] [17 changes]"}
+{"t":176.0,"ev":"ai","k":"target","msg":"CL San Bernard (Curacoa) [confederacy] secondary guns (51 mm): target CL Dead Man's Cay (Puma) [antilles] (cl, dmg 0.00) instead of CL Shark Reef (Puma) [antilles] [18 changes]"}
+{"t":180.3,"s":[[0,-734,241,127,6.8,0,"a"],[1,-1559,626,114,5.4,0,"a"],[2,-2653,1279,57,6.5,0,"a"],[3,-1935,1779,38,8.1,0,"a"],[4,472,738,127,4.3,0,"a"],[5,-78,471,121,8.3,0,"a"]]}
+{"t":185.3,"s":[[0,-690,207,127,6.8,0,"a"],[1,-1519,608,115,5.4,0,"a"],[2,-2608,1308,55,6.5,0,"a"],[3,-1895,1832,37,8.2,0,"a"],[4,501,717,124,4.4,0,"a"],[5,-18,438,118,8.5,0,"a"]]}
+{"t":190.3,"s":[[0,-646,173,128,7.8,0,"a"],[1,-1478,589,115,6.2,0,"a"],[2,-2563,1340,54,7.8,0,"a"],[3,-1854,1888,36,9.7,0,"a"],[4,532,698,120,5.1,0,"a"],[5,44,406,116,9.7,0,"a"]]}
+{"t":195.2,"ev":"ai","k":"target","msg":"BB Hanse (Hanse) [confederacy] secondary guns (102 mm): target CL Dead Man's Cay (Puma) [antilles] (cl, dmg 0.00) instead of CL Shark Reef (Puma) [antilles] [19 changes]"}
+{"t":195.2,"ev":"ai","k":"target","msg":"BB Hanse (Hanse) [confederacy] secondary guns (152 mm): target CL Dead Man's Cay (Puma) [antilles] (cl, dmg 0.00) instead of CL Shark Reef (Puma) [antilles] [20 changes]"}
+{"t":195.4,"s":[[0,-601,138,129,6.9,0,"a"],[1,-1437,569,116,5.5,0,"a"],[2,-2520,1373,53,6.6,0,"a"],[3,-1813,1942,37,8.2,0,"a"],[4,565,680,117,4.5,0,"a"],[5,109,376,114,8.7,0,"a"]]}
+{"t":197.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 5 opposite)"}
+{"t":197.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 6 opposite)"}
+{"t":199.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 7 opposite)"}
+{"t":199.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 8 opposite)"}
+{"t":200.4,"s":[[0,-557,102,129,7.0,0,"a"],[1,-1396,548,117,5.8,0,"a"],[2,-2477,1406,52,6.6,0,"a"],[3,-1771,1995,38,8.3,0,"a"],[4,599,664,114,4.6,0,"a"],[5,175,349,112,8.8,0,"a"]]}
+{"t":201.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 9 opposite)"}
+{"t":201.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 10 opposite)"}
+{"t":203.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 11 opposite)"}
+{"t":203.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 12 opposite)"}
+{"t":204.9,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 13 opposite)"}
+{"t":204.9,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 14 opposite)"}
+{"t":205.4,"s":[[0,-514,67,128,6.6,0,"a"],[1,-1354,527,117,5.5,0,"a"],[2,-2434,1440,51,6.6,0,"a"],[3,-1729,2049,39,8.3,0,"a"],[4,634,650,111,4.6,0,"a"],[5,243,323,110,8.9,0,"a"]]}
+{"t":206.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 15 opposite)"}
+{"t":206.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 16 opposite)"}
+{"t":208.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 17 opposite)"}
+{"t":208.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 18 opposite)"}
+{"t":210.4,"s":[[0,-471,33,127,6.7,0,"a"],[1,-1316,507,118,5.4,0,"a"],[2,-2392,1475,50,6.7,0,"a"],[3,-1685,2101,40,8.3,0,"a"],[4,670,637,108,4.7,0,"a"],[5,313,298,109,9.0,0,"a"]]}
+{"t":211.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 19 opposite)"}
+{"t":211.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 20 opposite)"}
+{"t":213.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 21 opposite)"}
+{"t":213.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 22 opposite)"}
+{"t":215.3,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 23 opposite)"}
+{"t":215.3,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 24 opposite)"}
+{"t":215.4,"s":[[0,-426,1,126,6.7,0,"a"],[1,-1275,485,119,5.8,0,"a"],[2,-2350,1511,49,6.7,0,"a"],[3,-1640,2154,41,8.4,0,"a"],[4,707,626,105,4.7,0,"a"],[5,384,275,107,9.1,0,"a"]]}
+{"t":217.3,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 25 opposite)"}
+{"t":217.3,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (76 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 26 opposite)"}
+{"t":219.5,"ev":"ai","k":"target","msg":"[SideCheck] BB Hanse (Hanse) [confederacy] enemiesLeftSide (51 mm): the game's own target CL Shark Reef (Puma) [antilles] is on her starboard - OPPOSITE (so far 13 match, 27 opposite)"}
+{"t":220.4,"s":[[0,-381,-31,125,6.8,0,"a"],[1,-1231,461,119,6.1,0,"a"],[2,-2308,1548,49,6.9,0,"a"],[3,-1595,2206,41,8.4,0,"a"],[4,745,617,102,4.8,0,"a"],[5,456,254,106,9.2,0,"a"]]}
+{"t":225.5,"s":[[0,-337,-60,122,6.2,0,"a"],[1,-1189,437,119,5.8,0,"a"],[2,-2266,1585,48,6.8,0,"a"],[3,-1549,2258,42,8.5,0,"a"],[4,784,609,100,4.8,0,"a"],[5,529,233,105,9.2,0,"a"]]}
+{"t":230.5,"s":[[0,-299,-82,117,5.3,0,"a"],[1,-1147,414,120,6.0,0,"a"],[2,-2224,1623,48,7.1,0,"a"],[3,-1502,2311,42,8.7,0,"a"],[4,823,603,97,4.9,0,"a"],[5,602,214,104,9.5,0,"a"]]}
+{"t":235.5,"s":[[0,-264,-97,109,4.4,0,"a"],[1,-1103,389,120,6.3,0,"a"],[2,-2180,1664,47,7.5,0,"a"],[3,-1455,2363,42,8.7,0,"a"],[4,862,599,95,4.9,0,"a"],[5,677,195,104,9.5,0,"a"]]}
+{"t":240.5,"s":[[0,-232,-105,99,4.1,0,"a"],[1,-1060,364,120,6.1,0,"a"],[2,-2136,1705,47,7.5,0,"a"],[3,-1408,2415,42,8.8,0,"a"],[4,902,596,93,5.0,0,"a"],[5,752,177,104,9.5,0,"a"]]}
+{"t":245.5,"s":[[0,-197,-108,91,4.4,0,"a"],[1,-1018,340,120,5.9,0,"a"],[2,-2088,1750,47,8.2,0,"a"],[3,-1360,2468,42,8.6,0,"a"],[4,942,595,90,4.9,0,"a"],[5,827,159,104,9.3,0,"a"]]}
+{"t":250.5,"s":[[0,-160,-106,83,4.5,0,"a"],[1,-976,317,119,5.8,0,"a"],[2,-2038,1797,46,8.3,0,"a"],[3,-1312,2520,42,8.6,0,"a"],[4,983,596,88,4.9,0,"a"],[5,901,140,105,9.3,0,"a"]]}
+{"t":255.5,"s":[[0,-121,-99,77,5.0,0,"a"],[1,-937,295,118,5.4,0,"a"],[2,-1986,1847,46,9.0,0,"a"],[3,-1265,2572,42,8.8,0,"a"],[4,1024,598,86,5.1,0,"a"],[5,973,121,106,9.2,0,"a"]]}
+{"t":260.6,"s":[[0,-80,-87,70,5.1,0,"a"],[1,-902,278,116,4.5,0,"a"],[2,-1935,1897,46,8.6,0,"a"],[3,-1217,2624,43,8.6,0,"a"],[4,1065,601,84,5.1,0,"a"],[5,1041,101,107,8.5,0,"a"]]}
+{"t":265.6,"s":[[0,-40,-71,65,5.2,0,"a"],[1,-871,263,115,4.2,0,"a"],[2,-1884,1947,45,8.7,0,"a"],[3,-1169,2676,43,8.5,0,"a"],[4,1107,606,83,5.0,0,"a"],[5,1106,81,108,8.1,0,"a"]]}
+{"t":270.6,"s":[[0,-1,-50,60,6.7,0,"a"],[1,-838,248,113,5.4,0,"a"],[2,-1833,1998,45,10.7,0,"a"],[3,-1121,2728,43,10.5,0,"a"],[4,1148,612,81,6.2,0,"a"],[5,1169,60,109,9.9,0,"a"]]}
+{"t":275.6,"s":[[0,38,-26,56,5.6,0,"a"],[1,-804,234,112,4.5,0,"a"],[2,-1782,2049,45,8.7,0,"a"],[3,-1073,2780,43,8.5,0,"a"],[4,1191,619,80,5.3,0,"a"],[5,1230,39,110,7.6,0,"a"]]}
+{"t":280.6,"s":[[0,76,3,52,5.9,0,"a"],[1,-769,220,110,4.7,0,"a"],[2,-1731,2101,45,9.0,0,"a"],[3,-1026,2832,43,8.8,0,"a"],[4,1236,627,80,5.8,0,"a"],[5,1286,17,112,7.3,0,"a"]]}
+{"t":285.6,"s":[[0,113,34,48,6.0,0,"a"],[1,-732,207,108,4.8,0,"a"],[2,-1682,2150,44,8.5,0,"a"],[3,-978,2884,43,8.6,0,"a"],[4,1282,635,80,5.7,0,"a"],[5,1338,-4,113,6.7,0,"a"]]}
+{"t":290.6,"s":[[0,149,68,45,6.2,0,"a"],[1,-689,194,106,5.9,0,"a"],[2,-1632,2201,44,8.8,0,"a"],[3,-930,2936,43,8.7,0,"a"],[4,1327,643,80,5.7,0,"a"],[5,1387,-26,115,6.7,0,"a"]]}
+{"t":295.7,"s":[[0,184,105,42,6.2,0,"a"],[1,-640,181,104,6.0,0,"a"],[2,-1583,2252,44,8.6,0,"a"],[3,-881,2986,46,8.4,0,"a"],[4,1373,651,81,5.5,0,"a"],[5,1436,-49,116,6.4,0,"a"]]}
+{"t":300.7,"s":[[0,217,144,40,6.2,0,"a"],[1,-594,170,101,5.6,0,"a"],[2,-1533,2304,44,8.4,0,"a"],[3,-832,3030,49,7.6,0,"a"],[4,1417,657,82,5.2,0,"a"],[5,1480,-72,118,5.7,0,"a"]]}
+{"t":305.7,"s":[[0,252,186,40,6.7,0,"a"],[1,-546,162,99,6.1,0,"a"],[2,-1486,2353,44,8.0,0,"a"],[3,-784,3070,51,7.7,0,"a"],[4,1460,663,83,5.3,0,"a"],[5,1518,-93,120,5.0,0,"a"]]}
+{"t":310.7,"s":[[0,287,227,41,6.4,0,"a"],[1,-499,156,96,5.4,0,"a"],[2,-1439,2400,44,8.1,0,"a"],[3,-734,3108,54,7.6,0,"a"],[4,1503,667,85,5.2,0,"a"],[5,1549,-112,122,4.1,0,"a"]]}
+{"t":315.7,"s":[[0,323,266,43,6.4,0,"a"],[1,-453,152,93,5.9,0,"a"],[2,-1393,2448,44,8.0,0,"a"],[3,-682,3145,56,7.7,0,"a"],[4,1546,671,86,5.2,0,"a"],[5,1577,-130,124,3.9,0,"a"]]}
+{"t":320.7,"s":[[0,360,305,45,6.5,0,"a"],[1,-405,150,90,5.7,0,"a"],[2,-1346,2495,45,7.9,0,"a"],[3,-628,3180,58,7.8,0,"a"],[4,1589,673,87,5.2,0,"a"],[5,1603,-148,126,3.9,0,"a"]]}
+{"t":325.7,"s":[[0,399,343,46,6.7,0,"a"],[1,-360,151,88,5.3,0,"a"],[2,-1300,2541,45,8.0,0,"a"],[3,-572,3214,59,8.0,0,"a"],[4,1632,675,89,5.3,0,"a"],[5,1628,-168,128,3.9,0,"a"]]}
+{"t":330.7,"s":[[0,438,381,47,6.7,0,"a"],[1,-316,154,85,5.4,0,"a"],[2,-1254,2586,46,7.7,0,"a"],[3,-515,3247,61,8.1,0,"a"],[4,1675,675,90,5.2,0,"a"],[5,1653,-188,130,3.9,0,"a"]]}
+{"t":335.7,"s":[[0,479,418,48,6.8,0,"a"],[1,-272,159,82,5.5,0,"a"],[2,-1206,2631,47,8.3,0,"a"],[3,-457,3279,62,8.3,0,"a"],[4,1718,675,91,5.4,0,"a"],[5,1677,-209,133,4.0,0,"a"]]}
+{"t":340.7,"s":[[0,521,455,49,6.7,0,"a"],[1,-229,166,79,5.3,0,"a"],[2,-1157,2676,48,7.9,0,"a"],[3,-398,3310,63,8.0,0,"a"],[4,1761,673,93,5.2,0,"a"],[5,1700,-231,135,3.8,0,"a"]]}
+{"t":345.6,"ev":"ai","k":"target","msg":"player order: CL Shark Reef (Puma) [antilles] all guns fire at BB Hanse (Hanse) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":345.6,"ev":"ai","k":"target","msg":"player order: CL Luna de Sangre (Puma) [antilles] all guns fire at BB Hanse (Hanse) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":345.9,"s":[[0,564,492,50,5.8,0,"a"],[1,-184,176,77,4.7,0,"a"],[2,-1107,2720,49,7.0,0,"a"],[3,-336,3340,64,7.1,0,"a"],[4,1805,671,94,4.5,0,"a"],[5,1723,-254,137,3.3,0,"a"]]}
+{"t":350.9,"s":[[0,607,527,51,6.8,0,"a"],[1,-141,187,74,5.5,0,"a"],[2,-1057,2764,50,8.3,0,"a"],[3,-275,3368,65,8.3,0,"a"],[4,1847,667,96,5.3,0,"a"],[5,1744,-278,139,3.9,0,"a"]]}
+{"t":355.8,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] all guns fire at TR Rapier (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":355.8,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] all guns fire at TR Rapier (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":355.9,"s":[[0,651,563,51,6.8,0,"a"],[1,-98,201,72,5.4,0,"a"],[2,-1005,2807,50,8.0,0,"a"],[3,-212,3396,66,8.2,0,"a"],[4,1890,662,97,5.2,0,"a"],[5,1765,-302,141,3.8,0,"a"]]}
+{"t":356.2,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] - TR Rapier (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":357.5,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] - TR Rapier (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":360.9,"s":[[0,695,598,52,6.9,0,"a"],[1,-55,216,70,5.6,0,"a"],[2,-953,2850,51,8.3,0,"a"],[3,-150,3423,67,8.3,0,"a"],[4,1933,657,98,5.2,0,"a"],[5,1784,-328,144,3.9,0,"a"]]}
+{"t":365.9,"s":[[0,740,633,52,7.0,0,"a"],[1,-13,232,68,5.6,0,"a"],[2,-901,2891,52,7.9,0,"a"],[3,-86,3449,68,8.4,0,"a"],[4,1975,650,100,5.2,0,"a"],[5,1802,-354,146,3.9,0,"a"]]}
+{"t":370.9,"s":[[0,786,668,52,6.7,0,"a"],[1,30,250,66,5.3,0,"a"],[2,-848,2931,53,7.8,0,"a"],[3,-23,3475,69,8.0,0,"a"],[4,2018,642,101,5.0,0,"a"],[5,1819,-380,148,3.7,0,"a"]]}
+{"t":375.9,"s":[[0,831,703,52,7.1,0,"a"],[1,71,270,64,5.7,0,"a"],[2,-795,2969,54,8.1,0,"a"],[3,42,3500,69,8.6,0,"a"],[4,2060,634,102,5.3,0,"a"],[5,1835,-407,151,3.9,0,"a"]]}
+{"t":380.9,"s":[[0,877,738,53,7.2,0,"a"],[1,112,291,62,5.7,0,"a"],[2,-741,3008,55,8.6,0,"a"],[3,108,3524,69,8.7,0,"a"],[4,2101,624,104,5.3,0,"a"],[5,1850,-435,153,3.9,0,"a"]]}
+{"t":385.9,"s":[[0,923,773,53,7.0,0,"a"],[1,153,313,61,5.6,0,"a"],[2,-684,3047,56,8.2,0,"a"],[3,173,3549,70,8.6,0,"a"],[4,2143,613,105,5.2,0,"a"],[5,1864,-463,155,3.8,0,"a"]]}
+{"t":390.9,"s":[[0,969,808,53,7.2,0,"a"],[1,193,335,60,5.7,0,"a"],[2,-629,3084,57,8.4,0,"a"],[3,239,3574,70,8.7,0,"a"],[4,2184,602,107,5.3,0,"a"],[5,1876,-492,158,3.9,0,"a"]]}
+{"t":395.9,"s":[[0,1014,843,53,7.0,0,"a"],[1,233,359,59,5.7,0,"a"],[2,-572,3120,58,8.2,0,"a"],[3,305,3598,70,8.6,0,"a"],[4,2224,589,108,5.2,0,"a"],[5,1888,-522,160,3.8,0,"a"]]}
+{"t":400.9,"s":[[0,1060,878,53,7.0,0,"a"],[1,274,383,59,5.7,0,"a"],[2,-514,3155,59,8.3,0,"a"],[3,371,3622,70,8.6,0,"a"],[4,2264,575,110,5.1,0,"a"],[5,1898,-551,163,3.8,0,"a"]]}
+{"t":405.9,"s":[[0,1106,913,53,7.0,0,"a"],[1,313,407,58,5.6,0,"a"],[2,-455,3191,60,8.4,0,"a"],[3,438,3647,70,8.6,0,"a"],[4,2303,561,111,5.1,0,"a"],[5,1906,-582,165,3.8,0,"a"]]}
+{"t":410.9,"s":[[0,1152,948,53,7.2,0,"a"],[1,353,432,58,5.9,0,"a"],[2,-399,3223,60,7.9,0,"a"],[3,504,3671,70,8.7,0,"a"],[4,2342,545,113,5.2,0,"a"],[5,1914,-612,168,3.9,0,"a"]]}
+{"t":415.9,"s":[[0,1198,983,53,6.9,0,"a"],[1,392,457,58,5.5,0,"a"],[2,-341,3255,61,8.1,0,"a"],[3,570,3695,70,8.5,0,"a"],[4,2378,528,116,4.7,0,"a"],[5,1920,-643,170,3.8,0,"a"]]}
+{"t":420.9,"s":[[0,1244,1017,53,7.0,0,"a"],[1,431,482,57,5.6,0,"a"],[2,-281,3287,62,8.3,0,"a"],[3,636,3719,70,8.6,0,"a"],[4,2412,510,121,4.7,0,"a"],[5,1925,-674,173,3.8,0,"a"]]}
+{"t":426.0,"s":[[0,1290,1052,53,7.0,0,"a"],[1,473,509,57,6.6,0,"a"],[2,-218,3320,63,8.9,0,"a"],[3,702,3743,70,8.6,0,"a"],[4,2444,489,127,4.5,0,"a"],[5,1927,-702,177,3.3,0,"a"]]}
+{"t":426.0,"ev":"ai","k":"target","msg":"player order: CL Shark Reef (Puma) [antilles] all guns fire at TR Victoria (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":426.0,"ev":"ai","k":"target","msg":"player order: CL Luna de Sangre (Puma) [antilles] all guns fire at TR Victoria (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":427.3,"ev":"ai","k":"target","msg":"player order: CL Shark Reef (Puma) [antilles] - TR Victoria (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":427.7,"ev":"ai","k":"target","msg":"player order: CL Luna de Sangre (Puma) [antilles] - TR Victoria (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":431.0,"s":[[0,1335,1086,52,6.8,0,"a"],[1,518,538,57,6.4,0,"a"],[2,-155,3352,64,8.8,0,"a"],[3,768,3767,70,8.9,0,"a"],[4,2469,467,135,4.1,0,"a"],[5,1927,-727,183,3.1,0,"a"]]}
+{"t":436.0,"s":[[0,1374,1118,49,6.0,0,"a"],[1,558,565,57,5.7,0,"a"],[2,-91,3383,64,8.7,0,"a"],[3,835,3791,70,8.5,0,"a"],[4,2489,445,143,3.4,0,"a"],[5,1925,-752,189,3.0,0,"a"]]}
+{"t":441.0,"s":[[0,1412,1152,47,6.2,0,"a"],[1,599,592,56,6.2,0,"a"],[2,-26,3414,65,8.8,0,"a"],[3,901,3815,70,8.6,0,"a"],[4,2504,421,151,3.4,0,"a"],[5,1920,-777,194,3.1,0,"a"]]}
+{"t":446.0,"s":[[0,1448,1188,44,6.2,0,"a"],[1,643,621,56,6.4,0,"a"],[2,40,3444,65,8.9,0,"a"],[3,967,3839,70,8.6,0,"a"],[4,2515,397,159,3.2,0,"a"],[5,1912,-802,200,3.2,0,"a"]]}
+{"t":451.0,"s":[[0,1481,1223,42,6.1,0,"a"],[1,684,649,56,6.2,0,"a"],[2,107,3474,66,9.0,0,"a"],[3,1034,3863,70,8.9,0,"a"],[4,2522,374,168,2.8,0,"a"],[5,1902,-827,205,3.4,0,"a"]]}
+{"t":456.0,"s":[[0,1512,1259,40,5.7,0,"a"],[1,728,680,55,6.7,0,"a"],[2,169,3502,66,8.3,0,"a"],[3,1100,3887,70,8.6,0,"a"],[4,2525,353,176,2.7,0,"a"],[5,1890,-851,210,3.3,0,"a"]]}
+{"t":461.0,"s":[[0,1541,1295,38,5.7,0,"a"],[1,773,712,54,6.8,0,"a"],[2,233,3530,67,8.7,0,"a"],[3,1166,3910,70,8.7,0,"a"],[4,2525,331,184,2.7,0,"a"],[5,1876,-874,214,3.4,0,"a"]],"tp":[[1191,3899,1]]}
+{"t":466.1,"s":[[0,1569,1332,36,5.6,0,"a"],[1,817,744,54,6.5,0,"a"],[2,298,3558,67,8.5,0,"a"],[3,1233,3934,70,8.6,0,"a"],[4,2522,309,192,2.7,0,"a"],[5,1859,-896,219,3.4,0,"a"]],"tp":[[1336,3781,1],[1353,3773,1]]}
+{"t":471.1,"s":[[0,1596,1369,35,5.6,0,"a"],[1,863,778,53,7.2,0,"a"],[2,364,3585,67,8.7,0,"a"],[3,1299,3958,70,8.5,0,"a"],[4,2516,288,200,2.8,0,"a"],[5,1841,-917,223,3.4,0,"a"]],"tp":[[1500,3656,1],[1515,3647,1]]}
+{"t":476.1,"s":[[0,1622,1407,34,5.4,0,"a"],[1,907,812,52,6.7,0,"a"],[2,428,3612,68,8.3,0,"a"],[3,1364,3981,71,8.2,0,"a"],[4,2506,266,207,3.0,0,"a"],[5,1820,-938,227,3.5,0,"a"]]}
+{"t":481.1,"s":[[0,1644,1441,32,4.9,0,"a"],[1,948,845,51,6.4,0,"a"],[2,492,3638,68,8.7,0,"a"],[3,1426,4001,74,7.9,0,"a"],[4,2493,244,214,3.1,0,"a"],[5,1799,-956,231,3.5,0,"a"]]}
+{"t":486.1,"s":[[0,1664,1475,31,4.8,0,"a"],[1,988,878,50,6.2,0,"a"],[2,557,3665,68,8.5,0,"a"],[3,1489,4017,78,7.8,0,"a"],[4,2477,223,221,3.3,0,"a"],[5,1776,-974,235,3.6,0,"a"]]}
+{"t":491.1,"s":[[0,1684,1508,30,4.7,0,"a"],[1,1026,911,49,6.2,0,"a"],[2,622,3690,69,8.5,0,"a"],[3,1549,4028,81,7.3,0,"a"],[4,2458,204,227,3.4,0,"a"],[5,1751,-990,238,3.6,0,"a"]]}
+{"t":496.1,"s":[[0,1703,1542,29,4.6,0,"a"],[1,1065,947,46,6.6,0,"a"],[2,684,3714,69,7.8,0,"a"],[3,1609,4036,84,7.3,0,"a"],[4,2436,185,233,3.5,0,"a"],[5,1726,-1005,242,3.6,0,"a"]]}
+{"t":501.1,"s":[[0,1721,1574,28,4.3,0,"a"],[1,1107,988,44,7.3,0,"a"],[2,742,3736,70,7.6,0,"a"],[3,1669,4041,87,7.5,0,"a"],[4,2411,169,239,3.6,0,"a"],[5,1699,-1018,245,3.6,0,"a"]]}
+{"t":503.1,"ev":"ai","k":"target","msg":"CL Dead Man's Cay (Puma) [antilles] main guns (178 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Texas Ranger (Texas Ranger) [confederacy] [21 changes]"}
+{"t":503.1,"ev":"ai","k":"target","msg":"CL Dead Man's Cay (Puma) [antilles] secondary guns (76 mm): target TR Texas Ranger (Texas Ranger) [confederacy] (tr, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [22 changes]"}
+{"t":503.1,"ev":"ai","k":"target","msg":"CL Dead Man's Cay (Puma) [antilles] secondary guns (51 mm): target TR Texas Ranger (Texas Ranger) [confederacy] (tr, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [23 changes]"}
+{"t":503.1,"ev":"ai","k":"target","msg":"CL Dead Man's Cay (Puma) [antilles] secondary guns (76 mm): target TR Texas Ranger (Texas Ranger) [confederacy] (tr, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [24 changes]"}
+{"t":503.2,"ev":"ai","k":"target","msg":"CL Isla del Tesoro (Puma) [antilles] main guns (178 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [25 changes]"}
+{"t":503.2,"ev":"ai","k":"target","msg":"CL Isla del Tesoro (Puma) [antilles] secondary guns (76 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [26 changes]"}
+{"t":503.2,"ev":"ai","k":"target","msg":"CL Isla del Tesoro (Puma) [antilles] secondary guns (76 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [27 changes]"}
+{"t":503.2,"ev":"ai","k":"target","msg":"CL Isla del Tesoro (Puma) [antilles] secondary guns (76 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [28 changes]"}
+{"t":503.2,"ev":"ai","k":"target","msg":"CL Isla del Tesoro (Puma) [antilles] secondary guns (76 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [29 changes]"}
+{"t":506.1,"s":[[0,1737,1606,26,4.5,0,"a"],[1,1149,1034,42,7.9,0,"a"],[2,802,3757,71,7.7,0,"a"],[3,1732,4042,90,7.6,0,"a"],[4,2385,154,244,3.8,0,"a"],[5,1672,-1030,248,3.7,0,"a"]]}
+{"t":508.9,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] all guns fire at TR Espiritu Santo (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":508.9,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] all guns fire at TR Espiritu Santo (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":509.0,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] - TR Espiritu Santo (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":509.4,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] - TR Espiritu Santo (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":511.1,"s":[[0,1753,1638,26,4.3,0,"a"],[1,1193,1083,41,8.0,0,"a"],[2,861,3777,72,7.6,0,"a"],[3,1794,4042,92,7.7,0,"a"],[4,2355,142,249,3.9,0,"a"],[5,1643,-1040,251,3.7,0,"a"]]}
+{"t":516.3,"s":[[0,1768,1669,25,3.0,0,"a"],[1,1236,1134,39,6.3,0,"a"],[2,920,3796,73,6.0,0,"a"],[3,1860,4038,94,6.2,0,"a"],[4,2324,131,254,3.2,0,"a"],[5,1613,-1050,254,2.9,0,"a"]]}
+{"t":521.3,"s":[[0,1781,1697,25,3.1,0,"a"],[1,1278,1186,38,6.8,0,"a"],[2,982,3814,74,6.6,0,"a"],[3,1924,4033,96,6.6,0,"a"],[4,2291,123,258,3.4,0,"a"],[5,1583,-1057,257,3.1,0,"a"]]}
+{"t":526.3,"s":[[0,1791,1720,24,3.1,0,"a"],[1,1318,1239,37,8.2,0,"a"],[2,1043,3832,75,7.7,0,"a"],[3,1989,4025,97,8.0,0,"a"],[4,2257,117,262,4.2,0,"a"],[5,1553,-1063,260,3.8,0,"a"]]}
+{"t":529.7,"ev":"ai","k":"target","msg":"BB Hanse (Hanse) [confederacy] secondary guns (51 mm): target CL Luna de Sangre (Puma) [antilles] (cl, dmg 0.00) instead of CL Shark Reef (Puma) [antilles] [30 changes]"}
+{"t":531.3,"s":[[0,1800,1741,23,2.6,0,"a"],[1,1358,1293,36,8.2,0,"a"],[2,1106,3848,76,7.9,0,"a"],[3,2054,4016,99,8.0,0,"a"],[4,2222,114,266,4.3,0,"a"],[5,1522,-1068,263,3.8,0,"a"]]}
+{"t":536.3,"s":[[0,1809,1760,23,2.5,0,"a"],[1,1397,1348,35,8.2,0,"a"],[2,1168,3862,77,7.6,0,"a"],[3,2119,4005,100,8.1,0,"a"],[4,2187,113,270,4.4,0,"a"],[5,1491,-1071,265,3.8,0,"a"]]}
+{"t":541.3,"s":[[0,1816,1778,22,2.4,0,"a"],[1,1435,1404,34,8.1,0,"a"],[2,1227,3875,79,7.3,0,"a"],[3,2184,3992,102,8.0,0,"a"],[4,2150,114,273,4.4,0,"a"],[5,1460,-1073,267,3.8,0,"a"]]}
+{"t":546.3,"s":[[0,1824,1798,21,2.5,0,"a"],[1,1473,1461,33,8.3,0,"a"],[2,1288,3886,80,7.5,0,"a"],[3,2249,3978,103,8.2,0,"a"],[4,2114,117,277,4.5,0,"a"],[5,1428,-1074,270,3.9,0,"a"]]}
+{"t":551.3,"s":[[0,1832,1817,20,2.5,0,"a"],[1,1509,1519,32,8.2,0,"a"],[2,1348,3897,81,7.3,0,"a"],[3,2315,3962,104,8.1,0,"a"],[4,2077,123,280,4.5,0,"a"],[5,1396,-1074,272,3.8,0,"a"]],"tp":[[2362,3949,1],[1399,3770,1],[1411,3751,1]]}
+{"t":556.4,"s":[[0,1838,1837,18,2.4,0,"a"],[1,1546,1577,32,8.4,0,"a"],[2,1410,3906,82,7.6,0,"a"],[3,2381,3946,105,8.3,0,"a"],[4,2039,130,283,4.6,0,"a"],[5,1364,-1072,274,3.9,0,"a"]],"tp":[[2545,3897,1],[1520,3623,1],[1529,3590,1]]}
+{"t":558.9,"ev":"ai","k":"target","msg":"player order: CL Shark Reef (Puma) [antilles] all guns fire at TR Victoria (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":560.8,"ev":"ai","k":"target","msg":"player order: CL Shark Reef (Puma) [antilles] - TR Victoria (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":561.4,"s":[[0,1844,1856,15,2.6,0,"a"],[1,1582,1636,31,8.7,0,"a"],[2,1468,3913,84,7.1,0,"a"],[3,2446,3928,105,8.6,0,"a"],[4,2003,140,286,4.8,0,"a"],[5,1332,-1069,276,4.1,0,"a"]]}
+{"t":566.4,"s":[[0,1849,1876,12,2.5,0,"a"],[1,1617,1695,31,8.4,0,"a"],[2,1525,3918,85,7.0,0,"a"],[3,2512,3909,106,8.2,0,"a"],[4,1966,151,289,4.6,0,"a"],[5,1300,-1065,278,3.9,0,"a"]]}
+{"t":571.4,"s":[[0,1853,1897,10,2.6,0,"a"],[1,1653,1755,30,8.6,0,"a"],[2,1583,3923,86,7.1,0,"a"],[3,2577,3890,107,8.4,0,"a"],[4,1929,164,291,4.8,0,"a"],[5,1268,-1060,280,4.0,0,"a"]]}
+{"t":576.4,"s":[[0,1857,1920,9,2.8,0,"a"],[1,1688,1816,30,8.6,0,"a"],[2,1641,3926,87,7.2,0,"a"],[3,2643,3870,107,8.5,0,"a"],[4,1893,179,294,4.8,0,"a"],[5,1235,-1054,281,4.0,0,"a"]]}
+{"t":581.4,"s":[[0,1861,1943,9,2.9,0,"a"],[1,1724,1877,30,8.9,0,"a"],[2,1704,3929,88,7.9,0,"a"],[3,2705,3850,108,7.2,0,"a"],[4,1857,196,296,5.0,0,"a"],[5,1203,-1047,283,4.2,0,"a"]]}
+{"t":586.4,"s":[[0,1864,1963,12,2.3,0,"a"],[1,1757,1936,29,7.9,0,"a"],[2,1765,3930,90,7.0,0,"a"],[3,2741,3832,113,7.0,0,"a"],[4,1821,214,298,4.7,0,"a"],[5,1171,-1039,285,3.9,0,"a"]]}
+{"t":591.4,"s":[[0,1869,1981,17,2.3,0,"a"],[1,1788,1995,28,7.9,0,"a"],[2,1827,3930,91,7.7,0,"a"],[3,2803,3806,112,8.1,0,"a"],[4,1786,234,301,4.8,0,"a"],[5,1139,-1031,286,4.0,0,"a"]]}
+{"t":596.4,"s":[[0,1876,2000,21,2.3,0,"a"],[1,1809,2027,34,1.9,0,"a"],[2,1890,3928,92,7.1,0,"a"],[3,2865,3781,112,7.5,0,"a"],[4,1752,255,303,4.6,0,"a"],[5,1107,-1021,287,3.8,0,"a"]]}
+{"t":601.4,"s":[[0,1884,2020,23,2.9,0,"a"],[1,1839,2047,52,5.1,0,"a"],[2,1951,3925,93,7.6,0,"a"],[3,2926,3757,111,8.2,0,"a"],[4,1718,278,305,5.1,0,"a"],[5,1076,-1011,289,4.1,0,"a"]]}
+{"t":606.4,"s":[[0,1893,2040,25,2.5,0,"a"],[1,1884,2079,56,6.4,0,"a"],[2,2012,3921,95,7.3,0,"a"],[3,2989,3734,110,8.0,0,"a"],[4,1685,302,307,4.9,0,"a"],[5,1044,-1000,290,4.0,0,"a"]]}
+{"t":608.7,"ev":"ai","k":"target","msg":"CL Shark Reef (Puma) [antilles] secondary guns (51 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [31 changes]"}
+{"t":608.7,"ev":"ai","k":"target","msg":"CL Shark Reef (Puma) [antilles] secondary guns (76 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [32 changes]"}
+{"t":608.7,"ev":"ai","k":"target","msg":"CL Shark Reef (Puma) [antilles] secondary guns (51 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [33 changes]"}
+{"t":608.7,"ev":"ai","k":"target","msg":"CL Shark Reef (Puma) [antilles] secondary guns (76 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [34 changes]"}
+{"t":609.9,"ev":"ai","k":"target","msg":"CL Luna de Sangre (Puma) [antilles] secondary guns (76 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [35 changes]"}
+{"t":609.9,"ev":"ai","k":"target","msg":"CL Luna de Sangre (Puma) [antilles] secondary guns (51 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [36 changes]"}
+{"t":609.9,"ev":"ai","k":"target","msg":"CL Luna de Sangre (Puma) [antilles] secondary guns (76 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [37 changes]"}
+{"t":611.4,"s":[[0,1901,2057,30,2.2,0,"a"],[1,1930,2109,58,6.8,0,"a"],[2,2070,3915,96,7.1,0,"a"],[3,3052,3711,110,8.3,0,"a"],[4,1653,327,309,5.1,0,"a"],[5,1013,-988,291,4.2,0,"a"]]}
+{"t":612.5,"ev":"ai","k":"target","msg":"CL Isla del Tesoro (Puma) [antilles] secondary guns (51 mm): target TR Texas Ranger (Texas Ranger) [confederacy] (tr, dmg 0.01) instead of TR Espiritu Santo (Texas Ranger) [confederacy] [38 changes]"}
+{"t":616.4,"s":[[0,1911,2070,36,2.1,0,"a"],[1,1978,2141,58,7.0,0,"a"],[2,2131,3908,97,7.5,0,"a"],[3,3116,3688,109,8.1,0,"a"],[4,1621,354,311,5.0,0,"a"],[5,981,-975,292,4.1,0,"a"]]}
+{"t":617.1,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] all guns fire at TR Texas Ranger (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":617.7,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] - TR Texas Ranger (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":621.4,"s":[[0,1923,2085,40,2.4,0,"a"],[1,2024,2171,55,6.5,0,"a"],[2,2192,3900,98,7.6,0,"a"],[3,3178,3667,107,8.1,0,"a"],[4,1590,381,313,5.1,0,"a"],[5,950,-962,294,4.2,0,"a"]]}
+{"t":626.3,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] all guns fire at TR Espiritu Santo (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":626.5,"s":[[0,1937,2101,43,2.7,0,"a"],[1,2060,2198,51,5.4,0,"a"],[2,2253,3891,98,7.8,0,"a"],[3,3237,3651,103,7.4,0,"a"],[4,1560,410,315,5.2,0,"a"],[5,919,-948,295,4.2,0,"a"]]}
+{"t":628.1,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] - TR Espiritu Santo (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":630.1,"ev":"ai","k":"target","msg":"player order: CL Luna de Sangre (Puma) [antilles] all guns fire at TR Espiritu Santo (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":630.2,"ev":"ai","k":"target","msg":"player order: CL Luna de Sangre (Puma) [antilles] - TR Espiritu Santo (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":631.5,"s":[[0,1953,2117,43,2.9,0,"a"],[1,2092,2226,47,5.3,0,"a"],[2,2316,3883,96,7.8,0,"a"],[3,3292,3642,96,6.8,0,"a"],[4,1531,440,316,5.2,0,"a"],[5,888,-934,296,4.2,0,"a"]]}
+{"t":634.9,"ev":"ai","k":"scatter","msg":"TR Espiritu Santo (Texas Ranger) [confederacy] (tr) cannot outrun CL Isla del Tesoro (Puma) [antilles] (8.2 vs own 2.9 speed units, 808 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":634.9,"ev":"ai","k":"charge","msg":"TR Espiritu Santo (Texas Ranger) [confederacy]: damaged beyond the charge limit - escapes on its own bearing (+40 deg off straight away) under smoke"}
+{"t":634.9,"ev":"ai","k":"scatter","msg":"TR Espiritu Santo (Texas Ranger) [confederacy]: transport - runs, scattering"}
+{"t":636.2,"ev":"ai","k":"target","msg":"player order: CL Shark Reef (Puma) [antilles] all guns fire at BB Hanse (Hanse) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":636.5,"s":[[0,1967,2133,40,2.4,0,"a"],[1,2123,2256,44,5.0,0,"a"],[2,2378,3879,91,7.3,0,"a"],[3,3346,3639,89,6.3,0,"a"],[4,1503,471,318,4.9,0,"a"],[5,857,-918,297,4.0,0,"a"]]}
+{"t":640.5,"ev":"ai","k":"target","msg":"CL Isla del Tesoro (Puma) [antilles] main guns (178 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Texas Ranger (Texas Ranger) [confederacy] [39 changes]"}
+{"t":640.5,"ev":"ai","k":"target","msg":"CL Isla del Tesoro (Puma) [antilles] secondary guns (76 mm): target BB Hanse (Hanse) [confederacy] (bb, dmg 0.00) instead of TR Texas Ranger (Texas Ranger) [confederacy] [40 changes]"}
+{"t":641.5,"s":[[0,1979,2149,37,2.5,0,"a"],[1,2151,2287,40,5.1,0,"a"],[2,2439,3882,83,7.3,0,"a"],[3,3399,3644,82,6.3,0,"a"],[4,1475,502,320,5.0,0,"a"],[5,827,-903,298,4.1,0,"a"]]}
+{"t":646.5,"s":[[0,1991,2166,34,2.5,0,"a"],[1,2178,2320,37,5.2,0,"a"],[2,2497,3894,74,6.9,0,"a"],[3,3449,3653,77,6.0,0,"a"],[4,1449,535,322,5.0,0,"a"],[5,797,-887,298,4.1,0,"a"]]}
+{"t":651.5,"s":[[0,2003,2184,31,2.6,0,"a"],[1,2204,2355,35,5.3,0,"a"],[2,2546,3913,64,6.3,0,"a"],[3,3498,3667,71,6.3,0,"a"],[4,1423,568,323,5.1,0,"a"],[5,767,-870,299,4.2,0,"a"]]}
+{"t":651.7,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] all guns fire at TR Texas Ranger (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":652.9,"ev":"ai","k":"target","msg":"player order: CL Isla del Tesoro (Puma) [antilles] - TR Texas Ranger (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":656.5,"s":[[0,2014,2203,29,2.6,0,"a"],[1,2228,2392,32,5.4,0,"a"],[2,2588,3938,55,5.8,0,"a"],[3,3547,3686,66,6.4,0,"a"],[4,1399,602,325,5.1,0,"a"],[5,737,-853,300,4.2,0,"a"]]}
+{"t":661.2,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] all guns fire at TR Texas Ranger (Texas Ranger) [confederacy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":661.5,"s":[[0,2024,2222,27,2.8,0,"a"],[1,2251,2431,30,5.7,0,"a"],[2,2629,3970,50,6.8,0,"a"],[3,3595,3710,62,6.9,0,"a"],[4,1375,637,327,5.3,0,"a"],[5,707,-836,301,4.4,0,"a"]]}
+{"t":661.8,"ev":"ai","k":"target","msg":"player order: CL Dead Man's Cay (Puma) [antilles] - TR Texas Ranger (Texas Ranger) [confederacy] is out of the fight, the mod picks targets again"}
+{"t":666.5,"s":[[0,2033,2242,25,2.7,0,"a"],[1,2273,2471,28,5.7,0,"a"],[2,2672,4009,47,7.1,0,"a"],[3,3643,3737,58,6.5,0,"a"],[4,1353,672,328,5.2,0,"a"],[5,678,-818,302,4.2,0,"a"]]}
+{"t":671.6,"s":[[0,2042,2262,23,2.8,0,"a"],[1,2296,2514,26,6.1,0,"a"],[2,2712,4047,46,6.7,0,"a"],[3,3685,3764,55,6.0,0,"a"],[4,1331,709,330,5.3,0,"a"],[5,648,-800,302,4.3,0,"a"]]}
+{"t":676.6,"s":[[0,2051,2283,22,2.8,0,"a"],[1,2317,2560,25,6.4,0,"a"],[2,2748,4082,47,6.0,0,"a"],[3,3720,3791,52,5.3,0,"a"],[4,1310,746,331,5.3,0,"a"],[5,619,-781,303,4.3,0,"a"]]}
+{"t":681.6,"s":[[0,2059,2304,20,2.8,0,"a"],[1,2339,2609,23,6.8,0,"a"],[2,2781,4113,47,5.5,0,"a"],[3,3751,3817,49,4.8,0,"a"],[4,1290,783,333,5.2,0,"a"],[5,590,-762,303,4.2,0,"a"]]}
+{"t":686.6,"s":[[0,2067,2325,19,2.7,0,"a"],[1,2360,2661,22,7.0,0,"a"],[2,2814,4143,47,5.3,0,"a"],[3,3779,3843,46,4.6,0,"a"],[4,1271,822,334,5.1,0,"a"],[5,561,-743,304,4.2,0,"a"]]}
+{"t":691.6,"s":[[0,2074,2347,18,2.8,0,"a"],[1,2382,2719,20,7.6,0,"a"],[2,2845,4172,47,4.9,0,"a"],[3,3805,3869,44,4.2,0,"a"],[4,1253,861,336,5.2,0,"a"],[5,532,-723,304,4.3,0,"a"]]}
+{"t":696.6,"s":[[0,2081,2369,17,3.4,0,"a"],[1,2404,2778,19,9.5,0,"a"],[2,2872,4196,48,5.0,0,"a"],[3,3825,3891,42,4.0,0,"a"],[4,1236,900,337,6.4,0,"a"],[5,503,-703,305,5.2,0,"a"]]}
+{"t":701.6,"s":[[0,2087,2391,16,2.7,0,"a"],[1,2424,2839,18,7.7,0,"a"],[2,2894,4217,48,3.5,0,"a"],[3,3841,3909,40,2.7,0,"a"],[4,1220,940,339,5.1,0,"a"],[5,474,-683,305,4.2,0,"a"]]}
+{"t":710.9,"s":[[0,2098,2432,14,0.2,0,"a"],[1,2458,2955,16,0.7,0,"a"],[2,2929,4248,48,0.3,0,"a"],[3,3865,3943,36,0.2,0,"a"],[4,1194,1015,341,0.5,0,"a"],[5,420,-645,305,0.4,0,"a"]]}
+{"t":716.9,"s":[[0,2105,2459,14,1.2,0,"a"],[1,2479,3029,15,3.4,0,"a"],[2,2950,4268,48,1.3,0,"a"],[3,3881,3965,34,1.2,0,"a"],[4,1178,1064,343,2.3,0,"a"],[5,385,-621,305,1.9,0,"a"]]}
+{"t":721.9,"s":[[0,2110,2482,14,3.6,0,"a"],[1,2496,3093,15,10.0,0,"a"],[2,2967,4283,48,3.6,0,"a"],[3,3894,3984,33,3.5,0,"a"],[4,1166,1105,344,6.6,0,"a"],[5,356,-601,305,5.4,0,"a"]]}
+{"t":727.4,"s":[[0,2116,2508,13,2.9,0,"a"],[1,2514,3163,14,8.1,0,"a"],[2,2987,4301,48,2.9,0,"a"],[3,3908,4006,32,2.8,0,"a"],[4,1153,1152,345,5.3,0,"a"],[5,323,-579,305,4.4,0,"a"]]}
+{"t":732.4,"s":[[0,2122,2531,13,2.9,0,"a"],[1,2529,3228,13,8.1,0,"a"],[2,3004,4316,48,2.9,0,"a"],[3,3920,4026,31,2.9,0,"a"],[4,1142,1194,346,5.3,0,"a"],[5,294,-558,305,4.4,0,"a"]]}
+{"t":738.4,"s":[[0,2128,2559,13,2.9,0,"a"],[1,2548,3306,13,8.2,0,"a"],[2,3025,4335,48,2.9,0,"a"],[3,3934,4050,30,2.9,0,"a"],[4,1131,1245,348,5.3,0,"a"],[5,259,-534,305,4.3,0,"a"]]}
+{"t":744.4,"s":[[0,2135,2587,13,2.9,0,"a"],[1,2566,3385,13,8.3,0,"a"],[2,3046,4354,48,2.9,0,"a"],[3,3948,4075,29,2.9,0,"a"],[4,1120,1296,349,5.3,0,"a"],[5,224,-510,304,4.3,0,"a"]]}
+{"t":749.9,"s":[[0,2141,2612,13,2.9,0,"a"],[1,2582,3458,13,8.3,0,"a"],[2,3065,4371,48,2.9,0,"a"],[3,3960,4098,28,2.9,0,"a"],[4,1111,1343,350,5.4,0,"a"],[5,192,-488,304,4.3,0,"a"]]}
+{"t":756.4,"s":[[0,2147,2642,13,2.9,0,"a"],[1,2602,3544,13,8.3,0,"a"],[2,3088,4392,48,2.9,0,"a"],[3,3975,4126,27,2.9,0,"a"],[4,1102,1400,351,5.4,0,"a"],[5,153,-462,304,4.3,0,"a"]]}
+{"t":761.9,"s":[[0,2153,2668,13,3.9,0,"a"],[1,2618,3617,12,11.1,0,"a"],[2,3107,4409,48,3.8,0,"a"],[3,3987,4149,27,3.9,0,"a"],[4,1096,1448,353,7.2,0,"a"],[5,120,-440,304,5.8,0,"a"]]}
+{"t":767.9,"s":[[0,2160,2696,13,2.9,0,"a"],[1,2635,3696,12,8.3,0,"a"],[2,3128,4428,48,2.9,0,"a"],[3,4000,4175,27,3.0,0,"a"],[4,1089,1500,354,5.4,0,"a"],[5,84,-416,303,4.4,0,"a"]]}
+{"t":773.4,"s":[[0,2165,2722,13,3.5,0,"a"],[1,2651,3769,12,10.0,0,"a"],[2,3147,4445,48,3.4,0,"a"],[3,4012,4200,27,3.6,0,"a"],[4,1085,1549,355,6.5,0,"a"],[5,50,-394,303,5.4,0,"a"]]}
+{"t":779.4,"s":[[0,2172,2750,13,2.9,0,"a"],[1,2669,3849,12,8.3,0,"a"],[2,3168,4464,48,2.9,0,"a"],[3,4025,4226,26,3.0,0,"a"],[4,1080,1601,356,5.4,0,"a"],[5,13,-371,302,4.5,0,"a"]]}
+{"t":784.9,"s":[[0,2178,2775,13,2.9,0,"a"],[1,2685,3922,12,8.3,0,"a"],[2,3187,4481,48,2.9,0,"a"],[3,4037,4250,26,3.0,0,"a"],[4,1078,1650,357,5.4,0,"a"],[5,-22,-349,302,4.6,0,"a"]]}
+{"t":789.9,"s":[[0,2183,2798,13,3.6,0,"a"],[1,2699,3988,12,10.4,0,"a"],[2,3204,4497,48,3.6,0,"a"],[3,4048,4272,26,3.8,0,"a"],[4,1076,1694,358,6.8,0,"a"],[5,-54,-329,301,5.7,0,"a"]]}
+{"t":795.9,"s":[[0,2189,2826,13,1.9,0,"a"],[1,2717,4068,12,5.5,0,"a"],[2,3225,4516,48,1.9,0,"a"],[3,4061,4299,26,2.0,0,"a"],[4,1074,1747,359,3.6,0,"a"],[5,-93,-306,301,3.1,0,"a"]]}
+{"t":800.9,"s":[[0,2194,2850,13,2.9,0,"a"],[1,2731,4135,12,8.3,0,"a"],[2,3243,4532,48,2.9,0,"a"],[3,4072,4321,26,3.0,0,"a"],[4,1074,1792,360,5.4,0,"a"],[5,-125,-286,301,4.6,0,"a"]]}
+{"t":805.9,"s":[[0,2200,2873,13,7.0,0,"a"],[1,2746,4201,12,19.8,0,"a"],[2,3260,4547,48,6.8,0,"a"],[3,4083,4343,26,7.2,0,"a"],[4,1074,1836,1,12.9,0,"a"],[5,-158,-267,300,11.0,0,"a"]]}
+{"t":810.9,"s":[[0,2205,2896,14,2.9,0,"a"],[1,2760,4268,12,8.6,0,"a"],[2,3278,4563,48,3.0,0,"a"],[3,4094,4365,26,3.1,0,"a"],[4,1075,1881,2,5.6,0,"a"],[5,-191,-248,300,4.8,0,"a"]]}
+{"t":818.0,"s":[[0,2214,2923,20,0.3,0,"a"],[1,2784,4358,16,0.9,0,"a"],[2,3302,4585,48,0.3,0,"a"],[3,4109,4396,26,0.3,0,"a"],[4,1078,1944,3,0.6,0,"a"],[5,-238,-222,299,0.5,0,"a"]]}
+{"t":823.5,"s":[[0,2222,2942,25,1.5,0,"a"],[1,2806,4425,19,5.2,0,"a"],[2,3321,4603,48,1.9,0,"a"],[3,4121,4420,26,2.0,0,"a"],[4,1080,1992,4,3.6,0,"a"],[5,-274,-202,298,3.1,0,"a"]]}
+{"t":830.0,"s":[[0,2234,2964,30,2.4,0,"a"],[1,2834,4497,23,7.3,0,"a"],[2,3344,4623,48,2.9,0,"a"],[3,4135,4449,26,3.0,0,"a"],[4,1085,2049,5,5.4,0,"a"],[5,-317,-179,298,4.6,0,"a"]]}
+{"t":835.5,"s":[[0,2245,2983,34,2.9,0,"a"],[1,2861,4557,25,8.8,0,"a"],[2,3363,4640,48,3.4,0,"a"],[3,4147,4473,26,3.6,0,"a"],[4,1090,2098,6,6.5,0,"a"],[5,-354,-160,297,5.5,0,"a"]]}
+{"t":842.0,"s":[[0,2261,3004,38,2.1,0,"a"],[1,2897,4628,28,6.4,0,"a"],[2,3386,4661,48,2.5,0,"a"],[3,4161,4502,26,2.6,0,"a"],[4,1097,2154,8,4.6,0,"a"],[5,-398,-137,297,4.0,0,"a"]]}
+{"t":847.5,"s":[[0,2276,3022,41,3.4,0,"a"],[1,2930,4686,30,9.9,0,"a"],[2,3405,4678,48,3.8,0,"a"],[3,4173,4526,26,4.0,0,"a"],[4,1104,2202,9,7.1,0,"a"],[5,-435,-119,296,6.2,0,"a"]]}
+{"t":853.0,"s":[[0,2292,3039,44,2.1,0,"a"],[1,2965,4744,32,6.2,0,"a"],[2,3424,4695,48,2.4,0,"a"],[3,4185,4550,26,2.5,0,"a"],[4,1112,2249,10,4.4,0,"a"],[5,-473,-101,296,3.9,0,"a"]]}
+{"t":858.0,"s":[[0,2307,3054,46,2.6,0,"a"],[1,2999,4797,33,7.7,0,"a"],[2,3442,4711,48,2.9,0,"a"],[3,4196,4572,26,3.0,0,"a"],[4,1120,2292,11,5.3,0,"a"],[5,-507,-84,295,4.7,0,"a"]]}
+{"t":864.0,"s":[[0,2326,3072,48,4.0,0,"a"],[1,3042,4860,35,11.6,0,"a"],[2,3462,4730,48,4.3,0,"a"],[3,4209,4599,26,4.5,0,"a"],[4,1131,2343,13,8.0,0,"a"],[5,-548,-65,295,7.0,0,"a"]]}
+{"t":869.0,"s":[[0,2343,3086,50,4.5,0,"a"],[1,3079,4912,36,13.0,0,"a"],[2,3480,4746,48,4.8,0,"a"],[3,4220,4621,26,5.0,0,"a"],[4,1141,2385,14,8.9,0,"a"],[5,-583,-49,295,7.7,0,"a"]]}
+{"t":874.5,"s":[[0,2362,3101,52,5.4,0,"a"],[1,3121,4969,37,15.7,0,"a"],[2,3499,4763,48,5.7,0,"a"],[3,4232,4645,26,6.0,0,"a"],[4,1153,2431,15,10.6,0,"a"],[5,-621,-31,294,9.3,0,"a"]]}
+{"t":880.0,"s":[[0,2382,3116,53,1.8,0,"a"],[1,3165,5025,38,5.3,0,"a"],[2,3518,4780,48,1.9,0,"a"],[3,4244,4669,26,2.0,0,"a"],[4,1166,2477,16,3.5,0,"a"],[5,-659,-14,294,3.1,0,"a"]]}
+{"t":886.0,"s":[[0,2403,3132,54,4.2,0,"a"],[1,3214,5085,39,11.9,0,"a"],[2,3539,4799,48,4.3,0,"a"],[3,4257,4696,26,4.5,0,"a"],[4,1181,2527,18,7.9,0,"a"],[5,-701,5,294,7.0,0,"a"]]}
+{"t":891.5,"s":[[0,2424,3147,56,2.3,0,"a"],[1,3260,5140,40,6.7,0,"a"],[2,3558,4816,48,2.4,0,"a"],[3,4268,4720,26,2.5,0,"a"],[4,1196,2572,19,4.4,0,"a"],[5,-740,22,294,3.9,0,"a"]]}
+{"t":897.0,"s":[[0,2445,3161,57,2.8,0,"a"],[1,3308,5195,41,8.0,0,"a"],[2,3577,4834,48,2.9,0,"a"],[3,4280,4744,26,3.0,0,"a"],[4,1213,2616,21,5.2,0,"a"],[5,-778,39,294,4.7,0,"a"]]}
+{"t":902.5,"s":[[0,2466,3174,58,2.7,0,"a"],[1,3356,5249,42,8.1,0,"a"],[2,3597,4851,48,2.9,0,"a"],[3,4292,4769,26,3.0,0,"a"],[4,1230,2660,22,5.3,0,"a"],[5,-817,56,294,4.7,0,"a"]]}
+{"t":907.5,"s":[[0,2484,3185,58,2.6,0,"a"],[1,3400,5298,42,8.1,0,"a"],[2,3614,4867,48,2.9,0,"a"],[3,4303,4791,26,3.0,0,"a"],[4,1247,2700,23,5.3,0,"a"],[5,-853,71,294,4.7,0,"a"]]}
+{"t":913.5,"s":[[0,2505,3198,59,2.5,0,"a"],[1,3455,5358,43,8.2,0,"a"],[2,3635,4886,48,2.9,0,"a"],[3,4316,4817,26,3.0,0,"a"],[4,1269,2747,25,5.3,0,"a"],[5,-895,90,294,4.7,0,"a"]]}
+{"t":919.5,"s":[[0,2526,3211,59,3.0,0,"a"],[1,3510,5417,43,9.9,0,"a"],[2,3656,4904,48,3.4,0,"a"],[3,4329,4844,26,3.6,0,"a"],[4,1291,2793,27,6.3,0,"a"],[5,-937,108,294,5.6,0,"a"]]}
+{"t":925.0,"s":[[0,2545,3222,60,2.9,0,"a"],[1,3560,5471,43,9.9,0,"a"],[2,3675,4922,48,3.4,0,"a"],[3,4341,4868,26,3.6,0,"a"],[4,1313,2835,28,6.3,0,"a"],[5,-976,125,294,5.6,0,"a"]]}
+{"t":931.5,"s":[[0,2565,3234,60,2.1,0,"a"],[1,3621,5536,43,8.3,0,"a"],[2,3698,4942,48,2.9,0,"a"],[3,4355,4897,26,3.0,0,"a"],[4,1340,2883,30,5.2,0,"a"],[5,-1021,146,294,4.7,0,"a"]]}
+{"t":937.0,"s":[[0,2582,3243,60,2.5,0,"a"],[1,3672,5590,43,10.0,0,"a"],[2,3717,4959,48,3.4,0,"a"],[3,4367,4921,26,3.6,0,"a"],[4,1365,2924,32,6.3,0,"a"],[5,-1058,163,296,5.5,0,"a"]]}
+{"t":942.0,"s":[[0,2597,3252,60,1.5,0,"a"],[1,3719,5640,43,5.9,0,"a"],[2,3734,4975,48,2.0,0,"a"],[3,4378,4943,26,2.1,0,"a"],[4,1388,2960,33,3.7,0,"a"],[5,-1089,179,299,3.1,0,"a"]]}
+{"t":947.5,"s":[[0,2613,3261,60,2.1,0,"a"],[1,3770,5694,43,8.3,0,"a"],[2,3753,4992,48,2.9,0,"a"],[3,4390,4967,26,3.0,0,"a"],[4,1414,2999,34,5.2,0,"a"],[5,-1118,197,305,3.6,0,"a"]]}
+{"t":953.0,"s":[[0,2630,3271,60,2.1,0,"a"],[1,3821,5749,43,8.3,0,"a"],[2,3772,5010,48,2.9,0,"a"],[3,4402,4991,26,3.0,0,"a"],[4,1442,3038,36,5.4,0,"a"],[5,-1139,215,313,3.0,0,"a"]]}
+{"t":958.5,"s":[[0,2646,3281,60,2.8,0,"a"],[1,3873,5803,43,11.1,0,"a"],[2,3792,5027,48,3.8,0,"a"],[3,4414,5016,26,4.0,0,"a"],[4,1471,3077,37,7.3,0,"a"],[5,-1155,233,322,3.6,0,"a"]]}
+{"t":964.0,"s":[[0,2663,3290,60,2.1,0,"a"],[1,3924,5857,43,8.3,0,"a"],[2,3811,5044,48,2.9,0,"a"],[3,4425,5040,26,3.0,0,"a"],[4,1500,3115,38,5.4,0,"a"],[5,-1168,254,330,2.7,0,"a"]]}
+{"t":969.5,"s":[[0,2679,3300,60,2.8,0,"a"],[1,3975,5911,43,11.1,0,"a"],[2,3830,5062,48,3.8,0,"a"],[3,4437,5064,26,4.0,0,"a"],[4,1530,3152,40,7.0,0,"a"],[5,-1179,278,338,3.9,0,"a"]]}
+{"t":975.0,"s":[[0,2696,3309,60,1.6,0,"a"],[1,4027,5966,43,6.2,0,"a"],[2,3849,5079,48,2.1,0,"a"],[3,4449,5088,26,2.2,0,"a"],[4,1561,3188,41,4.1,0,"a"],[5,-1188,306,345,2.3,0,"a"]]}
+{"t":980.5,"s":[[0,2712,3319,60,2.5,0,"a"],[1,4078,6020,43,10.0,0,"a"],[2,3868,5096,48,3.4,0,"a"],[3,4461,5113,26,3.6,0,"a"],[4,1593,3223,42,6.3,0,"a"],[5,-1194,335,350,4.0,0,"a"]]}
+{"t":985.5,"s":[[0,2727,3327,60,2.1,0,"a"],[1,4125,6069,43,8.3,0,"a"],[2,3886,5112,48,2.9,0,"a"],[3,4472,5135,26,3.0,0,"a"],[4,1623,3255,43,5.3,0,"a"],[5,-1197,363,356,3.4,0,"a"]]}
+{"t":992.0,"s":[[0,2747,3339,60,1.6,0,"a"],[1,4186,6133,43,6.2,0,"a"],[2,3908,5132,48,2.2,0,"a"],[3,4486,5163,26,2.3,0,"a"],[4,1663,3296,45,4.1,0,"a"],[5,-1197,399,2,2.7,0,"a"]]}
+{"t":997.0,"s":[[0,2762,3347,60,6.7,0,"a"],[1,4233,6183,43,26.4,0,"a"],[2,3926,5148,48,9.1,0,"a"],[3,4497,5186,26,9.5,0,"a"],[4,1694,3327,46,16.5,0,"a"],[5,-1194,429,7,11.6,0,"a"]]}
+{"t":1002.0,"s":[[0,2777,3356,60,2.1,0,"a"],[1,4280,6233,43,8.2,0,"a"],[2,3953,5173,48,5.5,0,"a"],[3,4508,5208,26,3.0,0,"a"],[4,1725,3357,47,5.2,0,"a"],[5,-1189,459,11,3.8,0,"a"]]}
+{"t":1007.0,"s":[[0,2792,3365,60,2.2,0,"a"],[1,4327,6282,43,8.5,0,"a"],[2,4006,5220,48,8.8,0,"a"],[3,4519,5230,26,3.1,0,"a"],[4,1758,3387,48,5.5,0,"a"],[5,-1182,489,15,3.8,0,"a"]]}
+{"t":1012.0,"s":[[0,2801,3370,60,0.8,0,"a"],[1,4374,6332,43,6.9,0,"a"],[2,4058,5267,48,7.1,0,"a"],[3,4529,5252,26,2.5,0,"a"],[4,1792,3415,50,4.4,0,"a"],[5,-1173,519,19,3.2,0,"a"]]}
+{"t":1017.0,"ev":"sunk","id":0}
+{"t":1017.0,"s":[[0,2806,3372,60,0.6,0,"x"],[1,4421,6381,43,8.3,0,"a"],[2,4110,5315,48,8.6,0,"a"],[3,4540,5274,26,3.0,0,"a"],[4,1824,3443,51,5.2,0,"a"],[5,-1162,549,22,3.9,0,"a"]]}
+{"t":1026.0,"s":[[0,2806,3372,60,0.0,0,"x"],[1,4505,6471,43,1.7,0,"a"],[2,4205,5400,48,1.7,0,"a"],[3,4560,5313,26,0.6,0,"a"],[4,1892,3492,55,1.1,0,"a"],[5,-1135,604,27,0.8,0,"a"]]}
+{"t":1031.5,"s":[[0,2806,3372,60,0.0,0,"x"],[1,4557,6525,43,13.9,0,"a"],[2,4263,5452,48,14.4,0,"a"],[3,4572,5338,26,5.0,0,"a"],[4,1934,3519,58,9.2,0,"a"],[5,-1117,637,29,7.0,0,"a"]]}
+{"t":1037.5,"s":[[0,2806,3372,60,0.0,0,"x"],[1,4613,6584,43,8.3,0,"a"],[2,4325,5509,48,8.6,0,"a"],[3,4585,5364,26,3.0,0,"a"],[4,1980,3544,62,5.4,0,"a"],[5,-1096,673,32,4.2,0,"a"]]}
+{"t":1044.0,"s":[[0,2806,3372,60,0.0,0,"x"],[1,4674,6649,43,8.3,0,"a"],[2,4394,5570,48,8.6,0,"a"],[3,4599,5393,26,3.0,0,"a"],[4,2027,3567,66,4.9,0,"a"],[5,-1071,711,34,4.3,0,"a"]]}
+{"t":1050.0,"s":[[0,2806,3372,59,0.0,0,"x"],[1,4731,6708,43,8.3,0,"a"],[2,4456,5627,48,8.6,0,"a"],[3,4612,5419,26,3.0,0,"a"],[4,2070,3584,69,4.8,0,"a"],[5,-1047,745,36,4.3,0,"a"]]}
+{"t":1055.5,"s":[[0,2806,3372,59,0.0,0,"x"],[1,4782,6763,43,6.3,0,"a"],[2,4514,5679,48,6.5,0,"a"],[3,4624,5444,26,2.2,0,"a"],[4,2112,3599,71,3.7,0,"a"],[5,-1023,777,37,3.2,0,"a"]]}
+{"t":1061.0,"s":[[0,2806,3372,58,0.0,0,"x"],[1,4834,6817,43,11.1,0,"a"],[2,4572,5731,48,11.5,0,"a"],[3,4636,5468,26,4.0,0,"a"],[4,2154,3612,73,6.6,0,"a"],[5,-998,809,38,6.0,0,"a"]]}
+{"t":1066.5,"s":[[0,2806,3372,58,0.0,0,"x"],[1,4886,6872,43,8.3,0,"a"],[2,4629,5783,48,8.6,0,"a"],[3,4647,5492,26,3.0,0,"a"],[4,2198,3624,75,5.0,0,"a"],[5,-973,842,38,4.6,0,"a"]]}
+{"t":1072.0,"s":[[0,2806,3372,57,0.0,0,"x"],[1,4937,6926,43,8.3,0,"a"],[2,4687,5835,48,8.6,0,"a"],[3,4659,5516,26,3.0,0,"a"],[4,2243,3635,77,5.1,0,"a"],[5,-948,875,38,4.5,0,"a"]]}
+{"t":1078.0,"s":[[0,2806,3372,56,0.0,0,"x"],[1,4994,6986,43,8.4,0,"a"],[2,4750,5892,48,8.6,0,"a"],[3,4672,5543,26,3.0,0,"a"],[4,2293,3645,79,5.2,0,"a"],[5,-919,909,39,4.6,0,"a"]]}
+{"t":1083.5,"s":[[0,2806,3372,55,0.0,0,"x"],[1,5045,7040,43,12.5,0,"a"],[2,4807,5944,48,12.9,0,"a"],[3,4684,5567,26,4.5,0,"a"],[4,2340,3654,80,7.9,0,"a"],[5,-894,940,41,6.6,0,"a"]]}
+{"t":1090.5,"s":[[0,2806,3372,53,0.0,0,"x"],[1,5111,7110,43,6.3,0,"a"],[2,4881,6010,48,6.5,0,"a"],[3,4699,5598,26,2.2,0,"a"],[4,2400,3663,82,4.0,0,"a"],[5,-859,979,42,3.5,0,"a"]]}
+{"t":1095.5,"s":[[0,2806,3372,51,0.0,0,"x"],[1,5158,7159,43,6.3,0,"a"],[2,4933,6057,48,6.5,0,"a"],[3,4710,5620,26,2.2,0,"a"],[4,2444,3669,83,4.1,0,"a"],[5,-834,1007,42,3.5,0,"a"]]}
+{"t":1102.0,"s":[[0,2806,3372,49,0.0,0,"x"],[1,5219,7224,43,8.3,0,"a"],[2,5001,6118,48,8.6,0,"a"],[3,4724,5649,26,3.0,0,"a"],[4,2502,3676,84,5.5,0,"a"],[5,-801,1043,42,4.6,0,"a"]]}
+{"t":1109.0,"s":[[0,2806,3372,45,0.0,0,"x"],[1,5285,7293,43,9.7,0,"a"],[2,5075,6185,48,10.1,0,"a"],[3,4739,5680,26,3.5,0,"a"],[4,2564,3682,85,6.4,0,"a"],[5,-766,1081,43,5.2,0,"a"]]}
+{"t":1115.5,"s":[[0,2806,3372,42,0.0,0,"x"],[1,5346,7357,43,6.3,0,"a"],[2,5143,6246,48,6.5,0,"a"],[3,4754,5708,26,2.2,0,"a"],[4,2623,3687,85,4.2,0,"a"],[5,-733,1116,44,3.5,0,"a"]]}
+{"t":1122.5,"s":[[0,2806,3372,38,0.0,0,"x"],[1,5412,7427,43,6.3,0,"a"],[2,5216,6312,48,6.5,0,"a"],[3,4769,5739,26,2.3,0,"a"],[4,2687,3692,86,4.2,0,"a"],[5,-696,1154,44,3.5,0,"a"]]}
+{"t":1128.0,"s":[[0,2806,3372,34,0.0,0,"x"],[1,5463,7481,43,5.6,0,"a"],[2,5274,6364,48,5.8,0,"a"],[3,4781,5763,26,2.0,0,"a"],[4,2736,3695,86,3.7,0,"a"],[5,-667,1183,45,3.0,0,"a"]]}
+{"t":1133.5,"s":[[0,2806,3372,30,0.0,0,"x"],[1,5515,7536,43,5.6,0,"a"],[2,5331,6416,48,5.8,0,"a"],[3,4792,5788,26,2.0,0,"a"],[4,2783,3698,86,3.5,0,"a"],[5,-637,1213,46,3.1,0,"a"]]}
+{"t":1139.0,"s":[[0,2806,3372,26,0.0,0,"x"],[1,5567,7590,43,8.3,0,"a"],[2,5389,6468,48,8.6,0,"a"],[3,4804,5812,26,3.0,0,"a"],[4,2829,3701,86,5.1,0,"a"],[5,-607,1242,46,4.6,0,"a"]]}
+{"t":1144.5,"s":[[0,2806,3372,21,0.0,0,"x"],[1,5618,7645,43,10.0,0,"a"],[2,5447,6520,48,10.4,0,"a"],[3,4816,5836,26,3.6,0,"a"],[4,2875,3704,86,6.1,0,"a"],[5,-578,1270,47,5.5,0,"a"]]}
+{"t":1152.0,"s":[[0,2806,3372,14,0.0,0,"x"],[1,5689,7719,43,6.7,0,"a"],[2,5525,6591,48,6.9,0,"a"],[3,4833,5869,26,2.4,0,"a"],[4,2938,3709,86,4.1,0,"a"],[5,-536,1308,48,3.7,0,"a"]]}
+{"t":1159.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,5755,7788,43,6.3,0,"a"],[2,5599,6657,48,6.5,0,"a"],[3,4848,5900,26,2.3,0,"a"],[4,2996,3713,86,3.8,0,"a"],[5,-497,1343,48,3.5,0,"a"]]}
+{"t":1165.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,5816,7853,43,8.4,0,"a"],[2,5667,6719,48,8.6,0,"a"],[3,4862,5929,26,3.0,0,"a"],[4,3054,3718,85,5.5,0,"a"],[5,-461,1377,48,4.6,0,"a"]]}
+{"t":1171.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,5872,7912,43,5.6,0,"a"],[2,5730,6776,48,5.8,0,"a"],[3,4875,5955,26,2.0,0,"a"],[4,3108,3724,84,3.7,0,"a"],[5,-427,1407,48,3.1,0,"a"]]}
+{"t":1177.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,5924,7967,43,5.6,0,"a"],[2,5787,6828,48,5.8,0,"a"],[3,4887,5979,26,2.0,0,"a"],[4,3157,3729,83,3.7,0,"a"],[5,-396,1435,49,3.1,0,"a"]]}
+{"t":1184.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,5989,8036,43,6.3,0,"a"],[2,5861,6894,48,6.5,0,"a"],[3,4902,6010,26,2.3,0,"a"],[4,3219,3738,82,4.1,0,"a"],[5,-356,1470,49,3.5,0,"a"]]}
+{"t":1189.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6036,8086,43,11.1,0,"a"],[2,5913,6941,48,11.5,0,"a"],[3,4913,6032,26,4.0,0,"a"],[4,3263,3744,81,7.3,0,"a"],[5,-327,1495,49,6.3,0,"a"]]}
+{"t":1195.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6097,8150,43,8.3,0,"a"],[2,5981,7002,48,8.6,0,"a"],[3,4927,6061,26,3.0,0,"a"],[4,3321,3754,80,5.5,0,"a"],[5,-289,1528,49,4.7,0,"a"]]}
+{"t":1201.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6149,8205,43,13.9,0,"a"],[2,6039,7054,48,14.4,0,"a"],[3,4939,6085,26,5.0,0,"a"],[4,3369,3763,79,9.1,0,"a"],[5,-257,1556,49,7.9,0,"a"]]}
+{"t":1207.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6205,8264,43,2.1,0,"a"],[2,6102,7111,48,2.2,0,"a"],[3,4952,6112,26,0.8,0,"a"],[4,3422,3773,79,1.4,0,"a"],[5,-223,1586,49,1.2,0,"a"]]}
+{"t":1212.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6257,8319,43,7.0,0,"a"],[2,6159,7163,48,7.2,0,"a"],[3,4963,6136,26,2.5,0,"a"],[4,3470,3784,78,4.6,0,"a"],[5,-191,1613,49,3.9,0,"a"]]}
+{"t":1218.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6313,8378,43,8.3,0,"a"],[2,6222,7220,48,8.6,0,"a"],[3,4976,6162,26,3.0,0,"a"],[4,3523,3796,77,5.5,0,"a"],[5,-157,1644,49,4.7,0,"a"]]}
+{"t":1224.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6370,8438,43,8.3,0,"a"],[2,6285,7277,48,8.6,0,"a"],[3,4989,6189,26,3.0,0,"a"],[4,3575,3808,76,5.5,0,"a"],[5,-122,1674,49,4.7,0,"a"]]}
+{"t":1230.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6422,8492,43,8.3,0,"a"],[2,6343,7329,48,8.6,0,"a"],[3,5001,6213,26,3.0,0,"a"],[4,3623,3821,75,5.5,0,"a"],[5,-90,1702,49,4.7,0,"a"]]}
+{"t":1236.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6478,8551,43,8.3,0,"a"],[2,6406,7385,48,8.6,0,"a"],[3,5014,6240,26,3.0,0,"a"],[4,3675,3835,74,5.5,0,"a"],[5,-56,1731,51,4.5,0,"a"]]}
+{"t":1242.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6534,8611,43,5.0,0,"a"],[2,6468,7442,48,5.2,0,"a"],[3,5027,6266,26,1.8,0,"a"],[4,3726,3850,73,3.3,0,"a"],[5,-23,1756,53,2.6,0,"a"]]}
+{"t":1247.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6586,8665,43,6.3,0,"a"],[2,6526,7494,48,6.5,0,"a"],[3,5050,6312,26,4.3,0,"a"],[4,3774,3865,73,4.1,0,"a"],[5,8,1778,55,3.1,0,"a"]]}
+{"t":1254.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6647,8730,43,10.4,0,"a"],[2,6594,7556,48,10.8,0,"a"],[3,5089,6392,26,10.4,0,"a"],[4,3829,3883,72,6.9,0,"a"],[5,46,1802,59,5.2,0,"a"]]}
+{"t":1260.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6703,8789,43,10.4,0,"a"],[2,6657,7612,48,10.8,0,"a"],[3,5125,6465,26,10.4,0,"a"],[4,3880,3900,71,6.9,0,"a"],[5,81,1822,62,4.9,0,"a"]]}
+{"t":1265.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6755,8844,43,4.6,0,"a"],[2,6715,7664,48,4.7,0,"a"],[3,5158,6533,26,4.6,0,"a"],[4,3927,3917,70,3.0,0,"a"],[5,112,1837,64,2.2,0,"a"]]}
+{"t":1271.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6807,8898,43,7.0,0,"a"],[2,6772,7716,48,7.2,0,"a"],[3,5191,6600,26,7.0,0,"a"],[4,3973,3934,69,4.6,0,"a"],[5,148,1855,64,3.6,0,"a"]]}
+{"t":1280.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6896,8992,43,2.6,0,"a"],[2,6872,7806,48,2.7,0,"a"],[3,5249,6717,26,2.6,0,"a"],[4,4052,3966,68,1.7,0,"a"],[5,211,1890,60,1.4,0,"a"]]}
+{"t":1286.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,6948,9047,43,20.8,0,"a"],[2,6930,7858,48,21.5,0,"a"],[3,5282,6784,26,20.9,0,"a"],[4,4098,3985,67,13.8,0,"a"],[5,244,1910,59,10.8,0,"a"]]}
+{"t":1292.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7004,9106,43,8.3,0,"a"],[2,6992,7915,48,8.6,0,"a"],[3,5318,6858,26,8.4,0,"a"],[4,4148,4007,67,5.5,0,"a"],[5,282,1933,58,4.5,0,"a"]]}
+{"t":1298.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7060,9166,43,8.3,0,"a"],[2,7055,7972,48,8.6,0,"a"],[3,5354,6932,26,8.4,0,"a"],[4,4197,4029,66,5.5,0,"a"],[5,321,1958,57,4.6,0,"a"]]}
+{"t":1303.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7107,9215,43,5.6,0,"a"],[2,7108,8019,48,5.8,0,"a"],[3,5384,6993,26,5.6,0,"a"],[4,4239,4048,65,3.7,0,"a"],[5,352,1978,56,3.0,0,"a"]]}
+{"t":1308.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7159,9270,43,12.5,0,"a"],[2,7165,8071,48,12.9,0,"a"],[3,5417,7060,26,12.5,0,"a"],[4,4284,4069,64,8.3,0,"a"],[5,385,2001,55,6.6,0,"a"]]}
+{"t":1314.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7211,9324,43,8.4,0,"a"],[2,7223,8123,48,8.6,0,"a"],[3,5450,7128,26,8.4,0,"a"],[4,4328,4091,64,5.5,0,"a"],[5,417,2024,53,4.4,0,"a"]]}
+{"t":1319.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7262,9379,43,8.4,0,"a"],[2,7281,8175,48,8.6,0,"a"],[3,5483,7195,26,8.4,0,"a"],[4,4373,4113,63,5.5,0,"a"],[5,449,2048,52,4.5,0,"a"]]}
+{"t":1324.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7309,9428,43,6.7,0,"a"],[2,7333,8222,48,6.9,0,"a"],[3,5513,7257,26,6.7,0,"a"],[4,4413,4134,63,4.4,0,"a"],[5,478,2071,52,3.6,0,"a"]]}
+{"t":1330.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7361,9483,43,8.3,0,"a"],[2,7391,8274,48,8.6,0,"a"],[3,5547,7324,26,8.3,0,"a"],[4,4458,4157,62,5.5,0,"a"],[5,511,2097,52,4.6,0,"a"]]}
+{"t":1335.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7413,9537,43,12.5,0,"a"],[2,7448,8326,48,12.9,0,"a"],[3,5580,7392,26,12.5,0,"a"],[4,4502,4181,61,8.3,0,"a"],[5,543,2123,51,7.0,0,"a"]]}
+{"t":1341.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7469,9597,43,8.3,0,"a"],[2,7511,8383,48,8.6,0,"a"],[3,5616,7465,26,8.3,0,"a"],[4,4550,4207,61,5.6,0,"a"],[5,577,2151,50,4.5,0,"a"]]}
+{"t":1346.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7516,9646,43,8.3,0,"a"],[2,7564,8430,48,8.6,0,"a"],[3,5646,7526,26,8.4,0,"a"],[4,4590,4230,60,5.6,0,"a"],[5,605,2175,49,4.5,0,"a"]]}
+{"t":1352.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7568,9701,43,8.3,0,"a"],[2,7621,8482,48,8.6,0,"a"],[3,5679,7594,26,8.4,0,"a"],[4,4634,4255,60,5.6,0,"a"],[5,637,2202,49,4.7,0,"a"]]}
+{"t":1357.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7619,9755,43,8.3,0,"a"],[2,7679,8534,48,8.6,0,"a"],[3,5712,7661,26,8.4,0,"a"],[4,4677,4280,60,5.6,0,"a"],[5,668,2230,49,4.7,0,"a"]]}
+{"t":1362.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7666,9805,43,5.6,0,"a"],[2,7731,8581,48,5.8,0,"a"],[3,5742,7723,26,5.6,0,"a"],[4,4717,4304,59,3.8,0,"a"],[5,697,2254,50,3.1,0,"a"]]}
+{"t":1368.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7718,9860,43,8.3,0,"a"],[2,7789,8633,48,8.6,0,"a"],[3,5775,7790,26,8.4,0,"a"],[4,4760,4330,59,5.6,0,"a"],[5,729,2281,50,4.7,0,"a"]]}
+{"t":1373.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7765,9909,43,16.7,0,"a"],[2,7841,8681,48,17.3,0,"a"],[3,5805,7852,26,16.7,0,"a"],[4,4800,4354,59,11.3,0,"a"],[5,759,2306,50,9.4,0,"a"]]}
+{"t":1378.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7816,9964,43,12.5,0,"a"],[2,7899,8733,48,12.9,0,"a"],[3,5838,7918,26,12.1,0,"a"],[4,4843,4381,58,8.4,0,"a"],[5,790,2333,49,6.9,0,"a"]]}
+{"t":1385.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7878,10028,43,8.3,0,"a"],[2,7967,8794,48,8.6,0,"a"],[3,5874,7991,26,7.8,0,"a"],[4,4894,4412,58,5.6,0,"a"],[5,825,2365,48,4.5,0,"a"]]}
+{"t":1390.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7929,10082,43,8.3,0,"a"],[2,8025,8846,48,8.6,0,"a"],[3,5902,8048,26,7.1,0,"a"],[4,4937,4440,57,5.6,0,"a"],[5,855,2392,47,4.5,0,"a"]]}
+{"t":1396.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,7986,10142,43,10.0,0,"a"],[2,8088,8903,48,10.3,0,"a"],[3,5930,8106,26,7.8,0,"a"],[4,4983,4470,57,6.8,0,"a"],[5,888,2423,47,5.4,0,"a"]]}
+{"t":1403.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8051,10211,43,7.0,0,"a"],[2,8161,8969,48,7.2,0,"a"],[3,5962,8171,26,5.2,0,"a"],[4,5038,4505,57,4.7,0,"a"],[5,926,2459,46,3.8,0,"a"]]}
+{"t":1413.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8145,10310,43,1.7,0,"a"],[2,8266,9064,48,1.7,0,"a"],[3,6006,8260,26,1.2,0,"a"],[4,5114,4557,56,1.1,0,"a"],[5,977,2513,44,0.9,0,"a"]]}
+{"t":1419.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8202,10370,43,11.2,0,"a"],[2,8329,9120,48,11.5,0,"a"],[3,6032,8314,26,8.2,0,"a"],[4,5161,4588,56,7.7,0,"a"],[5,1008,2545,43,6.1,0,"a"]]}
+{"t":1426.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8263,10434,43,11.7,0,"a"],[2,8397,9182,48,12.1,0,"a"],[3,6061,8373,26,8.6,0,"a"],[4,5210,4622,55,7.9,0,"a"],[5,1041,2581,42,6.4,0,"a"]]}
+{"t":1431.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8314,10489,43,8.4,0,"a"],[2,8454,9234,48,8.6,0,"a"],[3,6086,8423,26,6.2,0,"a"],[4,5251,4651,55,5.6,0,"a"],[5,1069,2612,42,4.6,0,"a"]]}
+{"t":1437.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8366,10543,43,11.7,0,"a"],[2,8512,9286,48,12.1,0,"a"],[3,6111,8474,26,8.8,0,"a"],[4,5293,4680,55,7.9,0,"a"],[5,1097,2643,42,6.5,0,"a"]]}
+{"t":1442.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8413,10593,43,8.3,0,"a"],[2,8564,9333,48,8.6,0,"a"],[3,6134,8521,26,6.4,0,"a"],[4,5331,4707,54,5.7,0,"a"],[5,1122,2672,42,4.7,0,"a"]]}
+{"t":1449.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8483,10667,43,1.3,0,"a"],[2,8643,9404,48,1.3,0,"a"],[3,6169,8592,26,1.0,0,"a"],[4,5387,4748,54,0.9,0,"a"],[5,1158,2712,41,0.7,0,"a"]]}
+{"t":1455.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8535,10722,43,10.0,0,"a"],[2,8701,9456,48,10.4,0,"a"],[3,6194,8644,26,7.8,0,"a"],[4,5428,4778,54,6.8,0,"a"],[5,1185,2744,41,5.5,0,"a"]]}
+{"t":1460.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8587,10776,43,12.5,0,"a"],[2,8758,9508,48,12.9,0,"a"],[3,6220,8697,26,9.9,0,"a"],[4,5469,4809,53,8.5,0,"a"],[5,1213,2776,41,7.0,0,"a"]]}
+{"t":1466.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8643,10836,43,8.3,0,"a"],[2,8821,9565,48,8.6,0,"a"],[3,6249,8756,26,6.6,0,"a"],[4,5513,4842,53,5.7,0,"a"],[5,1243,2810,41,4.7,0,"a"]]}
+{"t":1472.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8699,10895,43,8.3,0,"a"],[2,8884,9621,48,8.6,0,"a"],[3,6278,8815,26,6.8,0,"a"],[4,5557,4876,53,5.7,0,"a"],[5,1273,2844,42,4.7,0,"a"]]}
+{"t":1478.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8756,10955,43,11.1,0,"a"],[2,8947,9678,48,11.5,0,"a"],[3,6308,8875,26,9.1,0,"a"],[4,5602,4910,52,7.5,0,"a"],[5,1303,2878,41,6.2,0,"a"]]}
+{"t":1484.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8808,11009,43,4.8,0,"a"],[2,9004,9730,48,4.9,0,"a"],[3,6335,8931,26,3.9,0,"a"],[4,5642,4941,52,3.2,0,"a"],[5,1330,2910,41,2.6,0,"a"]]}
+{"t":1489.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8859,11064,43,11.1,0,"a"],[2,9062,9782,48,11.5,0,"a"],[3,6362,8986,26,9.1,0,"a"],[4,5682,4972,52,7.6,0,"a"],[5,1357,2941,41,6.2,0,"a"]]}
+{"t":1495.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8911,11118,43,8.4,0,"a"],[2,9120,9834,48,8.6,0,"a"],[3,6389,9041,26,6.8,0,"a"],[4,5722,5004,52,5.7,0,"a"],[5,1384,2973,40,4.7,0,"a"]]}
+{"t":1501.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,8967,11177,43,11.7,0,"a"],[2,9183,9891,48,12.1,0,"a"],[3,6419,9101,26,9.6,0,"a"],[4,5766,5039,51,7.9,0,"a"],[5,1414,3008,41,6.5,0,"a"]]}
+{"t":1506.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9019,11232,43,8.3,0,"a"],[2,9240,9943,48,8.6,0,"a"],[3,6446,9157,26,6.8,0,"a"],[4,5805,5071,51,5.7,0,"a"],[5,1441,3037,43,4.3,0,"a"]]}
+{"t":1511.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9066,11282,43,10.4,0,"a"],[2,9293,9990,48,10.8,0,"a"],[3,6471,9207,26,8.6,0,"a"],[4,5842,5100,51,7.1,0,"a"],[5,1465,3062,45,5.4,0,"a"]]}
+{"t":1516.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9113,11331,43,6.3,0,"a"],[2,9345,10037,48,6.5,0,"a"],[3,6495,9257,26,5.1,0,"a"],[4,5878,5130,51,4.3,0,"a"],[5,1491,3087,47,3.2,0,"a"]]}
+{"t":1521.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9160,11381,43,16.7,0,"a"],[2,9397,10085,48,17.3,0,"a"],[3,6520,9308,26,13.7,0,"a"],[4,5913,5159,50,11.4,0,"a"],[5,1516,3109,49,8.2,0,"a"]]}
+{"t":1527.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9211,11435,43,6.7,0,"a"],[2,9455,10137,48,6.9,0,"a"],[3,6547,9363,26,5.5,0,"a"],[4,5953,5192,50,4.6,0,"a"],[5,1544,3133,52,3.2,0,"a"]]}
+{"t":1532.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9263,11490,43,16.7,0,"a"],[2,9513,10189,48,17.3,0,"a"],[3,6574,9418,26,13.7,0,"a"],[4,5992,5225,50,11.4,0,"a"],[5,1574,3154,55,7.9,0,"a"]]}
+{"t":1538.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9315,11544,43,12.5,0,"a"],[2,9570,10241,48,12.9,0,"a"],[3,6601,9473,26,10.3,0,"a"],[4,6031,5258,50,8.5,0,"a"],[5,1607,3177,55,6.8,0,"a"]]}
+{"t":1543.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9362,11594,43,5.6,0,"a"],[2,9623,10288,48,5.8,0,"a"],[3,6626,9524,26,4.6,0,"a"],[4,6067,5288,50,3.8,0,"a"],[5,1637,3198,54,3.0,0,"a"]]}
+{"t":1549.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9418,11653,43,10.4,0,"a"],[2,9686,10345,48,10.8,0,"a"],[3,6656,9584,26,8.6,0,"a"],[4,6109,5324,49,7.1,0,"a"],[5,1671,3224,53,5.4,0,"a"]]}
+{"t":1555.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9474,11713,43,2.8,0,"a"],[2,9749,10401,48,2.9,0,"a"],[3,6685,9644,26,2.3,0,"a"],[4,6152,5361,49,1.9,0,"a"],[5,1706,3250,53,1.5,0,"a"]]}
+{"t":1561.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9531,11772,43,8.3,0,"a"],[2,9811,10458,48,8.6,0,"a"],[3,6715,9705,26,6.8,0,"a"],[4,6194,5398,49,5.7,0,"a"],[5,1742,3278,52,4.5,0,"a"]]}
+{"t":1566.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9582,11827,43,10.4,0,"a"],[2,9869,10510,48,10.8,0,"a"],[3,6742,9760,26,8.6,0,"a"],[4,6232,5431,49,7.1,0,"a"],[5,1774,3303,52,5.7,0,"a"]]}
+{"t":1572.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9639,11886,43,6.7,0,"a"],[2,9932,10567,48,6.9,0,"a"],[3,6772,9820,26,5.5,0,"a"],[4,6274,5468,49,4.6,0,"a"],[5,1808,3331,50,3.6,0,"a"]]}
+{"t":1578.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9691,11940,43,11.1,0,"a"],[2,9990,10619,48,11.5,0,"a"],[3,6799,9876,26,9.1,0,"a"],[4,6313,5502,48,7.6,0,"a"],[5,1838,3357,48,5.8,0,"a"]]}
+{"t":1583.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9742,11995,43,16.7,0,"a"],[2,10047,10671,48,17.2,0,"a"],[3,6826,9931,26,13.7,0,"a"],[4,6351,5537,48,11.4,0,"a"],[5,1867,3384,47,8.8,0,"a"]]}
+{"t":1589.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9794,12050,43,5.6,0,"a"],[2,10105,10723,48,5.8,0,"a"],[3,6853,9986,26,4.6,0,"a"],[4,6389,5571,48,3.8,0,"a"],[5,1896,3411,46,3.0,0,"a"]]}
+{"t":1594.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9841,12099,43,13.9,0,"a"],[2,10157,10770,48,14.4,0,"a"],[3,6878,10037,26,11.5,0,"a"],[4,6424,5602,48,9.5,0,"a"],[5,1921,3437,44,7.5,0,"a"]]}
+{"t":1599.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9892,12154,43,4.2,0,"a"],[2,10215,10822,48,4.3,0,"a"],[3,6905,10093,26,3.5,0,"a"],[4,6462,5637,48,2.9,0,"a"],[5,1950,3466,44,2.3,0,"a"]]}
+{"t":1605.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,9944,12208,43,5.6,0,"a"],[2,10272,10874,48,5.7,0,"a"],[3,6933,10150,26,4.7,0,"a"],[4,6501,5673,47,3.9,0,"a"],[5,1980,3496,46,3.1,0,"a"]]}
+{"t":1611.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10001,12268,43,11.1,0,"a"],[2,10335,10931,48,11.5,0,"a"],[3,6964,10213,26,9.6,0,"a"],[4,6544,5712,47,8.0,0,"a"],[5,2012,3525,48,5.9,0,"a"]]}
+{"t":1616.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10052,12322,43,10.4,0,"a"],[2,10393,10983,48,10.8,0,"a"],[3,6993,10272,26,9.1,0,"a"],[4,6584,5749,47,7.5,0,"a"],[5,2042,3552,50,5.7,0,"a"]]}
+{"t":1622.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10104,12377,43,8.4,0,"a"],[2,10451,11035,48,8.6,0,"a"],[3,7023,10332,26,7.4,0,"a"],[4,6623,5786,47,6.1,0,"a"],[5,2075,3579,50,4.8,0,"a"]]}
+{"t":1627.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10156,12431,43,6.3,0,"a"],[2,10508,11087,48,6.5,0,"a"],[3,7052,10392,26,5.5,0,"a"],[4,6663,5823,47,4.5,0,"a"],[5,2108,3607,49,3.5,0,"a"]]}
+{"t":1633.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10212,12490,43,12.5,0,"a"],[2,10571,11144,48,12.9,0,"a"],[3,7084,10457,26,11.1,0,"a"],[4,6706,5864,47,9.1,0,"a"],[5,2141,3637,47,6.9,0,"a"]]}
+{"t":1638.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10259,12540,43,5.6,0,"a"],[2,10624,11191,48,5.8,0,"a"],[3,7111,10511,26,4.9,0,"a"],[4,6742,5898,46,4.0,0,"a"],[5,2170,3664,47,3.2,0,"a"]]}
+{"t":1644.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10315,12599,43,5.6,0,"a"],[2,10686,11248,48,5.8,0,"a"],[3,7143,10576,26,4.9,0,"a"],[4,6785,5939,46,4.0,0,"a"],[5,2203,3696,46,3.1,0,"a"]]}
+{"t":1650.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10367,12654,43,12.5,0,"a"],[2,10744,11300,48,12.9,0,"a"],[3,7172,10636,26,11.1,0,"a"],[4,6825,5977,46,9.1,0,"a"],[5,2233,3725,44,7.0,0,"a"]]}
+{"t":1655.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10414,12704,43,8.3,0,"a"],[2,10796,11347,48,8.6,0,"a"],[3,7199,10690,26,7.4,0,"a"],[4,6860,6012,46,6.1,0,"a"],[5,2260,3753,44,4.7,0,"a"]]}
+{"t":1660.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10465,12758,43,6.3,0,"a"],[2,10854,11399,48,6.5,0,"a"],[3,7228,10750,26,5.6,0,"a"],[4,6900,6049,46,4.6,0,"a"],[5,2289,3784,43,3.5,0,"a"]]}
+{"t":1666.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10517,12813,43,5.0,0,"a"],[2,10912,11451,48,5.2,0,"a"],[3,7257,10810,26,4.4,0,"a"],[4,6939,6088,46,3.6,0,"a"],[5,2317,3816,42,2.8,0,"a"]]}
+{"t":1671.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10569,12867,43,8.3,0,"a"],[2,10969,11503,48,8.6,0,"a"],[3,7286,10868,26,7.2,0,"a"],[4,6977,6125,46,6.0,0,"a"],[5,2345,3848,41,4.8,0,"a"]]}
+{"t":1677.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10625,12926,43,6.3,0,"a"],[2,11032,11560,48,6.5,0,"a"],[3,7317,10931,26,5.4,0,"a"],[4,7019,6166,45,4.4,0,"a"],[5,2375,3883,40,3.5,0,"a"]]}
+{"t":1682.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10672,12976,43,8.3,0,"a"],[2,11085,11607,48,8.6,0,"a"],[3,7343,10984,26,7.1,0,"a"],[4,7053,6200,45,5.9,0,"a"],[5,2399,3913,39,4.6,0,"a"]]}
+{"t":1688.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10724,13031,43,10.0,0,"a"],[2,11142,11659,48,10.3,0,"a"],[3,7371,11041,26,8.5,0,"a"],[4,7091,6237,45,7.1,0,"a"],[5,2426,3946,39,5.7,0,"a"]]}
+{"t":1694.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10780,13090,43,10.4,0,"a"],[2,11205,11716,48,10.8,0,"a"],[3,7402,11104,26,8.9,0,"a"],[4,7132,6278,45,7.4,0,"a"],[5,2455,3982,39,6.0,0,"a"]]}
+{"t":1700.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10837,13149,43,8.3,0,"a"],[2,11268,11772,48,8.6,0,"a"],[3,7432,11166,26,7.1,0,"a"],[4,7173,6319,45,5.9,0,"a"],[5,2484,4019,38,4.7,0,"a"]]}
+{"t":1705.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10888,13204,43,10.4,0,"a"],[2,11326,11824,48,10.8,0,"a"],[3,7461,11224,26,8.9,0,"a"],[4,7210,6357,45,7.4,0,"a"],[5,2510,4052,38,5.8,0,"a"]]}
+{"t":1711.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10945,13263,43,5.6,0,"a"],[2,11389,11881,48,5.8,0,"a"],[3,7491,11287,26,4.7,0,"a"],[4,7251,6398,45,3.9,0,"a"],[5,2538,4089,37,3.1,0,"a"]]}
+{"t":1716.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,10992,13313,43,8.3,0,"a"],[2,11441,11928,48,8.6,0,"a"],[3,7517,11339,26,7.1,0,"a"],[4,7285,6433,45,5.9,0,"a"],[5,2561,4120,37,4.8,0,"a"]]}
+{"t":1721.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11039,13363,43,8.3,0,"a"],[2,11493,11976,48,8.6,0,"a"],[3,7543,11391,26,7.1,0,"a"],[4,7319,6467,44,5.9,0,"a"],[5,2585,4150,37,4.7,0,"a"]]}
+{"t":1728.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11100,13427,43,8.3,0,"a"],[2,11561,12037,48,8.6,0,"a"],[3,7576,11459,26,7.1,0,"a"],[4,7363,6512,44,5.9,0,"a"],[5,2615,4191,37,4.8,0,"a"]]}
+{"t":1733.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11151,13481,43,8.4,0,"a"],[2,11619,12089,48,8.6,0,"a"],[3,7604,11516,26,7.1,0,"a"],[4,7400,6550,44,5.9,0,"a"],[5,2641,4225,36,4.7,0,"a"]]}
+{"t":1738.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11198,13531,43,8.3,0,"a"],[2,11671,12136,48,8.6,0,"a"],[3,7630,11569,26,7.1,0,"a"],[4,7433,6585,44,5.9,0,"a"],[5,2663,4256,36,4.7,0,"a"]]}
+{"t":1743.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11245,13581,43,12.5,0,"a"],[2,11724,12184,48,12.9,0,"a"],[3,7655,11621,26,10.7,0,"a"],[4,7467,6620,44,8.9,0,"a"],[5,2686,4287,35,7.1,0,"a"]]}
+{"t":1749.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11297,13635,43,11.1,0,"a"],[2,11782,12236,48,11.5,0,"a"],[3,7683,11678,26,9.5,0,"a"],[4,7504,6658,44,7.9,0,"a"],[5,2711,4321,36,6.2,0,"a"]]}
+{"t":1754.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11344,13685,43,12.5,0,"a"],[2,11834,12283,48,12.9,0,"a"],[3,7709,11730,26,10.7,0,"a"],[4,7537,6693,44,8.9,0,"a"],[5,2733,4351,37,6.8,0,"a"]]}
+{"t":1759.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11395,13739,43,8.3,0,"a"],[2,11892,12335,48,8.6,0,"a"],[3,7737,11788,26,7.1,0,"a"],[4,7574,6731,44,5.9,0,"a"],[5,2758,4384,39,4.6,0,"a"]]}
+{"t":1765.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11452,13799,43,5.6,0,"a"],[2,11954,12392,48,5.8,0,"a"],[3,7768,11851,26,4.7,0,"a"],[4,7614,6773,43,3.9,0,"a"],[5,2787,4419,39,3.2,0,"a"]]}
+{"t":1771.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11503,13853,43,12.5,0,"a"],[2,12012,12444,48,12.9,0,"a"],[3,7796,11908,26,10.7,0,"a"],[4,7650,6812,43,8.9,0,"a"],[5,2814,4451,40,7.0,0,"a"]]}
+{"t":1777.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11560,13912,43,12.5,0,"a"],[2,12075,12500,48,12.9,0,"a"],[3,7827,11971,26,10.7,0,"a"],[4,7690,6854,43,8.9,0,"a"],[5,2845,4487,41,7.2,0,"a"]]}
+{"t":1782.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11612,13967,43,8.3,0,"a"],[2,12133,12552,48,8.6,0,"a"],[3,7856,12029,26,7.1,0,"a"],[4,7726,6893,43,5.9,0,"a"],[5,2872,4519,40,4.7,0,"a"]]}
+{"t":1788.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11663,14021,43,8.4,0,"a"],[2,12190,12604,48,8.6,0,"a"],[3,7884,12087,26,7.2,0,"a"],[4,7763,6932,43,5.9,0,"a"],[5,2898,4551,39,4.7,0,"a"]]}
+{"t":1794.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11720,14081,43,4.2,0,"a"],[2,12253,12661,48,4.3,0,"a"],[3,7915,12150,26,3.6,0,"a"],[4,7802,6974,43,3.0,0,"a"],[5,2928,4587,39,2.4,0,"a"]]}
+{"t":1799.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11771,14135,43,8.3,0,"a"],[2,12311,12713,48,8.6,0,"a"],[3,7943,12207,26,7.1,0,"a"],[4,7839,7013,43,5.9,0,"a"],[5,2954,4621,38,4.7,0,"a"]]}
+{"t":1805.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11823,14190,43,8.4,0,"a"],[2,12368,12765,48,8.6,0,"a"],[3,7971,12265,26,7.1,0,"a"],[4,7875,7052,43,5.9,0,"a"],[5,2981,4655,38,4.8,0,"a"]]}
+{"t":1810.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11875,14244,43,8.3,0,"a"],[2,12426,12817,48,8.6,0,"a"],[3,8000,12323,26,7.1,0,"a"],[4,7911,7092,43,5.9,0,"a"],[5,3007,4688,37,4.7,0,"a"]]}
+{"t":1816.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11926,14299,43,8.3,0,"a"],[2,12484,12869,48,8.6,0,"a"],[3,8028,12380,26,7.1,0,"a"],[4,7947,7131,43,5.9,0,"a"],[5,3032,4722,36,4.7,0,"a"]]}
+{"t":1821.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,11973,14348,43,8.3,0,"a"],[2,12536,12916,48,8.6,0,"a"],[3,8054,12433,26,7.1,0,"a"],[4,7979,7166,42,5.9,0,"a"],[5,3054,4753,36,4.7,0,"a"]]}
+{"t":1826.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12020,14398,43,8.4,0,"a"],[2,12588,12964,48,8.6,0,"a"],[3,8080,12485,26,7.2,0,"a"],[4,8012,7202,42,5.9,0,"a"],[5,3076,4784,35,4.7,0,"a"]]}
+{"t":1837.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12123,14507,43,1.6,0,"a"],[2,12704,13068,48,1.6,0,"a"],[3,8136,12601,26,1.3,0,"a"],[4,8084,7281,42,1.1,0,"a"],[5,3125,4856,34,0.9,0,"a"]]}
+{"t":1842.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12175,14562,43,5.6,0,"a"],[2,12761,13120,48,5.8,0,"a"],[3,8165,12659,26,4.8,0,"a"],[4,8120,7320,42,3.9,0,"a"],[5,3149,4892,34,3.2,0,"a"]]}
+{"t":1848.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12232,14621,43,8.3,0,"a"],[2,12824,13176,48,8.6,0,"a"],[3,8196,12721,26,7.1,0,"a"],[4,8159,7363,42,5.9,0,"a"],[5,3175,4931,33,4.8,0,"a"]]}
+{"t":1853.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12278,14671,43,12.5,0,"a"],[2,12877,13224,48,12.9,0,"a"],[3,8221,12774,26,10.7,0,"a"],[4,8191,7399,42,8.8,0,"a"],[5,3196,4964,34,7.2,0,"a"]]}
+{"t":1859.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12330,14725,43,8.3,0,"a"],[2,12934,13276,48,8.6,0,"a"],[3,8250,12832,26,7.1,0,"a"],[4,8227,7438,42,5.9,0,"a"],[5,3219,4998,35,4.4,0,"a"]]}
+{"t":1864.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12382,14780,43,12.5,0,"a"],[2,12992,13328,48,12.9,0,"a"],[3,8278,12889,26,10.7,0,"a"],[4,8262,7478,42,8.9,0,"a"],[5,3242,5027,39,5.9,0,"a"]]}
+{"t":1869.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12429,14829,43,12.5,0,"a"],[2,13044,13375,48,12.9,0,"a"],[3,8304,12942,26,10.7,0,"a"],[4,8294,7514,42,8.9,0,"a"],[5,3263,5051,43,5.7,0,"a"]]}
+{"t":1874.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12476,14879,43,5.6,0,"a"],[2,13097,13422,48,5.8,0,"a"],[3,8329,12994,26,4.8,0,"a"],[4,8327,7550,42,3.9,0,"a"],[5,3285,5073,47,2.5,0,"a"]]}
+{"t":1880.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12527,14933,43,8.3,0,"a"],[2,13154,13474,48,8.6,0,"a"],[3,8358,13052,26,7.1,0,"a"],[4,8362,7590,42,5.9,0,"a"],[5,3313,5096,51,4.1,0,"a"]]}
+{"t":1885.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12574,14983,43,12.5,0,"a"],[2,13207,13522,48,12.9,0,"a"],[3,8383,13105,26,10.7,0,"a"],[4,8394,7626,42,8.9,0,"a"],[5,3341,5118,53,6.7,0,"a"]]}
+{"t":1890.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12626,15037,43,12.5,0,"a"],[2,13264,13574,48,12.9,0,"a"],[3,8412,13162,26,10.7,0,"a"],[4,8429,7666,41,8.9,0,"a"],[5,3375,5143,53,7.2,0,"a"]]}
+{"t":1896.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12678,15092,43,5.6,0,"a"],[2,13322,13626,48,5.8,0,"a"],[3,8440,13220,26,4.8,0,"a"],[4,8464,7706,41,3.9,0,"a"],[5,3408,5168,52,3.1,0,"a"]]}
+{"t":1901.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12725,15141,43,11.1,0,"a"],[2,13374,13673,48,11.5,0,"a"],[3,8466,13272,26,9.5,0,"a"],[4,8496,7742,41,7.9,0,"a"],[5,3436,5192,50,6.0,0,"a"]]}
+{"t":1906.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12776,15196,43,12.5,0,"a"],[2,13432,13725,48,12.9,0,"a"],[3,8494,13330,26,10.7,0,"a"],[4,8532,7782,41,8.9,0,"a"],[5,3466,5218,48,6.6,0,"a"]]}
+{"t":1912.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12828,15250,43,5.6,0,"a"],[2,13490,13777,48,5.8,0,"a"],[3,8523,13388,26,4.8,0,"a"],[4,8567,7822,41,3.9,0,"a"],[5,3498,5247,48,3.2,0,"a"]]}
+{"t":1917.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12875,15300,43,6.3,0,"a"],[2,13542,13824,48,6.5,0,"a"],[3,8548,13440,26,5.4,0,"a"],[4,8598,7859,41,4.4,0,"a"],[5,3526,5273,48,3.6,0,"a"]]}
+{"t":1922.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12927,15354,43,12.5,0,"a"],[2,13600,13876,48,12.9,0,"a"],[3,8577,13498,26,10.7,0,"a"],[4,8633,7899,41,8.9,0,"a"],[5,3557,5301,49,6.9,0,"a"]]}
+{"t":1928.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,12978,15409,43,5.6,0,"a"],[2,13657,13928,48,5.8,0,"a"],[3,8605,13556,26,4.8,0,"a"],[4,8668,7939,41,3.9,0,"a"],[5,3589,5328,49,3.1,0,"a"]]}
+{"t":1933.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13030,15463,43,8.3,0,"a"],[2,13715,13980,48,8.6,0,"a"],[3,8633,13613,26,7.1,0,"a"],[4,8703,7979,41,5.9,0,"a"],[5,3621,5356,50,4.7,0,"a"]]}
+{"t":1939.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13082,15518,43,8.3,0,"a"],[2,13773,14032,48,8.6,0,"a"],[3,8662,13671,26,7.1,0,"a"],[4,8738,8020,41,5.9,0,"a"],[5,3653,5383,48,4.6,0,"a"]]}
+{"t":1944.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13129,15567,43,5.6,0,"a"],[2,13825,14079,48,5.8,0,"a"],[3,8687,13724,26,4.8,0,"a"],[4,8770,8056,41,3.9,0,"a"],[5,3679,5407,47,2.9,0,"a"]]}
+{"t":1949.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13180,15622,43,8.4,0,"a"],[2,13883,14131,48,8.6,0,"a"],[3,8716,13781,26,7.1,0,"a"],[4,8804,8097,41,5.9,0,"a"],[5,3709,5435,46,4.5,0,"a"]]}
+{"t":1954.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13227,15671,43,5.6,0,"a"],[2,13935,14179,48,5.8,0,"a"],[3,8741,13834,26,4.8,0,"a"],[4,8836,8133,41,3.9,0,"a"],[5,3737,5463,46,3.1,0,"a"]]}
+{"t":1960.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13279,15726,43,4.2,0,"a"],[2,13993,14231,48,4.3,0,"a"],[3,8770,13892,26,3.6,0,"a"],[4,8870,8174,41,3.0,0,"a"],[5,3768,5492,46,2.4,0,"a"]]}
+{"t":1965.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13326,15775,43,5.6,0,"a"],[2,14045,14278,48,5.8,0,"a"],[3,8796,13944,26,4.8,0,"a"],[4,8902,8211,40,3.9,0,"a"],[5,3796,5519,47,3.2,0,"a"]]}
+{"t":1970.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13378,15830,43,8.3,0,"a"],[2,14103,14330,48,8.6,0,"a"],[3,8824,14002,26,7.1,0,"a"],[4,8936,8251,40,5.9,0,"a"],[5,3826,5546,49,4.5,0,"a"]]}
+{"t":1976.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13429,15884,43,2.8,0,"a"],[2,14160,14382,48,2.9,0,"a"],[3,8852,14059,26,2.4,0,"a"],[4,8971,8292,40,2.0,0,"a"],[5,3857,5573,50,1.5,0,"a"]]}
+{"t":1981.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13481,15939,43,12.5,0,"a"],[2,14218,14434,48,12.9,0,"a"],[3,8880,14117,26,10.7,0,"a"],[4,9005,8332,40,8.9,0,"a"],[5,3889,5599,51,6.8,0,"a"]]}
+{"t":1986.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13528,15989,43,5.6,0,"a"],[2,14270,14481,48,5.8,0,"a"],[3,8906,14170,26,4.8,0,"a"],[4,9037,8369,40,3.9,0,"a"],[5,3918,5623,49,3.0,0,"a"]]}
+{"t":1992.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13580,16043,43,8.4,0,"a"],[2,14328,14533,48,8.6,0,"a"],[3,8935,14227,26,7.2,0,"a"],[4,9071,8410,40,5.9,0,"a"],[5,3948,5650,47,4.4,0,"a"]]}
+{"t":1997.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13626,16093,43,12.5,0,"a"],[2,14380,14581,48,12.9,0,"a"],[3,8960,14280,26,10.7,0,"a"],[4,9102,8447,39,8.7,0,"a"],[5,3975,5675,46,6.7,0,"a"]]}
+{"t":2002.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13678,16147,43,12.5,0,"a"],[2,14438,14633,48,12.9,0,"a"],[3,8989,14338,26,10.7,0,"a"],[4,9133,8486,37,8.2,0,"a"],[5,4005,5704,45,7.0,0,"a"]]}
+{"t":2008.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13734,16207,43,5.6,0,"a"],[2,14501,14689,48,5.8,0,"a"],[3,9020,14401,26,4.8,0,"a"],[4,9163,8528,34,3.4,0,"a"],[5,4037,5737,44,3.1,0,"a"]]}
+{"t":2014.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13786,16261,43,8.3,0,"a"],[2,14559,14741,48,8.6,0,"a"],[3,9048,14458,26,7.1,0,"a"],[4,9188,8567,32,5.2,0,"a"],[5,4066,5767,44,4.7,0,"a"]]}
+{"t":2019.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13833,16311,43,4.2,0,"a"],[2,14611,14789,48,4.3,0,"a"],[3,9074,14511,26,3.6,0,"a"],[4,9211,8604,31,2.6,0,"a"],[5,4093,5795,43,2.4,0,"a"]]}
+{"t":2024.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13885,16365,43,4.2,0,"a"],[2,14669,14841,48,4.3,0,"a"],[3,9102,14568,26,3.6,0,"a"],[4,9235,8646,29,2.7,0,"a"],[5,4122,5827,43,2.4,0,"a"]]}
+{"t":2030.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13936,16420,43,8.3,0,"a"],[2,14726,14893,48,8.6,0,"a"],[3,9130,14626,26,7.1,0,"a"],[4,9258,8689,28,5.4,0,"a"],[5,4151,5858,42,4.7,0,"a"]]}
+{"t":2035.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,13988,16474,43,8.3,0,"a"],[2,14784,14945,48,8.6,0,"a"],[3,9159,14684,26,7.1,0,"a"],[4,9280,8732,26,5.4,0,"a"],[5,4180,5890,42,4.8,0,"a"]]}
+{"t":2040.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14035,16524,43,8.3,0,"a"],[2,14836,14992,48,8.6,0,"a"],[3,9184,14736,26,7.1,0,"a"],[4,9299,8773,25,5.5,0,"a"],[5,4206,5920,42,4.8,0,"a"]]}
+{"t":2046.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14087,16578,43,6.3,0,"a"],[2,14894,15044,48,6.5,0,"a"],[3,9213,14794,26,5.4,0,"a"],[4,9319,8818,24,4.2,0,"a"],[5,4235,5952,42,3.6,0,"a"]]}
+{"t":2051.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14134,16628,43,8.3,0,"a"],[2,14946,15091,48,8.6,0,"a"],[3,9238,14847,26,7.1,0,"a"],[4,9337,8860,23,5.5,0,"a"],[5,4261,5981,42,4.8,0,"a"]]}
+{"t":2057.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14190,16687,43,5.6,0,"a"],[2,15009,15148,48,5.8,0,"a"],[3,9269,14910,26,4.8,0,"a"],[4,9358,8911,22,3.7,0,"a"],[5,4292,6017,41,3.2,0,"a"]]}
+{"t":2062.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14242,16742,43,8.3,0,"a"],[2,15067,15200,48,8.6,0,"a"],[3,9298,14967,26,7.1,0,"a"],[4,9376,8958,21,5.6,0,"a"],[5,4321,6049,41,4.8,0,"a"]]}
+{"t":2067.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14289,16791,43,12.5,0,"a"],[2,15119,15247,48,12.9,0,"a"],[3,9323,15020,26,10.7,0,"a"],[4,9393,9001,20,8.5,0,"a"],[5,4347,6079,41,7.2,0,"a"]]}
+{"t":2072.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14336,16841,43,12.5,0,"a"],[2,15172,15294,48,12.9,0,"a"],[3,9349,15072,26,10.7,0,"a"],[4,9408,9045,20,8.5,0,"a"],[5,4373,6108,41,7.3,0,"a"]]}
+{"t":2078.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14387,16895,43,8.3,0,"a"],[2,15229,15346,48,8.6,0,"a"],[3,9377,15130,26,7.1,0,"a"],[4,9425,9094,19,5.7,0,"a"],[5,4402,6141,41,4.8,0,"a"]]}
+{"t":2083.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14434,16945,43,8.4,0,"a"],[2,15282,15394,48,8.6,0,"a"],[3,9403,15182,26,7.2,0,"a"],[4,9440,9138,18,5.7,0,"a"],[5,4428,6170,41,4.8,0,"a"]]}
+{"t":2089.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14491,17004,43,4.2,0,"a"],[2,15345,15450,48,4.3,0,"a"],[3,9434,15245,26,3.6,0,"a"],[4,9458,9192,18,2.9,0,"a"],[5,4459,6206,41,2.4,0,"a"]]}
+{"t":2094.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14542,17059,43,2.8,0,"a"],[2,15402,15502,48,2.9,0,"a"],[3,9462,15303,26,2.4,0,"a"],[4,9474,9242,18,2.0,0,"a"],[5,4488,6239,41,1.6,0,"a"]]}
+{"t":2099.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14589,17108,43,8.3,0,"a"],[2,15455,15550,48,8.6,0,"a"],[3,9488,15356,26,7.1,0,"a"],[4,9489,9288,18,5.9,0,"a"],[5,4514,6268,41,4.8,0,"a"]]}
+{"t":2105.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14641,17163,43,5.6,0,"a"],[2,15512,15602,48,5.8,0,"a"],[3,9517,15413,26,4.8,0,"a"],[4,9505,9339,18,3.9,0,"a"],[5,4543,6301,41,3.2,0,"a"]]}
+{"t":2110.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14693,17217,43,8.3,0,"a"],[2,15570,15654,48,8.6,0,"a"],[3,9545,15471,26,7.1,0,"a"],[4,9521,9390,18,5.9,0,"a"],[5,4572,6333,41,4.8,0,"a"]]}
+{"t":2115.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14740,17267,43,11.1,0,"a"],[2,15622,15701,48,11.5,0,"a"],[3,9571,15523,26,9.5,0,"a"],[4,9536,9436,18,7.9,0,"a"],[5,4598,6363,42,6.4,0,"a"]]}
+{"t":2121.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14791,17321,43,8.3,0,"a"],[2,15680,15753,48,8.6,0,"a"],[3,9599,15581,26,7.1,0,"a"],[4,9552,9487,18,5.9,0,"a"],[5,4627,6396,42,4.8,0,"a"]]}
+{"t":2126.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14838,17371,43,13.9,0,"a"],[2,15732,15800,48,14.4,0,"a"],[3,9625,15634,26,11.9,0,"a"],[4,9566,9533,18,9.9,0,"a"],[5,4653,6425,42,8.1,0,"a"]]}
+{"t":2131.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14885,17420,43,8.3,0,"a"],[2,15785,15848,48,8.6,0,"a"],[3,9650,15686,26,7.1,0,"a"],[4,9581,9579,18,5.9,0,"a"],[5,4679,6455,42,4.8,0,"a"]]}
+{"t":2136.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14937,17475,43,8.3,0,"a"],[2,15842,15899,48,8.6,0,"a"],[3,9679,15744,26,7.1,0,"a"],[4,9597,9630,18,5.9,0,"a"],[5,4708,6487,42,4.8,0,"a"]]}
+{"t":2142.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,14989,17529,43,8.4,0,"a"],[2,15900,15952,48,8.6,0,"a"],[3,9707,15801,26,7.2,0,"a"],[4,9613,9680,18,5.9,0,"a"],[5,4737,6520,42,4.8,0,"a"]]}
+{"t":2147.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15036,17579,43,12.5,0,"a"],[2,15952,15999,48,12.9,0,"a"],[3,9733,15854,26,10.7,0,"a"],[4,9628,9727,18,8.9,0,"a"],[5,4763,6550,42,7.2,0,"a"]]}
+{"t":2152.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15083,17629,43,12.5,0,"a"],[2,16005,16046,48,12.9,0,"a"],[3,9759,15906,26,10.7,0,"a"],[4,9643,9773,18,8.9,0,"a"],[5,4790,6579,42,7.3,0,"a"]]}
+{"t":2157.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15134,17683,43,5.6,0,"a"],[2,16062,16098,48,5.8,0,"a"],[3,9787,15964,26,4.8,0,"a"],[4,9660,9823,18,3.9,0,"a"],[5,4818,6612,42,3.2,0,"a"]]}
+{"t":2162.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15181,17733,43,5.6,0,"a"],[2,16115,16145,48,5.8,0,"a"],[3,9813,16017,26,4.8,0,"a"],[4,9675,9869,18,3.9,0,"a"],[5,4845,6641,42,3.2,0,"a"]]}
+{"t":2168.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15233,17787,43,8.3,0,"a"],[2,16172,16197,48,8.6,0,"a"],[3,9841,16074,26,7.1,0,"a"],[4,9691,9920,18,5.9,0,"a"],[5,4874,6674,42,4.8,0,"a"]]}
+{"t":2173.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15284,17842,43,8.3,0,"a"],[2,16230,16249,48,8.6,0,"a"],[3,9869,16132,26,7.1,0,"a"],[4,9708,9970,18,5.9,0,"a"],[5,4902,6706,42,4.8,0,"a"]]}
+{"t":2178.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15331,17891,43,8.3,0,"a"],[2,16282,16297,48,8.6,0,"a"],[3,9895,16185,26,7.1,0,"a"],[4,9723,10016,18,5.9,0,"a"],[5,4929,6736,42,4.8,0,"a"]]}
+{"t":2184.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15383,17946,43,8.3,0,"a"],[2,16340,16349,48,8.6,0,"a"],[3,9923,16242,26,7.1,0,"a"],[4,9740,10067,18,5.9,0,"a"],[5,4958,6768,42,4.8,0,"a"]]}
+{"t":2189.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15430,17995,43,8.3,0,"a"],[2,16392,16396,48,8.6,0,"a"],[3,9949,16295,26,7.1,0,"a"],[4,9755,10113,18,5.9,0,"a"],[5,4984,6798,42,4.8,0,"a"]]}
+{"t":2194.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15482,18050,43,8.3,0,"a"],[2,16450,16448,48,8.6,0,"a"],[3,9977,16352,26,7.1,0,"a"],[4,9772,10163,19,5.9,0,"a"],[5,5013,6830,42,4.8,0,"a"]]}
+{"t":2199.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15529,18099,43,8.3,0,"a"],[2,16502,16495,48,8.6,0,"a"],[3,10003,16405,26,7.1,0,"a"],[4,9787,10209,19,5.9,0,"a"],[5,5039,6860,42,4.8,0,"a"]]}
+{"t":2205.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15580,18154,43,12.5,0,"a"],[2,16560,16547,48,12.9,0,"a"],[3,10032,16463,26,10.7,0,"a"],[4,9805,10259,20,8.7,0,"a"],[5,5068,6893,42,7.2,0,"a"]]}
+{"t":2210.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15627,18203,43,11.1,0,"a"],[2,16613,16594,48,11.5,0,"a"],[3,10057,16515,26,9.5,0,"a"],[4,9820,10301,21,7.4,0,"a"],[5,5094,6922,42,6.4,0,"a"]]}
+{"t":2215.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15674,18253,43,16.7,0,"a"],[2,16665,16642,48,17.3,0,"a"],[3,10083,16568,26,14.3,0,"a"],[4,9837,10344,22,11.1,0,"a"],[5,5120,6952,42,9.7,0,"a"]]}
+{"t":2220.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15721,18302,43,12.5,0,"a"],[2,16717,16689,48,12.9,0,"a"],[3,10109,16620,26,10.7,0,"a"],[4,9854,10386,23,8.4,0,"a"],[5,5146,6981,42,7.1,0,"a"]]}
+{"t":2225.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15773,18357,43,12.5,0,"a"],[2,16775,16741,48,12.9,0,"a"],[3,10137,16678,26,10.7,0,"a"],[4,9874,10432,24,8.4,0,"a"],[5,5175,7011,43,6.9,0,"a"]]}
+{"t":2230.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15820,18406,43,12.5,0,"a"],[2,16827,16788,48,12.9,0,"a"],[3,10163,16730,26,10.7,0,"a"],[4,9893,10475,24,8.5,0,"a"],[5,5201,7039,44,7.0,0,"a"]]}
+{"t":2236.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15872,18461,43,8.3,0,"a"],[2,16885,16840,48,8.6,0,"a"],[3,10191,16788,26,7.1,0,"a"],[4,9914,10521,25,5.7,0,"a"],[5,5231,7070,44,4.8,0,"a"]]}
+{"t":2241.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15919,18510,43,12.5,0,"a"],[2,16937,16888,48,12.9,0,"a"],[3,10217,16840,26,10.7,0,"a"],[4,9934,10563,26,8.5,0,"a"],[5,5258,7099,43,7.1,0,"a"]]}
+{"t":2246.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,15966,18560,43,4.2,0,"a"],[2,16990,16935,48,4.3,0,"a"],[3,10243,16893,26,3.6,0,"a"],[4,9954,10605,26,2.9,0,"a"],[5,5284,7127,43,2.4,0,"a"]]}
+{"t":2251.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16017,18614,43,8.3,0,"a"],[2,17047,16987,48,8.6,0,"a"],[3,10271,16951,26,7.1,0,"a"],[4,9978,10651,27,5.7,0,"a"],[5,5314,7158,43,4.7,0,"a"]]}
+{"t":2257.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16074,18674,43,5.6,0,"a"],[2,17110,17044,48,5.8,0,"a"],[3,10302,17014,26,4.8,0,"a"],[4,10004,10702,27,3.9,0,"a"],[5,5345,7192,43,3.2,0,"a"]]}
+{"t":2262.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16121,18723,43,2.8,0,"a"],[2,17163,17091,48,2.9,0,"a"],[3,10328,17066,26,2.4,0,"a"],[4,10026,10744,27,2.0,0,"a"],[5,5372,7220,43,1.6,0,"a"]]}
+{"t":2267.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16167,18773,43,8.3,0,"a"],[2,17215,17138,48,8.6,0,"a"],[3,10353,17119,26,7.1,0,"a"],[4,10048,10787,28,5.9,0,"a"],[5,5398,7249,42,4.8,0,"a"]]}
+{"t":2273.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16219,18828,43,8.3,0,"a"],[2,17273,17190,48,8.6,0,"a"],[3,10382,17176,26,7.1,0,"a"],[4,10073,10834,28,5.9,0,"a"],[5,5427,7281,42,4.8,0,"a"]]}
+{"t":2278.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16266,18877,43,12.5,0,"a"],[2,17325,17237,48,12.9,0,"a"],[3,10407,17229,26,10.7,0,"a"],[4,10095,10877,28,8.9,0,"a"],[5,5453,7311,42,7.2,0,"a"]]}
+{"t":2284.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16322,18937,43,8.3,0,"a"],[2,17388,17294,48,8.6,0,"a"],[3,10438,17292,26,7.1,0,"a"],[4,10122,10928,28,5.9,0,"a"],[5,5484,7344,43,4.6,0,"a"]]}
+{"t":2289.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16369,18986,43,5.6,0,"a"],[2,17440,17341,48,5.8,0,"a"],[3,10464,17344,26,4.8,0,"a"],[4,10145,10971,28,3.9,0,"a"],[5,5511,7372,44,3.1,0,"a"]]}
+{"t":2294.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16416,19036,43,8.3,0,"a"],[2,17493,17389,48,8.6,0,"a"],[3,10490,17397,26,7.1,0,"a"],[4,10168,11014,28,5.9,0,"a"],[5,5537,7399,45,4.8,0,"a"]]}
+{"t":2299.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16468,19090,43,8.3,0,"a"],[2,17550,17441,48,8.6,0,"a"],[3,10518,17454,26,7.1,0,"a"],[4,10192,11061,28,5.9,0,"a"],[5,5567,7429,45,4.8,0,"a"]]}
+{"t":2304.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16515,19140,43,4.2,0,"a"],[2,17603,17488,48,4.3,0,"a"],[3,10544,17507,26,3.6,0,"a"],[4,10215,11103,28,3.0,0,"a"],[5,5595,7457,45,2.4,0,"a"]]}
+{"t":2309.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16562,19189,43,4.2,0,"a"],[2,17655,17535,48,4.3,0,"a"],[3,10570,17559,26,3.6,0,"a"],[4,10238,11146,28,3.0,0,"a"],[5,5622,7484,44,2.3,0,"a"]]}
+{"t":2315.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16614,19244,43,8.3,0,"a"],[2,17713,17587,48,8.6,0,"a"],[3,10598,17617,26,7.1,0,"a"],[4,10263,11193,28,5.9,0,"a"],[5,5652,7515,44,4.7,0,"a"]]}
+{"t":2320.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16661,19293,43,8.3,0,"a"],[2,17765,17634,48,8.6,0,"a"],[3,10624,17669,26,7.1,0,"a"],[4,10285,11236,28,5.9,0,"a"],[5,5678,7542,43,4.7,0,"a"]]}
+{"t":2325.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16712,19348,43,8.3,0,"a"],[2,17823,17686,48,8.6,0,"a"],[3,10652,17727,26,7.1,0,"a"],[4,10310,11283,28,5.9,0,"a"],[5,5707,7573,43,4.7,0,"a"]]}
+{"t":2331.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16764,19402,43,5.0,0,"a"],[2,17881,17738,48,5.2,0,"a"],[3,10680,17785,26,4.3,0,"a"],[4,10335,11330,28,3.5,0,"a"],[5,5736,7605,42,2.8,0,"a"]]}
+{"t":2336.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16811,19452,43,12.5,0,"a"],[2,17933,17786,48,12.9,0,"a"],[3,10706,17837,26,10.7,0,"a"],[4,10357,11373,28,8.9,0,"a"],[5,5762,7634,42,7.2,0,"a"]]}
+{"t":2341.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16858,19501,43,8.3,0,"a"],[2,17985,17833,48,8.6,0,"a"],[3,10732,17890,26,7.1,0,"a"],[4,10380,11416,28,5.9,0,"a"],[5,5788,7663,43,4.7,0,"a"]]}
+{"t":2347.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16914,19561,43,8.3,0,"a"],[2,18048,17890,48,8.6,0,"a"],[3,10763,17953,26,7.1,0,"a"],[4,10407,11467,28,5.9,0,"a"],[5,5819,7695,44,4.7,0,"a"]]}
+{"t":2352.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,16966,19615,43,8.3,0,"a"],[2,18106,17942,48,8.6,0,"a"],[3,10791,18010,26,7.1,0,"a"],[4,10432,11514,28,5.9,0,"a"],[5,5849,7726,45,4.7,0,"a"]]}
+{"t":2357.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,17013,19665,43,4.2,0,"a"],[2,18158,17989,48,4.3,0,"a"],[3,10817,18063,26,3.6,0,"a"],[4,10454,11557,28,3.0,0,"a"],[5,5876,7752,45,2.3,0,"a"]]}
+{"t":2363.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,17065,19719,43,8.4,0,"a"],[2,18216,18041,48,8.6,0,"a"],[3,10845,18121,26,7.2,0,"a"],[4,10479,11604,28,5.9,0,"a"],[5,5906,7782,46,4.7,0,"a"]]}
+{"t":2368.0,"s":[[0,2806,3372,7,0.0,0,"x"],[1,17112,19769,43,8.3,0,"a"],[2,18268,18088,48,8.6,0,"a"],[3,10871,18173,26,7.1,0,"a"],[4,10501,11647,28,5.9,0,"a"],[5,5934,7809,46,4.8,0,"a"]]}
+{"t":2373.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,17163,19823,43,8.3,0,"a"],[2,18326,18140,48,8.6,0,"a"],[3,10899,18231,26,7.1,0,"a"],[4,10526,11695,28,5.9,0,"a"],[5,5964,7839,45,4.7,0,"a"]]}
+{"t":2378.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,17210,19873,43,11.1,0,"a"],[2,18378,18188,48,11.5,0,"a"],[3,10925,18283,26,9.5,0,"a"],[4,10548,11737,28,7.9,0,"a"],[5,5991,7867,44,6.2,0,"a"]]}
+{"t":2384.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,17267,19932,43,6.7,0,"a"],[2,18441,18244,48,6.9,0,"a"],[3,10956,18346,26,5.7,0,"a"],[4,10575,11789,28,4.7,0,"a"],[5,6023,7900,43,3.8,0,"a"]]}
+{"t":2389.5,"s":[[0,2806,3372,7,0.0,0,"x"],[1,17313,19982,43,8.3,0,"a"],[2,18494,18292,48,8.6,0,"a"],[3,10982,18399,26,7.1,0,"a"],[4,10598,11832,28,5.9,0,"a"],[5,6049,7928,43,4.8,0,"a"]]}
+{"t":2391.0,"ev":"end"}
