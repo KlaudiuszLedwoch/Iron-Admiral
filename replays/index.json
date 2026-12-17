@@ -11060,13 +11060,6 @@
         "ver":  "1.2.78-beta.942 (More submarine classes)"
     },
     {
-        "file":  "2fd97fe9_1893-03_20261210_140116_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1893 France vs USA - 2 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.942"
-    },
-    {
         "file":  "12567dc3_1911-04_20261210_220044_battle.jsonl",
         "who":  "Anonymous tester 12567d",
         "title":  "1911 Austria vs Ottoman Empire - 2 sunk",
@@ -11284,27 +11277,6 @@
         "ver":  "1.2.78-beta.942"
     },
     {
-        "file":  "c83abdc1_1893-12_20261210_140039_battle.jsonl",
-        "who":  "Anonymous tester c83abd",
-        "title":  "1893 Japan vs France - 46 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.934"
-    },
-    {
-        "file":  "817333e0_1945-01_20261210_140820_battle.jsonl",
-        "who":  "Anonymous tester 817333",
-        "title":  "1945 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.939"
-    },
-    {
-        "file":  "817333e0_1940-01_20261210_140511_battle.jsonl",
-        "who":  "Anonymous tester 817333",
-        "title":  "1940 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.939"
-    },
-    {
         "file":  "6365c8f6_1945-01_20261210_192825_battle.jsonl",
         "who":  "Onix",
         "title":  "1945 Germany vs USA - 1 sunk",
@@ -11331,19 +11303,5 @@
         "title":  "1894 Netherlands vs Japan - 1 sunk",
         "date":  "2026-12-10",
         "ver":  "1.2.78-beta.921"
-    },
-    {
-        "file":  "b7976e6b_1924-07_20261210_140940_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1924 Britain vs Russia - 7 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
-        "file":  "b7976e6b_1924-06_20261210_135736_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1924 Russia vs Britain - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.932"
     }
 ]
