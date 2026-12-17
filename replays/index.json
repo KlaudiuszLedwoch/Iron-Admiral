@@ -11018,13 +11018,6 @@
         "ver":  "1.2.78-beta.932"
     },
     {
-        "file":  "987b09b0_1905-11_20261210_191935_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1905 Italy vs France - 13 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.946"
-    },
-    {
         "file":  "4f8adc2b_1893-08_20261211_021757_battle.jsonl",
         "who":  "Anonymous tester 4f8adc",
         "title":  "1893 Austria vs Russia - 1 sunk",
@@ -11341,13 +11334,6 @@
     },
     {
         "file":  "6365c8f6_1945-01_20261210_192825_battle.jsonl",
-        "who":  "Onix",
-        "title":  "1945 Germany vs USA - 1 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.937"
-    },
-    {
-        "file":  "6365c8f6_1945-01_20261210_192511_battle.jsonl",
         "who":  "Onix",
         "title":  "1945 Germany vs USA - 1 sunk",
         "date":  "2026-12-10",
