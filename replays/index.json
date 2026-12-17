@@ -10983,13 +10983,6 @@
         "ver":  "1.2.78-beta.947"
     },
     {
-        "file":  "e3af4faf_1918-06_20261210_202900_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1918 Japan vs China - 3 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "8e003ed1_1902-12_20261210_220033_battle.jsonl",
         "who":  "Anonymous tester 8e003e",
         "title":  "1902 USA vs France - 3 sunk",
@@ -11032,20 +11025,6 @@
         "ver":  "1.2.78-beta.932"
     },
     {
-        "file":  "987b09b0_1906-06_20261210_203405_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1906 Ottoman Empire vs Italy - 10 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.946"
-    },
-    {
-        "file":  "987b09b0_1906-04_20261210_202338_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1906 Ottoman Empire vs Italy - 6 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.946"
-    },
-    {
         "file":  "7705db8d_1898-01_20261210_205847_battle.jsonl",
         "who":  "Anonymous tester 7705db",
         "title":  "1898 Germany vs Netherlands - 3 sunk",
@@ -11056,13 +11035,6 @@
         "file":  "7705db8d_1897-10_20261210_204525_battle.jsonl",
         "who":  "Anonymous tester 7705db",
         "title":  "1897 Germany vs Italy - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "7705db8d_1897-08_20261210_201731_battle.jsonl",
-        "who":  "Anonymous tester 7705db",
-        "title":  "1897 Germany vs Netherlands - 41 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.947"
     },
@@ -11296,13 +11268,6 @@
         "title":  "1911 Britain vs Austria - 1 sunk",
         "date":  "2026-12-10",
         "ver":  "1.2.78-beta.932 (Camera follows the submarine)"
-    },
-    {
-        "file":  "5b32118e_1942-11_20261210_201643_battle.jsonl",
-        "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
-        "title":  "1942 Germany vs China - 5 sunk",
-        "date":  "2026-12-10",
-        "ver":  "1.2.78-beta.942 (More submarine classes)"
     },
     {
         "file":  "12567dc3_1910-12_20261210_211835_battle.jsonl",
