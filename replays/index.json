@@ -11172,13 +11172,6 @@
         "ver":  "1.2.78-beta.947"
     },
     {
-        "file":  "4f8adc2b_1894-12_20261211_191339_battle.jsonl",
-        "who":  "Anonymous tester 4f8adc",
-        "title":  "1894 Italy vs Austria - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
         "file":  "8f18c77c_1900-04_20261212_004403_battle.jsonl",
         "who":  "Anonymous tester 8f18c7",
         "title":  "1900 Japan vs Britain - 39 sunk",
@@ -11268,12 +11261,5 @@
         "title":  "1898 Germany vs Japan - 2 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.935"
-    },
-    {
-        "file":  "12a0ca2e_1901-06_20261211_190746_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1901 USA vs Britain - 3 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
     }
 ]
