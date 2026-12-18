@@ -10941,30 +10941,9 @@
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
-        "file":  "540d8446_1921-11_20261211_145225_battle.jsonl",
-        "who":  "Anonymous tester 540d84",
-        "title":  "1921 USA vs Britain - 4 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "1909d19c_1927-09_20261211_145554_battle.jsonl",
         "who":  "Anonymous tester 1909d1",
         "title":  "1927 USA vs Britain - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "1909d19c_1927-08_20261211_144944_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1927 USA vs France - 4 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "1909d19c_1927-08_20261211_144633_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1927 USA vs France - 2 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
@@ -11016,13 +10995,6 @@
         "title":  "1893 France vs USA - 2 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.959"
-    },
-    {
-        "file":  "102120f7_1911-09_20261211_144608_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Denmark - 3 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
         "file":  "752d8c1b_1893-04_20261211_202709_battle.jsonl",
@@ -11420,13 +11392,6 @@
         "file":  "12a0ca2e_1898-04_20261211_150320_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1898 USA vs Spain - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "12a0ca2e_1898-04_20261211_144627_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1898 USA vs Britain - 32 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.857"
     }
