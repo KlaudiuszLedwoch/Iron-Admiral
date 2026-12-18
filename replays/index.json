@@ -10808,13 +10808,6 @@
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
-        "file":  "f7ff43e8_1891-08_20261211_144101_battle.jsonl",
-        "who":  "Anonymous tester f7ff43",
-        "title":  "1891 Britain vs Italy - 7 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "ec8e0527_1901-06_20261211_160647_battle.jsonl",
         "who":  "Anonymous tester ec8e05",
         "title":  "1901 Italy vs Ottoman Empire - 16 sunk",
@@ -10941,23 +10934,9 @@
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
-        "file":  "540d8446_1921-11_20261211_144518_battle.jsonl",
-        "who":  "Anonymous tester 540d84",
-        "title":  "1921 USA vs Britain - 5 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "1909d19c_1927-08_20261211_144633_battle.jsonl",
         "who":  "Anonymous tester 1909d1",
         "title":  "1927 USA vs France - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "1909d19c_1927-08_20261211_144221_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1927 USA vs France - 1 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
@@ -11002,13 +10981,6 @@
         "title":  "1914 USA vs Italy - 11 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "1e36e172_1960-01_20261211_143827_battle.jsonl",
-        "who":  "Anonymous tester 1e36e1",
-        "title":  "1960 USA vs Portugal - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.959"
     },
     {
         "file":  "752d8c1b_1893-04_20261211_210737_battle.jsonl",
@@ -11427,13 +11399,6 @@
         "file":  "12a0ca2e_1898-04_20261211_144627_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1898 USA vs Britain - 32 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "12a0ca2e_1898-03_20261211_143730_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1898 USA vs Spain - 2 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.857"
     }
