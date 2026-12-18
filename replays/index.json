@@ -10976,13 +10976,6 @@
         "ver":  "1.2.78-beta.961"
     },
     {
-        "file":  "2fd97fe9_1900-01_20261211_171812_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1900 Spain vs USA - 10 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "7ca66714_1902-07_20261212_000337_battle.jsonl",
         "who":  "Gronus",
         "title":  "1902 Germany vs China - 16 sunk",
@@ -11165,13 +11158,6 @@
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
-        "file":  "c83abdc1_1901-07_20261211_173422_battle.jsonl",
-        "who":  "Anonymous tester c83abd",
-        "title":  "1901 Japan vs China - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
         "file":  "8f18c77c_1900-04_20261212_004403_battle.jsonl",
         "who":  "Anonymous tester 8f18c7",
         "title":  "1900 Japan vs Britain - 39 sunk",
@@ -11179,32 +11165,11 @@
         "ver":  "1.2.78-beta.950"
     },
     {
-        "file":  "c83abdc1_1901-06_20261211_173039_battle.jsonl",
-        "who":  "Anonymous tester c83abd",
-        "title":  "1901 Japan vs China - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
         "file":  "12a0ca2e_1902-12_20261212_002329_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1902 USA vs Spain - 31 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.958"
-    },
-    {
-        "file":  "c83abdc1_1901-05_20261211_172514_battle.jsonl",
-        "who":  "Anonymous tester c83abd",
-        "title":  "1901 Japan vs China - 3 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "c83abdc1_1901-04_20261211_171840_battle.jsonl",
-        "who":  "Anonymous tester c83abd",
-        "title":  "1901 Japan vs China - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
         "file":  "12a0ca2e_1902-11_20261212_001425_battle.jsonl",
@@ -11317,12 +11282,5 @@
         "title":  "1898 Japan vs China - 5 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.949"
-    },
-    {
-        "file":  "8f18c77c_1898-06_20261211_171630_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1898 Japan vs China - 7 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.930"
     }
 ]
