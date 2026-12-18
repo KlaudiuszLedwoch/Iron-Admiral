@@ -10878,13 +10878,6 @@
         "ver":  "1.2.78-beta.930"
     },
     {
-        "file":  "ec8e0527_1901-05_20261211_013551_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1901 Italy vs Russia - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
         "file":  "06f43639_1912-08_20261211_074722_battle.jsonl",
         "who":  "Anonymous tester 06f436",
         "title":  "1912 USA vs Britain - 9 sunk",
@@ -10904,13 +10897,6 @@
         "title":  "1898 USA vs Britain - 32 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "102120f7_1911-05_20261211_013525_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Britain - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
     },
     {
         "file":  "12a0ca2e_1898-03_20261211_143730_battle.jsonl",
@@ -11021,13 +11007,6 @@
         "file":  "4f8adc2b_1893-05_20261211_015727_battle.jsonl",
         "who":  "Anonymous tester 4f8adc",
         "title":  "1893 Austria vs Russia - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
-        "file":  "4f8adc2b_1893-05_20261211_013548_battle.jsonl",
-        "who":  "Anonymous tester 4f8adc",
-        "title":  "1893 Austria vs Russia - 10 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.932"
     },
