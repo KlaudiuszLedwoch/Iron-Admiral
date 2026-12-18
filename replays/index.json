@@ -10927,34 +10927,6 @@
         "ver":  "1.2.78-beta.947"
     },
     {
-        "file":  "540d8446_1921-11_20261211_145757_battle.jsonl",
-        "who":  "Anonymous tester 540d84",
-        "title":  "1921 USA vs Britain - 4 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "1909d19c_1927-10_20261211_150322_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1927 USA vs France - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "1909d19c_1927-09_20261211_145803_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1927 USA vs Britain - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "1909d19c_1927-09_20261211_145554_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1927 USA vs Britain - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
         "file":  "4976a232_1898-07_20261211_221411_battle.jsonl",
         "who":  "Anonymous tester 4976a2",
         "title":  "1898 Austria vs Ottoman Empire - 26 sunk",
@@ -11256,13 +11228,6 @@
         "ver":  "1.2.78-beta.954"
     },
     {
-        "file":  "537afd9f_1914-01_20261211_145735_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1914 Ottoman Empire vs Austria - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.942"
-    },
-    {
         "file":  "12a0ca2e_1902-05_20261211_224817_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1902 USA vs Britain - 37 sunk",
@@ -11394,12 +11359,5 @@
         "title":  "1898 Japan vs China - 15 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.930"
-    },
-    {
-        "file":  "12a0ca2e_1898-04_20261211_150320_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1898 USA vs Spain - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.857"
     }
 ]
