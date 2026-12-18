@@ -10955,32 +10955,11 @@
         "ver":  "1.2.78-beta.959"
     },
     {
-        "file":  "540d8446_1921-10_20261211_143454_battle.jsonl",
-        "who":  "Anonymous tester 540d84",
-        "title":  "1921 USA vs Britain - 3 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "b7976e6b_1928-11_20261212_042545_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1928 USA vs Russia - 23 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.959"
-    },
-    {
-        "file":  "1909d19c_1927-07_20261211_143539_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1927 USA vs France - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "1909d19c_1927-07_20261211_143118_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1927 USA vs France - 8 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
         "file":  "290699d0_1898-10_20261212_012704_battle.jsonl",
@@ -11039,32 +11018,11 @@
         "ver":  "1.2.78-beta.958"
     },
     {
-        "file":  "102120f7_1911-09_20261211_142012_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 Britain vs China - 6 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
         "file":  "4e0d3c65_1892-04_20261211_213826_battle.jsonl",
         "who":  "Anonymous tester 4e0d3c",
         "title":  "1892 Russia vs Denmark - 3 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.849"
-    },
-    {
-        "file":  "43659720_1914-08_20261211_143019_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1914 USA vs Italy - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "43659720_1914-08_20261211_141812_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1914 USA vs Italy - 4 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
     },
     {
         "file":  "4e0d3c65_1891-09_20261211_210112_battle.jsonl",
@@ -11462,13 +11420,6 @@
         "file":  "12a0ca2e_1898-03_20261211_143730_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1898 USA vs Spain - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "12a0ca2e_1898-03_20261211_141701_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1898 USA vs Spain - 21 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.857"
     }
