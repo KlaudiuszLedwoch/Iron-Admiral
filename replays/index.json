@@ -10969,20 +10969,6 @@
         "ver":  "1.2.78-beta.961"
     },
     {
-        "file":  "987b09b0_1909-03_20261211_183010_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1909 Italy vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "987b09b0_1909-03_20261211_182555_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1909 Italy vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "4a97794f_1893-07_20261212_012303_battle.jsonl",
         "who":  "Anonymous tester 4a9779",
         "title":  "1893 Russia vs Japan - 2 sunk",
@@ -11123,13 +11109,6 @@
         "ver":  "1.2.78-beta.849"
     },
     {
-        "file":  "537afd9f_1915-10_20261211_183420_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1915 Ottoman Empire vs Austria - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.942"
-    },
-    {
         "file":  "4f8adc2b_1895-01_20261211_194357_battle.jsonl",
         "who":  "Anonymous tester 4f8adc",
         "title":  "1895 Italy vs Austria - 2 sunk",
@@ -11159,13 +11138,6 @@
     },
     {
         "file":  "c83abdc1_1902-08_20261211_184002_battle.jsonl",
-        "who":  "Anonymous tester c83abd",
-        "title":  "1902 Japan vs China - 4 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "c83abdc1_1902-07_20261211_183355_battle.jsonl",
         "who":  "Anonymous tester c83abd",
         "title":  "1902 Japan vs China - 4 sunk",
         "date":  "2026-12-11",
@@ -11273,13 +11245,6 @@
         "file":  "12a0ca2e_1901-05_20261211_190507_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1901 Britain vs USA - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "12a0ca2e_1901-05_20261211_183249_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1901 USA vs Britain - 17 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.947"
     }
