@@ -11004,13 +11004,6 @@
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
-        "file":  "102120f7_1911-07_20261211_121221_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 Britain vs China - 4 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
         "file":  "c83abdc1_1901-09_20261211_174316_battle.jsonl",
         "who":  "Anonymous tester c83abd",
         "title":  "1901 Japan vs China - 2 sunk",
@@ -11217,13 +11210,6 @@
         "file":  "537afd9f_1913-05_20261211_122508_battle.jsonl",
         "who":  "VonTrinkzuviel",
         "title":  "1913 Austria vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.942"
-    },
-    {
-        "file":  "537afd9f_1913-04_20261211_120844_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1913 Ottoman Empire vs Romania - 7 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.942"
     },
