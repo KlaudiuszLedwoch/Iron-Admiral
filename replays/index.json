@@ -10990,13 +10990,6 @@
         "ver":  "1.2.78-beta.947"
     },
     {
-        "file":  "102120f7_1911-08_20261211_123522_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 Denmark vs China - 31 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
         "file":  "c83abdc1_1902-08_20261211_184002_battle.jsonl",
         "who":  "Anonymous tester c83abd",
         "title":  "1902 Japan vs China - 4 sunk",
@@ -11270,13 +11263,6 @@
         "ver":  "1.2.78-beta.935"
     },
     {
-        "file":  "06f43639_1914-01_20261211_123243_battle.jsonl",
-        "who":  "Anonymous tester 06f436",
-        "title":  "1914 France vs USA - 4 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.939"
-    },
-    {
         "file":  "12a0ca2e_1901-06_20261211_190746_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1901 USA vs Britain - 3 sunk",
@@ -11322,13 +11308,6 @@
         "file":  "290699d0_1897-04_20261211_125804_battle.jsonl",
         "who":  "Anonymous tester 290699",
         "title":  "1897 Portugal vs Russia - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "290699d0_1897-03_20261211_123728_battle.jsonl",
-        "who":  "Anonymous tester 290699",
-        "title":  "1897 Russia vs Ottoman Empire - 3 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.947"
     },
