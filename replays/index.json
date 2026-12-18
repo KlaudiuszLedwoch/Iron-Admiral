@@ -10906,13 +10906,6 @@
         "ver":  "1.2.78-beta.947"
     },
     {
-        "file":  "540d8446_1922-03_20261211_153732_battle.jsonl",
-        "who":  "Anonymous tester 540d84",
-        "title":  "1922 USA vs Britain - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "7ca66714_1902-07_20261211_230457_battle.jsonl",
         "who":  "Gronus",
         "title":  "1902 Germany vs China - 10 sunk",
@@ -11184,20 +11177,6 @@
         "title":  "1902 USA vs Spain - 28 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.958"
-    },
-    {
-        "file":  "537afd9f_1914-07_20261211_154501_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1914 Ottoman Empire vs Austria - 7 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.942"
-    },
-    {
-        "file":  "537afd9f_1914-06_20261211_153708_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1914 Ottoman Empire vs Austria - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.942"
     },
     {
         "file":  "8f18c77c_1900-01_20261212_001619_battle.jsonl",
