@@ -10941,13 +10941,6 @@
         "ver":  "1.2.78-beta.961"
     },
     {
-        "file":  "ec8e0527_1901-07_20261211_165203_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1901 Italy vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
         "file":  "7ca66714_1902-07_20261211_230457_battle.jsonl",
         "who":  "Gronus",
         "title":  "1902 Germany vs China - 10 sunk",
@@ -11093,13 +11086,6 @@
         "title":  "1902 Japan vs China - 8 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "537afd9f_1915-06_20261211_165154_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1915 Ottoman Empire vs Austria - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.942"
     },
     {
         "file":  "c83abdc1_1902-05_20261211_181540_battle.jsonl",
