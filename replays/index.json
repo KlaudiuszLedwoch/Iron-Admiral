@@ -10892,13 +10892,6 @@
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
-        "file":  "540d8446_1923-02_20261211_160442_battle.jsonl",
-        "who":  "Anonymous tester 540d84",
-        "title":  "1923 Britain vs USA - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "7ca66714_1902-07_20261211_235733_battle.jsonl",
         "who":  "Gronus",
         "title":  "1902 Germany vs China - 5 sunk",
@@ -10932,13 +10925,6 @@
         "title":  "1928 USA vs Russia - 3 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "ec8e0527_1901-06_20261211_160302_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1901 Ottoman Empire vs Italy - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
     },
     {
         "file":  "4976a232_1898-07_20261211_221411_battle.jsonl",
@@ -11163,13 +11149,6 @@
         "title":  "1901 Japan vs China - 2 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "537afd9f_1914-10_20261211_160109_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1914 Bulgaria vs Ottoman Empire vs Austria - 7 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.942"
     },
     {
         "file":  "12a0ca2e_1902-11_20261212_001425_battle.jsonl",
