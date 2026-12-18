@@ -10962,13 +10962,6 @@
         "ver":  "1.2.78-beta.961"
     },
     {
-        "file":  "540d8446_1923-12_20261211_192923_battle.jsonl",
-        "who":  "Anonymous tester 540d84",
-        "title":  "1923 USA vs Britain - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "987b09b0_1910-01_20261211_202333_battle.jsonl",
         "who":  "Anonymous tester 987b09",
         "title":  "1910 Italy vs Ottoman Empire - 1 sunk",
@@ -11011,23 +11004,9 @@
         "ver":  "1.2.78-beta.888"
     },
     {
-        "file":  "987b09b0_1909-08_20261211_193310_battle.jsonl",
-        "who":  "Anonymous tester 987b09",
-        "title":  "1909 Italy vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "4a97794f_1893-10_20261212_013451_battle.jsonl",
         "who":  "Anonymous tester 4a9779",
         "title":  "1893 Russia vs Japan - 8 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "5689f325_1891-07_20261211_193126_battle.jsonl",
-        "who":  "Anonymous tester 5689f3",
-        "title":  "1891 Russia vs Denmark - 1 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.961"
     },
@@ -11182,13 +11161,6 @@
         "file":  "4f8adc2b_1894-12_20261211_193659_battle.jsonl",
         "who":  "Anonymous tester 4f8adc",
         "title":  "1894 Italy vs Austria - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "4f8adc2b_1894-12_20261211_192251_battle.jsonl",
-        "who":  "Anonymous tester 4f8adc",
-        "title":  "1894 Austria vs Italy - 25 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.947"
     },
