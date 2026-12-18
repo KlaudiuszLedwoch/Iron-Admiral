@@ -11179,13 +11179,6 @@
         "ver":  "1.2.78-beta.930"
     },
     {
-        "file":  "06f43639_1912-08_20261211_074722_battle.jsonl",
-        "who":  "Anonymous tester 06f436",
-        "title":  "1912 USA vs Britain - 9 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.939"
-    },
-    {
         "file":  "12a0ca2e_1898-04_20261211_150320_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1898 USA vs Spain - 1 sunk",
@@ -11252,20 +11245,6 @@
         "file":  "b7976e6b_1928-03_20261211_121659_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1928 Russia vs USA - 27 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "b7976e6b_1926-06_20261211_075220_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1926 Russia vs Ottoman Empire - 16 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "b7976e6b_1926-03_20261211_073704_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1926 Russia vs Austria - 11 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.947"
     }
