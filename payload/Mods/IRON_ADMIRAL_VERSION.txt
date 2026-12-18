@@ -1,4 +1,4 @@
-1.2.78-beta.1021
-DIP_GG_Fixes 1.11.2294
-2026-12-17 09:16
-Naval treaty totals and clear messages
+1.2.78-beta.1022
+DIP_GG_Fixes 1.11.2295
+2026-12-18 07:05
+Faster carrier air patrol logic
