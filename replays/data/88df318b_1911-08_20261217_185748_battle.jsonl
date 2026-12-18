@@ -1,0 +1,461 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"DD Wake (Doon) [britain]","type":"dd","nation":"britain","player":true,"tons":1200},{"id":1,"name":"CL Philomel (Terpsichore) [britain]","type":"cl","nation":"britain","player":true,"tons":8000},{"id":2,"name":"DD Redgauntlet (Doon) [britain]","type":"dd","nation":"britain","player":true,"tons":1200},{"id":3,"name":"CA Berwick (Orlando) [britain]","type":"ca","nation":"britain","player":true,"tons":14000},{"id":4,"name":"BB Heybet Numa (Pronto) [greece]","type":"bb","nation":"greece","player":false,"tons":27500}]}
+{"t":0.0,"s":[[0,2342,-8128,33,0.0,0,"a"],[1,1959,-7005,33,0.0,0,"a"],[2,2072,-8537,30,0.0,0,"a"],[3,-77,-6474,33,0.0,0,"a"],[4,-3623,8036,140,0.0,0,"a"]]}
+{"t":1.9,"ev":"ai","k":"target","msg":"[SideCheck] DD Wake (Doon) [britain] enemies (127 mm): the game's own target BB Heybet Numa (Pronto) [greece] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":1.9,"ev":"ai","k":"target","msg":"[SideCheck] DD Redgauntlet (Doon) [britain] enemies (127 mm): the game's own target BB Heybet Numa (Pronto) [greece] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (229 mm): the game's own target BB Heybet Numa (Pronto) [greece] is on her port - OPPOSITE (so far 0 match, 3 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (102 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 0 match, 4 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"CA Berwick (Orlando) [britain] secondary guns (102 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of TR Abdul Mecid (Abdul Mecid) [greece] [1 changes]"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (127 mm): the game's own target BB Heybet Numa (Pronto) [greece] is on her port - OPPOSITE (so far 0 match, 5 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"CA Berwick (Orlando) [britain] secondary guns (102 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of TR Abdul Mecid (Abdul Mecid) [greece] [2 changes]"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Heybet Numa (Pronto) [greece] enemies (305 mm): the game's own target CA Berwick (Orlando) [britain] is on her starboard - matches (so far 1 match, 5 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Heybet Numa (Pronto) [greece] enemies (305 mm): the game's own target CA Berwick (Orlando) [britain] is on her starboard - matches (so far 2 match, 5 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Heybet Numa (Pronto) [greece] enemies (152 mm): the game's own target CA Berwick (Orlando) [britain] is on her starboard - matches (so far 3 match, 5 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] secondary guns (152 mm): target CL Philomel (Terpsichore) [britain] (cl, dmg 0.00) instead of CA Berwick (Orlando) [britain] [3 changes]"}
+{"t":2.1,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] secondary guns (152 mm): target CL Philomel (Terpsichore) [britain] (cl, dmg 0.00) instead of CA Berwick (Orlando) [britain] [4 changes]"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Philomel (Terpsichore) [britain] enemies (178 mm): the game's own target BB Heybet Numa (Pronto) [greece] is on her port - OPPOSITE (so far 3 match, 6 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"CL Philomel (Terpsichore) [britain] secondary guns (76 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [5 changes]"}
+{"t":2.2,"ev":"ai","k":"target","msg":"CL Philomel (Terpsichore) [britain] secondary guns (76 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [6 changes]"}
+{"t":5.1,"s":[[0,2068,-2618,35,31.0,0,"a"],[1,264,-2463,33,24.8,0,"a"],[2,1718,-3157,33,24.8,0,"a"],[3,-280,-3959,33,16.5,0,"a"],[4,-3552,7952,140,16.2,0,"a"]]}
+{"t":8.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Heybet Numa (Pronto) [greece] enemies (127 mm): the game's own target CL Philomel (Terpsichore) [britain] is on her starboard - matches (so far 4 match, 6 opposite)"}
+{"t":10.2,"s":[[0,2229,-2422,44,30.4,0,"a"],[1,378,-2290,33,24.8,0,"a"],[2,1828,-2986,33,24.3,0,"a"],[3,-206,-3845,33,16.3,0,"a"],[4,-3465,7851,139,15.9,0,"a"]]}
+{"t":13.7,"ev":"ai","k":"target","msg":"CA Berwick (Orlando) [britain] secondary guns (76 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [7 changes]"}
+{"t":13.7,"ev":"ai","k":"target","msg":"CA Berwick (Orlando) [britain] secondary guns (76 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [8 changes]"}
+{"t":15.2,"s":[[0,2423,-2267,59,28.6,0,"a"],[1,489,-2120,32,23.3,0,"a"],[2,1939,-2820,35,22.9,0,"a"],[3,-135,-3732,32,15.3,0,"a"],[4,-3378,7754,137,15.0,0,"a"]]}
+{"t":20.2,"s":[[0,2647,-2160,69,30.1,0,"a"],[1,590,-1944,28,24.6,0,"a"],[2,2057,-2659,38,24.1,0,"a"],[3,-67,-3616,29,16.2,0,"a"],[4,-3286,7660,134,15.8,0,"a"]]}
+{"t":25.3,"s":[[0,2882,-2084,74,30.9,0,"a"],[1,672,-1761,20,25.2,0,"a"],[2,2183,-2507,42,24.7,0,"a"],[3,-8,-3498,24,16.6,0,"a"],[4,-3191,7572,132,16.2,0,"a"]]}
+{"t":30.3,"s":[[0,3117,-2013,72,31.3,0,"a"],[1,726,-1568,12,25.5,0,"a"],[2,2319,-2366,46,25.1,0,"a"],[3,40,-3376,19,16.8,0,"a"],[4,-3093,7489,128,16.5,0,"a"]]}
+{"t":35.3,"s":[[0,3340,-1922,63,30.5,0,"a"],[1,756,-1374,5,24.9,0,"a"],[2,2465,-2239,51,24.4,0,"a"],[3,79,-3252,15,16.4,0,"a"],[4,-2990,7413,124,16.1,0,"a"]]}
+{"t":40.4,"s":[[0,3540,-1788,49,29.7,0,"a"],[1,763,-1178,360,24.2,0,"a"],[2,2620,-2125,56,23.7,0,"a"],[3,108,-3126,11,15.9,0,"a"],[4,-2883,7345,121,15.7,0,"a"]]}
+{"t":45.4,"s":[[0,3691,-1606,31,28.8,0,"a"],[1,753,-984,354,23.5,0,"a"],[2,2780,-2023,59,23.1,0,"a"],[3,128,-2999,7,15.5,0,"a"],[4,-2772,7285,117,15.2,0,"a"]]}
+{"t":50.4,"s":[[0,3784,-1390,16,28.9,0,"a"],[1,727,-795,350,23.5,0,"a"],[2,2943,-1928,60,23.1,0,"a"],[3,140,-2873,4,15.6,0,"a"],[4,-2659,7233,113,15.3,0,"a"]]}
+{"t":53.8,"ev":"ai","k":"target","msg":"[SideCheck] BB Heybet Numa (Pronto) [greece] enemies (76 mm): the game's own target CL Philomel (Terpsichore) [britain] is on her starboard - matches (so far 5 match, 6 opposite)"}
+{"t":55.4,"s":[[0,3819,-1161,2,28.1,0,"a"],[1,688,-609,346,22.9,0,"a"],[2,3102,-1831,58,22.5,0,"a"],[3,145,-2748,0,15.2,0,"a"],[4,-2543,7189,109,14.9,0,"a"]]}
+{"t":57.8,"ev":"ai","k":"target","msg":"CL Philomel (Terpsichore) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [9 changes]"}
+{"t":57.8,"ev":"ai","k":"target","msg":"CL Philomel (Terpsichore) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [10 changes]"}
+{"t":60.4,"s":[[0,3802,-929,350,28.0,0,"a"],[1,639,-426,343,22.8,0,"a"],[2,3256,-1726,54,22.4,0,"a"],[3,141,-2622,357,15.1,0,"a"],[4,-2425,7153,105,14.9,0,"a"]]}
+{"t":65.5,"s":[[0,3738,-709,338,28.1,0,"a"],[1,580,-249,340,22.9,0,"a"],[2,3398,-1610,48,22.5,0,"a"],[3,131,-2499,354,15.2,0,"a"],[4,-2306,7124,102,15.0,0,"a"]]}
+{"t":70.5,"s":[[0,3634,-506,328,27.8,0,"a"],[1,514,-75,338,22.6,0,"a"],[2,3526,-1480,41,22.3,0,"a"],[3,114,-2377,351,15.0,0,"a"],[4,-2186,7104,98,14.8,0,"a"]]}
+{"t":72.7,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for britain: enemy combat tonnage 27500 t vs own 24400 t, 3 torpedo craft vs 1 targets (needed 3 per target at night)"}
+{"t":72.7,"ev":"ai","k":"charge","msg":"DD Wake (Doon) [britain]: speed check at the charge - SpeedMax(fff) 13.6, (ttt) 39.0, (tff) 39.0, (ftf) 13.6, (fft) 13.6, moving 45.1; target 9.1"}
+{"t":72.7,"ev":"ai","k":"charge","msg":"DD Wake (Doon) [britain] (dd) charges BB Heybet Numa (Pronto) [greece] (bb) at 9444 m, torpedo range 6251 m, massed attack"}
+{"t":72.7,"ev":"ai","k":"target","msg":"DD Wake (Doon) [britain]: sector starboard bow of BB Heybet Numa (Pronto) [greece] (division 1 on this target)"}
+{"t":72.7,"ev":"ai","k":"charge","msg":"DD Redgauntlet (Doon) [britain]: speed check at the charge - SpeedMax(fff) 13.6, (ttt) 39.0, (tff) 39.0, (ftf) 13.6, (fft) 13.6, moving 36.1; target 9.1"}
+{"t":72.7,"ev":"ai","k":"charge","msg":"DD Redgauntlet (Doon) [britain] (dd) charges BB Heybet Numa (Pronto) [greece] (bb) at 10252 m, torpedo range 6251 m, massed attack"}
+{"t":72.7,"ev":"ai","k":"target","msg":"DD Redgauntlet (Doon) [britain]: sector port bow of BB Heybet Numa (Pronto) [greece] (division 2 on this target)"}
+{"t":75.5,"s":[[0,3497,-325,318,27.5,0,"a"],[1,441,95,336,22.4,0,"a"],[2,3633,-1333,31,22.0,0,"a"],[3,91,-2256,348,14.9,0,"a"],[4,-2065,7091,94,14.7,0,"a"]]}
+{"t":76.7,"ev":"ai","k":"smoke","msg":"DD Redgauntlet (Doon) [britain]: 1 ship(s) lay a smoke screen"}
+{"t":76.7,"ev":"ai","k":"target","msg":"DD Redgauntlet (Doon) [britain]: torpedo run-in to a bow launch station (4.8 km from BB Heybet Numa (Pronto) [greece]), own speed 36.0 vs target 24.0, 134 s to the launch point"}
+{"t":80.6,"s":[[0,3331,-175,306,27.1,0,"a"],[1,364,260,334,22.0,0,"a"],[2,3708,-1171,19,21.5,0,"a"],[3,64,-2137,346,14.7,0,"a"],[4,-1945,7085,91,14.5,0,"a"]]}
+{"t":85.6,"s":[[0,3141,-61,296,26.8,0,"a"],[1,283,422,333,21.8,0,"a"],[2,3752,-1000,11,21.3,0,"a"],[3,32,-2021,344,14.6,0,"a"],[4,-1826,7087,88,14.4,0,"a"]]}
+{"t":90.6,"s":[[0,2939,27,292,27.0,0,"a"],[1,199,579,331,22.0,0,"a"],[2,3779,-828,9,21.5,0,"a"],[3,-4,-1908,342,14.7,0,"a"],[4,-1708,7095,84,14.5,0,"a"]]}
+{"t":93.7,"ev":"ai","k":"target","msg":"DD Wake (Doon) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [11 changes]"}
+{"t":93.7,"ev":"ai","k":"target","msg":"DD Wake (Doon) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [12 changes]"}
+{"t":95.6,"s":[[0,2736,109,293,26.6,0,"a"],[1,111,734,330,21.6,0,"a"],[2,3811,-655,13,21.5,0,"a"],[3,-43,-1796,340,14.4,0,"a"],[4,-1591,7110,81,14.3,0,"a"]]}
+{"t":100.7,"s":[[0,2542,209,302,26.3,0,"a"],[1,21,888,329,21.4,0,"a"],[2,3863,-486,20,21.4,0,"a"],[3,-86,-1684,338,14.3,0,"a"],[4,-1475,7131,78,14.2,0,"a"]]}
+{"t":105.7,"s":[[0,2373,341,314,27.9,0,"a"],[1,-68,1038,329,22.7,0,"a"],[2,3928,-317,21,23.8,0,"a"],[3,-131,-1577,337,15.2,0,"a"],[4,-1362,7159,74,15.1,0,"a"]]}
+{"t":109.8,"ev":"ai","k":"target","msg":"CA Berwick (Orlando) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [13 changes]"}
+{"t":109.8,"ev":"ai","k":"target","msg":"CA Berwick (Orlando) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [14 changes]"}
+{"t":110.8,"s":[[0,2237,505,326,25.9,0,"a"],[1,-158,1185,328,21.0,0,"a"],[2,3988,-141,16,22.6,0,"a"],[3,-178,-1471,335,14.1,0,"a"],[4,-1252,7194,70,14.0,0,"a"]]}
+{"t":112.9,"ev":"ai","k":"target","msg":"[SideCheck] BB Heybet Numa (Pronto) [greece] enemies (51 mm): the game's own target CL Philomel (Terpsichore) [britain] is on her starboard - matches (so far 6 match, 6 opposite)"}
+{"t":115.8,"s":[[0,2136,688,336,25.5,0,"a"],[1,-248,1330,328,20.7,0,"a"],[2,4021,39,4,22.3,0,"a"],[3,-227,-1367,334,13.9,0,"a"],[4,-1146,7237,66,13.8,0,"a"]]}
+{"t":120.8,"s":[[0,2060,883,340,24.0,0,"a"],[1,-338,1475,328,19.5,0,"a"],[2,4016,222,353,21.0,0,"a"],[3,-279,-1265,333,13.1,0,"a"],[4,-1044,7287,62,13.1,0,"a"]]}
+{"t":125.8,"s":[[0,1989,1079,338,25.2,0,"a"],[1,-428,1618,328,20.5,0,"a"],[2,3981,399,344,21.9,0,"a"],[3,-332,-1165,331,13.8,0,"a"],[4,-946,7344,58,13.8,0,"a"]]}
+{"t":130.9,"s":[[0,1908,1268,336,24.9,0,"a"],[1,-516,1759,328,20.2,0,"a"],[2,3915,565,333,21.7,0,"a"],[3,-387,-1067,330,13.7,0,"a"],[4,-853,7407,54,13.7,0,"a"]]}
+{"t":135.9,"s":[[0,1826,1453,336,25.1,0,"a"],[1,-604,1898,328,20.4,0,"a"],[2,3826,721,329,23.0,0,"a"],[3,-442,-970,329,13.8,0,"a"],[4,-765,7475,51,13.8,0,"a"]]}
+{"t":140.9,"s":[[0,1746,1638,336,24.7,0,"a"],[1,-691,2037,328,20.1,0,"a"],[2,3726,886,330,23.7,0,"a"],[3,-499,-876,329,13.5,0,"a"],[4,-681,7547,47,13.6,0,"a"]]}
+{"t":146.0,"s":[[0,1665,1823,336,24.2,0,"a"],[1,-779,2175,328,19.6,0,"a"],[2,3634,1057,332,23.6,0,"a"],[3,-557,-782,328,13.3,0,"a"],[4,-602,7625,44,13.3,0,"a"]]}
+{"t":151.0,"s":[[0,1585,2004,336,23.9,0,"a"],[1,-865,2310,328,19.3,0,"a"],[2,3542,1231,332,23.8,0,"a"],[3,-616,-690,327,13.1,0,"a"],[4,-528,7705,41,13.2,0,"a"]]}
+{"t":156.0,"s":[[0,1507,2183,336,23.8,0,"a"],[1,-949,2444,328,19.2,0,"a"],[2,3452,1404,332,23.8,0,"a"],[3,-675,-600,326,13.0,0,"a"],[4,-459,7788,39,13.1,0,"a"]]}
+{"t":161.0,"s":[[0,1429,2362,336,23.8,0,"a"],[1,-1034,2577,328,19.2,0,"a"],[2,3361,1576,332,23.8,0,"a"],[3,-734,-511,326,13.0,0,"a"],[4,-393,7873,37,13.1,0,"a"]]}
+{"t":162.7,"ev":"ai","k":"target","msg":"DD Redgauntlet (Doon) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [15 changes]"}
+{"t":162.7,"ev":"ai","k":"target","msg":"DD Redgauntlet (Doon) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of none [16 changes]"}
+{"t":166.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Heybet Numa (Pronto) [greece] enemies (51 mm): the game's own target CL Philomel (Terpsichore) [britain] is on her starboard - matches (so far 7 match, 6 opposite)"}
+{"t":166.0,"s":[[0,1350,2541,336,22.9,0,"a"],[1,-1118,2709,328,18.3,0,"a"],[2,3270,1750,332,22.9,0,"a"],[3,-795,-424,325,12.4,0,"a"],[4,-331,7960,35,12.5,0,"a"]]}
+{"t":171.0,"s":[[0,1272,2720,336,24.0,0,"a"],[1,-1201,2840,328,18.9,0,"a"],[2,3179,1922,332,24.0,0,"a"],[3,-855,-337,325,12.9,0,"a"],[4,-271,8048,33,13.0,0,"a"]]}
+{"t":176.0,"s":[[0,1193,2899,336,23.8,0,"a"],[1,-1282,2968,328,18.5,0,"a"],[2,3088,2095,332,23.8,0,"a"],[3,-914,-252,325,12.7,0,"a"],[4,-216,8137,31,12.8,0,"a"]]}
+{"t":181.0,"s":[[0,1115,3078,336,23.8,0,"a"],[1,-1359,3099,332,18.5,0,"a"],[2,2997,2268,332,23.8,0,"a"],[3,-974,-168,325,12.6,0,"a"],[4,-164,8228,29,12.8,0,"a"]]}
+{"t":184.0,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] secondary guns (152 mm): target DD Wake (Doon) [britain] (dd, dmg 0.00) instead of CL Philomel (Terpsichore) [britain] [17 changes]"}
+{"t":184.0,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] secondary guns (51 mm): target DD Wake (Doon) [britain] (dd, dmg 0.00) instead of CL Philomel (Terpsichore) [britain] [18 changes]"}
+{"t":184.0,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] secondary guns (127 mm): target DD Wake (Doon) [britain] (dd, dmg 0.00) instead of CL Philomel (Terpsichore) [britain] [19 changes]"}
+{"t":184.0,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] secondary guns (76 mm): target DD Wake (Doon) [britain] (dd, dmg 0.00) instead of CL Philomel (Terpsichore) [britain] [20 changes]"}
+{"t":184.0,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] secondary guns (51 mm): target DD Wake (Doon) [britain] (dd, dmg 0.00) instead of CL Philomel (Terpsichore) [britain] [21 changes]"}
+{"t":186.0,"s":[[0,1038,3258,338,23.7,0,"a"],[1,-1424,3236,338,18.3,0,"a"],[2,2906,2442,332,23.7,0,"a"],[3,-1034,-83,324,12.5,0,"a"],[4,-115,8321,26,12.7,0,"a"]]}
+{"t":191.1,"s":[[0,975,3442,346,23.4,0,"a"],[1,-1467,3380,349,18.1,0,"a"],[2,2815,2616,333,23.7,0,"a"],[3,-1094,1,324,12.4,0,"a"],[4,-71,8415,24,12.5,0,"a"]]}
+{"t":196.1,"s":[[0,950,3631,0,23.1,0,"a"],[1,-1479,3527,2,17.8,0,"a"],[2,2736,2792,340,23.4,0,"a"],[3,-1153,83,324,12.2,0,"a"],[4,-31,8510,22,12.4,0,"a"]]}
+{"t":201.1,"s":[[0,981,3817,19,23.1,0,"a"],[1,-1456,3671,16,17.8,0,"a"],[2,2687,2978,351,23.4,0,"a"],[3,-1212,165,324,12.2,0,"a"],[4,7,8605,21,12.4,0,"a"]]}
+{"t":206.2,"s":[[0,1072,3981,38,22.9,0,"a"],[1,-1399,3805,30,17.6,0,"a"],[2,2677,3169,2,23.2,0,"a"],[3,-1270,246,324,12.1,0,"a"],[4,41,8701,19,12.3,0,"a"]]}
+{"t":211.2,"s":[[0,1205,4112,52,23.0,0,"a"],[1,-1312,3919,44,17.7,0,"a"],[2,2701,3356,11,23.3,0,"a"],[3,-1328,326,324,12.2,0,"a"],[4,73,8796,17,12.4,0,"a"]]}
+{"t":216.2,"s":[[0,1357,4215,59,22.3,0,"a"],[1,-1203,4009,58,17.1,0,"a"],[2,2745,3538,14,22.8,0,"a"],[3,-1386,406,324,11.8,0,"a"],[4,101,8892,15,12.1,0,"a"]]}
+{"t":221.2,"s":[[0,1515,4309,59,23.2,0,"a"],[1,-1076,4068,72,17.6,0,"a"],[2,2788,3721,11,23.7,0,"a"],[3,-1442,484,324,12.2,0,"a"],[4,126,8988,13,12.4,0,"a"]]}
+{"t":226.3,"s":[[0,1668,4411,53,22.3,0,"a"],[1,-940,4095,86,16.9,0,"a"],[2,2822,3906,10,22.8,0,"a"],[3,-1499,562,324,11.7,0,"a"],[4,147,9084,12,11.9,0,"a"]]}
+{"t":231.3,"s":[[0,1801,4536,41,21.6,0,"a"],[1,-802,4089,100,16.4,0,"a"],[2,2856,4092,10,22.6,0,"a"],[3,-1555,640,324,11.4,0,"a"],[4,166,9180,11,11.6,0,"a"]]}
+{"t":236.3,"s":[[0,1903,4682,29,20.4,0,"a"],[1,-673,4051,113,15.5,0,"a"],[2,2890,4282,10,22.3,0,"a"],[3,-1610,716,324,10.7,0,"a"],[4,183,9275,10,11.0,0,"a"]]}
+{"t":241.3,"s":[[0,1977,4844,20,21.3,0,"a"],[1,-557,3984,126,16.1,0,"a"],[2,2926,4476,10,23.6,0,"a"],[3,-1665,792,324,11.2,0,"a"],[4,198,9370,8,11.5,0,"a"]]}
+{"t":246.3,"s":[[0,2032,5018,16,22.1,0,"a"],[1,-456,3898,135,15.7,0,"a"],[2,2961,4668,10,23.1,0,"a"],[3,-1719,867,324,10.9,0,"a"],[4,208,9465,5,11.3,0,"a"]]}
+{"t":251.4,"s":[[0,2090,5202,19,23.6,0,"a"],[1,-366,3800,140,16.1,0,"a"],[2,2996,4861,10,23.9,0,"a"],[3,-1772,942,325,11.2,0,"a"],[4,213,9559,1,11.6,0,"a"]]}
+{"t":256.4,"s":[[0,2157,5385,20,24.0,0,"a"],[1,-283,3697,142,16.3,0,"a"],[2,3031,5053,10,24.0,0,"a"],[3,-1823,1017,327,11.1,0,"a"],[4,212,9653,357,11.4,0,"a"]]}
+{"t":261.4,"s":[[0,2225,5568,20,23.7,0,"a"],[1,-200,3592,140,16.3,0,"a"],[2,3066,5246,10,23.7,0,"a"],[3,-1870,1093,329,10.8,0,"a"],[4,203,9745,352,11.2,0,"a"]]}
+{"t":262.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 7 opposite)"}
+{"t":264.5,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 8 opposite)"}
+{"t":266.4,"s":[[0,2294,5752,20,23.8,0,"a"],[1,-110,3491,135,16.3,0,"a"],[2,3102,5439,10,23.8,0,"a"],[3,-1914,1171,332,10.8,0,"a"],[4,186,9836,346,11.2,0,"a"]]}
+{"t":266.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 9 opposite)"}
+{"t":268.8,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 10 opposite)"}
+{"t":270.7,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 11 opposite)"}
+{"t":271.4,"s":[[0,2362,5936,20,23.9,0,"a"],[1,-10,3403,127,16.3,0,"a"],[2,3137,5632,10,23.9,0,"a"],[3,-1955,1249,333,10.8,0,"a"],[4,160,9924,341,11.2,0,"a"]],"tp":[[2216,5979,1],[2215,5975,1],[2195,5936,1]]}
+{"t":272.7,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 12 opposite)"}
+{"t":274.8,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 13 opposite)"}
+{"t":276.5,"s":[[0,2429,6120,19,23.9,0,"a"],[1,103,3334,115,16.1,0,"a"],[2,3172,5825,10,24.0,0,"a"],[3,-1993,1328,335,10.7,0,"a"],[4,126,10008,335,11.1,0,"a"]],"tp":[[2111,6218,1],[2106,6206,1],[2092,6157,1]]}
+{"t":276.8,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 14 opposite)"}
+{"t":278.7,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 15 opposite)"}
+{"t":280.8,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 16 opposite)"}
+{"t":281.5,"s":[[0,2485,6304,14,23.5,0,"a"],[1,225,3293,101,15.7,0,"a"],[2,3207,6017,10,23.9,0,"a"],[3,-2028,1407,337,10.5,0,"a"],[4,84,10087,329,10.9,0,"a"]],"tp":[[2007,6454,1],[1998,6435,1],[1991,6376,1]]}
+{"t":282.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 17 opposite)"}
+{"t":285.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 18 opposite)"}
+{"t":286.5,"s":[[0,2520,6493,8,23.4,0,"a"],[1,353,3283,88,15.7,0,"a"],[2,3243,6210,10,23.9,0,"a"],[3,-2061,1486,338,10.4,0,"a"],[4,35,10162,324,10.9,0,"a"]],"tp":[[1903,6691,1],[1890,6663,1],[1889,6595,1]]}
+{"t":287.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Abdul Mecid (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 19 opposite)"}
+{"t":289.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 20 opposite)"}
+{"t":291.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 21 opposite)"}
+{"t":291.5,"s":[[0,2532,6684,358,23.3,0,"a"],[1,479,3304,74,15.6,0,"a"],[2,3278,6404,10,24.0,0,"a"],[3,-2092,1566,339,10.5,0,"a"],[4,-21,10231,318,10.8,0,"a"]],"tp":[[1798,6929,1],[1780,6895,1],[1786,6816,1]]}
+{"t":293.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 22 opposite)"}
+{"t":295.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 23 opposite)"}
+{"t":296.6,"s":[[0,2502,6871,342,23.2,0,"a"],[1,595,3354,60,15.4,0,"a"],[2,3313,6597,10,24.1,0,"a"],[3,-2121,1647,341,10.6,0,"a"],[4,-83,10293,313,10.8,0,"a"]],"tp":[[1693,7168,1],[1671,7126,1],[1683,7037,1]]}
+{"t":297.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 24 opposite)"}
+{"t":299.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 25 opposite)"}
+{"t":301.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 26 opposite)"}
+{"t":301.6,"s":[[0,2417,7036,323,21.9,0,"a"],[1,693,3429,46,14.5,0,"a"],[2,3349,6791,10,23.1,0,"a"],[3,-2149,1729,342,10.2,0,"a"],[4,-150,10349,307,10.2,0,"a"]],"tp":[[1588,7407,1],[1562,7357,1],[1580,7258,1]]}
+{"t":303.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 27 opposite)"}
+{"t":305.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 28 opposite)"}
+{"t":306.7,"s":[[0,2279,7163,303,22.8,0,"a"],[1,771,3526,32,15.1,0,"a"],[2,3382,6987,8,24.2,0,"a"],[3,-2176,1813,343,10.7,0,"a"],[4,-221,10399,303,10.6,0,"a"]],"tp":[[1482,7648,1],[1452,7590,1],[1477,7481,1]]}
+{"t":306.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 29 opposite)"}
+{"t":308.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 30 opposite)"}
+{"t":310.8,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 31 opposite)"}
+{"t":311.8,"s":[[0,2111,7235,283,22.1,0,"a"],[1,821,3637,18,14.6,0,"a"],[2,3395,7182,359,23.4,0,"a"],[3,-2201,1896,344,10.4,0,"a"],[4,-295,10443,298,10.3,0,"a"]],"tp":[[1377,7887,1],[1343,7821,1],[1374,7702,1]]}
+{"t":311.9,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] main guns (305 mm): target DD Wake (Doon) [britain] (dd, dmg 0.00) instead of CA Berwick (Orlando) [britain] [22 changes]"}
+{"t":311.9,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] main guns (305 mm): target DD Wake (Doon) [britain] (dd, dmg 0.00) instead of CA Berwick (Orlando) [britain] [23 changes]"}
+{"t":312.8,"ev":"ai","k":"target","msg":"[SideCheck] CA Berwick (Orlando) [britain] enemies (51 mm): the game's own target TR Mahabbet (Abdul Mecid) [greece] is on her port - OPPOSITE (so far 7 match, 32 opposite)"}
+{"t":312.8,"ev":"ai","k":"target","msg":"CA Berwick (Orlando) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.00) instead of TR Mahabbet (Abdul Mecid) [greece] [24 changes]"}
+{"t":316.8,"s":[[0,1930,7247,264,22.1,0,"a"],[1,843,3755,4,14.6,0,"a"],[2,3371,7374,347,23.4,0,"a"],[3,-2225,1978,344,10.4,0,"a"],[4,-372,10480,294,10.3,0,"a"]],"tp":[[1273,8123,1],[1234,8050,1],[1272,7921,1]]}
+{"t":321.8,"s":[[0,1756,7198,245,21.9,0,"a"],[1,838,3874,351,14.4,0,"a"],[2,3311,7556,337,23.3,0,"a"],[3,-2247,2061,345,10.4,0,"a"],[4,-450,10512,290,10.2,0,"a"]],"tp":[[1169,8359,1],[1126,8279,1],[1170,8140,1]]}
+{"t":326.8,"s":[[0,1611,7095,225,21.6,0,"a"],[1,806,3987,338,14.1,0,"a"],[2,3225,7726,330,22.9,0,"a"],[3,-2268,2143,346,10.3,0,"a"],[4,-529,10538,286,10.1,0,"a"]],"tp":[[1064,8598,1],[1017,8510,1],[1067,8361,1]]}
+{"t":331.8,"s":[[0,1510,6951,205,21.6,0,"a"],[1,753,4089,327,14.1,0,"a"],[2,3128,7893,331,24.1,0,"a"],[3,-2288,2225,347,10.3,0,"a"],[4,-609,10558,283,10.1,0,"a"]],"tp":[[960,8834,1],[909,8739,1],[966,8580,1]]}
+{"t":336.8,"s":[[0,1460,6784,189,21.1,0,"a"],[1,681,4177,316,13.8,0,"a"],[2,3038,8066,334,23.5,0,"a"],[3,-2307,2307,347,10.1,0,"a"],[4,-689,10576,281,9.9,0,"a"]],"tp":[[856,9071,1],[801,8968,1],[864,8799,1]]}
+{"t":341.8,"s":[[0,1451,6610,178,21.5,0,"a"],[1,594,4250,305,14.0,0,"a"],[2,2950,8240,331,24.0,0,"a"],[3,-2326,2388,348,10.3,0,"a"],[4,-769,10589,278,10.0,0,"a"]],"tp":[[2911,8180,1],[2913,8184,1],[752,9307,1],[693,9196,1],[762,9018,1]]}
+{"t":346.9,"s":[[0,1463,6434,175,22.3,0,"a"],[1,498,4307,296,13.9,0,"a"],[2,2846,8403,323,24.0,0,"a"],[3,-2343,2469,348,10.3,0,"a"],[4,-848,10599,275,10.0,0,"a"]],"tp":[[2678,8274,1],[2676,8264,1],[647,9546,1],[583,9427,1],[659,9239,1]]}
+{"t":349.6,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] main guns (305 mm): target CA Berwick (Orlando) [britain] (ca, dmg 0.08) instead of DD Wake (Doon) [britain] [25 changes]"}
+{"t":351.9,"s":[[0,1477,6253,178,22.2,0,"a"],[1,394,4347,287,13.6,0,"a"],[2,2715,8540,310,23.2,0,"a"],[3,-2360,2549,348,10.0,0,"a"],[4,-927,10605,273,9.7,0,"a"]],"tp":[[2447,8366,1],[2438,8335,1],[543,9782,1],[475,9656,1],[557,9457,1]]}
+{"t":356.9,"s":[[0,1470,6072,188,21.8,0,"a"],[1,286,4371,278,13.4,0,"a"],[2,2557,8645,298,22.8,0,"a"],[3,-2377,2629,348,9.8,0,"a"],[4,-1006,10606,270,9.5,0,"a"]],"tp":[[2214,8460,1],[2198,8405,1],[438,10021,1],[366,9887,1],[455,9678,1]]}
+{"t":361.9,"s":[[0,1423,5899,202,22.2,0,"a"],[1,175,4380,271,13.8,0,"a"],[2,2383,8717,287,23.3,0,"a"],[3,-2394,2708,348,10.0,0,"a"],[4,-1085,10604,267,9.7,0,"a"]],"tp":[[1983,8552,1],[1960,8475,1],[334,10257,1],[258,10116,1],[353,9897,1]]}
+{"t":367.0,"s":[[0,1336,5744,216,21.3,0,"a"],[1,64,4375,264,13.4,0,"a"],[2,2202,8760,280,22.3,0,"a"],[3,-2410,2786,348,9.6,0,"a"],[4,-1164,10599,266,9.6,0,"a"]],"tp":[[1750,8646,1],[1720,8545,1],[229,10496,1],[149,10347,1],[250,10118,1]]}
+{"t":372.0,"s":[[0,1217,5615,229,21.2,0,"a"],[1,-46,4357,258,13.6,0,"a"],[2,2019,8777,270,22.2,0,"a"],[3,-2426,2863,348,9.5,0,"a"],[4,-1247,10592,264,10.1,0,"a"]],"tp":[[1520,8738,1],[1482,8615,1],[125,10732,1],[41,10576,1],[148,10337,1]]}
+{"t":377.0,"s":[[0,1076,5516,242,21.0,0,"a"],[1,-155,4329,253,13.6,0,"a"],[2,1840,8751,254,22.0,0,"a"],[3,-2441,2939,348,9.4,0,"a"],[4,-1330,10583,263,10.2,0,"a"]],"tp":[[1289,8830,1],[1244,8684,1],[21,10968,1],[-68,10805,1],[46,10556,1]]}
+{"t":382.0,"s":[[0,915,5453,255,20.9,0,"a"],[1,-262,4290,248,13.8,0,"a"],[2,1674,8678,239,21.9,0,"a"],[3,-2457,3015,349,9.4,0,"a"],[4,-1414,10571,262,10.2,0,"a"]],"tp":[[1591,8815,1],[1596,8828,1],[1056,8924,1],[1004,8754,1],[-84,11207,1],[-177,11036,1],[-56,10777,1]]}
+{"t":387.1,"s":[[0,746,5425,267,20.9,0,"a"],[1,-366,4244,244,14.1,0,"a"],[2,1533,8567,225,22.0,0,"a"],[3,-2472,3091,349,9.4,0,"a"],[4,-1497,10558,260,10.2,0,"a"]],"tp":[[1340,8880,1],[1350,8905,1],[823,9017,1],[764,8824,1],[-189,11446,1],[-286,11267,1],[-159,10998,1]]}
+{"t":392.1,"s":[[0,577,5431,277,20.5,0,"a"],[1,-469,4190,241,14.2,0,"a"],[2,1420,8430,213,21.5,0,"a"],[3,-2487,3165,349,9.2,0,"a"],[4,-1579,10542,258,10.1,0,"a"]],"tp":[[1092,8944,1],[1106,8981,1],[593,9110,1],[526,8894,1],[-293,11682,1],[-394,11496,1],[-261,11217,1]]}
+{"t":397.1,"s":[[0,404,5463,283,21.7,0,"a"],[1,-569,4130,238,13.9,0,"a"],[2,1339,8276,203,20.5,0,"a"],[3,-2501,3237,349,8.7,0,"a"],[4,-1658,10524,256,9.6,0,"a"]],"tp":[[843,9008,1],[862,9056,1],[362,9202,1],[288,8963,1],[-397,11918,1],[-502,11725,1],[-363,11436,1]]}
+{"t":402.1,"s":[[0,214,5507,282,23.7,0,"a"],[1,-669,4066,236,14.4,0,"a"],[2,1285,8110,195,21.5,0,"a"],[3,-2516,3309,349,8.8,0,"a"],[4,-1736,10502,253,9.8,0,"a"]],"tp":[[593,9073,1],[615,9133,1],[129,9296,1],[48,9033,1],[-502,12157,1],[-466,11657,1]]}
+{"t":407.2,"s":[[0,21,5541,279,24.0,0,"a"],[1,-768,3998,235,14.7,0,"a"],[2,1240,7925,194,23.8,0,"a"],[3,-2531,3381,348,8.9,0,"a"],[4,-1812,10475,249,9.9,0,"a"]],"tp":[[342,9138,1],[368,9209,1],[-104,9389,1],[-193,9103,1],[-607,12396,1],[-568,11878,1]]}
+{"t":412.2,"s":[[0,-173,5573,279,24.0,0,"a"],[1,-866,3929,235,14.7,0,"a"],[2,1188,7738,197,23.7,0,"a"],[3,-2547,3451,346,8.8,0,"a"],[4,-1886,10445,246,9.8,0,"a"]],"tp":[[93,9202,1],[124,9285,1],[-335,9482,1],[-431,9173,1]]}
+{"t":417.2,"s":[[0,-366,5605,279,22.7,0,"a"],[1,-964,3859,235,14.0,0,"a"],[2,1131,7552,197,22.7,0,"a"],[3,-2566,3519,344,8.2,0,"a"],[4,-1957,10411,243,9.1,0,"a"]],"tp":[[-158,9267,1],[-122,9361,1],[-567,9575,1],[-671,9243,1]]}
+{"t":422.2,"s":[[0,-559,5636,279,24.0,0,"a"],[1,-1066,3793,239,14.8,0,"a"],[2,1072,7365,197,24.0,0,"a"],[3,-2586,3586,342,8.5,0,"a"],[4,-2025,10374,240,9.5,0,"a"]],"tp":[[-406,9331,1],[-366,9437,1],[-798,9667,1],[-909,9312,1]]}
+{"t":427.3,"s":[[0,-754,5668,279,23.8,0,"a"],[1,-1174,3737,246,14.7,0,"a"],[2,1014,7176,197,23.8,0,"a"],[3,-2609,3651,340,8.3,0,"a"],[4,-2092,10334,238,9.5,0,"a"]],"tp":[[-657,9396,1],[-613,9513,1],[-1031,9761,1],[-1149,9382,1]]}
+{"t":432.3,"s":[[0,-947,5700,280,23.9,0,"a"],[1,-1288,3698,256,14.7,0,"a"],[2,956,6989,197,23.9,0,"a"],[3,-2633,3715,339,8.3,0,"a"],[4,-2158,10291,236,9.6,0,"a"]],"tp":[[-905,9460,1],[-857,9589,1],[-1262,9853,1],[-1387,9452,1]]}
+{"t":437.3,"s":[[0,-1137,5740,285,23.4,0,"a"],[1,-1404,3678,264,14.3,0,"a"],[2,898,6802,197,23.7,0,"a"],[3,-2658,3777,337,8.1,0,"a"],[4,-2223,10245,234,9.7,0,"a"]],"tp":[[-1156,9525,1],[-1104,9666,1],[-1495,9947,1],[-1627,9522,1]]}
+{"t":442.3,"s":[[0,-1316,5806,296,23.2,0,"a"],[1,-1521,3674,272,14.2,0,"a"],[2,837,6617,200,23.6,0,"a"],[3,-2684,3838,336,7.9,0,"a"],[4,-2289,10196,233,10.2,0,"a"]],"tp":[[-1405,9589,1],[-1354,9714,1],[-1725,10039,1],[-1865,9591,1]]}
+{"t":447.4,"s":[[0,-1478,5906,307,23.2,0,"a"],[1,-1638,3684,278,14.4,0,"a"],[2,757,6441,210,23.6,0,"a"],[3,-2710,3897,335,7.9,0,"a"],[4,-2359,10143,233,10.8,0,"a"]],"tp":[[-1656,9654,1],[-1611,9737,1],[-1958,10133,1],[-2105,9662,1]]}
+{"t":452.4,"s":[[0,-1619,6033,316,22.8,0,"a"],[1,-1754,3706,283,14.3,0,"a"],[2,641,6286,223,23.3,0,"a"],[3,-2738,3955,334,7.8,0,"a"],[4,-2430,10090,234,10.7,0,"a"]],"tp":[[-1904,9718,1],[-1866,9756,1],[-2189,10225,1],[-2343,9731,1]]}
+{"t":457.4,"s":[[0,-1748,6173,318,23.9,0,"a"],[1,-1869,3738,288,14.7,0,"a"],[2,500,6159,232,23.2,0,"a"],[3,-2767,4012,333,7.7,0,"a"],[4,-2502,10039,235,10.7,0,"a"]],"tp":[[-2155,9783,1],[-2124,9774,1],[-2422,10318,1],[-2583,9801,1]]}
+{"t":462.4,"s":[[0,-1883,6313,313,23.4,0,"a"],[1,-1983,3779,292,14.7,0,"a"],[2,346,6045,234,23.7,0,"a"],[3,-2796,4068,332,7.5,0,"a"],[4,-2574,9990,237,10.5,0,"a"]],"tp":[[-2403,9847,1],[-2379,9792,1],[-2652,10411,1],[-2821,9871,1]]}
+{"t":467.4,"s":[[0,-2032,6432,303,23.1,0,"a"],[1,-2095,3827,294,14.8,0,"a"],[2,192,5925,229,23.5,0,"a"],[3,-2824,4121,331,7.4,0,"a"],[4,-2648,9946,240,10.4,0,"a"]],"tp":[[-2652,9911,1],[-2634,9810,1],[-2883,10503,1],[-3059,9940,1]]}
+{"t":471.6,"ev":"ai","k":"target","msg":"[SideCheck] BB Heybet Numa (Pronto) [greece] enemiesLeftSide (305 mm): the game's own target DD Wake (Doon) [britain] is on her port - matches (so far 8 match, 32 opposite)"}
+{"t":472.5,"ev":"sunk","id":3}
+{"t":472.5,"s":[[0,-2207,6511,285,23.5,0,"a"],[1,-2209,3876,292,15.2,0,"a"],[2,55,5786,219,23.8,0,"a"],[3,-2854,4174,330,7.6,0,"x"],[4,-2726,9909,244,10.5,0,"a"]],"tp":[[-2894,9828,1],[-3118,10598,1],[-3302,10011,1]]}
+{"t":477.6,"s":[[0,-2398,6532,268,23.4,0,"a"],[1,-2327,3917,286,15.2,0,"a"],[2,-53,5624,208,23.7,0,"a"],[3,-2882,4223,330,6.7,0,"x"],[4,-2806,9877,247,10.5,0,"a"]],"tp":[[-3151,9845,1],[-3351,10691,1]]}
+{"t":482.6,"s":[[0,-2583,6499,252,23.3,0,"a"],[1,-2447,3943,278,15.1,0,"a"],[2,-133,5449,202,23.6,0,"a"],[3,-2907,4266,330,6.1,0,"x"],[4,-2887,9849,250,10.5,0,"a"]],"tp":[[-3406,9863,1]]}
+{"t":487.6,"s":[[0,-2752,6421,238,22.4,0,"a"],[1,-2568,3948,268,14.4,0,"a"],[2,-204,5271,202,23.3,0,"a"],[3,-2928,4303,330,5.1,0,"x"],[4,-2969,9826,252,10.2,0,"a"]],"tp":[[-3664,9881,1]]}
+{"t":492.7,"s":[[0,-2898,6306,226,21.8,0,"a"],[1,-2686,3935,259,14.0,0,"a"],[2,-282,5095,205,22.6,0,"a"],[3,-2942,4327,330,3.5,0,"x"],[4,-3051,9804,253,10.0,0,"a"]],"tp":[[-3922,9899,1]]}
+{"t":497.7,"s":[[0,-3014,6167,214,22.2,0,"a"],[1,-2799,3906,252,14.2,0,"a"],[2,-364,4923,205,23.3,0,"a"],[3,-2950,4341,330,1.9,0,"x"],[4,-3131,9782,254,10.2,0,"a"]],"tp":[[-4179,9917,1]]}
+{"t":502.7,"s":[[0,-3103,6009,205,22.0,0,"a"],[1,-2908,3863,246,14.2,0,"a"],[2,-444,4749,205,23.3,0,"a"],[3,-2955,4350,330,1.3,0,"x"],[4,-3212,9760,254,10.1,0,"a"]],"tp":[[-4434,9934,1]]}
+{"t":506.2,"ev":"ai","k":"target","msg":"player order: CL Philomel (Terpsichore) [britain] all guns fire at TR Bursa (Abdul Mecid) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":506.4,"ev":"ai","k":"target","msg":"player order: CL Philomel (Terpsichore) [britain] - TR Bursa (Abdul Mecid) [greece] is out of the fight, the mod picks targets again"}
+{"t":507.8,"s":[[0,-3176,5841,202,22.8,0,"a"],[1,-3012,3810,241,14.6,0,"a"],[2,-524,4572,204,24.3,0,"a"],[3,-2959,4356,330,0.8,0,"x"],[4,-3293,9738,253,10.4,0,"a"]],"tp":[[-4692,9952,1]]}
+{"t":512.8,"s":[[0,-3239,5670,204,22.3,0,"a"],[1,-3113,3752,239,14.4,0,"a"],[2,-605,4395,204,24.0,0,"a"],[3,-2960,4359,330,0.4,0,"x"],[4,-3371,9714,251,10.1,0,"a"]],"tp":[[-3174,3788,1],[-3165,3804,1],[-3178,3814,1],[-3166,3829,1],[-3149,3832,1],[-3150,3844,1],[-4947,9970,1]]}
+{"t":517.8,"s":[[0,-3309,5506,205,21.6,0,"a"],[1,-3214,3690,238,14.3,0,"a"],[2,-687,4216,204,23.8,0,"a"],[3,-2961,4360,330,0.2,0,"x"],[4,-3448,9688,249,9.8,0,"a"]],"tp":[[-3410,3833,1],[-3398,3851,1],[-3433,3863,1],[-3410,3877,1],[-3388,3860,1],[-3391,3888,1],[-5202,9988,1]]}
+{"t":522.8,"s":[[0,-3383,5347,205,21.5,0,"a"],[1,-3313,3626,237,14.5,0,"a"],[2,-768,4038,204,24.0,0,"a"],[3,-2961,4361,330,0.1,0,"x"],[4,-3523,9659,247,9.9,0,"a"]],"tp":[[-3649,3880,1],[-3634,3898,1],[-3690,3913,1],[-3656,3924,1],[-3629,3888,1],[-3634,3932,1]]}
+{"t":527.9,"s":[[0,-3453,5186,206,21.4,0,"a"],[1,-3413,3559,236,14.6,0,"a"],[2,-849,3858,204,24.0,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-3598,9628,245,9.8,0,"a"]],"tp":[[-3888,3926,1],[-3869,3945,1],[-3947,3962,1],[-3903,3972,1],[-3870,3915,1],[-3878,3977,1]]}
+{"t":532.9,"s":[[0,-3525,5029,206,20.8,0,"a"],[1,-3510,3490,233,14.5,0,"a"],[2,-930,3680,204,23.8,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-3671,9596,243,9.7,0,"a"]],"tp":[[-4124,3972,1],[-4102,3992,1],[-4202,4012,1],[-4147,4019,1],[-4108,3943,1],[-4119,4021,1]]}
+{"t":537.9,"s":[[0,-3599,4876,206,20.0,0,"a"],[1,-3601,3415,227,13.8,0,"a"],[2,-1012,3500,204,23.5,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-3742,9560,241,9.4,0,"a"]],"tp":[[-4362,4018,1],[-4338,4039,1],[-4460,4061,1],[-4394,4067,1],[-4349,3971,1],[-4363,4065,1]]}
+{"t":543.0,"s":[[0,-3670,4728,206,19.5,0,"a"],[1,-3679,3333,220,13.4,0,"a"],[2,-1094,3321,204,23.8,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-3812,9524,240,9.4,0,"a"]],"tp":[[-4601,4064,1],[-4573,4087,1],[-4717,4111,1],[-4640,4114,1],[-4590,3999,1],[-4607,4109,1]]}
+{"t":548.0,"s":[[0,-3738,4585,205,19.2,0,"a"],[1,-3744,3247,214,13.1,0,"a"],[2,-1175,3143,204,23.9,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-3879,9488,238,9.3,0,"a"]],"tp":[[-4840,4111,1],[-4809,4134,1],[-4974,4161,1],[-4887,4162,1],[-4831,4026,1],[-4850,4154,1]]}
+{"t":553.1,"s":[[0,-3802,4442,203,18.8,0,"a"],[1,-3799,3155,209,12.8,0,"a"],[2,-1257,2963,204,23.5,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-3946,9449,237,9.1,0,"a"]],"tp":[[-5078,4157,1],[-5044,4181,1],[-5232,4211,1],[-5133,4210,1],[-5072,4054,1],[-5094,4198,1]]}
+{"t":553.2,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] secondary guns (152 mm): target DD Wake (Doon) [britain] (dd, dmg 0.03) instead of CL Philomel (Terpsichore) [britain] [26 changes]"}
+{"t":553.2,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] secondary guns (127 mm): target DD Wake (Doon) [britain] (dd, dmg 0.03) instead of CL Philomel (Terpsichore) [britain] [27 changes]"}
+{"t":553.2,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece] secondary guns (76 mm): target DD Wake (Doon) [britain] (dd, dmg 0.03) instead of CL Philomel (Terpsichore) [britain] [28 changes]"}
+{"t":558.1,"s":[[0,-3859,4298,200,17.1,0,"a"],[1,-3847,3058,204,11.9,0,"a"],[2,-1338,2785,204,21.6,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-4010,9409,236,8.4,0,"a"]],"tp":[[-5314,4203,1],[-5277,4228,1],[-5487,4260,1],[-5378,4257,1],[-5311,4082,1],[-5335,4242,1]]}
+{"t":563.1,"s":[[0,-3910,4154,199,18.4,0,"a"],[1,-3887,2958,200,13.2,0,"a"],[2,-1419,2606,204,24.0,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-4073,9368,234,9.1,0,"a"]],"tp":[[-5553,4249,1],[-5513,4275,1],[-5744,4309,1],[-5624,4304,1],[-5552,4110,1],[-5579,4287,1]]}
+{"t":568.1,"s":[[0,-3954,4015,198,17.6,0,"a"],[1,-3921,2854,197,13.3,0,"a"],[2,-1501,2427,204,24.0,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-4135,9327,233,9.0,0,"a"]],"tp":[[-5789,4295,1],[-5746,4322,1],[-5999,4359,1],[-5868,4351,1],[-5790,4137,1],[-5820,4331,1]]}
+{"t":571.7,"ev":"ai","k":"target","msg":"CL Philomel (Terpsichore) [britain] main guns (178 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.13) instead of TR Ararat (Abdul Mecid) [greece] [29 changes]"}
+{"t":571.7,"ev":"ai","k":"target","msg":"CL Philomel (Terpsichore) [britain] secondary guns (76 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.13) instead of TR Ararat (Abdul Mecid) [greece] [30 changes]"}
+{"t":571.7,"ev":"ai","k":"target","msg":"CL Philomel (Terpsichore) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.13) instead of TR Ararat (Abdul Mecid) [greece] [31 changes]"}
+{"t":571.7,"ev":"ai","k":"target","msg":"CL Philomel (Terpsichore) [britain] secondary guns (76 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.13) instead of TR Ararat (Abdul Mecid) [greece] [32 changes]"}
+{"t":571.7,"ev":"ai","k":"target","msg":"CL Philomel (Terpsichore) [britain] secondary guns (51 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.13) instead of TR Ararat (Abdul Mecid) [greece] [33 changes]"}
+{"t":573.2,"s":[[0,-3995,3879,197,17.1,0,"a"],[1,-3949,2749,194,13.3,0,"a"],[2,-1582,2248,204,24.0,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-4195,9285,232,8.9,0,"a"]],"tp":[[-6028,4341,1],[-5981,4369,1],[-6256,4408,1],[-6115,4399,1],[-6031,4165,1],[-6064,4372,1]]}
+{"t":578.2,"s":[[0,-4034,3746,196,16.8,0,"a"],[1,-3972,2642,191,13.2,0,"a"],[2,-1664,2069,204,23.9,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-4253,9242,231,8.8,0,"a"]],"tp":[[-6266,4391,1],[-6217,4417,1],[-6514,4458,1],[-6361,4447,1],[-6272,4193,1],[-6310,4402,1]]}
+{"t":583.2,"s":[[0,-4072,3615,196,13.2,0,"a"],[1,-3991,2535,189,10.5,0,"a"],[2,-1744,1892,204,18.8,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-4309,9198,230,6.9,0,"a"]],"tp":[[-6501,4442,1],[-6450,4463,1],[-6768,4507,1],[-6606,4494,1],[-6511,4220,1],[-6553,4430,1]]}
+{"t":588.4,"s":[[0,-4110,3481,196,16.2,0,"a"],[1,-4006,2424,187,13.2,0,"a"],[2,-1828,1708,204,23.7,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-4366,9151,229,8.6,0,"a"]],"tp":[[-6741,4493,1],[-6687,4511,1],[-7028,4558,1],[-6855,4542,1],[-6754,4248,1],[-6802,4458,1]]}
+{"t":593.5,"s":[[0,-4146,3352,196,15.9,0,"a"],[1,-4018,2314,185,13.4,0,"a"],[2,-1911,1526,204,24.0,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-4421,9104,228,8.6,0,"a"]],"tp":[[-6981,4545,1],[-6925,4559,1],[-7288,4608,1],[-7104,4590,1],[-6998,4276,1],[-7050,4486,1]]}
+{"t":598.5,"s":[[0,-4180,3229,196,15.5,0,"a"],[1,-4026,2204,184,13.3,0,"a"],[2,-1992,1347,204,23.9,0,"a"],[3,-2961,4361,330,0.0,0,"x"],[4,-4473,9058,228,8.4,0,"a"]],"tp":[[-7221,4597,1],[-7163,4606,1],[-7548,4658,1],[-7353,4638,1],[-7241,4305,1],[-7299,4514,1]]}
+{"t":603.6,"s":[[0,-4215,3106,196,16.2,0,"a"],[1,-4032,2094,183,14.0,0,"a"],[2,-2074,1167,204,25.1,0,"a"],[3,-2961,4361,329,0.0,0,"x"],[4,-4524,9012,227,8.7,0,"a"]],"tp":[[-7463,4630,1],[-7401,4654,1],[-7808,4708,1],[-7602,4686,1],[-7484,4333,1],[-7548,4542,1]]}
+{"t":608.7,"s":[[0,-4249,2981,195,12.3,0,"a"],[1,-4036,1982,182,10.6,0,"a"],[2,-2157,985,204,19.0,0,"a"],[3,-2961,4361,329,0.0,0,"x"],[4,-4574,8966,226,6.5,0,"a"]],"tp":[[-7700,4570,1],[-7638,4702,1],[-8068,4758,1],[-7851,4734,1],[-7728,4361,1],[-7796,4570,1]]}
+{"t":613.8,"s":[[0,-4282,2857,195,17.0,0,"a"],[1,-4038,1872,180,14.7,0,"a"],[2,-2239,805,204,26.2,0,"a"],[3,-2961,4361,329,0.0,0,"x"],[4,-4622,8920,225,8.7,0,"a"]],"tp":[[-7930,4484,1],[-7876,4750,1],[-8328,4808,1],[-8100,4783,1],[-7971,4389,1]]}
+{"t":617.1,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece]: no visible capital target"}
+{"t":618.9,"s":[[0,-4317,2732,195,15.1,0,"a"],[1,-4037,1759,179,13.2,0,"a"],[2,-2322,622,204,23.4,0,"a"],[3,-2961,4361,329,0.0,0,"x"],[4,-4669,8875,225,7.6,0,"a"]],"tp":[[-8158,4393,1],[-8114,4797,1],[-8588,4859,1],[-8349,4831,1],[-8214,4417,1]]}
+{"t":624.0,"s":[[0,-4352,2611,194,15.8,0,"a"],[1,-4035,1648,178,14.0,0,"a"],[2,-2403,444,204,24.6,0,"a"],[3,-2961,4361,329,0.0,0,"x"],[4,-4714,8830,223,8.0,0,"a"]],"tp":[[-8379,4305,1],[-8345,4844,1],[-8840,4907,1],[-8591,4877,1],[-8451,4444,1]]}
+{"t":629.0,"s":[[0,-4380,2489,191,15.6,0,"a"],[1,-4031,1535,178,14.1,0,"a"],[2,-2485,264,204,24.8,0,"a"],[3,-2961,4361,329,0.0,0,"x"],[4,-4758,8784,221,8.0,0,"a"]],"tp":[[-8607,4213,1],[-8582,4891,1],[-9100,4958,1],[-8840,4925,1],[-8694,4472,1]]}
+{"t":634.2,"s":[[0,-4403,2366,189,15.0,0,"a"],[1,-4025,1421,177,13.7,0,"a"],[2,-2568,82,204,23.9,0,"a"],[3,-2961,4361,329,0.0,0,"x"],[4,-4800,8736,220,7.7,0,"a"]],"tp":[[-8834,4121,1],[-8818,4946,1],[-9360,5008,1],[-9089,4973,1],[-8937,4500,1]]}
+{"t":639.4,"s":[[0,-4422,2239,187,15.1,0,"a"],[1,-4020,1303,177,13.8,0,"a"],[2,-2639,-109,196,23.8,0,"a"],[3,-2961,4361,329,0.0,0,"x"],[4,-4842,8686,219,7.6,0,"a"]],"tp":[[-9069,4027,1],[-9054,5029,1],[-9628,5059,1],[-9345,5023,1],[-9188,4529,1]]}
+{"t":644.5,"s":[[0,-4438,2112,187,15.0,0,"a"],[1,-4013,1187,177,13.6,0,"a"],[2,-2674,-304,184,23.2,0,"a"],[3,-2961,4361,329,0.0,0,"x"],[4,-4882,8637,218,7.4,0,"a"]],"tp":[[-9297,3935,1],[-9280,5116,1],[-9887,5110,1],[-9594,5071,1],[-9431,4558,1]]}
+{"t":649.5,"s":[[0,-4451,1986,186,15.2,0,"a"],[1,-4007,1073,177,13.8,0,"a"],[2,-2667,-498,172,23.3,0,"a"],[3,-2961,4361,328,0.0,0,"x"],[4,-4921,8589,217,7.4,0,"a"]],"tp":[[-9524,3844,1],[-9507,5203,1],[-9843,5119,1],[-9675,4586,1]]}
+{"t":654.6,"s":[[0,-4464,1860,186,15.2,0,"a"],[1,-4000,957,177,13.9,0,"a"],[2,-2623,-686,162,23.1,0,"a"],[3,-2961,4361,328,0.0,0,"x"],[4,-4959,8540,217,7.4,0,"a"]],"tp":[[-9745,3755,1]]}
+{"t":659.7,"s":[[0,-4474,1731,185,15.3,0,"a"],[1,-3993,840,177,13.9,0,"a"],[2,-2551,-868,156,23.0,0,"a"],[3,-2961,4361,328,0.0,0,"x"],[4,-4997,8491,216,7.3,0,"a"]]}
+{"t":664.7,"s":[[0,-4485,1605,185,15.1,0,"a"],[1,-3986,724,176,13.7,0,"a"],[2,-2472,-1046,157,23.2,0,"a"],[3,-2961,4361,328,0.0,0,"x"],[4,-5033,8443,216,7.0,0,"a"]]}
+{"t":669.9,"s":[[0,-4496,1475,185,15.9,0,"a"],[1,-3978,606,176,14.5,0,"a"],[2,-2400,-1231,160,24.3,0,"a"],[3,-2961,4361,328,0.0,0,"x"],[4,-5068,8396,215,7.2,0,"a"]]}
+{"t":674.2,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece]: no visible capital target"}
+{"t":674.9,"s":[[0,-4506,1348,185,15.4,0,"a"],[1,-3971,490,176,14.0,0,"a"],[2,-2332,-1415,160,23.8,0,"a"],[3,-2961,4361,328,0.0,0,"x"],[4,-5102,8350,215,6.9,0,"a"]]}
+{"t":680.0,"s":[[0,-4517,1220,185,15.5,0,"a"],[1,-3964,373,176,14.1,0,"a"],[2,-2263,-1602,160,24.0,0,"a"],[3,-2961,4361,327,0.0,0,"x"],[4,-5136,8303,215,6.9,0,"a"]]}
+{"t":685.1,"s":[[0,-4528,1092,185,16.2,0,"a"],[1,-3956,257,176,14.8,0,"a"],[2,-2195,-1787,160,25.1,0,"a"],[3,-2961,4361,327,0.0,0,"x"],[4,-5169,8257,214,7.2,0,"a"]]}
+{"t":690.1,"s":[[0,-4539,965,185,16.8,0,"a"],[1,-3949,140,176,15.3,0,"a"],[2,-2126,-1973,160,25.9,0,"a"],[3,-2961,4361,327,0.0,0,"x"],[4,-5201,8211,214,7.4,0,"a"]]}
+{"t":695.2,"s":[[0,-4551,837,185,15.2,0,"a"],[1,-3941,24,176,13.8,0,"a"],[2,-2057,-2158,160,23.5,0,"a"],[3,-2961,4361,327,0.0,0,"x"],[4,-5233,8165,213,6.6,0,"a"]]}
+{"t":700.3,"s":[[0,-4563,709,185,15.8,0,"a"],[1,-3934,-94,176,14.4,0,"a"],[2,-1988,-2346,160,24.5,0,"a"],[3,-2961,4361,327,0.0,0,"x"],[4,-5265,8119,214,6.8,0,"a"]]}
+{"t":705.5,"s":[[0,-4574,579,185,14.6,0,"a"],[1,-3926,-212,176,13.3,0,"a"],[2,-1918,-2534,160,22.5,0,"a"],[3,-2961,4361,326,0.0,0,"x"],[4,-5296,8074,214,6.1,0,"a"]]}
+{"t":710.7,"s":[[0,-4585,448,185,15.3,0,"a"],[1,-3918,-331,176,13.9,0,"a"],[2,-1848,-2725,160,23.6,0,"a"],[3,-2961,4361,326,0.0,0,"x"],[4,-5327,8031,214,6.2,0,"a"]]}
+{"t":715.8,"s":[[0,-4596,319,185,15.1,0,"a"],[1,-3911,-449,176,13.8,0,"a"],[2,-1779,-2912,160,23.4,0,"a"],[3,-2961,4361,326,0.0,0,"x"],[4,-5351,7992,211,5.3,0,"a"]]}
+{"t":720.8,"s":[[0,-4607,192,185,16.2,0,"a"],[1,-3903,-565,176,14.7,0,"a"],[2,-1710,-3097,160,25.0,0,"a"],[3,-2961,4361,326,0.0,0,"x"],[4,-5375,7950,210,6.2,0,"a"]]}
+{"t":725.9,"s":[[0,-4617,64,185,14.2,0,"a"],[1,-3896,-681,176,13.0,0,"a"],[2,-1642,-3283,160,22.0,0,"a"],[3,-2961,4361,325,0.0,0,"x"],[4,-5400,7909,209,5.3,0,"a"]]}
+{"t":732.1,"s":[[0,-4630,-92,185,15.0,0,"a"],[1,-3886,-823,176,13.6,0,"a"],[2,-1558,-3509,160,23.1,0,"a"],[3,-2961,4361,325,0.0,0,"x"],[4,-5429,7858,209,5.5,0,"a"]]}
+{"t":738.7,"s":[[0,-4644,-258,185,14.6,0,"a"],[1,-3876,-975,176,13.3,0,"a"],[2,-1469,-3751,160,22.5,0,"a"],[3,-2961,4361,325,0.0,0,"x"],[4,-5458,7805,208,5.3,0,"a"]]}
+{"t":744.5,"s":[[0,-4656,-405,185,31.6,0,"a"],[1,-3868,-1109,176,28.8,0,"a"],[2,-1390,-3964,160,48.8,0,"a"],[3,-2961,4361,324,0.0,0,"x"],[4,-5483,7758,208,11.3,0,"a"]]}
+{"t":751.1,"s":[[0,-4669,-570,185,12.8,0,"a"],[1,-3858,-1259,176,11.7,0,"a"],[2,-1301,-4204,160,19.8,0,"a"],[3,-2961,4361,324,0.0,0,"x"],[4,-5510,7707,208,4.4,0,"a"]]}
+{"t":757.7,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece]: no visible capital target"}
+{"t":757.7,"s":[[0,-4683,-738,185,15.3,0,"a"],[1,-3848,-1412,176,13.9,0,"a"],[2,-1211,-4448,160,23.6,0,"a"],[3,-2961,4361,323,0.0,0,"x"],[4,-5537,7658,208,5.2,0,"a"]]}
+{"t":763.7,"s":[[0,-4695,-887,185,8.6,0,"a"],[1,-3839,-1548,176,7.8,0,"a"],[2,-1131,-4665,160,13.3,0,"a"],[3,-2961,4361,323,0.0,0,"x"],[4,-5560,7615,208,2.8,0,"a"]]}
+{"t":769.3,"s":[[0,-4707,-1029,185,8.1,0,"a"],[1,-3831,-1678,176,7.4,0,"a"],[2,-1054,-4872,160,12.5,0,"a"],[3,-2961,4361,322,0.0,0,"x"],[4,-5581,7575,208,2.6,0,"a"]]}
+{"t":775.9,"s":[[0,-4720,-1195,185,5.8,0,"a"],[1,-3821,-1830,176,5.3,0,"a"],[2,-965,-5114,160,9.0,0,"a"],[3,-2961,4361,322,0.0,0,"x"],[4,-5606,7528,207,1.9,0,"a"]]}
+{"t":782.3,"s":[[0,-4733,-1357,185,10.5,0,"a"],[1,-3811,-1977,176,9.6,0,"a"],[2,-878,-5349,160,16.2,0,"a"],[3,-2961,4361,321,0.0,0,"x"],[4,-5628,7484,207,3.3,0,"a"]]}
+{"t":789.1,"s":[[0,-4747,-1527,185,12.6,0,"a"],[1,-3801,-2132,176,11.5,0,"a"],[2,-787,-5596,160,19.5,0,"a"],[3,-2961,4361,321,0.0,0,"x"],[4,-5650,7440,206,3.7,0,"a"]]}
+{"t":794.9,"s":[[0,-4759,-1673,185,12.4,0,"a"],[1,-3792,-2265,176,11.2,0,"a"],[2,-708,-5808,160,19.1,0,"a"],[3,-2961,4361,320,0.0,0,"x"],[4,-5667,7405,206,3.4,0,"a"]]}
+{"t":800.9,"s":[[0,-4772,-1826,185,5.9,0,"a"],[1,-3783,-2404,176,5.3,0,"a"],[2,-626,-6030,160,9.1,0,"a"],[3,-2961,4361,320,0.0,0,"x"],[4,-5684,7370,205,1.5,0,"a"]]}
+{"t":806.5,"s":[[0,-4783,-1967,185,13.5,0,"a"],[1,-3775,-2533,176,12.3,0,"a"],[2,-550,-6236,160,20.8,0,"a"],[3,-2961,4361,319,0.0,0,"x"],[4,-5698,7339,205,3.3,0,"a"]]}
+{"t":812.5,"s":[[0,-4795,-2117,185,6.5,0,"a"],[1,-3766,-2670,176,5.9,0,"a"],[2,-470,-6453,160,10.1,0,"a"],[3,-2961,4361,319,0.0,0,"x"],[4,-5712,7309,204,1.4,0,"a"]]}
+{"t":818.2,"s":[[0,-4807,-2260,185,6.4,0,"a"],[1,-3757,-2800,176,5.8,0,"a"],[2,-393,-6661,160,9.8,0,"a"],[3,-2961,4361,318,0.0,0,"x"],[4,-5725,7280,204,1.4,0,"a"]]}
+{"t":823.9,"s":[[0,-4819,-2405,185,11.7,0,"a"],[1,-3749,-2932,176,10.6,0,"a"],[2,-315,-6872,160,18.1,0,"a"],[3,-2961,4361,318,0.0,0,"x"],[4,-5738,7251,204,2.6,0,"a"]]}
+{"t":829.4,"s":[[0,-4830,-2543,185,20.2,0,"a"],[1,-3741,-3058,176,18.4,0,"a"],[2,-241,-7073,160,31.2,0,"a"],[3,-2961,4361,317,0.0,0,"x"],[4,-5750,7223,204,4.4,0,"a"]]}
+{"t":837.1,"s":[[0,-4846,-2736,185,8.7,0,"a"],[1,-3729,-3234,176,7.9,0,"a"],[2,-137,-7354,160,13.5,0,"a"],[3,-2961,4361,316,0.0,0,"x"],[4,-5768,7184,204,1.9,0,"a"]]}
+{"t":844.2,"s":[[0,-4860,-2915,185,16.3,0,"a"],[1,-3719,-3397,176,14.9,0,"a"],[2,-41,-7613,160,25.2,0,"a"],[3,-2961,4361,315,0.0,0,"x"],[4,-5785,7148,205,3.6,0,"a"]]}
+{"t":850.0,"s":[[0,-4872,-3062,185,10.4,0,"a"],[1,-3710,-3531,176,9.4,0,"a"],[2,38,-7827,160,16.0,0,"a"],[3,-2961,4361,315,0.0,0,"x"],[4,-5798,7118,205,2.3,0,"a"]]}
+{"t":856.3,"s":[[0,-4885,-3220,185,13.2,0,"a"],[1,-3700,-3676,176,12.0,0,"a"],[2,123,-8057,160,20.4,0,"a"],[3,-2961,4361,314,0.0,0,"x"],[4,-5813,7087,205,2.9,0,"a"]]}
+{"t":862.3,"s":[[0,-4897,-3372,185,11.5,0,"a"],[1,-3691,-3814,176,10.5,0,"a"],[2,205,-8278,160,17.8,0,"a"],[3,-2961,4361,313,0.0,0,"x"],[4,-5828,7056,205,2.6,0,"a"]]}
+{"t":868.9,"s":[[0,-4911,-3539,185,15.5,0,"a"],[1,-3681,-3966,176,14.1,0,"a"],[2,294,-8520,160,23.9,0,"a"],[3,-2961,4361,312,0.0,0,"x"],[4,-5844,7023,206,3.4,0,"a"]]}
+{"t":876.8,"s":[[0,-4927,-3736,185,3.5,0,"a"],[1,-3670,-4146,176,3.2,0,"a"],[2,400,-8807,160,5.4,0,"a"],[3,-2961,4361,311,0.0,0,"x"],[4,-5863,6984,206,0.8,0,"a"]]}
+{"t":883.4,"s":[[0,-4940,-3904,185,8.3,0,"a"],[1,-3660,-4299,176,7.6,0,"a"],[2,490,-9051,160,12.9,0,"a"],[3,-2961,4361,311,0.0,0,"x"],[4,-5880,6950,206,1.9,0,"a"]]}
+{"t":888.5,"s":[[0,-4951,-4031,185,19.6,0,"a"],[1,-3652,-4415,176,17.8,0,"a"],[2,559,-9236,160,30.2,0,"a"],[3,-2961,4361,310,0.0,0,"x"],[4,-5892,6925,206,4.3,0,"a"]]}
+{"t":893.8,"s":[[0,-4962,-4164,185,7.5,0,"a"],[1,-3644,-4536,176,6.8,0,"a"],[2,630,-9430,160,11.6,0,"a"],[3,-2961,4361,309,0.0,0,"x"],[4,-5906,6898,207,1.7,0,"a"]]}
+{"t":898.1,"ev":"ai","k":"scatter","msg":"TR Mahabbet (Abdul Mecid) [greece] (tr) cannot outrun CL Philomel (Terpsichore) [britain] (10.2 vs own 5.1 speed units, 13691 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":898.1,"ev":"ai","k":"charge","msg":"TR Mahabbet (Abdul Mecid) [greece]: damaged beyond the charge limit - escapes on its own bearing (+60 deg off straight away) under smoke"}
+{"t":898.1,"ev":"ai","k":"scatter","msg":"TR Mahabbet (Abdul Mecid) [greece]: transport - runs, scattering"}
+{"t":900.0,"s":[[0,-4975,-4322,185,9.2,0,"a"],[1,-3635,-4680,176,8.4,0,"a"],[2,715,-9659,160,14.2,0,"a"],[3,-2961,4361,308,0.0,0,"x"],[4,-5922,6867,207,2.0,0,"a"]]}
+{"t":902.8,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece]: no visible capital target"}
+{"t":906.2,"s":[[0,-4987,-4479,185,17.8,0,"a"],[1,-3626,-4823,176,16.2,0,"a"],[2,799,-9886,160,27.5,0,"a"],[3,-2961,4361,307,0.0,0,"x"],[4,-5938,6836,207,4.0,0,"a"]]}
+{"t":911.3,"s":[[0,-4998,-4607,185,11.8,0,"a"],[1,-3618,-4940,176,10.8,0,"a"],[2,868,-10073,160,18.3,0,"a"],[3,-2961,4361,307,0.0,0,"x"],[4,-5951,6810,207,2.6,0,"a"]]}
+{"t":916.6,"s":[[0,-5009,-4738,185,29.0,0,"a"],[1,-3610,-5060,176,26.4,0,"a"],[2,939,-10264,160,44.8,0,"a"],[3,-2961,4361,306,0.0,0,"x"],[4,-5964,6784,206,6.3,0,"a"]]}
+{"t":922.7,"s":[[0,-5021,-4893,185,13.0,0,"a"],[1,-3601,-5201,176,11.9,0,"a"],[2,1022,-10490,160,20.1,0,"a"],[3,-2961,4361,305,0.0,0,"x"],[4,-5979,6754,206,2.8,0,"a"]]}
+{"t":927.9,"s":[[0,-5032,-5024,185,13.2,0,"a"],[1,-3593,-5321,176,12.0,0,"a"],[2,1093,-10680,160,20.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-5992,6728,206,2.9,0,"a"]]}
+{"t":933.4,"s":[[0,-5043,-5163,185,12.6,0,"a"],[1,-3585,-5447,176,11.5,0,"a"],[2,1167,-10882,160,19.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6005,6700,205,2.8,0,"a"]]}
+{"t":939.4,"s":[[0,-5055,-5314,185,11.9,0,"a"],[1,-3576,-5584,176,10.9,0,"a"],[2,1248,-11100,160,18.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6019,6671,205,2.6,0,"a"]]}
+{"t":945.0,"s":[[0,-5067,-5455,185,16.5,0,"a"],[1,-3568,-5713,176,15.1,0,"a"],[2,1324,-11306,160,25.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6032,6643,205,3.6,0,"a"]]}
+{"t":951.0,"s":[[0,-5079,-5606,185,14.4,0,"a"],[1,-3559,-5851,176,13.1,0,"a"],[2,1405,-11526,160,22.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6046,6612,204,3.2,0,"a"]]}
+{"t":956.7,"s":[[0,-5091,-5750,185,15.4,0,"a"],[1,-3550,-5982,176,14.0,0,"a"],[2,1482,-11734,160,23.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6059,6584,204,3.4,0,"a"]]}
+{"t":962.6,"s":[[0,-5103,-5899,185,13.1,0,"a"],[1,-3541,-6118,176,11.9,0,"a"],[2,1562,-11951,160,20.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6073,6554,204,2.9,0,"a"]]}
+{"t":968.4,"s":[[0,-5115,-6044,185,16.3,0,"a"],[1,-3533,-6250,176,14.8,0,"a"],[2,1641,-12163,160,25.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6086,6524,203,3.6,0,"a"]]}
+{"t":973.6,"s":[[0,-5125,-6174,185,19.2,0,"a"],[1,-3525,-6369,176,17.5,0,"a"],[2,1710,-12352,160,29.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6097,6498,203,4.2,0,"a"]]}
+{"t":979.5,"s":[[0,-5138,-6325,185,16.0,0,"a"],[1,-3516,-6506,176,14.5,0,"a"],[2,1791,-12570,160,24.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6110,6468,203,3.5,0,"a"]]}
+{"t":985.4,"s":[[0,-5149,-6472,185,14.9,0,"a"],[1,-3507,-6640,176,13.6,0,"a"],[2,1871,-12785,160,23.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6123,6438,203,3.3,0,"a"]]}
+{"t":991.1,"s":[[0,-5161,-6616,185,20.1,0,"a"],[1,-3499,-6771,176,18.3,0,"a"],[2,1948,-12993,160,31.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6135,6409,202,4.4,0,"a"]]}
+{"t":996.9,"s":[[0,-5173,-6762,185,16.6,0,"a"],[1,-3490,-6905,176,15.1,0,"a"],[2,2026,-13206,160,25.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6147,6379,202,3.6,0,"a"]]}
+{"t":1002.0,"s":[[0,-5183,-6889,185,10.0,0,"a"],[1,-3482,-7021,176,9.1,0,"a"],[2,2095,-13391,160,15.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6158,6353,202,2.2,0,"a"]]}
+{"t":1007.4,"s":[[0,-5195,-7026,185,25.8,0,"a"],[1,-3474,-7145,176,23.5,0,"a"],[2,2168,-13590,160,39.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6169,6325,201,5.7,0,"a"]]}
+{"t":1012.7,"s":[[0,-5205,-7160,185,17.1,0,"a"],[1,-3466,-7268,176,15.5,0,"a"],[2,2240,-13785,160,26.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6180,6297,201,3.8,0,"a"]]}
+{"t":1019.0,"s":[[0,-5218,-7318,185,12.9,0,"a"],[1,-3457,-7411,176,11.8,0,"a"],[2,2325,-14014,160,20.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6193,6265,202,2.8,0,"a"]]}
+{"t":1020.6,"ev":"ai","k":"target","msg":"BB Heybet Numa (Pronto) [greece]: no visible capital target"}
+{"t":1024.8,"s":[[0,-5230,-7464,185,16.0,0,"a"],[1,-3448,-7545,176,14.6,0,"a"],[2,2404,-14227,160,24.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6205,6235,202,3.5,0,"a"]]}
+{"t":1031.0,"s":[[0,-5243,-7620,185,14.3,0,"a"],[1,-3439,-7687,176,13.0,0,"a"],[2,2487,-14453,160,22.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6218,6202,202,3.2,0,"a"]]}
+{"t":1036.1,"s":[[0,-5254,-7750,185,14.9,0,"a"],[1,-3431,-7805,176,13.6,0,"a"],[2,2557,-14642,160,23.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6229,6175,202,3.3,0,"a"]]}
+{"t":1042.0,"s":[[0,-5266,-7898,185,15.3,0,"a"],[1,-3422,-7941,176,13.9,0,"a"],[2,2637,-14858,160,23.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6241,6145,201,3.3,0,"a"]]}
+{"t":1048.1,"s":[[0,-5278,-8051,185,18.2,0,"a"],[1,-3413,-8080,176,16.5,0,"a"],[2,2719,-15079,160,28.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6253,6114,201,4.0,0,"a"]]}
+{"t":1053.6,"s":[[0,-5290,-8190,185,15.9,0,"a"],[1,-3405,-8206,176,14.5,0,"a"],[2,2793,-15281,160,24.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6264,6085,201,3.5,0,"a"]]}
+{"t":1059.1,"s":[[0,-5301,-8328,185,15.5,0,"a"],[1,-3397,-8332,176,14.2,0,"a"],[2,2868,-15482,160,24.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6275,6057,200,3.4,0,"a"]]}
+{"t":1065.0,"s":[[0,-5313,-8478,185,19.0,0,"a"],[1,-3388,-8469,176,17.3,0,"a"],[2,2948,-15700,160,29.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6286,6026,200,4.2,0,"a"]]}
+{"t":1070.7,"s":[[0,-5325,-8621,185,15.2,0,"a"],[1,-3379,-8599,176,13.9,0,"a"],[2,3025,-15908,160,23.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6297,5996,200,3.3,0,"a"]]}
+{"t":1076.5,"s":[[0,-5337,-8768,185,11.2,0,"a"],[1,-3371,-8733,176,10.2,0,"a"],[2,3104,-16122,160,17.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6308,5965,199,2.5,0,"a"]]}
+{"t":1081.7,"s":[[0,-5347,-8897,185,15.5,0,"a"],[1,-3363,-8851,176,14.1,0,"a"],[2,3174,-16310,160,23.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6318,5939,199,3.4,0,"a"]]}
+{"t":1087.5,"s":[[0,-5359,-9044,185,15.4,0,"a"],[1,-3354,-8985,176,14.0,0,"a"],[2,3253,-16523,160,23.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6329,5908,199,3.5,0,"a"]]}
+{"t":1094.0,"s":[[0,-5372,-9209,185,10.8,0,"a"],[1,-3344,-9135,176,9.9,0,"a"],[2,3341,-16763,160,16.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6341,5873,199,2.4,0,"a"]]}
+{"t":1099.3,"s":[[0,-5383,-9342,185,13.9,0,"a"],[1,-3337,-9257,176,12.7,0,"a"],[2,3413,-16956,160,21.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6351,5845,199,3.1,0,"a"]]}
+{"t":1105.3,"s":[[0,-5396,-9492,185,16.4,0,"a"],[1,-3328,-9394,176,14.9,0,"a"],[2,3494,-17175,160,25.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6362,5814,200,3.5,0,"a"]]}
+{"t":1111.0,"s":[[0,-5407,-9636,185,15.5,0,"a"],[1,-3319,-9525,176,14.1,0,"a"],[2,3571,-17384,160,23.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6373,5786,201,3.3,0,"a"]]}
+{"t":1116.5,"s":[[0,-5419,-9774,185,43.1,0,"a"],[1,-3311,-9651,176,39.2,0,"a"],[2,3645,-17585,160,66.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6383,5758,201,9.1,0,"a"]]}
+{"t":1122.6,"s":[[0,-5431,-9928,185,11.5,0,"a"],[1,-3302,-9791,176,10.5,0,"a"],[2,3727,-17808,160,17.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6396,5726,201,2.6,0,"a"]]}
+{"t":1127.6,"s":[[0,-5442,-10054,185,16.1,0,"a"],[1,-3294,-9906,176,14.7,0,"a"],[2,3795,-17992,160,24.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6406,5699,201,3.6,0,"a"]]}
+{"t":1133.3,"s":[[0,-5453,-10199,185,19.1,0,"a"],[1,-3286,-10038,176,17.4,0,"a"],[2,3873,-18202,160,29.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6418,5669,201,4.3,0,"a"]]}
+{"t":1138.7,"s":[[0,-5464,-10332,185,14.5,0,"a"],[1,-3278,-10160,176,13.2,0,"a"],[2,3945,-18396,160,22.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6429,5641,201,3.3,0,"a"]]}
+{"t":1144.3,"s":[[0,-5476,-10474,185,15.6,0,"a"],[1,-3269,-10289,176,14.2,0,"a"],[2,4021,-18603,160,24.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6441,5610,201,3.6,0,"a"]]}
+{"t":1150.1,"s":[[0,-5488,-10619,185,15.8,0,"a"],[1,-3261,-10422,176,14.4,0,"a"],[2,4099,-18814,160,24.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6453,5580,201,3.6,0,"a"]]}
+{"t":1155.2,"s":[[0,-5498,-10749,185,12.0,0,"a"],[1,-3253,-10540,176,10.9,0,"a"],[2,4169,-19002,160,18.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6464,5552,201,2.7,0,"a"]]}
+{"t":1161.1,"s":[[0,-5510,-10898,185,9.4,0,"a"],[1,-3244,-10676,176,8.5,0,"a"],[2,4249,-19218,160,14.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6477,5520,201,2.1,0,"a"]]}
+{"t":1166.7,"s":[[0,-5522,-11038,185,18.1,0,"a"],[1,-3236,-10803,176,16.5,0,"a"],[2,4324,-19422,160,28.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6489,5491,201,4.1,0,"a"]]}
+{"t":1173.8,"s":[[0,-5537,-11218,185,4.8,0,"a"],[1,-3225,-10967,176,4.4,0,"a"],[2,4421,-19683,160,7.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6503,5453,201,1.1,0,"a"]]}
+{"t":1179.4,"s":[[0,-5548,-11359,185,36.0,0,"a"],[1,-3217,-11096,176,32.8,0,"a"],[2,4496,-19888,160,55.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6515,5423,201,8.1,0,"a"]]}
+{"t":1185.8,"s":[[0,-5561,-11521,185,12.1,0,"a"],[1,-3207,-11244,176,11.0,0,"a"],[2,4584,-20124,160,18.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6528,5389,201,2.7,0,"a"]]}
+{"t":1191.7,"s":[[0,-5573,-11668,185,17.2,0,"a"],[1,-3198,-11377,176,15.7,0,"a"],[2,4662,-20337,160,26.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6540,5358,201,3.9,0,"a"]]}
+{"t":1197.5,"s":[[0,-5585,-11815,185,14.6,0,"a"],[1,-3190,-11512,176,13.3,0,"a"],[2,4742,-20552,160,22.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6552,5327,201,3.3,0,"a"]]}
+{"t":1202.7,"s":[[0,-5596,-11947,185,13.0,0,"a"],[1,-3182,-11632,176,11.8,0,"a"],[2,4812,-20743,160,20.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6563,5299,200,2.8,0,"a"]]}
+{"t":1208.4,"s":[[0,-5608,-12090,185,16.3,0,"a"],[1,-3173,-11762,176,14.9,0,"a"],[2,4889,-20951,160,25.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6574,5270,200,3.6,0,"a"]]}
+{"t":1214.3,"s":[[0,-5620,-12236,185,14.3,0,"a"],[1,-3164,-11896,176,13.0,0,"a"],[2,4968,-21164,160,22.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6585,5240,200,3.1,0,"a"]]}
+{"t":1219.8,"s":[[0,-5631,-12376,185,15.3,0,"a"],[1,-3156,-12023,176,14.0,0,"a"],[2,5043,-21367,160,23.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6595,5211,199,3.4,0,"a"]]}
+{"t":1225.2,"s":[[0,-5643,-12513,185,14.9,0,"a"],[1,-3148,-12148,176,13.6,0,"a"],[2,5117,-21567,160,23.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6605,5182,199,3.3,0,"a"]]}
+{"t":1230.9,"s":[[0,-5654,-12656,185,15.4,0,"a"],[1,-3140,-12278,176,14.0,0,"a"],[2,5194,-21774,160,23.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6615,5153,199,3.4,0,"a"]]}
+{"t":1236.4,"s":[[0,-5666,-12795,185,15.1,0,"a"],[1,-3131,-12405,176,13.7,0,"a"],[2,5268,-21977,160,23.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6625,5124,198,3.3,0,"a"]]}
+{"t":1242.1,"s":[[0,-5677,-12937,185,14.6,0,"a"],[1,-3123,-12535,176,13.3,0,"a"],[2,5345,-22183,160,22.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6635,5094,198,3.2,0,"a"]]}
+{"t":1247.4,"s":[[0,-5688,-13072,185,12.4,0,"a"],[1,-3115,-12657,176,11.3,0,"a"],[2,5417,-22378,160,19.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6645,5066,198,2.7,0,"a"]]}
+{"t":1254.3,"s":[[0,-5703,-13246,185,6.2,0,"a"],[1,-3104,-12817,176,5.7,0,"a"],[2,5511,-22633,160,9.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6656,5029,197,1.4,0,"a"]]}
+{"t":1259.9,"s":[[0,-5714,-13385,185,15.0,0,"a"],[1,-3096,-12943,176,13.7,0,"a"],[2,5585,-22834,160,23.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6666,5000,197,3.3,0,"a"]]}
+{"t":1265.2,"s":[[0,-5725,-13521,185,15.5,0,"a"],[1,-3088,-13067,176,14.1,0,"a"],[2,5658,-23031,160,23.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6674,4972,197,3.4,0,"a"]]}
+{"t":1270.9,"s":[[0,-5736,-13665,185,13.9,0,"a"],[1,-3080,-13198,176,12.7,0,"a"],[2,5736,-23240,160,21.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6684,4941,197,3.1,0,"a"]]}
+{"t":1276.7,"s":[[0,-5748,-13809,185,14.8,0,"a"],[1,-3071,-13329,176,13.5,0,"a"],[2,5813,-23450,160,22.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6693,4911,196,3.3,0,"a"]]}
+{"t":1282.8,"s":[[0,-5761,-13963,185,8.0,0,"a"],[1,-3062,-13470,176,7.3,0,"a"],[2,5896,-23674,160,12.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6703,4878,196,1.8,0,"a"]]}
+{"t":1288.5,"s":[[0,-5773,-14106,185,23.7,0,"a"],[1,-3053,-13601,176,21.6,0,"a"],[2,5973,-23883,160,36.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6711,4848,196,5.2,0,"a"]]}
+{"t":1294.3,"s":[[0,-5785,-14252,185,15.9,0,"a"],[1,-3045,-13734,176,14.4,0,"a"],[2,6051,-24094,160,24.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6720,4817,195,3.5,0,"a"]]}
+{"t":1299.3,"s":[[0,-5795,-14378,185,15.4,0,"a"],[1,-3037,-13849,176,14.0,0,"a"],[2,6119,-24278,160,23.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6728,4790,195,3.4,0,"a"]]}
+{"t":1304.4,"s":[[0,-5806,-14507,185,14.8,0,"a"],[1,-3029,-13967,176,13.5,0,"a"],[2,6189,-24466,160,22.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6735,4762,195,3.3,0,"a"]]}
+{"t":1309.5,"s":[[0,-5816,-14636,185,20.9,0,"a"],[1,-3022,-14084,176,19.0,0,"a"],[2,6258,-24653,160,32.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6743,4735,195,4.6,0,"a"]]}
+{"t":1316.4,"s":[[0,-5830,-14810,185,5.7,0,"a"],[1,-3012,-14242,176,5.2,0,"a"],[2,6351,-24905,160,8.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6753,4697,195,1.3,0,"a"]]}
+{"t":1321.6,"s":[[0,-5841,-14941,185,21.9,0,"a"],[1,-3004,-14362,176,19.9,0,"a"],[2,6421,-25096,160,33.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6760,4669,195,4.7,0,"a"]]}
+{"t":1327.4,"s":[[0,-5853,-15087,185,16.3,0,"a"],[1,-2995,-14496,176,15.0,0,"a"],[2,6499,-25306,160,25.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6769,4639,196,3.5,0,"a"]]}
+{"t":1332.9,"s":[[0,-5865,-15227,185,15.1,0,"a"],[1,-2987,-14625,176,13.9,0,"a"],[2,6574,-25508,160,23.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6777,4609,196,3.3,0,"a"]]}
+{"t":1338.3,"s":[[0,-5876,-15363,185,9.1,0,"a"],[1,-2978,-14752,176,8.4,0,"a"],[2,6647,-25705,160,13.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6786,4580,196,2.0,0,"a"]]}
+{"t":1343.9,"s":[[0,-5888,-15506,185,14.3,0,"a"],[1,-2970,-14885,176,13.4,0,"a"],[2,6723,-25911,160,21.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6795,4550,197,3.2,0,"a"]]}
+{"t":1349.5,"s":[[0,-5899,-15647,185,20.7,0,"a"],[1,-2961,-15018,176,19.5,0,"a"],[2,6798,-26115,160,31.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6805,4519,197,4.7,0,"a"]]}
+{"t":1354.9,"s":[[0,-5910,-15786,185,15.5,0,"a"],[1,-2952,-15150,176,14.6,0,"a"],[2,6873,-26316,160,23.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6814,4489,198,3.6,0,"a"]]}
+{"t":1360.5,"ev":"ai","k":"target","msg":"CL Philomel (Terpsichore) [britain] main guns (178 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.13) instead of none [34 changes]"}
+{"t":1360.5,"s":[[0,-5922,-15926,185,15.9,0,"a"],[1,-2944,-15283,176,15.1,0,"a"],[2,6947,-26518,160,24.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6824,4458,198,3.7,0,"a"]]}
+{"t":1361.8,"ev":"ai","k":"target","msg":"DD Wake (Doon) [britain] main guns (127 mm): target BB Heybet Numa (Pronto) [greece] (bb, dmg 0.13) instead of none [35 changes]"}
+{"t":1365.8,"s":[[0,-5933,-16063,185,13.8,0,"a"],[1,-2935,-15414,176,13.2,0,"a"],[2,7020,-26715,160,21.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6834,4427,199,3.2,0,"a"]]}
+{"t":1371.1,"s":[[0,-5944,-16195,185,19.4,0,"a"],[1,-2927,-15542,176,18.8,0,"a"],[2,7091,-26907,160,29.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6844,4398,199,4.5,0,"a"]]}
+{"t":1378.1,"s":[[0,-5958,-16374,185,4.5,0,"a"],[1,-2915,-15717,176,4.4,0,"a"],[2,7186,-27164,160,6.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6858,4359,199,1.0,0,"a"]]}
+{"t":1384.1,"s":[[0,-5971,-16526,185,21.1,0,"a"],[1,-2906,-15867,176,20.8,0,"a"],[2,7268,-27385,160,32.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6870,4326,200,4.8,0,"a"]]}
+{"t":1389.8,"s":[[0,-5982,-16670,185,15.3,0,"a"],[1,-2896,-16007,176,15.0,0,"a"],[2,7344,-27593,160,23.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6881,4296,200,3.5,0,"a"]]}
+{"t":1395.0,"s":[[0,-5993,-16800,185,15.2,0,"a"],[1,-2888,-16132,176,14.5,0,"a"],[2,7414,-27781,160,23.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6891,4268,200,3.4,0,"a"]]}
+{"t":1400.5,"s":[[0,-6005,-16942,185,20.3,0,"a"],[1,-2879,-16267,176,19.4,0,"a"],[2,7489,-27985,160,31.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6903,4238,201,4.6,0,"a"]]}
+{"t":1406.2,"s":[[0,-6017,-17086,185,15.8,0,"a"],[1,-2870,-16406,176,15.1,0,"a"],[2,7567,-28194,160,24.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6915,4208,201,3.6,0,"a"]]}
+{"t":1411.3,"s":[[0,-6027,-17214,185,10.1,0,"a"],[1,-2862,-16528,176,9.6,0,"a"],[2,7635,-28379,160,15.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6925,4181,201,2.3,0,"a"]]}
+{"t":1417.0,"s":[[0,-6039,-17359,185,14.4,0,"a"],[1,-2853,-16666,176,13.7,0,"a"],[2,7712,-28588,160,22.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6937,4150,201,3.3,0,"a"]]}
+{"t":1422.1,"s":[[0,-6050,-17488,185,16.5,0,"a"],[1,-2845,-16789,176,15.7,0,"a"],[2,7781,-28774,160,25.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6948,4123,202,3.7,0,"a"]]}
+{"t":1427.4,"s":[[0,-6061,-17624,185,14.2,0,"a"],[1,-2837,-16917,176,13.4,0,"a"],[2,7854,-28970,160,21.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6960,4095,202,3.2,0,"a"]]}
+{"t":1432.8,"s":[[0,-6073,-17760,185,15.6,0,"a"],[1,-2829,-17044,176,14.5,0,"a"],[2,7926,-29167,160,24.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6971,4066,202,3.5,0,"a"]]}
+{"t":1438.2,"s":[[0,-6084,-17897,185,14.1,0,"a"],[1,-2821,-17171,176,13.1,0,"a"],[2,7999,-29365,160,21.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-6983,4038,202,3.2,0,"a"]]}
+{"t":1446.7,"s":[[0,-6101,-18111,185,2.9,0,"a"],[1,-2808,-17370,176,2.7,0,"a"],[2,8114,-29674,160,4.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7002,3993,202,0.7,0,"a"]]}
+{"t":1452.1,"s":[[0,-6113,-18250,185,15.7,0,"a"],[1,-2799,-17499,176,14.6,0,"a"],[2,8188,-29874,160,24.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7014,3964,203,3.5,0,"a"]]}
+{"t":1457.4,"s":[[0,-6124,-18385,185,4.7,0,"a"],[1,-2791,-17624,176,4.4,0,"a"],[2,8260,-30069,160,7.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7026,3936,203,1.1,0,"a"]]}
+{"t":1462.9,"s":[[0,-6135,-18524,185,16.2,0,"a"],[1,-2783,-17754,176,15.0,0,"a"],[2,8334,-30271,160,24.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7038,3907,203,3.6,0,"a"]]}
+{"t":1468.3,"s":[[0,-6146,-18659,185,20.8,0,"a"],[1,-2774,-17879,176,19.3,0,"a"],[2,8406,-30466,160,31.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7050,3879,203,4.7,0,"a"]]}
+{"t":1473.9,"s":[[0,-6158,-18803,185,15.1,0,"a"],[1,-2766,-18012,176,14.0,0,"a"],[2,8483,-30673,160,23.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7063,3849,203,3.4,0,"a"]]}
+{"t":1479.5,"s":[[0,-6170,-18943,185,36.1,0,"a"],[1,-2757,-18142,176,33.4,0,"a"],[2,8558,-30875,160,55.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7076,3819,203,8.3,0,"a"]]}
+{"t":1484.8,"s":[[0,-6181,-19079,185,38.3,0,"a"],[1,-2749,-18269,176,35.5,0,"a"],[2,8631,-31072,160,58.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7089,3791,203,8.8,0,"a"]]}
+{"t":1490.1,"s":[[0,-6192,-19213,185,14.9,0,"a"],[1,-2741,-18393,176,13.8,0,"a"],[2,8702,-31266,160,22.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7101,3762,203,3.4,0,"a"]]}
+{"t":1495.5,"s":[[0,-6203,-19349,185,15.2,0,"a"],[1,-2733,-18520,176,14.1,0,"a"],[2,8775,-31462,160,23.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7113,3734,203,3.5,0,"a"]]}
+{"t":1500.7,"s":[[0,-6214,-19480,185,15.5,0,"a"],[1,-2725,-18641,176,14.3,0,"a"],[2,8845,-31652,160,23.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7125,3706,203,3.5,0,"a"]]}
+{"t":1506.5,"s":[[0,-6227,-19629,185,13.9,0,"a"],[1,-2716,-18780,176,12.9,0,"a"],[2,8924,-31867,160,21.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7139,3675,203,3.2,0,"a"]]}
+{"t":1511.6,"s":[[0,-6237,-19757,185,16.2,0,"a"],[1,-2708,-18898,176,15.0,0,"a"],[2,8993,-32051,160,24.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7150,3648,203,3.7,0,"a"]]}
+{"t":1517.3,"s":[[0,-6249,-19902,185,15.1,0,"a"],[1,-2699,-19033,176,14.0,0,"a"],[2,9070,-32260,160,23.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7163,3618,203,3.4,0,"a"]]}
+{"t":1523.0,"s":[[0,-6261,-20047,185,20.2,0,"a"],[1,-2690,-19168,176,18.7,0,"a"],[2,9147,-32470,160,31.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7176,3587,203,4.6,0,"a"]]}
+{"t":1528.5,"s":[[0,-6273,-20187,185,15.1,0,"a"],[1,-2682,-19298,176,14.0,0,"a"],[2,9222,-32673,160,23.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7189,3558,202,3.4,0,"a"]]}
+{"t":1534.2,"s":[[0,-6285,-20331,185,16.1,0,"a"],[1,-2673,-19432,176,15.0,0,"a"],[2,9299,-32881,160,24.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7202,3528,202,3.6,0,"a"]]}
+{"t":1541.0,"s":[[0,-6299,-20502,185,9.0,0,"a"],[1,-2663,-19590,176,8.3,0,"a"],[2,9390,-33127,160,13.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7216,3492,202,2.0,0,"a"]]}
+{"t":1546.4,"s":[[0,-6310,-20641,185,22.1,0,"a"],[1,-2654,-19719,176,20.5,0,"a"],[2,9464,-33328,160,33.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7228,3463,202,5.0,0,"a"]]}
+{"t":1552.4,"s":[[0,-6323,-20791,185,12.7,0,"a"],[1,-2645,-19858,176,11.8,0,"a"],[2,9544,-33545,160,19.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7241,3432,202,2.9,0,"a"]]}
+{"t":1557.8,"s":[[0,-6334,-20928,185,16.9,0,"a"],[1,-2637,-19986,176,15.6,0,"a"],[2,9618,-33743,160,25.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7253,3403,202,3.8,0,"a"]]}
+{"t":1563.4,"s":[[0,-6346,-21071,185,16.0,0,"a"],[1,-2628,-20119,176,14.9,0,"a"],[2,9694,-33949,160,24.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7265,3373,202,3.6,0,"a"]]}
+{"t":1568.7,"s":[[0,-6357,-21205,185,18.8,0,"a"],[1,-2620,-20243,176,17.5,0,"a"],[2,9766,-34143,160,28.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7276,3345,201,4.2,0,"a"]]}
+{"t":1575.1,"s":[[0,-6370,-21367,185,6.3,0,"a"],[1,-2610,-20393,176,5.8,0,"a"],[2,9852,-34377,160,9.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7290,3310,201,1.4,0,"a"]]}
+{"t":1580.8,"s":[[0,-6382,-21512,185,15.5,0,"a"],[1,-2602,-20529,176,14.4,0,"a"],[2,9930,-34587,160,23.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7302,3280,201,3.5,0,"a"]]}
+{"t":1585.9,"s":[[0,-6393,-21641,185,14.4,0,"a"],[1,-2594,-20648,176,13.4,0,"a"],[2,9998,-34773,160,22.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7313,3253,201,3.3,0,"a"]]}
+{"t":1591.6,"s":[[0,-6405,-21786,185,16.1,0,"a"],[1,-2585,-20783,176,14.9,0,"a"],[2,10076,-34982,160,24.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7325,3222,201,3.6,0,"a"]]}
+{"t":1597.2,"s":[[0,-6417,-21928,185,15.0,0,"a"],[1,-2576,-20914,176,14.0,0,"a"],[2,10152,-35187,160,23.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7336,3192,201,3.4,0,"a"]]}
+{"t":1603.6,"s":[[0,-6431,-22089,185,6.4,0,"a"],[1,-2567,-21064,176,5.9,0,"a"],[2,10238,-35420,160,9.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7349,3158,200,1.4,0,"a"]]}
+{"t":1608.8,"s":[[0,-6442,-22221,185,19.5,0,"a"],[1,-2559,-21187,176,18.1,0,"a"],[2,10308,-35611,160,30.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7360,3130,200,4.4,0,"a"]]}
+{"t":1613.8,"s":[[0,-6452,-22349,185,12.5,0,"a"],[1,-2551,-21305,176,11.6,0,"a"],[2,10376,-35795,160,19.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7370,3103,200,2.8,0,"a"]]}
+{"t":1619.5,"s":[[0,-6464,-22493,185,15.9,0,"a"],[1,-2542,-21440,176,14.7,0,"a"],[2,10454,-36004,160,24.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7381,3072,200,3.6,0,"a"]]}
+{"t":1625.0,"s":[[0,-6476,-22633,185,16.4,0,"a"],[1,-2534,-21569,176,15.2,0,"a"],[2,10528,-36206,160,25.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7392,3043,200,3.7,0,"a"]]}
+{"t":1630.4,"s":[[0,-6487,-22770,185,12.2,0,"a"],[1,-2525,-21697,176,11.3,0,"a"],[2,10601,-36404,160,18.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7403,3013,200,2.8,0,"a"]]}
+{"t":1637.0,"s":[[0,-6501,-22936,185,5.8,0,"a"],[1,-2515,-21851,176,5.3,0,"a"],[2,10690,-36643,160,8.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7416,2978,199,1.3,0,"a"]]}
+{"t":1642.6,"s":[[0,-6512,-23078,185,23.2,0,"a"],[1,-2507,-21982,176,21.5,0,"a"],[2,10766,-36848,160,35.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7426,2948,199,5.2,0,"a"]]}
+{"t":1648.0,"s":[[0,-6524,-23215,185,13.9,0,"a"],[1,-2499,-22110,176,12.9,0,"a"],[2,10839,-37047,160,21.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7437,2919,199,3.1,0,"a"]]}
+{"t":1653.5,"s":[[0,-6535,-23356,185,15.3,0,"a"],[1,-2490,-22240,176,14.2,0,"a"],[2,10914,-37249,160,23.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7447,2889,199,3.4,0,"a"]]}
+{"t":1659.2,"s":[[0,-6547,-23499,185,15.8,0,"a"],[1,-2481,-22374,176,14.7,0,"a"],[2,10991,-37457,160,24.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7458,2858,199,3.6,0,"a"]]}
+{"t":1664.8,"s":[[0,-6559,-23642,185,15.0,0,"a"],[1,-2473,-22506,176,14.0,0,"a"],[2,11067,-37663,160,23.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7469,2828,199,3.4,0,"a"]]}
+{"t":1670.0,"s":[[0,-6570,-23772,185,15.1,0,"a"],[1,-2465,-22627,176,14.0,0,"a"],[2,11136,-37851,160,23.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7478,2800,199,3.4,0,"a"]]}
+{"t":1675.1,"s":[[0,-6581,-23902,185,20.4,0,"a"],[1,-2457,-22748,176,18.9,0,"a"],[2,11206,-38038,160,31.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7488,2772,198,4.6,0,"a"]]}
+{"t":1680.7,"s":[[0,-6592,-24043,185,15.3,0,"a"],[1,-2448,-22879,176,14.2,0,"a"],[2,11281,-38243,160,23.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7498,2742,198,3.5,0,"a"]]}
+{"t":1686.2,"s":[[0,-6604,-24184,185,16.3,0,"a"],[1,-2440,-23010,176,15.1,0,"a"],[2,11356,-38446,160,25.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7508,2711,198,3.7,0,"a"]]}
+{"t":1691.8,"s":[[0,-6616,-24326,185,14.8,0,"a"],[1,-2431,-23141,176,13.7,0,"a"],[2,11432,-38651,160,22.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7518,2681,198,3.3,0,"a"]]}
+{"t":1696.8,"s":[[0,-6626,-24453,185,42.3,0,"a"],[1,-2424,-23259,176,39.3,0,"a"],[2,11500,-38834,160,65.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7527,2654,198,9.5,0,"a"]]}
+{"t":1702.4,"s":[[0,-6638,-24593,185,23.8,0,"a"],[1,-2415,-23390,176,22.1,0,"a"],[2,11575,-39037,160,36.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7537,2623,198,5.4,0,"a"]]}
+{"t":1707.8,"s":[[0,-6649,-24732,185,15.3,0,"a"],[1,-2407,-23519,176,14.1,0,"a"],[2,11649,-39238,160,23.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7547,2593,197,3.4,0,"a"]]}
+{"t":1713.5,"s":[[0,-6661,-24876,185,15.6,0,"a"],[1,-2398,-23653,176,14.5,0,"a"],[2,11726,-39446,160,23.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7556,2562,197,3.5,0,"a"]]}
+{"t":1720.2,"s":[[0,-6675,-25044,185,7.6,0,"a"],[1,-2388,-23809,176,7.0,0,"a"],[2,11816,-39689,160,11.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7568,2526,197,1.7,0,"a"]]}
+{"t":1725.7,"s":[[0,-6687,-25184,185,12.6,0,"a"],[1,-2379,-23939,176,11.6,0,"a"],[2,11890,-39891,160,19.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7577,2496,197,2.8,0,"a"]]}
+{"t":1731.4,"s":[[0,-6698,-25330,185,7.3,0,"a"],[1,-2370,-24074,176,6.8,0,"a"],[2,11968,-40102,160,11.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7587,2464,197,1.7,0,"a"]]}
+{"t":1736.5,"s":[[0,-6709,-25458,185,4.4,0,"a"],[1,-2363,-24193,176,4.1,0,"a"],[2,12037,-40287,160,6.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7595,2436,197,1.0,0,"a"]]}
+{"t":1741.8,"s":[[0,-6720,-25592,185,31.6,0,"a"],[1,-2355,-24318,176,29.3,0,"a"],[2,12108,-40480,160,48.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7604,2407,196,7.1,0,"a"]]}
+{"t":1747.6,"s":[[0,-6732,-25739,185,14.8,0,"a"],[1,-2346,-24454,176,13.8,0,"a"],[2,12187,-40692,160,22.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7614,2376,196,3.3,0,"a"]]}
+{"t":1752.8,"s":[[0,-6743,-25871,185,14.7,0,"a"],[1,-2338,-24577,176,13.6,0,"a"],[2,12257,-40884,160,22.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7623,2347,196,3.3,0,"a"]]}
+{"t":1758.1,"s":[[0,-6755,-26006,185,16.8,0,"a"],[1,-2330,-24702,176,15.6,0,"a"],[2,12329,-41078,160,25.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7631,2318,196,3.7,0,"a"]]}
+{"t":1763.6,"s":[[0,-6766,-26147,185,14.5,0,"a"],[1,-2321,-24833,176,13.4,0,"a"],[2,12404,-41281,160,22.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7639,2289,195,3.1,0,"a"]]}
+{"t":1768.9,"s":[[0,-6777,-26281,185,15.0,0,"a"],[1,-2313,-24957,176,13.9,0,"a"],[2,12476,-41474,160,23.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7647,2261,195,3.2,0,"a"]]}
+{"t":1774.0,"s":[[0,-6788,-26408,185,15.0,0,"a"],[1,-2305,-25075,176,13.9,0,"a"],[2,12544,-41659,160,23.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7654,2234,194,3.2,0,"a"]]}
+{"t":1779.4,"s":[[0,-6800,-26547,185,16.8,0,"a"],[1,-2297,-25204,176,15.5,0,"a"],[2,12618,-41860,160,25.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7662,2205,194,3.6,0,"a"]]}
+{"t":1784.6,"s":[[0,-6811,-26678,185,15.0,0,"a"],[1,-2289,-25326,176,13.9,0,"a"],[2,12688,-42049,160,23.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7669,2178,193,3.2,0,"a"]]}
+{"t":1790.1,"s":[[0,-6822,-26818,185,22.3,0,"a"],[1,-2280,-25456,176,20.7,0,"a"],[2,12763,-42251,160,34.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7676,2148,193,4.8,0,"a"]]}
+{"t":1795.6,"s":[[0,-6834,-26956,185,15.8,0,"a"],[1,-2272,-25584,176,14.7,0,"a"],[2,12836,-42450,160,24.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7683,2119,193,3.4,0,"a"]]}
+{"t":1801.0,"s":[[0,-6845,-27093,185,16.4,0,"a"],[1,-2264,-25711,176,15.3,0,"a"],[2,12909,-42647,160,25.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7690,2090,192,3.6,0,"a"]]}
+{"t":1806.7,"s":[[0,-6857,-27239,185,15.5,0,"a"],[1,-2255,-25847,176,14.4,0,"a"],[2,12987,-42859,160,23.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7697,2059,192,3.4,0,"a"]]}
+{"t":1812.3,"s":[[0,-6869,-27379,185,15.3,0,"a"],[1,-2246,-25977,176,14.2,0,"a"],[2,13062,-43061,160,23.4,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7703,2028,191,3.3,0,"a"]]}
+{"t":1817.9,"s":[[0,-6881,-27523,185,16.1,0,"a"],[1,-2238,-26111,176,14.9,0,"a"],[2,13139,-43269,160,24.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7709,1998,191,3.5,0,"a"]]}
+{"t":1824.2,"s":[[0,-6894,-27682,185,6.5,0,"a"],[1,-2228,-26259,176,6.0,0,"a"],[2,13224,-43499,160,9.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7716,1963,191,1.4,0,"a"]]}
+{"t":1829.6,"s":[[0,-6905,-27818,185,20.5,0,"a"],[1,-2220,-26385,176,19.0,0,"a"],[2,13297,-43696,160,31.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7722,1934,190,4.5,0,"a"]]}
+{"t":1835.4,"s":[[0,-6917,-27966,185,14.8,0,"a"],[1,-2211,-26522,176,13.7,0,"a"],[2,13376,-43909,160,22.7,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7727,1902,190,3.2,0,"a"]]}
+{"t":1847.8,"s":[[0,-6943,-28281,185,3.0,0,"a"],[1,-2192,-26815,176,2.7,0,"a"],[2,13544,-44364,160,4.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7739,1833,189,0.6,0,"a"]]}
+{"t":1852.8,"s":[[0,-6954,-28408,185,10.8,0,"a"],[1,-2184,-26932,176,10.0,0,"a"],[2,13612,-44547,160,16.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7743,1806,189,2.4,0,"a"]]}
+{"t":1858.4,"s":[[0,-6966,-28549,185,11.7,0,"a"],[1,-2176,-27064,176,10.8,0,"a"],[2,13687,-44752,160,17.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7748,1775,188,2.6,0,"a"]]}
+{"t":1863.5,"s":[[0,-6976,-28678,185,15.6,0,"a"],[1,-2168,-27183,176,14.4,0,"a"],[2,13756,-44937,160,23.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7753,1747,188,3.4,0,"a"]]}
+{"t":1869.3,"s":[[0,-6988,-28824,185,20.6,0,"a"],[1,-2159,-27319,176,19.1,0,"a"],[2,13834,-45148,160,31.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7757,1715,188,4.5,0,"a"]]}
+{"t":1875.0,"s":[[0,-7000,-28969,185,15.0,0,"a"],[1,-2150,-27454,176,13.9,0,"a"],[2,13911,-45358,160,23.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7762,1683,188,3.3,0,"a"]]}
+{"t":1880.4,"s":[[0,-7011,-29106,185,6.0,0,"a"],[1,-2142,-27581,176,5.5,0,"a"],[2,13984,-45556,160,9.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7766,1653,187,1.3,0,"a"]]}
+{"t":1886.1,"s":[[0,-7023,-29250,185,15.6,0,"a"],[1,-2133,-27715,176,14.5,0,"a"],[2,14062,-45764,160,23.9,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7770,1621,187,3.5,0,"a"]]}
+{"t":1891.1,"s":[[0,-7034,-29379,185,9.7,0,"a"],[1,-2125,-27834,176,9.0,0,"a"],[2,14130,-45950,160,15.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7774,1592,187,2.2,0,"a"]]}
+{"t":1896.6,"s":[[0,-7045,-29516,185,28.2,0,"a"],[1,-2117,-27962,176,26.2,0,"a"],[2,14204,-46149,160,43.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7777,1562,186,6.3,0,"a"]]}
+{"t":1902.1,"s":[[0,-7057,-29657,185,15.5,0,"a"],[1,-2108,-28093,176,14.4,0,"a"],[2,14279,-46352,160,23.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7781,1531,186,3.5,0,"a"]]}
+{"t":1907.7,"s":[[0,-7069,-29799,185,15.9,0,"a"],[1,-2100,-28224,176,14.7,0,"a"],[2,14354,-46556,160,24.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7785,1499,186,3.5,0,"a"]]}
+{"t":1913.1,"s":[[0,-7080,-29935,185,15.4,0,"a"],[1,-2092,-28351,176,14.3,0,"a"],[2,14427,-46753,160,23.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7788,1469,186,3.4,0,"a"]]}
+{"t":1919.1,"s":[[0,-7093,-30088,185,10.6,0,"a"],[1,-2082,-28493,176,9.8,0,"a"],[2,14509,-46974,160,16.3,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7792,1435,185,2.4,0,"a"]]}
+{"t":1924.3,"s":[[0,-7103,-30220,185,15.6,0,"a"],[1,-2074,-28615,176,14.5,0,"a"],[2,14579,-47165,160,24.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7794,1406,185,3.5,0,"a"]]}
+{"t":1930.3,"s":[[0,-7116,-30372,185,8.2,0,"a"],[1,-2065,-28757,176,7.6,0,"a"],[2,14661,-47385,160,12.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7798,1372,185,1.8,0,"a"]]}
+{"t":1935.8,"s":[[0,-7128,-30511,185,15.7,0,"a"],[1,-2057,-28886,176,14.6,0,"a"],[2,14735,-47586,160,24.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7800,1341,185,3.5,0,"a"]]}
+{"t":1941.1,"s":[[0,-7139,-30645,185,15.3,0,"a"],[1,-2049,-29010,176,14.2,0,"a"],[2,14806,-47779,160,23.5,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7803,1311,185,3.4,0,"a"]]}
+{"t":1946.6,"s":[[0,-7150,-30784,185,14.8,0,"a"],[1,-2040,-29139,176,13.8,0,"a"],[2,14880,-47979,160,22.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7806,1280,184,3.3,0,"a"]]}
+{"t":1952.0,"s":[[0,-7161,-30922,185,15.7,0,"a"],[1,-2032,-29267,176,14.6,0,"a"],[2,14954,-48178,160,24.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7808,1249,184,3.5,0,"a"]]}
+{"t":1957.4,"s":[[0,-7173,-31059,185,15.6,0,"a"],[1,-2024,-29395,176,14.5,0,"a"],[2,15027,-48377,160,24.0,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7811,1218,184,3.5,0,"a"]]}
+{"t":1962.7,"s":[[0,-7184,-31193,185,5.1,0,"a"],[1,-2016,-29519,176,4.7,0,"a"],[2,15099,-48570,160,7.8,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7813,1188,184,1.1,0,"a"]]}
+{"t":1968.2,"s":[[0,-7195,-31332,185,15.7,0,"a"],[1,-2007,-29648,176,14.5,0,"a"],[2,15173,-48770,160,24.1,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7815,1157,184,3.5,0,"a"]]}
+{"t":1973.4,"s":[[0,-7206,-31464,185,15.8,0,"a"],[1,-1999,-29770,176,14.6,0,"a"],[2,15243,-48961,160,24.2,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7817,1127,183,3.5,0,"a"]]}
+{"t":1979.4,"s":[[0,-7219,-31616,185,12.8,0,"a"],[1,-1990,-29912,176,11.9,0,"a"],[2,15325,-49181,160,19.6,0,"a"],[3,-2961,4361,304,0.0,0,"x"],[4,-7819,1093,183,2.9,0,"a"]]}
+{"t":1980.8,"ev":"end"}
