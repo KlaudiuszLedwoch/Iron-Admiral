@@ -11158,13 +11158,6 @@
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
-        "file":  "752d8c1b_1893-04_20261211_181200_battle.jsonl",
-        "who":  "Anonymous tester 752d8c",
-        "title":  "1893 France vs USA - 4 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958"
-    },
-    {
         "file":  "c83abdc1_1902-06_20261211_182405_battle.jsonl",
         "who":  "Anonymous tester c83abd",
         "title":  "1902 Japan vs China - 8 sunk",
@@ -11289,19 +11282,5 @@
         "title":  "1901 USA vs Britain - 17 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "12a0ca2e_1900-09_20261211_181422_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1900 Britain vs USA - 3 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "8f18c77c_1898-06_20261211_181041_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1898 Japan vs China - 5 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.949"
     }
 ]
