@@ -10997,23 +10997,9 @@
         "ver":  "1.2.78-beta.958"
     },
     {
-        "file":  "102120f7_1911-07_20261211_122206_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Denmark - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
         "file":  "c83abdc1_1902-06_20261211_182405_battle.jsonl",
         "who":  "Anonymous tester c83abd",
         "title":  "1902 Japan vs China - 8 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
-        "file":  "102120f7_1911-07_20261211_121735_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Britain - 4 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
@@ -11235,13 +11221,6 @@
         "ver":  "1.2.78-beta.942"
     },
     {
-        "file":  "537afd9f_1913-05_20261211_122508_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1913 Austria vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.942"
-    },
-    {
         "file":  "06f43639_1914-06_20261211_130743_battle.jsonl",
         "who":  "Anonymous tester 06f436",
         "title":  "1914 Britain vs USA - 5 sunk",
@@ -11273,13 +11252,6 @@
         "file":  "06f43639_1914-01_20261211_123243_battle.jsonl",
         "who":  "Anonymous tester 06f436",
         "title":  "1914 France vs USA - 4 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.939"
-    },
-    {
-        "file":  "06f43639_1913-10_20261211_122404_battle.jsonl",
-        "who":  "Anonymous tester 06f436",
-        "title":  "1913 USA vs France - 2 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.939"
     },
@@ -11427,13 +11399,6 @@
         "file":  "b7976e6b_1928-04_20261211_125316_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1928 USA vs Russia - 6 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.947"
-    },
-    {
-        "file":  "b7976e6b_1928-03_20261211_121659_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1928 Russia vs USA - 27 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.947"
     }
