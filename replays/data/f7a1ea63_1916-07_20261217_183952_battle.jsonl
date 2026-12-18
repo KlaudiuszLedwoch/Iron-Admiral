@@ -1,0 +1,84 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]","type":"cl","nation":"portugal","player":false,"tons":4423},{"id":1,"name":"DD Albufeira (Albufeira) [portugal]","type":"dd","nation":"portugal","player":false,"tons":498},{"id":2,"name":"BB Bainbridge (Hogi) [usa]","type":"bb","nation":"usa","player":true,"tons":11000}]}
+{"t":0.0,"s":[[0,-301,-10226,317,2216.8,0,"a"],[1,536,-9809,317,2787.2,0,"a"],[2,12440,5842,275,1193.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for portugal: enemy combat tonnage 11000 t vs own 4920 t, 2 torpedo craft vs 1 targets (needed 3 per target at night) - short of the full strength: delaying attack with at least one craft per tar"}
+{"t":5.0,"s":[[0,6991,-506,318,15.4,0,"a"],[1,8263,-1343,319,20.1,0,"a"],[2,12332,5852,275,13.4,0,"a"]]}
+{"t":10.0,"s":[[0,6908,-409,321,15.3,0,"a"],[1,8159,-1212,325,20.2,0,"a"],[2,12221,5862,275,13.5,0,"a"]]}
+{"t":13.4,"ev":"ai","k":"target","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: no visible capital target"}
+{"t":13.4,"ev":"ai","k":"target","msg":"DD Albufeira (Albufeira) [portugal]: no visible capital target"}
+{"t":15.2,"s":[[0,6835,-304,326,26.5,0,"a"],[1,8077,-1062,334,35.2,0,"a"],[2,12107,5868,272,23.5,0,"a"]]}
+{"t":18.5,"ev":"ai","k":"charge","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: group losses 0% since the charge began - launch at 2.8 km (75% of 3.7 km)"}
+{"t":18.5,"ev":"ai","k":"massattack","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal] (cl): massed torpedo attack - charges BB Bainbridge (Hogi) [usa] from 8080 m (torpedoes 3684 m, night); alone it would not get through, part of the attack will"}
+{"t":18.5,"ev":"ai","k":"charge","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal] (cl) charges BB Bainbridge (Hogi) [usa] (bb) at 8080 m, torpedo range 3684 m, massed attack"}
+{"t":18.5,"ev":"ai","k":"target","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: sector port bow of BB Bainbridge (Hogi) [usa] (division 1 on this target)"}
+{"t":18.5,"ev":"ai","k":"massattack","msg":"DD Albufeira (Albufeira) [portugal] (dd): massed torpedo attack - charges BB Bainbridge (Hogi) [usa] from 7964 m (torpedoes 757 m, night); alone it would not get through, part of the attack will"}
+{"t":18.5,"ev":"ai","k":"charge","msg":"DD Albufeira (Albufeira) [portugal] (dd) charges BB Bainbridge (Hogi) [usa] (bb) at 7964 m, torpedo range 757 m, massed attack"}
+{"t":18.5,"ev":"ai","k":"target","msg":"DD Albufeira (Albufeira) [portugal]: sector starboard bow of BB Bainbridge (Hogi) [usa] (division 2 on this target)"}
+{"t":21.2,"s":[[0,6760,-175,332,20.4,0,"a"],[1,8004,-877,341,27.2,0,"a"],[2,11975,5862,264,18.1,0,"a"]]}
+{"t":22.9,"ev":"ai","k":"smoke","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: 1 ship(s) lay a smoke screen"}
+{"t":22.9,"ev":"ai","k":"target","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: torpedo run-in to a bow launch station (2.5 km from BB Bainbridge (Hogi) [usa]), own speed 23.7 vs target 21.3, 173 s to the launch point"}
+{"t":22.9,"ev":"ai","k":"smoke","msg":"DD Albufeira (Albufeira) [portugal]: 1 ship(s) lay a smoke screen"}
+{"t":22.9,"ev":"ai","k":"target","msg":"DD Albufeira (Albufeira) [portugal]: torpedo run-in to a bow launch station (0.5 km from BB Bainbridge (Hogi) [usa]), own speed 27.8 vs target 21.3, 223 s to the launch point"}
+{"t":26.2,"s":[[0,6707,-62,336,13.0,0,"a"],[1,7955,-717,344,17.4,0,"a"],[2,11866,5840,256,11.6,0,"a"]]}
+{"t":28.1,"ev":"ai","k":"target","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: no visible capital target"}
+{"t":28.1,"ev":"ai","k":"target","msg":"DD Albufeira (Albufeira) [portugal]: no visible capital target"}
+{"t":32.1,"s":[[0,6655,73,341,30.2,0,"a"],[1,7910,-528,349,40.7,0,"a"],[2,11743,5797,248,27.1,0,"a"]]}
+{"t":37.5,"s":[[0,6623,197,348,8.3,0,"a"],[1,7888,-355,355,11.3,0,"a"],[2,11639,5747,242,7.5,0,"a"]]}
+{"t":42.9,"s":[[0,6605,321,354,13.2,0,"a"],[1,7881,-182,359,18.1,0,"a"],[2,11541,5688,237,12.0,0,"a"]]}
+{"t":48.6,"s":[[0,6599,451,359,14.8,0,"a"],[1,7888,-1,4,20.6,0,"a"],[2,11444,5618,232,13.6,0,"a"]]}
+{"t":53.9,"s":[[0,6604,569,4,14.4,0,"a"],[1,7906,165,8,20.4,0,"a"],[2,11360,5547,229,13.5,0,"a"]]}
+{"t":59.8,"s":[[0,6619,695,9,9.2,0,"a"],[1,7937,345,11,13.3,0,"a"],[2,11272,5464,225,8.7,0,"a"]]}
+{"t":65.7,"s":[[0,6643,814,13,13.8,0,"a"],[1,7977,519,14,20.4,0,"a"],[2,11191,5379,222,13.4,0,"a"]]}
+{"t":71.7,"s":[[0,6674,930,16,21.4,0,"a"],[1,8027,692,17,32.1,0,"a"],[2,11115,5290,220,21.0,0,"a"]]}
+{"t":76.7,"s":[[0,6704,1022,19,11.9,0,"a"],[1,8072,832,19,18.0,0,"a"],[2,11055,5215,218,11.7,0,"a"]]}
+{"t":81.8,"s":[[0,6736,1112,21,11.5,0,"a"],[1,8121,969,21,17.7,0,"a"],[2,10996,5140,218,11.5,0,"a"]]}
+{"t":86.8,"s":[[0,6772,1198,23,11.5,0,"a"],[1,8174,1102,22,17.6,0,"a"],[2,10937,5069,222,11.4,0,"a"]]}
+{"t":91.8,"ev":"ai","k":"charge","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: group losses 0% since the charge began - launch at 2.8 km (75% of 3.7 km)"}
+{"t":91.8,"ev":"ai","k":"charge","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal] (cl) charges BB Bainbridge (Hogi) [usa] (bb) at 5510 m, torpedo range 3684 m, massed attack"}
+{"t":91.8,"ev":"ai","k":"smoke","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: hit during the approach to BB Bainbridge (Hogi) [usa] at 5510 m (division damage 0.00 -> 0.08) - smoke"}
+{"t":91.8,"ev":"ai","k":"charge","msg":"DD Albufeira (Albufeira) [portugal] (dd) charges BB Bainbridge (Hogi) [usa] (bb) at 4607 m, torpedo range 757 m, massed attack"}
+{"t":91.8,"s":[[0,6810,1283,25,11.3,0,"a"],[1,8230,1233,24,17.3,0,"a"],[2,10872,5004,228,11.2,0,"a"]]}
+{"t":95.8,"ev":"ai","k":"target","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: torpedo run-in to a bow launch station (2.5 km from BB Bainbridge (Hogi) [usa]), own speed 11.9 vs target 18.1, 149 s to the launch point"}
+{"t":95.8,"ev":"ai","k":"target","msg":"DD Albufeira (Albufeira) [portugal]: torpedo run-in to a bow launch station (0.5 km from BB Bainbridge (Hogi) [usa]), own speed 23.6 vs target 18.1, 84 s to the launch point"}
+{"t":96.8,"s":[[0,6849,1363,26,10.8,0,"a"],[1,8286,1360,24,16.9,0,"a"],[2,10803,4946,233,10.9,0,"a"]]}
+{"t":101.8,"s":[[0,6887,1440,26,10.4,0,"a"],[1,8339,1486,21,16.7,0,"a"],[2,10731,4896,237,10.7,0,"a"]]}
+{"t":106.8,"ev":"withdraw","id":0}
+{"t":106.8,"s":[[0,6923,1516,24,10.3,0,"r"],[1,8386,1614,19,16.7,0,"a"],[2,10656,4850,241,10.7,0,"a"]]}
+{"t":111.9,"s":[[0,6954,1588,23,9.4,0,"r"],[1,8428,1741,18,16.1,0,"a"],[2,10580,4811,244,10.3,0,"a"]]}
+{"t":116.9,"s":[[0,6982,1657,22,9.1,0,"r"],[1,8468,1866,18,16.1,0,"a"],[2,10504,4776,247,10.3,0,"a"]]}
+{"t":121.9,"s":[[0,7009,1723,22,8.4,0,"r"],[1,8508,1989,18,15.5,0,"a"],[2,10427,4745,249,9.9,0,"a"]]}
+{"t":124.0,"ev":"ai","k":"charge","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: group losses 0% since the charge began - launch at 2.8 km (75% of 3.7 km)"}
+{"t":126.9,"s":[[0,7033,1784,22,7.7,0,"r"],[1,8546,2111,17,15.3,0,"a"],[2,10351,4718,251,9.6,0,"a"]]}
+{"t":131.9,"s":[[0,7056,1842,21,7.6,0,"r"],[1,8581,2233,16,15.4,0,"a"],[2,10276,4694,253,9.6,0,"a"]]}
+{"t":136.9,"s":[[0,7076,1898,18,7.0,0,"r"],[1,8615,2353,16,15.1,0,"a"],[2,10201,4672,255,9.5,0,"a"]]}
+{"t":142.0,"s":[[0,7091,1950,14,6.3,0,"r"],[1,8647,2471,15,14.6,0,"a"],[2,10126,4653,256,9.2,0,"a"]]}
+{"t":147.0,"s":[[0,7102,2000,10,6.2,0,"a"],[1,8679,2585,15,14.6,0,"a"],[2,10054,4636,257,9.2,0,"a"]]}
+{"t":152.0,"s":[[0,7109,2047,8,5.6,0,"a"],[1,8709,2698,15,14.2,0,"a"],[2,9982,4620,258,8.9,0,"a"]]}
+{"t":152.1,"ev":"ai","k":"smoke","msg":"DD Albufeira (Albufeira) [portugal]: hit during the approach to BB Bainbridge (Hogi) [usa] at 2305 m (division damage 0.00 -> 0.10) - smoke"}
+{"t":156.1,"ev":"ai","k":"charge","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: group losses 0% since the charge began - launch at 2.8 km (75% of 3.7 km)"}
+{"t":156.1,"ev":"ai","k":"target","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: torpedo run-in to the nearest launch point (2.5 km from BB Bainbridge (Hogi) [usa]), own speed 7.2 vs target 14.5, 1138 s to the launch point"}
+{"t":156.1,"ev":"ai","k":"target","msg":"DD Albufeira (Albufeira) [portugal]: torpedo run-in to a bow launch station (0.5 km from BB Bainbridge (Hogi) [usa]), own speed 11.4 vs target 14.5, 115 s to the launch point"}
+{"t":157.1,"s":[[0,7115,2089,9,4.9,0,"a"],[1,8736,2809,12,13.5,0,"a"],[2,9912,4606,259,8.4,0,"a"]]}
+{"t":162.1,"ev":"withdraw","id":1}
+{"t":162.1,"s":[[0,7122,2128,11,4.8,0,"a"],[1,8756,2920,7,13.6,0,"r"],[2,9842,4592,259,8.6,0,"a"]]}
+{"t":167.1,"s":[[0,7130,2163,15,3.9,0,"a"],[1,8768,3028,3,12.9,0,"r"],[2,9772,4579,259,8.5,0,"a"]]}
+{"t":172.1,"s":[[0,7138,2190,18,3.2,0,"a"],[1,8767,3134,357,12.7,0,"r"],[2,9702,4565,259,8.7,0,"a"]]}
+{"t":177.1,"ev":"withdraw","id":0}
+{"t":177.1,"s":[[0,7144,2215,19,3.1,0,"r"],[1,8753,3235,349,12.5,0,"r"],[2,9632,4552,260,8.8,0,"a"]]}
+{"t":182.1,"s":[[0,7148,2236,18,2.2,0,"r"],[1,8725,3325,341,10.7,0,"r"],[2,9562,4540,260,8.8,0,"a"]]}
+{"t":187.1,"ev":"sunk","id":1}
+{"t":187.1,"s":[[0,7154,2252,18,2.4,0,"a"],[1,8695,3406,340,10.8,0,"x"],[2,9491,4527,260,8.7,0,"a"]]}
+{"t":188.2,"ev":"ai","k":"charge","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: group losses 50% since the charge began - launch at 3.2 km (86% of 3.7 km)"}
+{"t":192.1,"s":[[0,7166,2273,19,3.1,0,"a"],[1,8666,3483,340,10.1,0,"x"],[2,9421,4514,260,8.7,0,"a"]]}
+{"t":197.2,"s":[[0,7177,2294,21,2.7,0,"a"],[1,8640,3554,340,9.1,0,"x"],[2,9350,4501,260,8.7,0,"a"]]}
+{"t":202.2,"s":[[0,7186,2317,22,3.2,0,"a"],[1,8618,3613,340,7.7,0,"x"],[2,9280,4489,260,8.7,0,"a"]]}
+{"t":207.2,"s":[[0,7194,2341,20,3.0,0,"a"],[1,8601,3659,340,6.0,0,"x"],[2,9210,4476,260,8.7,0,"a"]]}
+{"t":212.2,"s":[[0,7203,2362,18,2.8,0,"a"],[1,8589,3692,340,4.2,0,"x"],[2,9139,4464,260,8.7,0,"a"]]}
+{"t":217.2,"s":[[0,7212,2382,15,2.7,0,"a"],[1,8582,3710,340,2.4,0,"x"],[2,9069,4451,260,8.7,0,"a"]]}
+{"t":220.3,"ev":"ai","k":"charge","msg":"CL Chasseloup Laubat (Chasseloup Laubat) [portugal]: group losses 50% since the charge began - launch at 3.2 km (86% of 3.7 km)"}
+{"t":222.2,"s":[[0,7220,2403,11,2.7,0,"a"],[1,8578,3721,340,1.4,0,"x"],[2,8998,4439,260,8.7,0,"a"]]}
+{"t":227.2,"s":[[0,7227,2423,7,2.5,0,"a"],[1,8576,3726,341,0.7,0,"x"],[2,8928,4426,260,8.8,0,"a"]]}
+{"t":232.2,"s":[[0,7230,2441,2,2.1,0,"a"],[1,8575,3728,341,0.3,0,"x"],[2,8858,4414,260,8.7,0,"a"]]}
+{"t":237.2,"s":[[0,7229,2456,357,1.7,0,"a"],[1,8575,3729,342,0.1,0,"x"],[2,8787,4401,260,8.8,0,"a"]]}
+{"t":242.3,"ev":"sunk","id":0}
+{"t":242.3,"s":[[0,7229,2468,355,1.2,0,"x"],[1,8575,3730,342,0.1,0,"x"],[2,8717,4389,260,8.7,0,"a"]]}
+{"t":243.7,"ev":"end"}
