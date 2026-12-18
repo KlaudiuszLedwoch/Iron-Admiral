@@ -10997,13 +10997,6 @@
         "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
     },
     {
-        "file":  "102120f7_1911-07_20261211_120055_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Denmark - 1 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.958 (Campaign identity in sinking records)"
-    },
-    {
         "file":  "c83abdc1_1901-09_20261211_174316_battle.jsonl",
         "who":  "Anonymous tester c83abd",
         "title":  "1901 Japan vs China - 2 sunk",
@@ -11259,13 +11252,6 @@
         "file":  "06f43639_1913-10_20261211_122404_battle.jsonl",
         "who":  "Anonymous tester 06f436",
         "title":  "1913 USA vs France - 2 sunk",
-        "date":  "2026-12-11",
-        "ver":  "1.2.78-beta.939"
-    },
-    {
-        "file":  "06f43639_1913-07_20261211_115922_battle.jsonl",
-        "who":  "Anonymous tester 06f436",
-        "title":  "1913 USA vs Britain - 4 sunk",
         "date":  "2026-12-11",
         "ver":  "1.2.78-beta.939"
     },
