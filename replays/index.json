@@ -9947,20 +9947,6 @@
         "ver":  "1.2.78-beta.961"
     },
     {
-        "file":  "709a5d71_1910-01_20261212_211247_battle.jsonl",
-        "who":  "Anonymous tester 709a5d",
-        "title":  "1910 USA vs Russia - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.752"
-    },
-    {
-        "file":  "709a5d71_1910-01_20261212_210828_battle.jsonl",
-        "who":  "Anonymous tester 709a5d",
-        "title":  "1910 USA vs Russia - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.752"
-    },
-    {
         "file":  "e3af4faf_1912-05_20261212_221048_battle.jsonl",
         "who":  "Anonymous tester e3af4f",
         "title":  "1912 Japan vs France - 1 sunk",
@@ -10045,23 +10031,9 @@
         "ver":  "1.2.78-beta.982"
     },
     {
-        "file":  "ec8e0527_1905-03_20261212_211220_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1905 Italy vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
-    },
-    {
         "file":  "102120f7_1911-12_20261212_220324_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1911 China vs Germany - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "ec8e0527_1905-03_20261212_210955_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1905 Italy vs Austria - 3 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.982"
     },
@@ -10489,20 +10461,6 @@
         "file":  "b7976e6b_1906-08_20261212_213701_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1906 Russia vs Netherlands - 11 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.969"
-    },
-    {
-        "file":  "b7976e6b_1906-07_20261212_211429_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1906 Russia vs Austria - 51 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.969"
-    },
-    {
-        "file":  "b7976e6b_1906-06_20261212_210613_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1906 Austria vs Russia - 6 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.969"
     },
