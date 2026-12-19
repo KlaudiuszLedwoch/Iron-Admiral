@@ -10171,13 +10171,6 @@
         "ver":  "1.2.78-beta.979"
     },
     {
-        "file":  "e3af4faf_1911-09_20261212_173619_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1911 Japan vs France - 9 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "b2aa7f4a_1907-01_20261213_014026_battle.jsonl",
         "who":  "Ice Guy",
         "title":  "1907 Germany vs Russia - 3 sunk",
@@ -10220,13 +10213,6 @@
         "ver":  "1.2.78-beta.979"
     },
     {
-        "file":  "e3af4faf_1911-07_20261212_172925_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1911 Japan vs France - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "102120f7_1911-11_20261212_191449_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1911 China vs Germany - 2 sunk",
@@ -10239,13 +10225,6 @@
         "title":  "1901 Netherlands vs Japan - 1 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.979"
-    },
-    {
-        "file":  "e3af4faf_1911-04_20261212_171515_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1911 Japan vs Russia - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
     },
     {
         "file":  "b7976e6b_1911-04_20261213_071337_battle.jsonl",
@@ -10409,13 +10388,6 @@
         "ver":  "1.2.78-beta.973"
     },
     {
-        "file":  "102120f7_1911-10_20261212_171325_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 Britain vs China - 12 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
         "file":  "b7976e6b_1909-05_20261213_053123_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1909 Russia vs Britain - 25 sunk",
@@ -10428,13 +10400,6 @@
         "title":  "1910 China vs Japan - 2 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.979 (Synthetic oil needs oil firing)"
-    },
-    {
-        "file":  "43659720_1915-02_20261212_171232_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1915 Britain vs USA - 18 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.973"
     },
     {
         "file":  "d30995bb_1910-05_20261212_232232_battle.jsonl",
@@ -10689,13 +10654,6 @@
         "ver":  "1.2.78-beta.967"
     },
     {
-        "file":  "99e0d339_1933-06_20261212_172511_battle.jsonl",
-        "who":  "Anonymous tester 99e0d3",
-        "title":  "1933 Spain vs USA - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.964"
-    },
-    {
         "file":  "a889328d_1958-01_20261212_231517_battle.jsonl",
         "who":  "Anonymous tester a88932",
         "title":  "1958 Austria vs Japan - 6 sunk",
@@ -10743,13 +10701,6 @@
         "title":  "1906 Russia vs Austria - 51 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.969"
-    },
-    {
-        "file":  "7f800f80_1928-08_20261212_171956_battle.jsonl",
-        "who":  "Anonymous tester 7f800f",
-        "title":  "1928 Russia vs China - 2 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.966"
     },
     {
         "file":  "b7976e6b_1906-06_20261212_210613_battle.jsonl",
@@ -10881,20 +10832,6 @@
         "file":  "b661e3ae_1900-06_20261212_184742_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1900 Japan vs France - 2 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "b661e3ae_1899-09_20261212_171830_battle.jsonl",
-        "who":  "Anonymous tester b661e3",
-        "title":  "1899 France vs Japan - 3 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "b661e3ae_1899-06_20261212_171158_battle.jsonl",
-        "who":  "Anonymous tester b661e3",
-        "title":  "1899 France vs Japan - 1 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.961"
     }
