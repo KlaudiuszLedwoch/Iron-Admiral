@@ -1,5 +1,12 @@
 [
     {
+        "file":  "eeb68db2_1902-01_20261219_201807_battle.jsonl",
+        "who":  "Anonymous tester eeb68d",
+        "title":  "1902 Germany vs Britain - 15 sunk",
+        "date":  "2026-12-19",
+        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
+    },
+    {
         "file":  "2f75ffdc_1913-03_20261219_120131_battle.jsonl",
         "who":  "Anonymous tester 2f75ff",
         "title":  "1913 Portugal vs USA - 7 sunk",
