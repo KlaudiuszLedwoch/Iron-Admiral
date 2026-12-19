@@ -9989,13 +9989,6 @@
         "ver":  "1.2.78-beta.973"
     },
     {
-        "file":  "709a5d71_1910-01_20261212_201648_battle.jsonl",
-        "who":  "Anonymous tester 709a5d",
-        "title":  "1910 USA vs Japan - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.752"
-    },
-    {
         "file":  "102120f7_1911-12_20261212_225616_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1911 China vs Germany - 4 sunk",
@@ -10181,13 +10174,6 @@
         "file":  "102120f7_1911-12_20261212_202835_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1911 Britain vs China - 9 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
-        "file":  "102120f7_1911-12_20261212_202255_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Germany - 8 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.979"
     },
@@ -10486,39 +10472,11 @@
         "ver":  "1.2.78-beta.942"
     },
     {
-        "file":  "1a7cc34d_1894-05_20261212_200854_battle.jsonl",
-        "who":  "Anonymous tester 1a7cc3",
-        "title":  "1894 Japan vs China - 2 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.942"
-    },
-    {
         "file":  "12a0ca2e_1898-07_20261213_031258_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1898 Germany vs France - 3 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.972"
-    },
-    {
-        "file":  "b2aa7f4a_1902-09_20261212_201045_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1902 Germany vs China - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.974"
-    },
-    {
-        "file":  "b2aa7f4a_1902-08_20261212_200640_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1902 Germany vs China - 6 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.974"
-    },
-    {
-        "file":  "7f800f80_1928-10_20261212_201742_battle.jsonl",
-        "who":  "Anonymous tester 7f800f",
-        "title":  "1928 Russia vs China - 53 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.969"
     },
     {
         "file":  "a889328d_1958-01_20261212_231517_battle.jsonl",
