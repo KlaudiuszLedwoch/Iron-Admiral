@@ -10038,20 +10038,6 @@
         "ver":  "1.2.78-beta.982"
     },
     {
-        "file":  "8e003ed1_1904-03_20261212_230910_battle.jsonl",
-        "who":  "Anonymous tester 8e003e",
-        "title":  "1904 USA vs France - 27 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "43659720_1915-08_20261212_230735_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1915 USA vs Britain - 21 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.973"
-    },
-    {
         "file":  "a889328d_1912-01_20261213_113321_battle.jsonl",
         "who":  "Anonymous tester a88932",
         "title":  "1912 Austria vs Japan - 1 sunk",
@@ -10262,13 +10248,6 @@
         "ver":  "1.2.78-beta.979 (Synthetic oil needs oil firing)"
     },
     {
-        "file":  "37753399_1913-01_20261212_232250_battle.jsonl",
-        "who":  "Anonymous tester 377533",
-        "title":  "1913 France vs Japan - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "b7976e6b_1909-05_20261213_053123_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1909 Russia vs Britain - 25 sunk",
@@ -10279,27 +10258,6 @@
         "file":  "d30995bb_1910-08_20261212_233649_battle.jsonl",
         "who":  "Anonymous tester d30995",
         "title":  "1910 China vs Japan - 2 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.979 (Synthetic oil needs oil firing)"
-    },
-    {
-        "file":  "d30995bb_1910-05_20261212_232232_battle.jsonl",
-        "who":  "Anonymous tester d30995",
-        "title":  "1910 China vs Japan - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.979 (Synthetic oil needs oil firing)"
-    },
-    {
-        "file":  "d30995bb_1910-05_20261212_231750_battle.jsonl",
-        "who":  "Anonymous tester d30995",
-        "title":  "1910 China vs Japan - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.979 (Synthetic oil needs oil firing)"
-    },
-    {
-        "file":  "d30995bb_1910-05_20261212_231401_battle.jsonl",
-        "who":  "Anonymous tester d30995",
-        "title":  "1910 China vs Japan - 3 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.979 (Synthetic oil needs oil firing)"
     },
@@ -10367,13 +10325,6 @@
         "ver":  "1.2.78-beta.972"
     },
     {
-        "file":  "a889328d_1958-01_20261212_231517_battle.jsonl",
-        "who":  "Anonymous tester a88932",
-        "title":  "1958 Austria vs Japan - 6 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.709"
-    },
-    {
         "file":  "b661e3ae_1903-01_20261213_020230_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1903 Japan vs Korean_Empire - 16 sunk",
@@ -10426,13 +10377,6 @@
         "file":  "b661e3ae_1901-03_20261212_232753_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1901 France vs Japan - 10 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.962"
-    },
-    {
-        "file":  "b661e3ae_1901-02_20261212_231754_battle.jsonl",
-        "who":  "Anonymous tester b661e3",
-        "title":  "1901 Japan vs France - 5 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.962"
     }
