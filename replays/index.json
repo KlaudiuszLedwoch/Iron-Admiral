@@ -10255,20 +10255,6 @@
         "ver":  "1.2.78-beta.979"
     },
     {
-        "file":  "1909d19c_1928-11_20261212_170441_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1928 USA vs France - 16 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.981 (AI designs not from the future)"
-    },
-    {
-        "file":  "e3af4faf_1911-01_20261212_170500_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1911 Japan vs China - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "dfa0d03f_1935-02_20261212_174856_battle.jsonl",
         "who":  "Anonymous tester dfa0d0",
         "title":  "1935 USA vs France - 1 sunk",
@@ -10456,13 +10442,6 @@
         "title":  "1910 China vs Japan - 3 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.979 (Synthetic oil needs oil firing)"
-    },
-    {
-        "file":  "102120f7_1911-10_20261212_170509_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 Britain vs China - 3 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.979"
     },
     {
         "file":  "d30995bb_1910-03_20261212_225604_battle.jsonl",
@@ -10668,13 +10647,6 @@
         "ver":  "1.2.78-beta.969"
     },
     {
-        "file":  "537afd9f_1920-01_20261212_165742_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1920 Britain vs Ottoman Empire - 40 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.942"
-    },
-    {
         "file":  "7ca66714_1908-01_20261212_184407_battle.jsonl",
         "who":  "Gronus",
         "title":  "1908 China vs Britain - 3 sunk",
@@ -10708,20 +10680,6 @@
         "title":  "1933 Spain vs USA - 1 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.964"
-    },
-    {
-        "file":  "50337415_1912-06_20261212_170211_battle.jsonl",
-        "who":  "Anonymous tester 503374",
-        "title":  "1912 Germany vs Spain - 35 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.972"
-    },
-    {
-        "file":  "1a7cc34d_1893-02_20261212_170119_battle.jsonl",
-        "who":  "Anonymous tester 1a7cc3",
-        "title":  "1893 China vs Japan - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.942"
     },
     {
         "file":  "a889328d_1958-01_20261212_231517_battle.jsonl",
