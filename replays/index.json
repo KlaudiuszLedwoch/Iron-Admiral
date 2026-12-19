@@ -10122,20 +10122,6 @@
         "ver":  "1.2.78-beta.973"
     },
     {
-        "file":  "e3af4faf_1912-04_20261212_193550_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1912 Japan vs France - 2 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "e3af4faf_1912-04_20261212_193031_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1912 France vs Japan - 6 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "5e887048_1911-05_20261213_101640_battle.jsonl",
         "who":  "Anonymous tester 5e8870",
         "title":  "1911 Japan vs China - 3 sunk",
@@ -10253,13 +10239,6 @@
         "title":  "1913 France vs Ottoman Empire - 13 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "102120f7_1911-11_20261212_192535_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Germany - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
     },
     {
         "file":  "b2aa7f4a_1906-08_20261213_012939_battle.jsonl",
@@ -10591,20 +10570,6 @@
         "ver":  "1.2.78-beta.974"
     },
     {
-        "file":  "b2aa7f4a_1901-08_20261212_193158_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1901 Germany vs China - 3 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.974"
-    },
-    {
-        "file":  "b2aa7f4a_1901-08_20261212_192922_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1901 Germany vs China - 2 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.974"
-    },
-    {
         "file":  "7f800f80_1928-10_20261212_201742_battle.jsonl",
         "who":  "Anonymous tester 7f800f",
         "title":  "1928 Russia vs China - 53 sunk",
@@ -10771,12 +10736,5 @@
         "title":  "1901 Japan vs France - 36 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.962"
-    },
-    {
-        "file":  "b661e3ae_1900-11_20261212_193202_battle.jsonl",
-        "who":  "Anonymous tester b661e3",
-        "title":  "1900 Japan vs France - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
     }
 ]
