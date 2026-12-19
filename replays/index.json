@@ -10318,20 +10318,6 @@
         "ver":  "1.2.78-beta.979"
     },
     {
-        "file":  "43659720_1915-04_20261212_183148_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1915 USA vs Britain - 2 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.973"
-    },
-    {
-        "file":  "102120f7_1911-11_20261212_183216_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Germany - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
         "file":  "b2aa7f4a_1906-01_20261213_003523_battle.jsonl",
         "who":  "Ice Guy",
         "title":  "1906 Germany vs Russia - 3 sunk",
@@ -10619,25 +10605,11 @@
         "ver":  "1.2.78-beta.974"
     },
     {
-        "file":  "7ca66714_1908-01_20261212_183438_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1908 China vs Britain - 7 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.974"
-    },
-    {
         "file":  "fd0b6872_1894-06_20261212_185446_battle.jsonl",
         "who":  "Bariett",
         "title":  "1894 Netherlands vs China - 8 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "4e0d3c65_1912-01_20261212_183346_battle.jsonl",
-        "who":  "Anonymous tester 4e0d3c",
-        "title":  "1912 Portugal vs Netherlands - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.967"
     },
     {
         "file":  "a889328d_1958-01_20261212_231517_battle.jsonl",
