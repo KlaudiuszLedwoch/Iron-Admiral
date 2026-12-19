@@ -1,0 +1,35 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"BB Азов (Полтава (May 1891)) [russia]","type":"bb","nation":"russia","player":true,"tons":10500},{"id":1,"name":"BB Шибка (Полтава (May 1891)) [russia]","type":"bb","nation":"russia","player":true,"tons":10500},{"id":2,"name":"CA Владимир (Рюрик (May 1891)) [russia]","type":"ca","nation":"russia","player":true,"tons":6000},{"id":3,"name":"CA Игорь (Рюрик (May 1891)) [russia]","type":"ca","nation":"russia","player":true,"tons":6000},{"id":4,"name":"TB Shirataka (Seta) [japan]","type":"tb","nation":"japan","player":false,"tons":275},{"id":5,"name":"TB Kasasagi (Seta) [japan]","type":"tb","nation":"japan","player":false,"tons":275}]}
+{"t":0.0,"s":[[0,2861,-2199,335,0.0,0,"a"],[1,3030,-2562,339,0.0,0,"a"],[2,2560,-3524,337,0.0,0,"a"],[3,2358,-3148,332,0.0,0,"a"],[4,-2632,3972,156,0.0,0,"a"],[5,-2812,4384,158,0.0,0,"a"]]}
+{"t":5.0,"ev":"withdraw","id":4}
+{"t":5.0,"ev":"withdraw","id":5}
+{"t":5.0,"s":[[0,2835,-2143,335,8.1,0,"a"],[1,3012,-2516,338,6.5,0,"a"],[2,2520,-3433,334,12.2,0,"a"],[3,2311,-3059,331,12.5,0,"a"],[4,2049,-2124,158,7.9,0,"r"],[5,1865,-1704,157,6.3,0,"r"]]}
+{"t":10.0,"s":[[0,2808,-2084,335,8.0,0,"a"],[1,2991,-2468,335,6.4,0,"a"],[2,2474,-3348,330,11.8,0,"a"],[3,2261,-2971,330,12.4,0,"a"],[4,2076,-2200,163,10.0,0,"r"],[5,1890,-1762,157,8.0,0,"r"]]}
+{"t":12.5,"ev":"ai","k":"target","msg":"[SideCheck] CA Игорь (Рюрик (May 1891)) [russia] enemies (178 mm): the game's own target TB Shirataka (Seta) [japan] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":12.5,"ev":"ai","k":"target","msg":"[SideCheck] CA Игорь (Рюрик (May 1891)) [russia] enemies (76 mm): the game's own target TB Shirataka (Seta) [japan] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":12.5,"ev":"ai","k":"target","msg":"[SideCheck] CA Игорь (Рюрик (May 1891)) [russia] enemies (76 mm): the game's own target TB Shirataka (Seta) [japan] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] BB Азов (Полтава (May 1891)) [russia] enemies (305 mm): the game's own target TB Shirataka (Seta) [japan] is on her port - OPPOSITE (so far 3 match, 1 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] BB Азов (Полтава (May 1891)) [russia] enemies (152 mm): the game's own target TB Shirataka (Seta) [japan] is on her port - OPPOSITE (so far 3 match, 2 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] BB Азов (Полтава (May 1891)) [russia] enemies (76 mm): the game's own target TB Shirataka (Seta) [japan] is on her port - OPPOSITE (so far 3 match, 3 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] BB Азов (Полтава (May 1891)) [russia] enemies (76 mm): the game's own target TB Shirataka (Seta) [japan] is on her port - OPPOSITE (so far 3 match, 4 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Владимир (Рюрик (May 1891)) [russia] enemies (178 mm): the game's own target TB Shirataka (Seta) [japan] is on her starboard - matches (so far 4 match, 4 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Владимир (Рюрик (May 1891)) [russia] enemies (76 mm): the game's own target TB Shirataka (Seta) [japan] is on her starboard - matches (so far 5 match, 4 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Владимир (Рюрик (May 1891)) [russia] enemies (76 mm): the game's own target TB Shirataka (Seta) [japan] is on her starboard - matches (so far 6 match, 4 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Шибка (Полтава (May 1891)) [russia] enemies (305 mm): the game's own target TB Shirataka (Seta) [japan] is on her port - OPPOSITE (so far 6 match, 5 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Шибка (Полтава (May 1891)) [russia] enemies (152 mm): the game's own target TB Shirataka (Seta) [japan] is on her port - OPPOSITE (so far 6 match, 6 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Шибка (Полтава (May 1891)) [russia] enemies (76 mm): the game's own target TB Shirataka (Seta) [japan] is on her port - OPPOSITE (so far 6 match, 7 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Шибка (Полтава (May 1891)) [russia] enemies (76 mm): the game's own target TB Shirataka (Seta) [japan] is on her port - OPPOSITE (so far 6 match, 8 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] TB Kasasagi (Seta) [japan] enemies (76 mm): the game's own target BB Азов (Полтава (May 1891)) [russia] is on her port - OPPOSITE (so far 6 match, 9 opposite)"}
+{"t":14.4,"ev":"ai","k":"target","msg":"[SideCheck] TB Shirataka (Seta) [japan] enemies (76 mm): the game's own target BB Азов (Полтава (May 1891)) [russia] is on her port - OPPOSITE (so far 6 match, 10 opposite)"}
+{"t":15.0,"s":[[0,2780,-2026,335,7.8,0,"a"],[1,2968,-2422,333,6.2,0,"a"],[2,2426,-3266,330,11.4,0,"a"],[3,2209,-2885,328,12.2,0,"a"],[4,2093,-2279,172,9.9,0,"r"],[5,1916,-1823,158,8.0,0,"r"]]}
+{"t":16.0,"ev":"ai","k":"scatter","msg":"TB Kasasagi (Seta) [japan] (tb): escape mission - cannot outrun CA Владимир (Рюрик (May 1891)) [russia] (5,2 vs 10,6), the division scatters: TB Shirataka (Seta) [japan] flee on their own in different directions"}
+{"t":16.0,"ev":"ai","k":"scatter","msg":"TB Kasasagi (Seta) [japan]: escape mission - scattering"}
+{"t":16.1,"ev":"ai","k":"scatter","msg":"TB Shirataka (Seta) [japan]: escape mission - scattering"}
+{"t":20.0,"s":[[0,2755,-1967,338,7.6,0,"a"],[1,2945,-2377,333,6.1,0,"a"],[2,2379,-3185,330,11.2,0,"a"],[3,2151,-2802,323,12.2,0,"a"],[4,2097,-2361,183,9.8,0,"a"],[5,1939,-1885,161,8.1,0,"a"]]}
+{"t":25.0,"ev":"sunk","id":4}
+{"t":25.0,"s":[[0,2732,-1909,340,7.6,0,"a"],[1,2923,-2332,335,6.1,0,"a"],[2,2332,-3106,328,11.2,0,"a"],[3,2087,-2723,319,12.4,0,"a"],[4,2087,-2438,189,9.5,0,"x"],[5,1959,-1950,164,8.3,0,"a"]]}
+{"t":30.0,"s":[[0,2713,-1851,343,7.2,0,"a"],[1,2903,-2287,336,5.8,0,"a"],[2,2283,-3030,327,10.7,0,"a"],[3,2018,-2648,316,12.2,0,"a"],[4,2076,-2509,189,8.7,0,"x"],[5,1975,-2017,169,8.1,0,"a"]]}
+{"t":35.1,"ev":"sunk","id":5}
+{"t":35.1,"s":[[0,2698,-1795,346,7.1,0,"a"],[1,2885,-2244,337,5.7,0,"a"],[2,2235,-2958,327,10.4,0,"a"],[3,1948,-2577,315,12.1,0,"a"],[4,2066,-2574,189,8.0,0,"x"],[5,1984,-2079,173,7.2,0,"x"]]}
+{"t":40.1,"s":[[0,2684,-1738,348,7.3,0,"a"],[1,2867,-2201,338,5.8,0,"a"],[2,2189,-2889,325,10.1,0,"a"],[3,1876,-2508,312,12.4,0,"a"],[4,2058,-2632,189,7.2,0,"x"],[5,1991,-2137,173,7.2,0,"x"]]}
+{"t":45.1,"s":[[0,2673,-1680,350,7.2,0,"a"],[1,2850,-2157,339,5.8,0,"a"],[2,2140,-2826,319,9.8,0,"a"],[3,1801,-2442,311,12.2,0,"a"],[4,2051,-2678,189,5.7,0,"x"],[5,1997,-2188,174,6.3,0,"x"]]}
+{"t":46.8,"ev":"end"}
