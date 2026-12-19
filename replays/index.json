@@ -9982,13 +9982,6 @@
         "ver":  "1.2.78-beta.982"
     },
     {
-        "file":  "709a5d71_1910-01_20261212_195516_battle.jsonl",
-        "who":  "Anonymous tester 709a5d",
-        "title":  "1910 USA vs Japan - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.752"
-    },
-    {
         "file":  "a889328d_1912-01_20261213_113321_battle.jsonl",
         "who":  "Anonymous tester a88932",
         "title":  "1912 Austria vs Japan - 1 sunk",
@@ -10157,13 +10150,6 @@
         "ver":  "1.2.78-beta.974"
     },
     {
-        "file":  "43659720_1915-05_20261212_193736_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1915 Japan vs USA - 15 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.973"
-    },
-    {
         "file":  "527a8af4_1892-06_20261212_225621_battle.jsonl",
         "who":  "Anonymous tester 527a8a",
         "title":  "1892 Spain vs China - 1 sunk",
@@ -10190,13 +10176,6 @@
         "title":  "1892 China vs Spain - 1 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "102120f7_1911-11_20261212_195437_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Denmark - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
     },
     {
         "file":  "8e003ed1_1904-01_20261212_200143_battle.jsonl",
@@ -10538,41 +10517,6 @@
         "file":  "b2aa7f4a_1902-06_20261212_195901_battle.jsonl",
         "who":  "Ice Guy",
         "title":  "1902 Germany vs China - 2 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.974"
-    },
-    {
-        "file":  "1a7cc34d_1894-03_20261212_195438_battle.jsonl",
-        "who":  "Anonymous tester 1a7cc3",
-        "title":  "1894 China vs Japan - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.942"
-    },
-    {
-        "file":  "b37536ad_1943-03_20261212_194954_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1943 Sweden vs Germany vs Russia - 4 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.972"
-    },
-    {
-        "file":  "b2aa7f4a_1902-01_20261212_194732_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1902 Germany vs China - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.974"
-    },
-    {
-        "file":  "b2aa7f4a_1902-01_20261212_194518_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1902 Germany vs China - 5 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.974"
-    },
-    {
-        "file":  "b2aa7f4a_1901-12_20261212_194129_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1901 Germany vs China - 1 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.974"
     },
