@@ -9996,13 +9996,6 @@
         "ver":  "1.2.78-beta.973"
     },
     {
-        "file":  "e3af4faf_1912-10_20261212_224755_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1912 Japan vs France - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "537afd9f_1921-05_20261213_052953_battle.jsonl",
         "who":  "VonTrinkzuviel",
         "title":  "1921 Russia vs Ottoman Empire - 3 sunk",
@@ -10043,13 +10036,6 @@
         "title":  "1915 USA vs Britain - 21 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.973"
-    },
-    {
-        "file":  "102120f7_1911-12_20261212_225616_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Germany - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
     },
     {
         "file":  "a889328d_1912-01_20261213_113321_battle.jsonl",
@@ -10113,13 +10099,6 @@
         "title":  "1911 Japan vs Germany - 19 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.974"
-    },
-    {
-        "file":  "527a8af4_1892-06_20261212_225621_battle.jsonl",
-        "who":  "Anonymous tester 527a8a",
-        "title":  "1892 Spain vs China - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
     },
     {
         "file":  "b7976e6b_1912-10_20261213_075828_battle.jsonl",
@@ -10311,20 +10290,6 @@
         "ver":  "1.2.78-beta.979 (Synthetic oil needs oil firing)"
     },
     {
-        "file":  "d30995bb_1910-03_20261212_225604_battle.jsonl",
-        "who":  "Anonymous tester d30995",
-        "title":  "1910 Japan vs China - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.979 (Synthetic oil needs oil firing)"
-    },
-    {
-        "file":  "b2aa7f4a_1905-09_20261212_224755_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1905 Germany vs Russia - 25 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.975"
-    },
-    {
         "file":  "b7976e6b_1908-02_20261213_041107_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1908 Russia vs Ottoman Empire - 2 sunk",
@@ -10454,13 +10419,6 @@
         "file":  "b661e3ae_1901-02_20261212_231754_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1901 Japan vs France - 5 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.962"
-    },
-    {
-        "file":  "b661e3ae_1901-01_20261212_224605_battle.jsonl",
-        "who":  "Anonymous tester b661e3",
-        "title":  "1901 Japan vs France - 36 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.962"
     }
