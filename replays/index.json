@@ -10521,13 +10521,6 @@
         "ver":  "1.2.78-beta.962"
     },
     {
-        "file":  "42a73bb7_1908-10_20261212_060447_battle.jsonl",
-        "who":  "Anonymous tester 42a73b",
-        "title":  "1908 USA vs Japan - 2 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.963"
-    },
-    {
         "file":  "0d09c497_1912-11_20261212_112433_battle.jsonl",
         "who":  "Anonymous tester 0d09c4",
         "title":  "1912 USA vs Denmark - 1 sunk",
@@ -10773,13 +10766,6 @@
         "ver":  "1.2.78-beta.888"
     },
     {
-        "file":  "7ca66714_1903-03_20261212_054914_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1903 China vs Korean_Empire vs Germany - 2 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "7888e876_1896-01_20261212_075052_battle.jsonl",
         "who":  "Anonymous tester 7888e8",
         "title":  "1896 France vs Austria - 10 sunk",
@@ -10853,13 +10839,6 @@
         "file":  "7888e876_1895-06_20261212_061314_battle.jsonl",
         "who":  "Anonymous tester 7888e8",
         "title":  "1895 France vs Sweden - 14 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.888"
-    },
-    {
-        "file":  "7888e876_1895-02_20261212_055001_battle.jsonl",
-        "who":  "Anonymous tester 7888e8",
-        "title":  "1895 France vs Sweden - 7 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.888"
     }
