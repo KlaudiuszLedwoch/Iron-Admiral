@@ -10080,20 +10080,6 @@
         "ver":  "1.2.78-beta.982"
     },
     {
-        "file":  "102120f7_1911-12_20261212_214818_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 USA vs China - 12 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "43659720_1915-06_20261212_215045_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1915 USA vs Britain - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.973"
-    },
-    {
         "file":  "5e887048_1911-08_20261213_104501_battle.jsonl",
         "who":  "Anonymous tester 5e8870",
         "title":  "1911 Japan vs China - 4 sunk",
@@ -10440,13 +10426,6 @@
         "file":  "b7976e6b_1906-12_20261212_215739_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1906 Russia vs Austria - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.969"
-    },
-    {
-        "file":  "b7976e6b_1906-10_20261212_215041_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1906 Russia vs Austria - 10 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.969"
     },
