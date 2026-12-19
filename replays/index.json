@@ -9989,32 +9989,11 @@
         "ver":  "1.2.78-beta.961"
     },
     {
-        "file":  "e3af4faf_1912-06_20261212_221505_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1912 Japan vs France - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "e3af4faf_1912-05_20261212_221048_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1912 Japan vs France - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "43659720_1915-08_20261212_232600_battle.jsonl",
         "who":  "Anonymous tester 436597",
         "title":  "1915 USA vs Italy - 11 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.973"
-    },
-    {
-        "file":  "e3af4faf_1912-05_20261212_220746_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1912 Japan vs France - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
     },
     {
         "file":  "8e003ed1_1904-04_20261212_234649_battle.jsonl",
@@ -10057,13 +10036,6 @@
         "title":  "1912 Japan vs China - 1 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "43659720_1915-07_20261212_220711_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1915 USA vs Netherlands - 9 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.973"
     },
     {
         "file":  "5e887048_1911-12_20261213_111926_battle.jsonl",
@@ -10118,13 +10090,6 @@
         "file":  "527a8af4_1892-06_20261212_225621_battle.jsonl",
         "who":  "Anonymous tester 527a8a",
         "title":  "1892 Spain vs China - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "527a8af4_1892-01_20261212_221352_battle.jsonl",
-        "who":  "Anonymous tester 527a8a",
-        "title":  "1892 China vs Spain - 1 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.982"
     },
