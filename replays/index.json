@@ -10430,13 +10430,6 @@
         "ver":  "1.2.78-beta.972"
     },
     {
-        "file":  "88df318b_1892-07_20261212_103148_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1892 USA vs Spain - 4 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.964"
-    },
-    {
         "file":  "7ca66714_1908-01_20261212_183438_battle.jsonl",
         "who":  "Gronus",
         "title":  "1908 China vs Britain - 7 sunk",
@@ -10456,20 +10449,6 @@
         "title":  "1894 Netherlands vs China - 8 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "2fd97fe9_1904-01_20261212_105400_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1904 France vs USA - 2 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.972"
-    },
-    {
-        "file":  "2fd97fe9_1904-01_20261212_104234_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1904 USA vs France - 31 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.972"
     },
     {
         "file":  "537afd9f_1919-10_20261212_163611_battle.jsonl",
@@ -10540,13 +10519,6 @@
         "title":  "1900 Britain vs China - 24 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.971"
-    },
-    {
-        "file":  "8e003ed1_1903-12_20261212_103331_battle.jsonl",
-        "who":  "Anonymous tester 8e003e",
-        "title":  "1903 USA vs France - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.972"
     },
     {
         "file":  "1a7cc34d_1892-10_20261212_163644_battle.jsonl",
@@ -10799,13 +10771,6 @@
         "title":  "1900 Japan vs France - 2 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "7888e876_1897-02_20261212_102753_battle.jsonl",
-        "who":  "Anonymous tester 7888e8",
-        "title":  "1897 France vs Britain - 31 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.888"
     },
     {
         "file":  "12a0ca2e_1905-02_20261212_144248_battle.jsonl",
