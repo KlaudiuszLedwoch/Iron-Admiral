@@ -10136,13 +10136,6 @@
         "ver":  "1.2.78-beta.982"
     },
     {
-        "file":  "e3af4faf_1912-01_20261212_184330_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1912 Japan vs Russia - 5 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "102120f7_1911-12_20261212_202835_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1911 Britain vs China - 9 sunk",
@@ -10304,25 +10297,11 @@
         "ver":  "1.2.78-beta.982"
     },
     {
-        "file":  "102120f7_1911-11_20261212_184059_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1911 China vs Germany - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
         "file":  "b2aa7f4a_1906-03_20261213_005122_battle.jsonl",
         "who":  "Ice Guy",
         "title":  "1906 Germany vs Russia - 2 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.979"
-    },
-    {
-        "file":  "43659720_1915-04_20261212_184231_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1915 USA vs Britain - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.973"
     },
     {
         "file":  "b2aa7f4a_1906-02_20261213_004717_battle.jsonl",
@@ -10624,13 +10603,6 @@
         "title":  "1928 Russia vs China - 53 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.969"
-    },
-    {
-        "file":  "7ca66714_1908-01_20261212_184407_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1908 China vs Britain - 3 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.974"
     },
     {
         "file":  "fd0b6872_1894-06_20261212_185446_battle.jsonl",
