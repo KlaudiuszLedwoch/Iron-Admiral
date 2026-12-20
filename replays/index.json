@@ -9870,13 +9870,6 @@
         "ver":  "1.2.78-beta.985"
     },
     {
-        "file":  "42a73bb7_1914-03_20261213_030000_battle.jsonl",
-        "who":  "Anonymous tester 42a73b",
-        "title":  "1914 Denmark vs USA - 10 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.985"
-    },
-    {
         "file":  "102120f7_1912-01_20261213_034944_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1912 China vs Germany - 7 sunk",
@@ -9894,13 +9887,6 @@
         "file":  "102120f7_1912-01_20261213_032845_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1912 China vs Britain - 8 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.984"
-    },
-    {
-        "file":  "102120f7_1912-01_20261213_030401_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1912 China vs USA - 4 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.984"
     },
@@ -10097,20 +10083,6 @@
         "file":  "b7976e6b_1907-05_20261213_032554_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1907 Russia vs Italy - 3 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.975"
-    },
-    {
-        "file":  "b7976e6b_1907-05_20261213_030203_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1907 Russia vs Portugal - 75 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.975"
-    },
-    {
-        "file":  "b7976e6b_1907-04_20261213_024629_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1907 Russia vs Ottoman Empire - 33 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.975"
     },
