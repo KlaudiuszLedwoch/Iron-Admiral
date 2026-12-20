@@ -9793,13 +9793,6 @@
         "ver":  "1.2.78-beta.971"
     },
     {
-        "file":  "1909d19c_1929-01_20261213_075612_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1929 USA vs France - 2 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.981 (AI designs not from the future)"
-    },
-    {
         "file":  "d30995bb_1921-03_20261213_152820_battle.jsonl",
         "who":  "Anonymous tester d30995",
         "title":  "1921 Italy vs Ottoman Empire - 14 sunk",
@@ -10017,13 +10010,6 @@
         "ver":  "1.2.78-beta.985"
     },
     {
-        "file":  "7ca66714_1895-05_20261213_075511_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1895 Russia vs Denmark - 12 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.984"
-    },
-    {
         "file":  "d7d2d21c_1911-02_20261213_090658_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1911 USA vs Russia - 2 sunk",
@@ -10092,12 +10078,5 @@
         "title":  "1911 Japan vs Germany - 19 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.974"
-    },
-    {
-        "file":  "b7976e6b_1912-10_20261213_075828_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1912 Russia vs Austria - 40 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
     }
 ]
