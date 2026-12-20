@@ -9989,13 +9989,6 @@
         "ver":  "1.2.78-beta.984"
     },
     {
-        "file":  "537afd9f_1922-10_20261213_071312_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1922 Russia vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.942"
-    },
-    {
         "file":  "d7d2d21c_1911-03_20261213_091352_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1911 USA vs Russia - 1 sunk",
@@ -10092,12 +10085,5 @@
         "title":  "1912 Russia vs Austria - 40 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "b7976e6b_1911-04_20261213_071337_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1911 Russia vs Britain - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
     }
 ]
