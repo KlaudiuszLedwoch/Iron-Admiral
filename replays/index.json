@@ -9779,13 +9779,6 @@
         "ver":  "1.2.78-beta.988"
     },
     {
-        "file":  "1909d19c_1931-03_20261213_091016_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1931 USA vs France - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.988 (Riveted and welded hull plating)"
-    },
-    {
         "file":  "74eca2bd_1901-11_20261213_160013_battle.jsonl",
         "who":  "Anonymous tester 74eca2",
         "title":  "1901 Britain vs China - 14 sunk",
@@ -10006,20 +9999,6 @@
         "file":  "d7d2d21c_1911-05_20261213_092033_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1911 USA vs Russia - 49 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.985"
-    },
-    {
-        "file":  "d7d2d21c_1911-03_20261213_091352_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1911 USA vs Russia - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.985"
-    },
-    {
-        "file":  "d7d2d21c_1911-02_20261213_090658_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1911 USA vs Russia - 2 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.985"
     },
