@@ -9891,13 +9891,6 @@
         "ver":  "1.2.78-beta.986"
     },
     {
-        "file":  "2fd97fe9_1911-02_20261213_053044_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1911 USA vs Russia - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.980"
-    },
-    {
         "file":  "537afd9f_1923-04_20261213_112024_battle.jsonl",
         "who":  "VonTrinkzuviel",
         "title":  "1923 Russia vs Ottoman Empire - 4 sunk",
@@ -9980,13 +9973,6 @@
         "title":  "1895 Russia vs Denmark - 11 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.984"
-    },
-    {
-        "file":  "537afd9f_1921-05_20261213_052953_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1921 Russia vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.942"
     },
     {
         "file":  "a889328d_1912-01_20261213_113321_battle.jsonl",
@@ -10077,13 +10063,6 @@
         "who":  "Fabyanskifab",
         "title":  "1910 Russia vs Britain - 34 sunk",
         "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
-        "file":  "b7976e6b_1909-05_20261213_053123_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1909 Russia vs Britain - 25 sunk",
-        "date":  "2026-12-12",
         "ver":  "1.2.78-beta.979"
     }
 ]
