@@ -9429,20 +9429,6 @@
         "ver":  "1.2.78-beta.989"
     },
     {
-        "file":  "e3af4faf_1917-08_20261213_170808_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1917 Japan vs Germany - 2 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "88df318b_1892-09_20261213_170617_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1892 France vs China - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
         "file":  "b7976e6b_1922-09_20261214_062847_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1922 Germany vs Russia - 12 sunk",
@@ -9474,13 +9460,6 @@
         "file":  "b7976e6b_1921-12_20261214_050911_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1921 Russia vs Romania - 9 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "43659720_1916-04_20261213_170718_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1916 USA vs China - 1 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.989"
     },
@@ -9639,13 +9618,6 @@
         "ver":  "1.2.78-beta.988"
     },
     {
-        "file":  "a4ed58d5_1891-08_20261213_171008_battle.jsonl",
-        "who":  "Anonymous tester a4ed58",
-        "title":  "1891 Spain vs USA - 15 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "fd0b6872_1897-05_20261213_182541_battle.jsonl",
         "who":  "Bariett",
         "title":  "1897 China vs Netherlands - 3 sunk",
@@ -9656,13 +9628,6 @@
         "file":  "d30995bb_1912-05_20261213_171751_battle.jsonl",
         "who":  "Anonymous tester d30995",
         "title":  "1912 Germany vs Russia - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.988"
-    },
-    {
-        "file":  "d30995bb_1912-05_20261213_171439_battle.jsonl",
-        "who":  "Anonymous tester d30995",
-        "title":  "1912 Germany vs Russia - 1 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.988"
     },
