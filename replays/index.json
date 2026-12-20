@@ -9436,13 +9436,6 @@
         "ver":  "1.2.78-beta.988 (Riveted and welded hull plating)"
     },
     {
-        "file":  "370d70ce_1913-10_20261213_194110_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1913 USA vs Germany - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
         "file":  "5689f325_1903-04_20261213_211159_battle.jsonl",
         "who":  "Anonymous tester 5689f3",
         "title":  "1903 USA vs Spain - 5 sunk",
@@ -9476,13 +9469,6 @@
         "title":  "1921 Britain vs USA - 3 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "29df5be8_1923-07_20261213_194511_battle.jsonl",
-        "who":  "Anonymous tester 29df5b",
-        "title":  "1923 Denmark vs Italy - 7 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
     },
     {
         "file":  "b7976e6b_1922-09_20261214_062847_battle.jsonl",
@@ -9569,25 +9555,11 @@
         "ver":  "1.2.78-beta.989"
     },
     {
-        "file":  "d30995bb_1912-12_20261213_195218_battle.jsonl",
-        "who":  "Anonymous tester d30995",
-        "title":  "1912 Russia vs Germany - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.988"
-    },
-    {
         "file":  "fd0b6872_1897-07_20261213_204341_battle.jsonl",
         "who":  "Bariett",
         "title":  "1897 China vs Netherlands - 41 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "d30995bb_1912-11_20261213_194511_battle.jsonl",
-        "who":  "Anonymous tester d30995",
-        "title":  "1912 Germany vs France - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.988"
     },
     {
         "file":  "fd0b6872_1897-06_20261213_203620_battle.jsonl",
