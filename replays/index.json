@@ -9422,20 +9422,6 @@
         "ver":  "1.2.78-beta.989"
     },
     {
-        "file":  "e3af4faf_1917-11_20261213_173440_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1917 Japan vs Germany - 7 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "e3af4faf_1917-10_20261213_172549_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1917 Russia vs Japan - 8 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
         "file":  "b7976e6b_1922-09_20261214_062847_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1922 Germany vs Russia - 12 sunk",
@@ -9628,13 +9614,6 @@
         "file":  "fd0b6872_1897-05_20261213_182541_battle.jsonl",
         "who":  "Bariett",
         "title":  "1897 China vs Netherlands - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.988"
-    },
-    {
-        "file":  "d30995bb_1912-05_20261213_171751_battle.jsonl",
-        "who":  "Anonymous tester d30995",
-        "title":  "1912 Germany vs Russia - 4 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.988"
     },
