@@ -1,0 +1,82 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"DD Manshuiwan (ML-1) [china]","type":"dd","nation":"china","player":false,"tons":661},{"id":1,"name":"DD Dayancun (ML-1) [china]","type":"dd","nation":"china","player":false,"tons":661},{"id":2,"name":"DD Cuiyun (ML-1) [china]","type":"dd","nation":"china","player":false,"tons":661},{"id":3,"name":"DD Linjiangmen (ML-1) [china]","type":"dd","nation":"china","player":false,"tons":661},{"id":4,"name":"BB Aki (Kaiyō) [japan]","type":"bb","nation":"japan","player":true,"tons":14991}]}
+{"t":0.0,"s":[[0,-2918,-2758,15,0.0,0,"a"],[1,-2727,-1834,9,0.0,0,"a"],[2,-3038,-3215,13,0.0,0,"a"],[3,-2801,-2300,14,0.0,0,"a"],[4,2307,1333,289,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for china: enemy combat tonnage 14991 t vs own 2646 t, 4 torpedo craft vs 1 targets (needed 4 per target by day)"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"DD Dayancun (ML-1) [china]: group losses 0% since the charge began - launch at 2.2 km (75% of 3.0 km)"}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"DD Dayancun (ML-1) [china] (dd): massed torpedo attack - charges BB Aki (Kaiyō) [japan] from 5947 m (torpedoes 2995 m, by day - the target is closing on the flotillas); alone it would not get through, part of the attack "}
+{"t":0.0,"ev":"ai","k":"charge","msg":"DD Dayancun (ML-1) [china]: speed check at the charge - SpeedMax(fff) 13.1, (ttt) 36.5, (tff) 36.5, (ftf) 13.1, (fft) 13.1, moving 10.5; target 9.4"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"DD Dayancun (ML-1) [china] (dd) charges BB Aki (Kaiyō) [japan] (bb) at 5947 m, torpedo range 2995 m, massed attack"}
+{"t":0.0,"ev":"ai","k":"target","msg":"DD Dayancun (ML-1) [china]: sector port bow of BB Aki (Kaiyō) [japan] (division 1 on this target)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] DD Cuiyun (ML-1) [china] enemies (76 mm): the game's own target BB Aki (Kaiyō) [japan] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] DD Manshuiwan (ML-1) [china] enemies (76 mm): the game's own target BB Aki (Kaiyō) [japan] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] DD Manshuiwan (ML-1) [china] enemies (51 mm): the game's own target BB Aki (Kaiyō) [japan] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Aki (Kaiyō) [japan] enemies (305 mm): the game's own target DD Dayancun (ML-1) [china] is on her port - OPPOSITE (so far 3 match, 1 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Aki (Kaiyō) [japan] enemies (102 mm): the game's own target DD Dayancun (ML-1) [china] is on her port - OPPOSITE (so far 3 match, 2 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Aki (Kaiyō) [japan] enemies (102 mm): the game's own target DD Dayancun (ML-1) [china] is on her port - OPPOSITE (so far 3 match, 3 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] DD Dayancun (ML-1) [china] enemies (76 mm): the game's own target BB Aki (Kaiyō) [japan] is on her starboard - matches (so far 4 match, 3 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] DD Dayancun (ML-1) [china] enemies (51 mm): the game's own target BB Aki (Kaiyō) [japan] is on her starboard - matches (so far 5 match, 3 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] DD Linjiangmen (ML-1) [china] enemies (76 mm): the game's own target BB Aki (Kaiyō) [japan] is on her starboard - matches (so far 6 match, 3 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] DD Linjiangmen (ML-1) [china] enemies (51 mm): the game's own target BB Aki (Kaiyō) [japan] is on her starboard - matches (so far 7 match, 3 opposite)"}
+{"t":2.6,"ev":"ai","k":"target","msg":"BB Aki (Kaiyō) [japan]: torpedoes held - DD Dayancun (ML-1) [china] is a small target at 2380 m (launch from 1590 m)"}
+{"t":5.0,"s":[[0,-59,-547,15,14.0,0,"a"],[1,131,440,9,21.9,0,"a"],[2,-186,-1023,13,11.2,0,"a"],[3,62,-63,13,17.5,0,"a"],[4,2251,1352,289,8.4,0,"a"]]}
+{"t":10.0,"ev":"ai","k":"smoke","msg":"DD Dayancun (ML-1) [china]: 1 ship(s) lay a smoke screen"}
+{"t":10.0,"s":[[0,-30,-435,14,14.1,0,"a"],[1,158,618,9,22.0,0,"a"],[2,-164,-934,14,11.3,0,"a"],[3,93,78,11,17.6,0,"a"],[4,2182,1376,289,8.9,0,"a"]]}
+{"t":12.1,"ev":"ai","k":"target","msg":"[SideCheck] DD Cuiyun (ML-1) [china] enemies (51 mm): the game's own target BB Aki (Kaiyō) [japan] is on her starboard - matches (so far 8 match, 3 opposite)"}
+{"t":15.0,"s":[[0,-4,-323,13,14.0,0,"a"],[1,191,794,13,21.9,0,"a"],[2,-141,-845,15,11.2,0,"a"],[3,116,219,7,17.5,0,"a"],[4,2114,1400,291,8.9,0,"a"]]}
+{"t":20.0,"s":[[0,21,-211,11,13.5,0,"a"],[1,236,969,16,21.1,0,"a"],[2,-117,-755,14,10.8,0,"a"],[3,131,363,6,16.9,0,"a"],[4,2046,1427,293,8.5,0,"a"]]}
+{"t":25.0,"s":[[0,42,-99,10,13.9,0,"a"],[1,292,1137,20,21.7,0,"a"],[2,-95,-667,14,11.1,0,"a"],[3,147,504,8,17.3,0,"a"],[4,1981,1458,296,8.8,0,"a"]]}
+{"t":29.9,"ev":"ai","k":"target","msg":"BB Aki (Kaiyō) [japan]: torpedo shot possible again (was: DD Dayancun (ML-1) [china] is a small target at 1595 m (launch from 1590 m))"}
+{"t":30.1,"ev":"ai","k":"charge","msg":"DD Dayancun (ML-1) [china]: group losses 0% since the charge began - launch at 2.2 km (75% of 3.0 km)"}
+{"t":30.1,"s":[[0,62,12,10,13.6,0,"a"],[1,358,1300,24,21.2,0,"a"],[2,-74,-580,13,10.9,0,"a"],[3,175,642,14,17.0,0,"a"],[4,1919,1491,300,8.6,0,"a"]]}
+{"t":35.1,"s":[[0,81,120,11,13.3,0,"a"],[1,434,1454,29,20.8,0,"a"],[2,-54,-494,13,10.7,0,"a"],[3,214,774,18,16.7,0,"a"],[4,1860,1527,304,8.4,0,"a"]]}
+{"t":40.1,"s":[[0,103,226,12,12.6,0,"a"],[1,525,1596,36,19.7,0,"a"],[2,-36,-409,12,10.1,0,"a"],[3,257,902,20,15.8,0,"a"],[4,1805,1567,309,7.9,0,"a"]]}
+{"t":45.2,"s":[[0,127,330,14,12.9,0,"a"],[1,631,1726,42,20.2,0,"a"],[2,-17,-326,12,10.3,0,"a"],[3,306,1026,23,16.1,0,"a"],[4,1755,1611,313,8.0,0,"a"]]}
+{"t":50.2,"s":[[0,154,433,16,12.8,0,"a"],[1,748,1843,49,20.1,0,"a"],[2,1,-243,13,10.3,0,"a"],[3,362,1146,25,16.0,0,"a"],[4,1709,1658,318,8.0,0,"a"]]}
+{"t":55.2,"s":[[0,184,534,17,12.8,0,"a"],[1,881,1940,60,19.9,0,"a"],[2,20,-161,13,10.3,0,"a"],[3,418,1265,25,16.0,0,"a"],[4,1667,1707,322,7.8,0,"a"]]}
+{"t":60.3,"ev":"ai","k":"charge","msg":"DD Linjiangmen (ML-1) [china]: group losses 0% since the charge began - launch at 2.2 km (75% of 3.0 km)"}
+{"t":60.3,"s":[[0,216,632,18,12.4,0,"a"],[1,1029,2004,73,19.6,0,"a"],[2,39,-80,14,10.0,0,"a"],[3,473,1383,26,15.5,0,"a"],[4,1630,1758,325,7.6,0,"a"]]}
+{"t":65.3,"s":[[0,249,728,20,11.9,0,"a"],[1,1186,2035,84,18.9,0,"a"],[2,58,-2,14,9.6,0,"a"],[3,532,1494,30,14.9,0,"a"],[4,1596,1809,328,7.3,0,"a"]]}
+{"t":70.3,"ev":"sunk","id":1}
+{"t":70.3,"s":[[0,284,823,21,12.3,0,"a"],[1,1323,2046,86,16.3,0,"x"],[2,79,77,15,9.8,0,"a"],[3,597,1602,32,15.3,0,"a"],[4,1564,1862,329,7.5,0,"a"]],"tp":[[1487,1856,1],[1486,1843,1]]}
+{"t":75.3,"s":[[0,322,916,23,12.2,0,"a"],[1,1461,2057,86,16.9,0,"x"],[2,101,154,16,9.8,0,"a"],[3,663,1710,32,15.3,0,"a"],[4,1534,1915,330,7.4,0,"a"]],"tp":[[1285,1894,1],[1300,1879,1]]}
+{"t":80.4,"s":[[0,362,1009,23,12.3,0,"a"],[1,1592,2066,86,15.9,0,"x"],[2,123,232,17,9.9,0,"a"],[3,730,1814,34,14.8,0,"a"],[4,1504,1967,331,7.2,0,"a"]],"tp":[[1080,1933,1],[1110,1916,1]]}
+{"t":85.4,"s":[[0,400,1109,19,13.5,0,"a"],[1,1703,2075,86,13.5,0,"x"],[2,149,314,17,10.8,0,"a"],[3,796,1914,34,14.4,0,"a"],[4,1474,2020,330,7.5,0,"a"]],"tp":[[878,1971,1],[924,1953,1]]}
+{"t":90.3,"ev":"ai","k":"charge","msg":"DD Manshuiwan (ML-1) [china]: group losses 50% since the charge began - launch at 2.6 km (86% of 3.0 km)"}
+{"t":90.5,"ev":"sunk","id":3}
+{"t":90.5,"s":[[0,431,1217,14,13.4,0,"a"],[1,1788,2081,86,10.3,0,"x"],[2,175,399,17,10.8,0,"a"],[3,860,2011,34,14.2,0,"x"],[4,1442,2074,328,7.6,0,"a"]]}
+{"t":95.5,"s":[[0,453,1324,9,13.1,0,"a"],[1,1839,2085,86,6.2,0,"x"],[2,201,483,17,10.5,0,"a"],[3,920,2100,34,13.0,0,"x"],[4,1408,2129,328,7.9,0,"a"]]}
+{"t":100.6,"s":[[0,465,1429,5,12.2,0,"a"],[1,1862,2086,86,2.7,0,"x"],[2,226,564,16,9.8,0,"a"],[3,968,2173,34,10.5,0,"x"],[4,1374,2183,328,7.4,0,"a"]]}
+{"t":105.6,"s":[[0,473,1531,5,12.5,0,"a"],[1,1871,2087,85,1.2,0,"x"],[2,248,643,15,10.0,0,"a"],[3,1003,2225,34,7.7,0,"x"],[4,1340,2238,329,7.8,0,"a"]]}
+{"t":110.6,"s":[[0,483,1631,5,12.1,0,"a"],[1,1876,2087,85,0.6,0,"x"],[2,278,764,13,16.7,0,"a"],[3,1030,2265,33,5.9,0,"x"],[4,1308,2293,331,7.8,0,"a"]]}
+{"t":112.9,"ev":"ai","k":"target","msg":"BB Aki (Kaiyō) [japan]: torpedoes held - DD Cuiyun (ML-1) [china] is a small target at 1799 m (launch from 1590 m)"}
+{"t":115.7,"ev":"sunk","id":0}
+{"t":115.7,"s":[[0,488,1717,4,10.2,0,"x"],[1,1878,2087,85,0.3,0,"x"],[2,305,897,10,16.3,0,"a"],[3,1047,2290,33,3.6,0,"x"],[4,1278,2349,332,7.6,0,"a"]]}
+{"t":120.4,"ev":"ai","k":"target","msg":"DD Cuiyun (ML-1) [china]: torpedo run-in to the nearest launch point (1.1 km from BB Aki (Kaiyō) [japan]), own speed 16.9 vs target 12.1, 152 s to the launch point"}
+{"t":120.8,"s":[[0,495,1808,4,11.0,0,"x"],[1,1879,2088,85,0.1,0,"x"],[2,324,1028,6,16.3,0,"a"],[3,1058,2307,32,2.4,0,"x"],[4,1249,2404,333,7.6,0,"a"]]}
+{"t":125.1,"ev":"ai","k":"target","msg":"BB Aki (Kaiyō) [japan]: torpedo shot possible again (was: DD Cuiyun (ML-1) [china] is a small target at 1596 m (launch from 1590 m))"}
+{"t":125.9,"s":[[0,499,1879,4,8.6,0,"x"],[1,1880,2088,85,0.1,0,"x"],[2,333,1158,3,15.6,0,"a"],[3,1063,2314,32,1.1,0,"x"],[4,1222,2458,333,7.2,0,"a"]]}
+{"t":130.9,"s":[[0,503,1931,4,6.3,0,"x"],[1,1880,2088,85,0.0,0,"x"],[2,335,1287,359,15.5,0,"a"],[3,1065,2317,30,0.5,0,"x"],[4,1195,2512,333,7.2,0,"a"]]}
+{"t":136.0,"s":[[0,505,1969,4,4.6,0,"x"],[1,1880,2088,84,0.0,0,"x"],[2,328,1414,355,15.4,0,"a"],[3,1066,2319,29,0.2,0,"x"],[4,1169,2564,334,7.1,0,"a"]]}
+{"t":141.0,"s":[[0,507,1996,4,3.3,0,"x"],[1,1880,2088,84,0.0,0,"x"],[2,313,1537,352,15.1,0,"a"],[3,1067,2319,27,0.1,0,"x"],[4,1144,2615,334,7.0,0,"a"]]}
+{"t":146.0,"s":[[0,508,2010,5,1.7,0,"x"],[1,1880,2088,85,0.0,0,"x"],[2,297,1658,353,14.7,0,"a"],[3,1067,2320,25,0.0,0,"x"],[4,1118,2666,333,6.9,0,"a"]]}
+{"t":151.0,"s":[[0,509,2017,5,0.9,0,"x"],[1,1880,2088,85,0.0,0,"x"],[2,287,1776,357,14.2,0,"a"],[3,1067,2320,23,0.0,0,"x"],[4,1091,2719,332,7.3,0,"a"]]}
+{"t":156.1,"s":[[0,509,2021,6,0.4,0,"x"],[1,1880,2088,86,0.0,0,"x"],[2,282,1892,358,14.2,0,"a"],[3,1067,2320,20,0.0,0,"x"],[4,1061,2771,329,7.2,0,"a"]]}
+{"t":161.1,"s":[[0,509,2022,7,0.2,0,"x"],[1,1880,2088,87,0.0,0,"x"],[2,278,2009,359,14.0,0,"a"],[3,1067,2320,16,0.0,0,"x"],[4,1029,2821,325,7.1,0,"a"]]}
+{"t":166.2,"s":[[0,509,2023,8,0.1,0,"x"],[1,1880,2088,91,0.0,0,"x"],[2,277,2122,360,13.4,0,"a"],[3,1067,2320,12,0.0,0,"x"],[4,993,2867,320,6.9,0,"a"]]}
+{"t":170.6,"ev":"ai","k":"charge","msg":"DD Cuiyun (ML-1) [china]: group losses 75% since the charge began - launch at 2.7 km (90% of 3.0 km)"}
+{"t":171.2,"s":[[0,509,2023,9,0.0,0,"x"],[1,1880,2088,98,0.0,0,"x"],[2,277,2229,1,12.8,0,"a"],[3,1067,2320,7,0.0,0,"x"],[4,956,2908,315,6.7,0,"a"]]}
+{"t":176.3,"s":[[0,509,2023,11,0.0,0,"x"],[1,1880,2088,124,0.0,0,"x"],[2,279,2335,2,12.3,0,"a"],[3,1067,2320,1,0.0,0,"x"],[4,915,2946,311,6.4,0,"a"]]}
+{"t":180.6,"ev":"ai","k":"charge","msg":"DD Cuiyun (ML-1) [china]: charge aborted (damage 0.37) - retreating"}
+{"t":181.4,"ev":"withdraw","id":2}
+{"t":181.4,"s":[[0,509,2024,12,0.0,0,"x"],[1,1880,2088,193,0.0,0,"x"],[2,283,2439,3,12.5,0,"r"],[3,1067,2320,355,0.0,0,"x"],[4,873,2981,307,6.6,0,"a"]]}
+{"t":186.4,"s":[[0,509,2024,14,0.0,0,"x"],[1,1880,2088,224,0.0,0,"x"],[2,287,2538,2,12.0,0,"r"],[3,1067,2320,348,0.0,0,"x"],[4,830,3011,303,6.4,0,"a"]]}
+{"t":190.7,"ev":"ai","k":"charge","msg":"DD Cuiyun (ML-1) [china] (dd): damage 0.37 over the charge limit, but it cannot get away and BB Aki (Kaiyō) [japan] is at 659 m (torpedoes 2995 m) - presses the attack to fire the loaded tubes"}
+{"t":190.7,"ev":"ai","k":"charge","msg":"DD Cuiyun (ML-1) [china]: speed check at the charge - SpeedMax(fff) 1.0, (ttt) 28.0, (tff) 1.3, (ftf) 1.0, (fft) 11.2, moving 17.7; target 8.0"}
+{"t":190.7,"ev":"ai","k":"charge","msg":"DD Cuiyun (ML-1) [china] (dd) charges BB Aki (Kaiyō) [japan] (bb) at 659 m, torpedo range 2995 m, massed attack"}
+{"t":191.5,"s":[[0,509,2024,15,0.0,0,"x"],[1,1880,2088,233,0.0,0,"x"],[2,283,2630,356,10.9,0,"a"],[3,1067,2320,340,0.0,0,"x"],[4,784,3039,300,6.5,0,"a"]]}
+{"t":196.5,"s":[[0,509,2024,17,0.0,0,"x"],[1,1880,2088,237,0.0,0,"x"],[2,271,2715,351,10.0,0,"a"],[3,1067,2320,332,0.0,0,"x"],[4,737,3065,297,6.3,0,"a"]]}
+{"t":201.5,"ev":"sunk","id":2}
+{"t":201.5,"s":[[0,509,2024,18,0.0,0,"x"],[1,1880,2088,237,0.0,0,"x"],[2,257,2796,351,10.0,0,"x"],[3,1067,2320,324,0.0,0,"x"],[4,687,3088,294,6.7,0,"a"]]}
+{"t":206.6,"s":[[0,509,2024,20,0.0,0,"x"],[1,1880,2088,237,0.0,0,"x"],[2,244,2870,351,9.1,0,"x"],[3,1067,2320,316,0.0,0,"x"],[4,636,3110,291,6.8,0,"a"]]}
+{"t":211.6,"s":[[0,509,2024,21,0.0,0,"x"],[1,1880,2088,237,0.0,0,"x"],[2,233,2934,351,7.9,0,"x"],[3,1067,2320,309,0.0,0,"x"],[4,584,3129,289,6.5,0,"a"]]}
+{"t":216.6,"s":[[0,509,2024,21,0.0,0,"x"],[1,1880,2088,237,0.0,0,"x"],[2,225,2985,351,6.2,0,"x"],[3,1067,2320,302,0.0,0,"x"],[4,532,3146,288,6.6,0,"a"]]}
+{"t":219.5,"ev":"end"}
