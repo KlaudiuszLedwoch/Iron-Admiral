@@ -9485,13 +9485,6 @@
         "ver":  "1.2.78-beta.989"
     },
     {
-        "file":  "370d70ce_1914-10_20261213_204427_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1914 USA vs Britain - 4 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
         "file":  "43659720_1916-04_20261213_233952_battle.jsonl",
         "who":  "Anonymous tester 436597",
         "title":  "1916 USA vs China - 1 sunk",
@@ -9635,20 +9628,6 @@
         "file":  "b7976e6b_1914-01_20261214_024645_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1914 Russia vs Austria - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "fd0b6872_1897-07_20261213_204341_battle.jsonl",
-        "who":  "Bariett",
-        "title":  "1897 China vs Netherlands - 41 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "fd0b6872_1897-06_20261213_203620_battle.jsonl",
-        "who":  "Bariett",
-        "title":  "1897 China vs Netherlands - 1 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.989"
     },
