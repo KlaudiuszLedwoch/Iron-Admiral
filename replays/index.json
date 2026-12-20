@@ -9877,13 +9877,6 @@
         "ver":  "1.2.78-beta.961"
     },
     {
-        "file":  "2fd97fe9_1915-12_20261213_103713_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1915 USA vs Germany - 13 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.988"
-    },
-    {
         "file":  "fd0b6872_1897-05_20261213_182541_battle.jsonl",
         "who":  "Bariett",
         "title":  "1897 China vs Netherlands - 3 sunk",
@@ -10122,13 +10115,6 @@
         "ver":  "1.2.78-beta.974"
     },
     {
-        "file":  "99e0d339_1933-12_20261213_103957_battle.jsonl",
-        "who":  "Anonymous tester 99e0d3",
-        "title":  "1933 USA vs Spain - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.973"
-    },
-    {
         "file":  "a889328d_1912-01_20261213_113321_battle.jsonl",
         "who":  "Anonymous tester a88932",
         "title":  "1912 Austria vs Japan - 1 sunk",
@@ -10153,13 +10139,6 @@
         "file":  "5e887048_1911-09_20261213_105644_battle.jsonl",
         "who":  "Anonymous tester 5e8870",
         "title":  "1911 Japan vs China - 2 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "5e887048_1911-08_20261213_104501_battle.jsonl",
-        "who":  "Anonymous tester 5e8870",
-        "title":  "1911 Japan vs China - 4 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.982"
     }
