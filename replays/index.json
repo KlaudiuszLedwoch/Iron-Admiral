@@ -9492,13 +9492,6 @@
         "ver":  "1.2.78-beta.982"
     },
     {
-        "file":  "29df5be8_1923-08_20261213_200852_battle.jsonl",
-        "who":  "Anonymous tester 29df5b",
-        "title":  "1923 Denmark vs Italy - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
         "file":  "b7976e6b_1922-09_20261214_062847_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1922 Germany vs Russia - 12 sunk",
@@ -9607,13 +9600,6 @@
         "file":  "b661e3ae_1915-03_20261214_011121_battle.jsonl",
         "who":  "Anonymous tester b661e3",
         "title":  "1915 France vs Japan - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.986"
-    },
-    {
-        "file":  "5e887048_1910-07_20261213_200553_battle.jsonl",
-        "who":  "Anonymous tester 5e8870",
-        "title":  "1910 Japan vs China - 18 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.986"
     }
