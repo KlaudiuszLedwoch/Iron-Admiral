@@ -9849,13 +9849,6 @@
         "ver":  "1.2.78-beta.985"
     },
     {
-        "file":  "42a73bb7_1915-07_20261213_041253_battle.jsonl",
-        "who":  "Anonymous tester 42a73b",
-        "title":  "1915 USA vs Denmark - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.985"
-    },
-    {
         "file":  "99e0d339_1933-12_20261213_103957_battle.jsonl",
         "who":  "Anonymous tester 99e0d3",
         "title":  "1933 USA vs Spain - 1 sunk",
@@ -10029,12 +10022,5 @@
         "title":  "1909 Russia vs Britain - 25 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.979"
-    },
-    {
-        "file":  "b7976e6b_1908-02_20261213_041107_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1908 Russia vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.975"
     }
 ]
