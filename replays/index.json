@@ -9478,27 +9478,6 @@
         "ver":  "1.2.78-beta.989"
     },
     {
-        "file":  "370d70ce_1914-11_20261213_205313_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1914 USA vs Britain - 8 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "370d70ce_1914-11_20261213_205058_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1914 USA vs Britain - 3 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "370d70ce_1914-11_20261213_205003_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1914 USA vs Portugal - 2 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
         "file":  "43659720_1916-04_20261213_233952_battle.jsonl",
         "who":  "Anonymous tester 436597",
         "title":  "1916 USA vs China - 1 sunk",
@@ -9544,13 +9523,6 @@
         "file":  "1909d19c_1937-03_20261213_205726_battle.jsonl",
         "who":  "Anonymous tester 1909d1",
         "title":  "1937 USA vs France - 4 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.988 (Riveted and welded hull plating)"
-    },
-    {
-        "file":  "1909d19c_1937-03_20261213_204913_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1937 Britain vs USA - 5 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.988 (Riveted and welded hull plating)"
     },
