@@ -10080,13 +10080,6 @@
         "ver":  "1.2.78-beta.973"
     },
     {
-        "file":  "99e0d339_1933-10_20261213_100704_battle.jsonl",
-        "who":  "Anonymous tester 99e0d3",
-        "title":  "1933 Spain vs USA - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.973"
-    },
-    {
         "file":  "a889328d_1912-01_20261213_113321_battle.jsonl",
         "who":  "Anonymous tester a88932",
         "title":  "1912 Austria vs Japan - 1 sunk",
@@ -10134,12 +10127,5 @@
         "title":  "1911 Japan vs China - 3 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "5e887048_1911-03_20261213_100707_battle.jsonl",
-        "who":  "Anonymous tester 5e8870",
-        "title":  "1911 Japan vs China - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.974"
     }
 ]
