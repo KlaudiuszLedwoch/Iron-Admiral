@@ -9870,13 +9870,6 @@
         "ver":  "1.2.78-beta.985"
     },
     {
-        "file":  "42a73bb7_1914-06_20261213_030809_battle.jsonl",
-        "who":  "Anonymous tester 42a73b",
-        "title":  "1914 USA vs Denmark - 1 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.985"
-    },
-    {
         "file":  "102120f7_1912-01_20261213_034944_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1912 China vs Germany - 7 sunk",
@@ -10097,13 +10090,6 @@
         "file":  "12a0ca2e_1898-12_20261213_033551_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1898 Germany vs Russia - 6 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.972"
-    },
-    {
-        "file":  "12a0ca2e_1898-07_20261213_031258_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1898 Germany vs France - 3 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.972"
     }
