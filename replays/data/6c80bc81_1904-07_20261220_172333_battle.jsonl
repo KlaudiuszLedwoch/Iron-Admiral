@@ -1,0 +1,168 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"DD DD-133 (Komet (Apr. 1904)) [austria]","type":"dd","nation":"austria","player":true,"tons":653},{"id":1,"name":"TB Poyraz (Hezhou) [greece]","type":"tb","nation":"greece","player":false,"tons":388},{"id":2,"name":"TB Gaziantep (Hezhou) [greece]","type":"tb","nation":"greece","player":false,"tons":388}]}
+{"t":0.0,"s":[[0,-3108,7021,196,0.0,0,"a"],[1,7302,1558,226,0.0,0,"a"],[2,7645,1890,230,0.0,0,"a"]]}
+{"t":5.1,"s":[[0,1950,4282,196,23.6,0,"a"],[1,7146,1430,230,16.4,0,"a"],[2,7612,1849,228,13.2,0,"a"]]}
+{"t":10.4,"s":[[0,1889,4070,195,16.9,0,"a"],[1,7026,1335,235,11.7,0,"a"],[2,7519,1766,229,9.5,0,"a"]]}
+{"t":15.4,"s":[[0,1842,3870,190,25.1,0,"a"],[1,6905,1261,242,17.3,0,"a"],[2,7432,1691,230,14.0,0,"a"]]}
+{"t":20.4,"s":[[0,1822,3668,180,32.3,0,"a"],[1,6779,1201,248,22.2,0,"a"],[2,7345,1621,233,17.8,0,"a"]]}
+{"t":25.4,"s":[[0,1842,3469,169,25.6,0,"a"],[1,6649,1157,254,17.5,0,"a"],[2,7256,1556,236,14.0,0,"a"]]}
+{"t":26.0,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] all guns fire at TR Burak Reis (Burak Reis) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":27.3,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] - TR Burak Reis (Burak Reis) [greece] is out of the fight, the mod picks targets again"}
+{"t":30.4,"s":[[0,1898,3278,159,24.4,0,"a"],[1,6517,1125,259,16.6,0,"a"],[2,7164,1497,239,13.3,0,"a"]]}
+{"t":35.5,"s":[[0,1982,3097,152,15.5,0,"a"],[1,6383,1104,264,10.5,0,"a"],[2,7070,1444,243,8.4,0,"a"]]}
+{"t":40.5,"s":[[0,2081,2926,149,15.6,0,"a"],[1,6251,1094,267,10.4,0,"a"],[2,6974,1398,246,8.3,0,"a"]]}
+{"t":45.5,"s":[[0,2183,2746,152,29.9,0,"a"],[1,6116,1089,269,19.6,0,"a"],[2,6874,1358,249,15.7,0,"a"]]}
+{"t":50.6,"s":[[0,2278,2563,153,24.4,0,"a"],[1,5980,1090,272,16.0,0,"a"],[2,6771,1322,253,12.8,0,"a"]]}
+{"t":51.2,"ev":"ai","k":"target","msg":"[SideCheck] TB Poyraz (Hezhou) [greece] enemies (127 mm): the game's own target DD DD-133 (Komet (Apr. 1904)) [austria] is on her starboard - matches (so far 4 match, 9 opposite)"}
+{"t":51.9,"ev":"ai","k":"target","msg":"[SideCheck] TB Gaziantep (Hezhou) [greece] enemies (127 mm): the game's own target DD DD-133 (Komet (Apr. 1904)) [austria] is on her starboard - matches (so far 5 match, 9 opposite)"}
+{"t":52.3,"ev":"ai","k":"charge","msg":"TB Poyraz (Hezhou) [greece]: speed check at the charge - SpeedMax(fff) 11.6, (ttt) 29.5, (tff) 29.5, (ftf) 11.6, (fft) 11.6, moving 27.1; target 14.1"}
+{"t":52.3,"ev":"ai","k":"charge","msg":"TB Poyraz (Hezhou) [greece] (tb) charges DD DD-133 (Komet (Apr. 1904)) [austria] (dd) at 3889 m, torpedo range 717 m, goes in at once"}
+{"t":52.3,"ev":"ai","k":"target","msg":"TB Poyraz (Hezhou) [greece]: sector port bow of DD DD-133 (Komet (Apr. 1904)) [austria] (division 1 on this target)"}
+{"t":55.6,"s":[[0,2372,2379,153,24.9,0,"a"],[1,5844,1096,274,16.4,0,"a"],[2,6667,1293,256,13.1,0,"a"]]}
+{"t":55.9,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] all guns fire at TB Poyraz (Hezhou) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":56.3,"ev":"ai","k":"massattack","msg":"TB Poyraz (Hezhou) [greece] (tb): massed torpedo attack called off - the charge is broken off (3660 m from the nearest enemy), it would go in alone"}
+{"t":56.3,"ev":"ai","k":"charge","msg":"TB Poyraz (Hezhou) [greece]: massed attack off - charge broken off"}
+{"t":56.3,"ev":"ai","k":"charge","msg":"TB Poyraz (Hezhou) [greece]: charge broken off - no new charge for 30 s"}
+{"t":56.3,"ev":"ai","k":"charge","msg":"TB Poyraz (Hezhou) [greece]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; DD DD-133 (Komet (Apr. 1904)) [austria] at 3.7 km, guns 5.6 km, cannot get out) - attack on DD DD-133 (Komet (Apr"}
+{"t":60.3,"ev":"ai","k":"charge","msg":"TB Poyraz (Hezhou) [greece]: charge broken off - no new charge for 30 s"}
+{"t":60.6,"s":[[0,2467,2195,153,31.2,0,"a"],[1,5708,1107,276,20.6,0,"a"],[2,6560,1268,258,16.5,0,"a"]]}
+{"t":65.6,"s":[[0,2561,2011,153,26.3,0,"a"],[1,5571,1122,275,17.5,0,"a"],[2,6452,1249,261,14.0,0,"a"]]}
+{"t":66.0,"ev":"ai","k":"target","msg":"DD DD-133 (Komet (Apr. 1904)) [austria]: torpedoes held - TB Poyraz (Hezhou) [greece] is a small target at 3115 m, not closing (launch from 1500 m)"}
+{"t":70.6,"s":[[0,2656,1827,153,25.1,0,"a"],[1,5435,1131,272,16.4,0,"a"],[2,6344,1233,263,13.1,0,"a"]]}
+{"t":75.6,"s":[[0,2750,1643,153,26.3,0,"a"],[1,5302,1131,268,16.9,0,"a"],[2,6238,1221,264,13.5,0,"a"]]}
+{"t":80.6,"s":[[0,2845,1459,153,25.4,0,"a"],[1,5169,1122,264,16.3,0,"a"],[2,6132,1211,265,13.1,0,"a"]]}
+{"t":85.6,"s":[[0,2939,1275,153,25.4,0,"a"],[1,5038,1105,260,16.2,0,"a"],[2,6027,1201,265,13.0,0,"a"]]}
+{"t":86.3,"ev":"ai","k":"charge","msg":"TB Poyraz (Hezhou) [greece]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; DD DD-133 (Komet (Apr. 1904)) [austria] at 2.1 km, guns 5.6 km, cannot get out) - attack on DD DD-133 (Komet (Apr"}
+{"t":86.3,"ev":"ai","k":"target","msg":"DD DD-133 (Komet (Apr. 1904)) [austria]: torpedo shot possible again (was: TB Poyraz (Hezhou) [greece] is a small target at 2098 m (launch from 2081 m))"}
+{"t":88.3,"ev":"ai","k":"charge","msg":"TB Poyraz (Hezhou) [greece]: speed check at the charge - SpeedMax(fff) 11.6, (ttt) 29.5, (tff) 29.5, (ftf) 11.6, (fft) 11.6, moving 25.9; target 14.1"}
+{"t":88.3,"ev":"ai","k":"charge","msg":"TB Poyraz (Hezhou) [greece] (tb) charges DD DD-133 (Komet (Apr. 1904)) [austria] (dd) at 1981 m, torpedo range 717 m, start distance 3002 m"}
+{"t":88.3,"ev":"ai","k":"target","msg":"TB Poyraz (Hezhou) [greece]: torpedo run-in to the nearest launch point (0.5 km from DD DD-133 (Komet (Apr. 1904)) [austria]), own speed 34.4 vs target 42.0, 44 s to the launch point"}
+{"t":90.6,"s":[[0,3034,1091,153,25.1,0,"a"],[1,4911,1078,256,15.7,0,"a"],[2,5923,1191,264,12.5,0,"a"]]}
+{"t":95.6,"s":[[0,3128,908,153,25.4,0,"a"],[1,4788,1042,250,15.8,0,"a"],[2,5815,1179,262,13.8,0,"a"]],"tp":[[3133,940,1],[3133,936,1],[3135,961,1],[3135,957,1],[3149,957,1],[3150,951,1]]}
+{"t":100.6,"s":[[0,3223,723,153,25.1,0,"a"],[1,4671,989,241,15.6,0,"a"],[2,5697,1157,257,14.7,0,"a"]],"tp":[[3338,929,1],[3344,913,1],[3351,932,1],[3342,915,1],[3359,950,1],[3347,936,1],[3357,954,1],[3362,924,1]]}
+{"t":105.7,"s":[[0,3317,539,153,25.1,0,"a"],[1,4566,916,230,15.5,0,"a"],[2,5581,1123,250,14.5,0,"a"]],"tp":[[3555,929,1],[3568,894,1],[3571,924,1],[3553,893,1],[3586,939,1],[3561,914,1],[3568,954,1],[3576,897,1]]}
+{"t":110.7,"s":[[0,3412,355,153,25.1,0,"a"],[1,4478,824,218,15.4,0,"a"],[2,5475,1073,240,14.2,0,"a"]],"tp":[[3770,930,1],[3789,876,1],[3789,916,1],[3762,872,1],[3810,929,1],[3774,892,1],[3776,953,1],[3788,871,1]]}
+{"t":115.7,"s":[[0,3507,171,153,25.3,0,"a"],[1,4409,718,207,15.4,0,"a"],[2,5378,1009,233,14.2,0,"a"]],"tp":[[3985,931,1],[4010,857,1],[4007,909,1],[3970,850,1],[4034,918,1],[3986,871,1],[3985,953,1],[3999,844,1]]}
+{"t":120.4,"ev":"ai","k":"smoke","msg":"TB Poyraz (Hezhou) [greece]: 1 ship(s) lay a smoke screen"}
+{"t":120.4,"ev":"ai","k":"withdraw","msg":"TB Gaziantep (Hezhou) [greece]: badly damaged ship(s) TB Poyraz (Hezhou) [greece] 52% leave the division and withdraw"}
+{"t":120.7,"s":[[0,3601,-13,153,25.3,0,"a"],[1,4361,602,197,15.8,0,"a"],[2,5284,931,228,15.0,0,"a"]],"tp":[[4200,932,1],[4231,839,1],[4225,901,1],[4179,829,1],[4258,907,1],[4198,849,1],[4193,953,1],[4211,818,1]]}
+{"t":122.5,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] - TB Poyraz (Hezhou) [greece] is out of the fight, the mod picks targets again"}
+{"t":122.5,"ev":"ai","k":"target","msg":"[SideCheck] DD DD-133 (Komet (Apr. 1904)) [austria] enemies (76 mm): the game's own target TR Burak Reis (Burak Reis) [greece] is on her port - OPPOSITE (so far 5 match, 10 opposite)"}
+{"t":122.5,"ev":"ai","k":"target","msg":"DD DD-133 (Komet (Apr. 1904)) [austria] main guns (76 mm): target TB Gaziantep (Hezhou) [greece] (tb, dmg 0.00) instead of TR Burak Reis (Burak Reis) [greece] [14 changes]"}
+{"t":124.4,"ev":"ai","k":"charge","msg":"TB Gaziantep (Hezhou) [greece]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":125.5,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] all guns fire at TB Gaziantep (Hezhou) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":125.7,"ev":"sunk","id":1}
+{"t":125.7,"s":[[0,3695,-197,153,24.6,0,"a"],[1,4326,487,197,14.8,0,"x"],[2,5196,844,223,14.8,0,"a"]],"tp":[[4415,934,1],[4453,820,1],[4443,893,1],[4388,807,1],[4482,896,1],[4411,828,1],[4402,953,1],[4423,792,1]]}
+{"t":128.4,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for greece: enemy combat tonnage 653 t vs own 388 t, 1 torpedo craft vs 1 targets (needed 3 per target at night) - short of the full strength: delaying attack with at least one craft per target ("}
+{"t":130.7,"s":[[0,3790,-381,153,25.3,0,"a"],[1,4292,374,197,14.4,0,"x"],[2,5116,751,216,14.9,0,"a"]],"tp":[[4630,935,1],[4674,801,1],[4661,885,1],[4597,786,1],[4706,886,1],[4623,806,1],[4610,952,1],[4637,792,1]]}
+{"t":135.7,"s":[[0,3884,-565,153,27.0,0,"a"],[1,4261,272,197,13.0,0,"x"],[2,5054,649,206,15.5,0,"a"]],"tp":[[4845,936,1],[4895,783,1],[4879,877,1],[4806,765,1],[4930,875,1],[4835,785,1],[4818,952,1],[4850,805,1]]}
+{"t":140.7,"s":[[0,3979,-749,153,25.1,0,"a"],[1,4233,179,197,11.9,0,"x"],[2,5012,539,195,14.2,0,"a"]],"tp":[[5061,937,1],[5116,764,1],[5097,870,1],[5014,743,1],[5154,864,1],[5048,763,1],[5027,952,1],[5063,821,1]]}
+{"t":145.7,"s":[[0,4073,-933,153,25.3,0,"a"],[1,4210,101,197,9.9,0,"x"],[2,4993,424,184,14.3,0,"a"]],"tp":[[5278,938,1],[5340,746,1],[5317,862,1],[5225,721,1],[5380,853,1],[5262,741,1],[5237,951,1],[5278,838,1]]}
+{"t":150.7,"s":[[0,4168,-1117,153,25.3,0,"a"],[1,4192,41,197,7.7,0,"x"],[2,4994,309,175,14.0,0,"a"]],"tp":[[5493,940,1],[5561,727,1],[5535,854,1],[5434,700,1],[5604,842,1],[5475,720,1],[5446,951,1],[5490,854,1]]}
+{"t":155.7,"s":[[0,4262,-1301,153,25.1,0,"a"],[1,4180,1,197,5.1,0,"x"],[2,5011,201,168,13.1,0,"a"]],"tp":[[5708,941,1],[5782,709,1],[5753,846,1],[5643,679,1],[5828,832,1],[5687,698,1],[5654,951,1],[5703,871,1]]}
+{"t":160.8,"s":[[0,4358,-1488,153,25.3,0,"a"],[1,4173,-20,197,2.7,0,"x"],[2,5039,99,162,12.6,0,"a"]],"tp":[[5927,944,1],[6008,690,1],[5975,838,1],[5857,676,1],[6057,821,1],[5904,676,1],[5867,951,1],[5921,888,1]]}
+{"t":165.8,"s":[[0,4453,-1672,153,25.4,0,"a"],[1,4170,-32,197,1.5,0,"x"],[2,5076,4,156,12.5,0,"a"]],"tp":[[6142,950,1],[6229,671,1],[6193,831,1],[6066,686,1],[6281,810,1],[6116,655,1],[6075,950,1],[6133,904,1]]}
+{"t":170.8,"s":[[0,4548,-1856,153,25.4,0,"a"],[1,4168,-37,196,0.7,0,"x"],[2,5122,-86,149,12.3,0,"a"]],"tp":[[6357,955,1],[6451,653,1],[6411,823,1],[6276,699,1],[6505,799,1],[6328,633,1],[6284,950,1],[6346,921,1]]}
+{"t":175.9,"s":[[0,4642,-2041,153,26.6,0,"a"],[1,4167,-40,196,0.3,0,"x"],[2,5177,-166,142,12.3,0,"a"]],"tp":[[6574,961,1],[6674,634,1],[6631,815,1],[6488,712,1],[6731,788,1],[6543,611,1],[6494,950,1],[6561,938,1]]}
+{"t":176.5,"ev":"ai","k":"charge","msg":"TB Gaziantep (Hezhou) [greece]: group losses 50% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":176.5,"ev":"ai","k":"charge","msg":"TB Gaziantep (Hezhou) [greece]: charge on DD DD-133 (Komet (Apr. 1904)) [austria] not started - 1962 m beyond start distance 3002 m at 5.1 vs 14.1 (under half its speed) - fighting with guns"}
+{"t":180.9,"s":[[0,4737,-2225,153,24.7,0,"a"],[1,4167,-41,196,0.1,0,"x"],[2,5237,-237,137,11.1,0,"a"]],"tp":[[6789,967,1],[6895,615,1],[6697,725,1],[6955,777,1],[6774,954,1]]}
+{"t":185.9,"s":[[0,4838,-2405,148,25.0,0,"a"],[1,4167,-41,196,0.1,0,"x"],[2,5302,-304,136,11.2,0,"a"]],"tp":[[7004,973,1]]}
+{"t":190.9,"s":[[0,4959,-2571,139,22.1,0,"a"],[1,4167,-42,196,0.0,0,"x"],[2,5365,-371,137,9.9,0,"a"]]}
+{"t":195.9,"s":[[0,5103,-2712,130,24.6,0,"a"],[1,4167,-42,196,0.0,0,"x"],[2,5424,-437,139,10.7,0,"a"]]}
+{"t":200.9,"s":[[0,5265,-2828,122,24.4,0,"a"],[1,4167,-42,196,0.0,0,"x"],[2,5480,-502,140,10.5,0,"a"]]}
+{"t":205.9,"s":[[0,5438,-2925,118,24.2,0,"a"],[1,4167,-42,196,0.0,0,"x"],[2,5533,-568,141,10.3,0,"a"]]}
+{"t":208.6,"ev":"ai","k":"charge","msg":"TB Gaziantep (Hezhou) [greece]: group losses 50% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":211.0,"s":[[0,5614,-3020,119,24.2,0,"a"],[1,4167,-42,196,0.0,0,"x"],[2,5586,-634,141,10.2,0,"a"]]}
+{"t":216.0,"s":[[0,5785,-3121,121,24.5,0,"a"],[1,4167,-42,196,0.0,0,"x"],[2,5638,-697,140,9.9,0,"a"]]}
+{"t":221.0,"s":[[0,5959,-3226,121,25.1,0,"a"],[1,4167,-42,196,0.0,0,"x"],[2,5689,-757,139,9.5,0,"a"]]}
+{"t":226.0,"s":[[0,6137,-3333,121,25.1,0,"a"],[1,4167,-42,197,0.0,0,"x"],[2,5740,-815,138,9.3,0,"a"]]}
+{"t":231.0,"s":[[0,6314,-3440,121,23.5,0,"a"],[1,4167,-42,198,0.0,0,"x"],[2,5791,-870,136,8.6,0,"a"]]}
+{"t":236.0,"s":[[0,6491,-3546,121,23.4,0,"a"],[1,4167,-42,199,0.0,0,"x"],[2,5843,-923,135,8.2,0,"a"]]}
+{"t":236.8,"ev":"ai","k":"charge","msg":"TB Gaziantep (Hezhou) [greece]: charge on DD DD-133 (Komet (Apr. 1904)) [austria] not started - 2716 m beyond start distance 3002 m at 3.5 vs 14.1 (under half its speed) - fighting with guns"}
+{"t":240.8,"ev":"ai","k":"charge","msg":"TB Gaziantep (Hezhou) [greece]: group losses 50% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":241.0,"s":[[0,6668,-3652,120,23.7,0,"a"],[1,4167,-42,202,0.0,0,"x"],[2,5893,-971,133,7.8,0,"a"]]}
+{"t":246.0,"s":[[0,6850,-3744,113,24.7,0,"a"],[1,4167,-42,208,0.0,0,"x"],[2,5942,-1015,133,7.9,0,"a"]]}
+{"t":251.0,"s":[[0,7043,-3806,102,24.8,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,5990,-1059,132,7.9,0,"a"]]}
+{"t":256.0,"s":[[0,7244,-3819,86,25.1,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6036,-1102,133,7.6,0,"a"]]}
+{"t":261.0,"s":[[0,7438,-3777,70,23.6,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6078,-1140,133,6.5,0,"a"]]}
+{"t":266.0,"s":[[0,7612,-3687,56,26.4,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6116,-1175,132,6.9,0,"a"]]}
+{"t":271.0,"s":[[0,7758,-3559,42,23.8,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6154,-1209,132,6.1,0,"a"]]}
+{"t":273.0,"ev":"ai","k":"charge","msg":"TB Gaziantep (Hezhou) [greece]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":276.0,"s":[[0,7873,-3402,30,24.4,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6189,-1242,132,6.0,0,"a"]]}
+{"t":281.0,"s":[[0,7953,-3228,19,22.1,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6220,-1270,133,4.7,0,"a"]]}
+{"t":286.0,"s":[[0,8002,-3046,12,23.0,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6246,-1294,133,4.1,0,"a"]]}
+{"t":289.8,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] all guns fire at TB Gaziantep (Hezhou) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":290.3,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] all guns fire at TB Gaziantep (Hezhou) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":291.1,"s":[[0,8037,-2854,10,23.8,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6269,-1315,131,3.8,0,"a"]]}
+{"t":296.1,"s":[[0,8074,-2655,12,24.7,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6293,-1334,126,3.6,0,"a"]]}
+{"t":297.1,"ev":"ai","k":"charge","msg":"TB Gaziantep (Hezhou) [greece]: charge on DD DD-133 (Komet (Apr. 1904)) [austria] not started - 2196 m beyond start distance 3002 m at 1.4 vs 14.1 (under half its speed) - fighting with guns"}
+{"t":301.1,"s":[[0,8123,-2459,15,24.6,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6313,-1348,121,2.8,0,"a"]]}
+{"t":301.2,"ev":"ai","k":"withdraw","msg":"TB Gaziantep (Hezhou) [greece] (tb): every ship badly damaged (TB Gaziantep (Hezhou) [greece] 45%) - the division withdraws"}
+{"t":301.2,"ev":"ai","k":"withdraw","msg":"TB Gaziantep (Hezhou) [greece]: withdrawing - badly damaged"}
+{"t":304.5,"ev":"ai","k":"target","msg":"DD DD-133 (Komet (Apr. 1904)) [austria]: torpedo shot possible again (was: TB Gaziantep (Hezhou) [greece] is a small target at 2083 m (launch from 2081 m))"}
+{"t":305.2,"ev":"ai","k":"charge","msg":"TB Gaziantep (Hezhou) [greece]: group losses 100% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":306.1,"s":[[0,8177,-2260,15,25.2,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6327,-1355,116,1.7,0,"a"]]}
+{"t":311.1,"s":[[0,8230,-2060,15,27.3,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6336,-1359,111,1.2,0,"a"]]}
+{"t":316.1,"s":[[0,8282,-1860,15,25.3,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6344,-1362,109,0.9,0,"a"]]}
+{"t":321.2,"s":[[0,8336,-1657,15,27.0,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6348,-1363,108,0.4,0,"a"]]}
+{"t":326.2,"s":[[0,8389,-1457,15,25.3,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6351,-1364,108,0.4,0,"a"]]}
+{"t":330.9,"ev":"ai","k":"target","msg":"DD DD-133 (Komet (Apr. 1904)) [austria]: torpedoes held - TB Gaziantep (Hezhou) [greece] is a small target at 2086 m (launch from 2081 m)"}
+{"t":331.2,"s":[[0,8442,-1257,15,25.3,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6354,-1365,107,0.5,0,"a"]]}
+{"t":333.2,"ev":"ai","k":"charge","msg":"TB Gaziantep (Hezhou) [greece]: damaged beyond the charge limit - escapes on its own bearing (-40 deg off straight away) under smoke"}
+{"t":333.2,"ev":"ai","k":"smoke","msg":"TB Gaziantep (Hezhou) [greece]: too damaged - escaping under smoke"}
+{"t":336.2,"s":[[0,8491,-1057,12,27.1,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6359,-1367,107,0.6,0,"a"]]}
+{"t":341.2,"s":[[0,8524,-854,5,23.2,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6363,-1368,108,0.5,0,"a"]]}
+{"t":346.2,"s":[[0,8519,-651,352,24.5,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6367,-1369,108,0.5,0,"a"]]}
+{"t":351.3,"s":[[0,8467,-455,338,24.3,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6371,-1371,109,0.5,0,"a"]]}
+{"t":353.8,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] all guns fire at TR Timsah (Burak Reis) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":353.9,"ev":"ai","k":"target","msg":"DD DD-133 (Komet (Apr. 1904)) [austria]: torpedo shot possible again (was: TB Gaziantep (Hezhou) [greece] is a small target at 2286 m (launch from 2081 m))"}
+{"t":355.5,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] - TR Timsah (Burak Reis) [greece] is out of the fight, the mod picks targets again"}
+{"t":356.3,"s":[[0,8373,-281,325,24.2,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6375,-1372,109,0.5,0,"a"]]}
+{"t":361.3,"s":[[0,8244,-131,314,24.1,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6379,-1373,110,0.5,0,"a"]]}
+{"t":366.4,"s":[[0,8089,-7,303,23.8,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6382,-1375,111,0.5,0,"a"]]}
+{"t":371.4,"ev":"withdraw","id":2}
+{"t":371.4,"s":[[0,7919,84,294,23.2,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6386,-1376,112,0.5,0,"r"]]}
+{"t":376.4,"s":[[0,7739,146,285,23.2,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6388,-1377,113,0.5,0,"a"]]}
+{"t":381.4,"s":[[0,7552,185,280,23.6,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6392,-1379,113,0.5,0,"a"]]}
+{"t":386.4,"s":[[0,7361,208,274,25.3,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6396,-1380,114,0.5,0,"a"]]}
+{"t":391.4,"s":[[0,7170,205,265,21.8,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6399,-1382,115,0.5,0,"a"]]}
+{"t":396.4,"s":[[0,6985,178,260,22.9,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6403,-1384,116,0.5,0,"a"]]}
+{"t":400.5,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] all guns fire at TB Gaziantep (Hezhou) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":400.9,"ev":"ai","k":"target","msg":"DD DD-133 (Komet (Apr. 1904)) [austria]: torpedoes held - TB Gaziantep (Hezhou) [greece] is a small target at 1588 m, not closing (launch from 1500 m)"}
+{"t":401.5,"s":[[0,6800,144,260,23.0,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6407,-1385,117,0.5,0,"a"]]}
+{"t":406.5,"s":[[0,6613,115,262,23.5,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6410,-1387,118,0.5,0,"a"]]}
+{"t":408.6,"ev":"ai","k":"target","msg":"DD DD-133 (Komet (Apr. 1904)) [austria]: torpedo shot possible again (was: TB Gaziantep (Hezhou) [greece] is a small target at 1501 m, not closing (launch from 1500 m))"}
+{"t":411.5,"s":[[0,6423,87,260,23.4,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6413,-1389,119,0.4,0,"a"]]}
+{"t":416.5,"s":[[0,6235,45,254,23.5,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6416,-1391,119,0.4,0,"a"]]}
+{"t":416.8,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] - TB Gaziantep (Hezhou) [greece] is out of the fight, the mod picks targets again"}
+{"t":416.8,"ev":"ai","k":"target","msg":"[SideCheck] DD DD-133 (Komet (Apr. 1904)) [austria] enemies (76 mm): the game's own target TR Timsah (Burak Reis) [greece] is on her port - OPPOSITE (so far 5 match, 11 opposite)"}
+{"t":417.5,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for greece: enemy combat tonnage 653 t vs own 0 t, 0 torpedo craft vs 0 targets (needed 3 per target at night) - too few to get through, ships faster than the enemy withdraw"}
+{"t":419.8,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] all guns fire at TR Timsah (Burak Reis) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":421.1,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] - TR Timsah (Burak Reis) [greece] is out of the fight, the mod picks targets again"}
+{"t":421.5,"ev":"sunk","id":2}
+{"t":421.5,"s":[[0,6055,-25,244,23.8,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,119,0.1,0,"x"]]}
+{"t":426.5,"s":[[0,5892,-124,234,23.0,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,119,0.0,0,"x"]]}
+{"t":431.5,"s":[[0,5747,-244,227,22.6,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,119,0.0,0,"x"]]}
+{"t":436.5,"s":[[0,5609,-383,224,24.0,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,119,0.0,0,"x"]]}
+{"t":441.5,"s":[[0,5465,-530,226,25.8,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,119,0.0,0,"x"]]}
+{"t":446.5,"s":[[0,5318,-673,225,23.1,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,119,0.0,0,"x"]]}
+{"t":451.6,"s":[[0,5179,-823,220,24.9,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,118,0.0,0,"x"]]}
+{"t":456.6,"s":[[0,5064,-988,210,24.9,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,118,0.0,0,"x"]]}
+{"t":460.6,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] all guns fire at TR Burak Reis (Burak Reis) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":461.5,"ev":"ai","k":"target","msg":"player order: DD DD-133 (Komet (Apr. 1904)) [austria] - TR Burak Reis (Burak Reis) [greece] is out of the fight, the mod picks targets again"}
+{"t":461.6,"s":[[0,4980,-1171,200,24.4,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,117,0.0,0,"x"]]}
+{"t":466.6,"s":[[0,4930,-1365,189,24.6,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,116,0.0,0,"x"]]}
+{"t":471.6,"s":[[0,4923,-1562,176,24.2,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,115,0.0,0,"x"]]}
+{"t":476.7,"s":[[0,4956,-1752,164,23.9,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,114,0.0,0,"x"]]}
+{"t":481.7,"s":[[0,5025,-1932,154,23.5,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,113,0.0,0,"x"]]}
+{"t":486.7,"s":[[0,5123,-2095,144,22.4,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,111,0.0,0,"x"]]}
+{"t":491.7,"s":[[0,5245,-2240,136,23.6,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,109,0.0,0,"x"]]}
+{"t":496.7,"s":[[0,5382,-2366,131,22.5,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,107,0.0,0,"x"]]}
+{"t":501.7,"s":[[0,5525,-2486,130,22.1,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,104,0.0,0,"x"]]}
+{"t":506.8,"s":[[0,5670,-2607,129,24.7,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,100,0.0,0,"x"]]}
+{"t":511.8,"s":[[0,5814,-2720,128,22.5,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,96,0.0,0,"x"]]}
+{"t":516.8,"s":[[0,5955,-2830,128,21.5,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,89,0.0,0,"x"]]}
+{"t":521.8,"s":[[0,6096,-2940,128,22.1,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,79,0.0,0,"x"]]}
+{"t":526.8,"s":[[0,6236,-3049,128,21.6,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,62,0.0,0,"x"]]}
+{"t":531.8,"s":[[0,6373,-3157,128,20.7,0,"a"],[1,4167,-42,218,0.0,0,"x"],[2,6417,-1391,34,0.0,0,"x"]]}
+{"t":536.1,"ev":"end"}
