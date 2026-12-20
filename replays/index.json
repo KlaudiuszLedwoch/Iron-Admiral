@@ -9828,25 +9828,11 @@
         "ver":  "1.2.78-beta.984"
     },
     {
-        "file":  "370d70ce_1904-11_20261213_003635_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1904 USA vs Britain - 14 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.932"
-    },
-    {
         "file":  "42a73bb7_1913-06_20261213_023423_battle.jsonl",
         "who":  "Anonymous tester 42a73b",
         "title":  "1913 USA vs Denmark - 1 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.985"
-    },
-    {
-        "file":  "370d70ce_1904-08_20261213_002118_battle.jsonl",
-        "who":  "Anonymous tester 370d70",
-        "title":  "1904 USA vs China - 28 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.932"
     },
     {
         "file":  "42a73bb7_1913-04_20261213_022330_battle.jsonl",
@@ -9947,25 +9933,11 @@
         "ver":  "1.2.78-beta.942"
     },
     {
-        "file":  "42a73bb7_1911-08_20261213_003620_battle.jsonl",
-        "who":  "Anonymous tester 42a73b",
-        "title":  "1911 China vs USA - 17 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
-    },
-    {
         "file":  "7ca66714_1895-05_20261213_073036_battle.jsonl",
         "who":  "Gronus",
         "title":  "1895 Russia vs Denmark - 11 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.984"
-    },
-    {
-        "file":  "ec8e0527_1905-04_20261213_003201_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1905 Austria vs Italy - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
     },
     {
         "file":  "8e003ed1_1904-07_20261213_012051_battle.jsonl",
@@ -9989,25 +9961,11 @@
         "ver":  "1.2.78-beta.984"
     },
     {
-        "file":  "43659720_1915-09_20261213_001739_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1915 USA vs Britain - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.973"
-    },
-    {
         "file":  "537afd9f_1921-05_20261213_052953_battle.jsonl",
         "who":  "VonTrinkzuviel",
         "title":  "1921 Russia vs Ottoman Empire - 3 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.942"
-    },
-    {
-        "file":  "8e003ed1_1904-06_20261213_003614_battle.jsonl",
-        "who":  "Anonymous tester 8e003e",
-        "title":  "1904 USA vs France - 2 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.982"
     },
     {
         "file":  "a889328d_1912-01_20261213_113321_battle.jsonl",
@@ -10108,13 +10066,6 @@
         "ver":  "1.2.78-beta.979"
     },
     {
-        "file":  "37753399_1913-04_20261213_004055_battle.jsonl",
-        "who":  "Anonymous tester 377533",
-        "title":  "1913 France vs Ottoman Empire - 13 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
         "file":  "b2aa7f4a_1906-08_20261213_012939_battle.jsonl",
         "who":  "Ice Guy",
         "title":  "1906 Germany vs Russia - 1 sunk",
@@ -10136,13 +10087,6 @@
         "ver":  "1.2.78-beta.979"
     },
     {
-        "file":  "b2aa7f4a_1906-04_20261213_005806_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1906 Germany vs Russia - 77 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
         "file":  "fd0b6872_1895-06_20261213_020206_battle.jsonl",
         "who":  "Bariett",
         "title":  "1895 Netherlands vs China - 1 sunk",
@@ -10155,48 +10099,6 @@
         "title":  "1895 Netherlands vs China - 18 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.982"
-    },
-    {
-        "file":  "b2aa7f4a_1906-03_20261213_005122_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1906 Germany vs Russia - 2 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
-        "file":  "b2aa7f4a_1906-02_20261213_004717_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1906 Germany vs Russia - 2 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
-        "file":  "b2aa7f4a_1906-02_20261213_004516_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1906 Germany vs Russia - 2 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
-        "file":  "b2aa7f4a_1906-01_20261213_004055_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1906 Germany vs Russia - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
-        "file":  "b2aa7f4a_1906-01_20261213_003523_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1906 Germany vs Russia - 3 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.979"
-    },
-    {
-        "file":  "37753399_1913-03_20261213_002213_battle.jsonl",
-        "who":  "Anonymous tester 377533",
-        "title":  "1913 France vs Japan - 2 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.857"
     },
     {
         "file":  "b7976e6b_1910-01_20261213_061924_battle.jsonl",
@@ -10288,19 +10190,5 @@
         "title":  "1903 Japan vs Korean_Empire - 16 sunk",
         "date":  "2026-12-12",
         "ver":  "1.2.78-beta.969"
-    },
-    {
-        "file":  "b661e3ae_1902-10_20261213_003812_battle.jsonl",
-        "who":  "Anonymous tester b661e3",
-        "title":  "1902 France vs Japan - 1 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.962"
-    },
-    {
-        "file":  "b661e3ae_1902-08_20261213_003158_battle.jsonl",
-        "who":  "Anonymous tester b661e3",
-        "title":  "1902 France vs Japan - 4 sunk",
-        "date":  "2026-12-12",
-        "ver":  "1.2.78-beta.962"
     }
 ]
