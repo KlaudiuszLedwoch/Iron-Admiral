@@ -1,5 +1,12 @@
 [
     {
+        "file":  "d69bf0b1_1904-03_20261220_194050_battle.jsonl",
+        "who":  "Anonymous tester d69bf0",
+        "title":  "1904 Russia vs Japan - 1 sunk",
+        "date":  "2026-12-21",
+        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
+    },
+    {
         "file":  "b1568c05_1892-04_20261220_190807_battle.jsonl",
         "who":  "Anonymous tester b1568c",
         "title":  "1892 Spain vs USA - 5 sunk",
