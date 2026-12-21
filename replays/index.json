@@ -1,5 +1,12 @@
 [
     {
+        "file":  "102120f7_1915-05_20261221_144951_battle.jsonl",
+        "who":  "Maelstrom Vortex",
+        "title":  "1915 Britain vs China - 6 sunk",
+        "date":  "2026-12-21",
+        "ver":  "1.2.78-beta.1025"
+    },
+    {
         "file":  "0e114b1d_1917-07_20261221_204416_battle.jsonl",
         "who":  "Anonymous tester 0e114b",
         "title":  "1917 Germany vs Britain - 18 sunk",
