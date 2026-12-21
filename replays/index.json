@@ -9436,13 +9436,6 @@
         "ver":  "1.2.78-beta.989"
     },
     {
-        "file":  "709a5d71_1901-07_20261214_105423_battle.jsonl",
-        "who":  "Anonymous tester 709a5d",
-        "title":  "1901 China vs Germany - 10 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.994"
-    },
-    {
         "file":  "0845c7c5_1922-10_20261214_195005_battle.jsonl",
         "who":  "Anonymous tester 0845c7",
         "title":  "1922 Germany vs Portugal - 1 sunk",
@@ -9782,13 +9775,6 @@
         "file":  "7ca66714_1902-07_20261214_111011_battle.jsonl",
         "who":  "Gronus",
         "title":  "1902 Russia vs China - 3 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "7ca66714_1902-05_20261214_105355_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1902 Russia vs China - 1 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.989"
     },
