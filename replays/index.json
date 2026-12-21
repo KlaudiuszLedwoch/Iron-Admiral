@@ -9079,13 +9079,6 @@
         "ver":  "1.2.78-beta.1001"
     },
     {
-        "file":  "709a5d71_1904-03_20261214_225134_battle.jsonl",
-        "who":  "Anonymous tester 709a5d",
-        "title":  "1904 China vs Austria - 31 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1000"
-    },
-    {
         "file":  "7ca66714_1906-05_20261215_080517_battle.jsonl",
         "who":  "Gronus",
         "title":  "1906 Russia vs Japan - 1 sunk",
@@ -9357,12 +9350,5 @@
         "title":  "1926 Russia vs Netherlands - 24 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.996"
-    },
-    {
-        "file":  "4a97794f_1910-12_20261214_225340_battle.jsonl",
-        "who":  "Anonymous tester 4a9779",
-        "title":  "1910 Japan vs Britain - 2 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.995"
     }
 ]
