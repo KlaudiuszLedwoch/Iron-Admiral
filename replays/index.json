@@ -9380,23 +9380,9 @@
         "ver":  "1.2.78-beta.992"
     },
     {
-        "file":  "6f280f63_1893-10_20261214_205334_battle.jsonl",
-        "who":  "Anonymous tester 6f280f",
-        "title":  "1893 Spain vs USA - 6 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.997"
-    },
-    {
         "file":  "f0527bbb_1897-03_20261214_205955_battle.jsonl",
         "who":  "Anonymous tester f0527b",
         "title":  "1897 Italy vs Britain - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.992"
-    },
-    {
-        "file":  "f0527bbb_1897-03_20261214_205024_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1897 Germany vs Britain - 2 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.992"
     },
@@ -9413,13 +9399,6 @@
         "title":  "1902 Germany vs Russia - 6 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1000"
-    },
-    {
-        "file":  "f0527bbb_1897-03_20261214_204629_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1897 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.992"
     },
     {
         "file":  "7705db8d_1902-04_20261214_214625_battle.jsonl",
@@ -9534,13 +9513,6 @@
         "ver":  "1.2.78-beta.994"
     },
     {
-        "file":  "0845c7c5_1923-12_20261214_205204_battle.jsonl",
-        "who":  "Anonymous tester 0845c7",
-        "title":  "1923 Denmark vs Germany - 7 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.994"
-    },
-    {
         "file":  "44ac4b9e_1910-03_20261214_223524_battle.jsonl",
         "who":  "Anonymous tester 44ac4b",
         "title":  "1910 Russia vs USA - 4 sunk",
@@ -9565,13 +9537,6 @@
         "file":  "b7976e6b_1925-03_20261214_205849_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1925 Japan vs Russia - 9 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.991"
-    },
-    {
-        "file":  "b7976e6b_1925-03_20261214_205213_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1925 Spain vs Russia - 13 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.991"
     },
