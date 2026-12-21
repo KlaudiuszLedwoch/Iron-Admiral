@@ -9373,13 +9373,6 @@
         "ver":  "1.2.78-beta.999"
     },
     {
-        "file":  "f0527bbb_1896-05_20261214_185724_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1896 France vs Britain - 5 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.992"
-    },
-    {
         "file":  "ec1ccb46_1954-09_20261214_201000_battle.jsonl",
         "who":  "Anonymous tester ec1ccb",
         "title":  "1954 Britain vs Japan - 3 sunk",
@@ -9492,13 +9485,6 @@
         "ver":  "1.2.78-beta.990"
     },
     {
-        "file":  "4a97794f_1907-07_20261214_190443_battle.jsonl",
-        "who":  "Anonymous tester 4a9779",
-        "title":  "1907 Italy vs Japan - 16 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
         "file":  "4f8adc2b_1898-04_20261214_191224_battle.jsonl",
         "who":  "Anonymous tester 4f8adc",
         "title":  "1898 Britain vs Austria - 9 sunk",
@@ -9511,13 +9497,6 @@
         "title":  "1892 Denmark vs Austria - 13 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.714"
-    },
-    {
-        "file":  "4f8adc2b_1897-10_20261214_190211_battle.jsonl",
-        "who":  "Anonymous tester 4f8adc",
-        "title":  "1897 Austria vs France - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.992"
     },
     {
         "file":  "76a27845_1892-08_20261214_201422_battle.jsonl",
@@ -9541,13 +9520,6 @@
         "ver":  "1.2.78-beta.714"
     },
     {
-        "file":  "fd0b6872_1902-03_20261214_185659_battle.jsonl",
-        "who":  "Bariett",
-        "title":  "1902 China vs France - 5 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.992"
-    },
-    {
         "file":  "76a27845_1892-06_20261214_194911_battle.jsonl",
         "who":  "Anonymous tester 76a278",
         "title":  "1892 Germany vs Denmark - 7 sunk",
@@ -9558,13 +9530,6 @@
         "file":  "76a27845_1892-04_20261214_193910_battle.jsonl",
         "who":  "Anonymous tester 76a278",
         "title":  "1892 France vs Denmark - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.714"
-    },
-    {
-        "file":  "76a27845_1891-12_20261214_190535_battle.jsonl",
-        "who":  "Anonymous tester 76a278",
-        "title":  "1891 USA vs Denmark - 1 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.714"
     },
