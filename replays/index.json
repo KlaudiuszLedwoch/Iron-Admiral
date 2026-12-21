@@ -9331,13 +9331,6 @@
         "ver":  "1.2.78-beta.992"
     },
     {
-        "file":  "709a5d71_1902-05_20261214_142040_battle.jsonl",
-        "who":  "Anonymous tester 709a5d",
-        "title":  "1902 China vs France - 3 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.994"
-    },
-    {
         "file":  "cffffaa6_1940-10_20261214_160500_battle.jsonl",
         "who":  "Anonymous tester cffffa",
         "title":  "1940 Japan vs China - 1 sunk",
@@ -9357,13 +9350,6 @@
         "title":  "1895 Britain vs Tunisia vs Italy - 14 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.992"
-    },
-    {
-        "file":  "709a5d71_1902-05_20261214_141305_battle.jsonl",
-        "who":  "Anonymous tester 709a5d",
-        "title":  "1902 China vs France - 2 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.994"
     },
     {
         "file":  "5689f325_1940-01_20261214_170224_battle.jsonl",
@@ -9446,13 +9432,6 @@
         "file":  "f0527bbb_1895-07_20261214_144104_battle.jsonl",
         "who":  "Anonymous tester f0527b",
         "title":  "1895 Britain vs Netherlands - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.992"
-    },
-    {
-        "file":  "f0527bbb_1895-07_20261214_142137_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1895 Britain vs Netherlands - 3 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.992"
     },
@@ -9845,13 +9824,6 @@
         "file":  "b7976e6b_1923-08_20261214_145844_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1923 USA vs Russia - 19 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "b7976e6b_1923-02_20261214_141425_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1923 Japan vs Russia - 2 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.989"
     }
