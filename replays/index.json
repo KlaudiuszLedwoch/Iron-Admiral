@@ -9749,33 +9749,5 @@
         "title":  "1922 Russia vs Finland - 20 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "b7976e6b_1921-12_20261214_051322_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1921 Japan vs Russia - 17 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "b7976e6b_1921-12_20261214_050911_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1921 Russia vs Romania - 9 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "b7976e6b_1921-11_20261214_050030_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1921 Denmark vs Russia - 9 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "b7976e6b_1921-10_20261214_043718_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1921 Austria vs Russia - 9 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.989"
     }
 ]
