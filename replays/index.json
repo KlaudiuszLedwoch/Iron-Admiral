@@ -9597,13 +9597,6 @@
         "ver":  "1.2.78-beta.989"
     },
     {
-        "file":  "42a73bb7_1891-03_20261214_011421_battle.jsonl",
-        "who":  "Anonymous tester 42a73b",
-        "title":  "1891 USA vs Spain - 3 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
         "file":  "d7d2d21c_1914-05_20261214_090900_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1914 USA vs France - 2 sunk",
@@ -9707,12 +9700,5 @@
         "title":  "1914 Russia vs Austria - 3 sunk",
         "date":  "2026-12-13",
         "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "b661e3ae_1915-03_20261214_011121_battle.jsonl",
-        "who":  "Anonymous tester b661e3",
-        "title":  "1915 France vs Japan - 4 sunk",
-        "date":  "2026-12-13",
-        "ver":  "1.2.78-beta.986"
     }
 ]
