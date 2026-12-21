@@ -9485,13 +9485,6 @@
         "ver":  "1.2.78-beta.995"
     },
     {
-        "file":  "f0527bbb_1895-08_20261214_150432_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1895 Britain vs France - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.992"
-    },
-    {
         "file":  "0223e177_1929-11_20261214_210149_battle.jsonl",
         "who":  "Anonymous tester 0223e1",
         "title":  "1929 Portugal vs Britain - 1 sunk",
@@ -9873,13 +9866,6 @@
         "file":  "b7976e6b_1923-09_20261214_153229_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1923 Japan vs Russia - 3 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.989"
-    },
-    {
-        "file":  "b7976e6b_1923-08_20261214_145844_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1923 USA vs Russia - 19 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.989"
     }
