@@ -9198,13 +9198,6 @@
         "ver":  "1.2.78-beta.992"
     },
     {
-        "file":  "709a5d71_1903-08_20261214_194817_battle.jsonl",
-        "who":  "Anonymous tester 709a5d",
-        "title":  "1903 China vs France - 3 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.999"
-    },
-    {
         "file":  "7ca66714_1904-12_20261215_042900_battle.jsonl",
         "who":  "Gronus",
         "title":  "1904 Russia vs Ottoman Empire - 6 sunk",
@@ -9401,13 +9394,6 @@
         "ver":  "1.2.78-beta.1000"
     },
     {
-        "file":  "f0527bbb_1896-11_20261214_194644_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1896 Britain vs Germany - 2 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.992"
-    },
-    {
         "file":  "7705db8d_1902-02_20261214_203103_battle.jsonl",
         "who":  "Anonymous tester 7705db",
         "title":  "1902 Russia vs Germany - 18 sunk",
@@ -9541,13 +9527,6 @@
         "ver":  "1.2.78-beta.994"
     },
     {
-        "file":  "0845c7c5_1922-10_20261214_195005_battle.jsonl",
-        "who":  "Anonymous tester 0845c7",
-        "title":  "1922 Germany vs Portugal - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.993"
-    },
-    {
         "file":  "76a27845_1892-10_20261214_204333_battle.jsonl",
         "who":  "Anonymous tester 76a278",
         "title":  "1892 Denmark vs Austria - 13 sunk",
@@ -9572,13 +9551,6 @@
         "file":  "76a27845_1892-06_20261214_195929_battle.jsonl",
         "who":  "Anonymous tester 76a278",
         "title":  "1892 Germany vs Denmark - 3 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.714"
-    },
-    {
-        "file":  "76a27845_1892-06_20261214_194911_battle.jsonl",
-        "who":  "Anonymous tester 76a278",
-        "title":  "1892 Germany vs Denmark - 7 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.714"
     },
