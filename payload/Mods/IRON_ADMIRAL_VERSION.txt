@@ -1,4 +1,4 @@
-1.2.78-beta.1023
-DIP_GG_Fixes 1.11.2296
-2026-12-21 07:19
-F10 above the hour of battle form
+1.2.78-beta.1024
+DIP_GG_Fixes 1.11.2297
+2026-12-21 08:17
+Shorter test battles
