@@ -9401,27 +9401,6 @@
         "ver":  "1.2.78-beta.997"
     },
     {
-        "file":  "cffffaa6_1940-11_20261214_165757_battle.jsonl",
-        "who":  "Anonymous tester cffffa",
-        "title":  "1940 Japan vs China - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.989 (Funnel smoke and wake mist)"
-    },
-    {
-        "file":  "2fd97fe9_1920-12_20261214_170324_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1920 Spain vs USA - 4 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.996"
-    },
-    {
-        "file":  "ec1ccb46_1953-11_20261214_170015_battle.jsonl",
-        "who":  "Anonymous tester ec1ccb",
-        "title":  "1953 Britain vs Japan - 6 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.994"
-    },
-    {
         "file":  "5689f325_1900-01_20261214_172751_battle.jsonl",
         "who":  "Anonymous tester 5689f3",
         "title":  "1900 USA vs Britain - 1 sunk",
@@ -9439,13 +9418,6 @@
         "file":  "b7976e6b_1926-04_20261215_050905_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1926 Russia vs Netherlands - 24 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.996"
-    },
-    {
-        "file":  "5689f325_1940-01_20261214_170224_battle.jsonl",
-        "who":  "Anonymous tester 5689f3",
-        "title":  "1940 Japan vs Russia - 1 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.996"
     },
