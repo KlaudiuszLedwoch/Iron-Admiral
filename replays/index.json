@@ -9219,41 +9219,6 @@
         "ver":  "1.2.78-beta.1001"
     },
     {
-        "file":  "102120f7_1912-03_20261215_004534_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1912 China vs Denmark - 2 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1001"
-    },
-    {
-        "file":  "1122eee2_1890-01_20261215_004516_battle.jsonl",
-        "who":  "Anonymous tester 1122ee",
-        "title":  "1890 Ottoman Empire vs Portugal - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1001"
-    },
-    {
-        "file":  "1122eee2_1890-01_20261215_004418_battle.jsonl",
-        "who":  "Anonymous tester 1122ee",
-        "title":  "1890 Ottoman Empire vs Portugal - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1001"
-    },
-    {
-        "file":  "102120f7_1912-03_20261215_003635_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1912 USA vs China - 4 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1001"
-    },
-    {
-        "file":  "1122eee2_1890-01_20261215_003744_battle.jsonl",
-        "who":  "Anonymous tester 1122ee",
-        "title":  "1890 Spain vs Netherlands - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1001"
-    },
-    {
         "file":  "f78be8d9_1960-01_20261215_123049_battle.jsonl",
         "who":  "Anonymous tester f78be8",
         "title":  "1960 USA vs Germany - 1 sunk",
@@ -9336,13 +9301,6 @@
         "title":  "1902 Japan vs USA - 8 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.997"
-    },
-    {
-        "file":  "fd0b6872_1904-04_20261215_002622_battle.jsonl",
-        "who":  "Bariett",
-        "title":  "1904 China vs Netherlands - 20 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.995"
     },
     {
         "file":  "b7976e6b_1926-04_20261215_050905_battle.jsonl",
