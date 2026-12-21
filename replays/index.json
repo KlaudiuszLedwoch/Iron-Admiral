@@ -9639,25 +9639,11 @@
         "ver":  "1.2.78-beta.992"
     },
     {
-        "file":  "4f8adc2b_1896-03_20261214_174420_battle.jsonl",
-        "who":  "Anonymous tester 4f8adc",
-        "title":  "1896 Austria vs France - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.992"
-    },
-    {
         "file":  "76a27845_1892-04_20261214_193910_battle.jsonl",
         "who":  "Anonymous tester 76a278",
         "title":  "1892 France vs Denmark - 1 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.714"
-    },
-    {
-        "file":  "4f8adc2b_1895-11_20261214_173819_battle.jsonl",
-        "who":  "Anonymous tester 4f8adc",
-        "title":  "1895 Austria vs France - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.992"
     },
     {
         "file":  "fd0b6872_1901-11_20261214_183722_battle.jsonl",
@@ -9707,13 +9693,6 @@
         "title":  "1925 Spain vs Russia - 13 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.991"
-    },
-    {
-        "file":  "057243d8_1912-04_20261214_173807_battle.jsonl",
-        "who":  "Anonymous tester 057243",
-        "title":  "1912 Italy vs Austria - 1 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.991 (Hull plating lit by gun flashes and fires)"
     },
     {
         "file":  "8f18c77c_1901-09_20261214_222300_battle.jsonl",
