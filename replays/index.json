@@ -9387,13 +9387,6 @@
         "ver":  "1.2.78-beta.990"
     },
     {
-        "file":  "cffffaa6_1940-11_20261214_202240_battle.jsonl",
-        "who":  "Anonymous tester cffffa",
-        "title":  "1940 Japan vs China - 4 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.990"
-    },
-    {
         "file":  "7705db8d_1902-03_20261214_212933_battle.jsonl",
         "who":  "Anonymous tester 7705db",
         "title":  "1902 Germany vs Russia - 1 sunk",
@@ -9441,13 +9434,6 @@
         "title":  "1902 USA vs Japan - 3 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.999"
-    },
-    {
-        "file":  "ec1ccb46_1954-10_20261214_202408_battle.jsonl",
-        "who":  "Anonymous tester ec1ccb",
-        "title":  "1954 Britain vs Japan - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.994"
     },
     {
         "file":  "8f18c77c_1902-05_20261215_101231_battle.jsonl",
@@ -9523,13 +9509,6 @@
         "file":  "0845c7c5_1923-12_20261214_205204_battle.jsonl",
         "who":  "Anonymous tester 0845c7",
         "title":  "1923 Denmark vs Germany - 7 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.994"
-    },
-    {
-        "file":  "4a97794f_1907-12_20261214_201554_battle.jsonl",
-        "who":  "Anonymous tester 4a9779",
-        "title":  "1907 Italy vs Japan - 1 sunk",
         "date":  "2026-12-14",
         "ver":  "1.2.78-beta.994"
     },
