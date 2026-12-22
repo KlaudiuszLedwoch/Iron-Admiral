@@ -8631,13 +8631,6 @@
         "ver":  "1.2.78-beta.1001"
     },
     {
-        "file":  "370d70ce_1918-03_20261215_121507_battle.jsonl",
-        "who":  "Aidan",
-        "title":  "1918 USA vs Netherlands - 2 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1001"
-    },
-    {
         "file":  "0223e177_1921-11_20261215_205654_battle.jsonl",
         "who":  "Anonymous tester 0223e1",
         "title":  "1921 USA vs France - 2 sunk",
@@ -8771,13 +8764,6 @@
         "ver":  "1.2.78-beta.993"
     },
     {
-        "file":  "1909d19c_1938-04_20261215_120527_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1938 USA vs France - 4 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.988 (Riveted and welded hull plating)"
-    },
-    {
         "file":  "f0527bbb_1902-03_20261215_124649_battle.jsonl",
         "who":  "Anonymous tester f0527b",
         "title":  "1902 Britain vs Germany - 5 sunk",
@@ -8790,13 +8776,6 @@
         "title":  "1898 Austria vs Britain - 4 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.993"
-    },
-    {
-        "file":  "1909d19c_1938-03_20261215_115728_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1938 USA vs France - 2 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.988 (Riveted and welded hull plating)"
     },
     {
         "file":  "537afd9f_1915-06_20261215_175753_battle.jsonl",
@@ -8839,13 +8818,6 @@
         "title":  "1922 France vs Germany - 1 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1011"
-    },
-    {
-        "file":  "f0527bbb_1902-02_20261215_120956_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1902 Britain vs Denmark - 2 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.992"
     },
     {
         "file":  "6ae4fb32_1940-01_20261215_185938_battle.jsonl",
