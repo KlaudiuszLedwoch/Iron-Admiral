@@ -8001,13 +8001,6 @@
         "ver":  "1.2.78-beta.1012"
     },
     {
-        "file":  "370d70ce_1920-12_20261215_215133_battle.jsonl",
-        "who":  "Aidan",
-        "title":  "1920 USA vs Britain - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "e3af4faf_1918-03_20261215_225425_battle.jsonl",
         "who":  "Anonymous tester e3af4f",
         "title":  "1918 Japan vs China - 2 sunk",
@@ -8134,20 +8127,6 @@
         "ver":  "1.2.78-beta.1012"
     },
     {
-        "file":  "65e147a0_1932-10_20261215_214856_battle.jsonl",
-        "who":  "Anonymous tester 65e147",
-        "title":  "1932 Japan vs Russia - 3 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.865 (Carrier mount editor all models)"
-    },
-    {
-        "file":  "e3af4faf_1918-06_20261215_214829_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1918 Japan vs China - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "f0527bbb_1905-04_20261215_222602_battle.jsonl",
         "who":  "Anonymous tester f0527b",
         "title":  "1905 Britain vs Libya vs Austria - 6 sunk",
@@ -8205,13 +8184,6 @@
     },
     {
         "file":  "ec1ccb46_1957-07_20261215_215620_battle.jsonl",
-        "who":  "Anonymous tester ec1ccb",
-        "title":  "1957 Britain vs Japan - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1011"
-    },
-    {
-        "file":  "ec1ccb46_1957-05_20261215_214602_battle.jsonl",
         "who":  "Anonymous tester ec1ccb",
         "title":  "1957 Britain vs Japan - 1 sunk",
         "date":  "2026-12-16",
