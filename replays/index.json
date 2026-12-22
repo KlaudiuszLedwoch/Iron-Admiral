@@ -8911,13 +8911,6 @@
         "ver":  "1.2.78-beta.992"
     },
     {
-        "file":  "1909d19c_1937-04_20261215_094855_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1937 USA vs France - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.988 (Riveted and welded hull plating)"
-    },
-    {
         "file":  "55c63557_1893-08_20261215_192933_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1893 Germany vs Denmark - 13 sunk",
@@ -9058,13 +9051,6 @@
         "ver":  "1.2.78-beta.1008"
     },
     {
-        "file":  "5689f325_1910-01_20261215_093532_battle.jsonl",
-        "who":  "Anonymous tester 5689f3",
-        "title":  "1910 Russia vs Denmark - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1001"
-    },
-    {
         "file":  "55c63557_1892-10_20261215_173022_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1892 Germany vs Denmark - 1 sunk",
@@ -9184,13 +9170,6 @@
         "ver":  "1.2.78-beta.1005"
     },
     {
-        "file":  "c893f6b6_1945-01_20261215_094216_battle.jsonl",
-        "who":  "Anonymous tester c893f6",
-        "title":  "1945 Russia vs Germany - 3 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1002"
-    },
-    {
         "file":  "f78be8d9_1960-01_20261215_123049_battle.jsonl",
         "who":  "Anonymous tester f78be8",
         "title":  "1960 USA vs Germany - 1 sunk",
@@ -9215,13 +9194,6 @@
         "file":  "8f18c77c_1902-04_20261215_100008_battle.jsonl",
         "who":  "Anonymous tester 8f18c7",
         "title":  "1902 USA vs Japan - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.999"
-    },
-    {
-        "file":  "8f18c77c_1902-03_20261215_094541_battle.jsonl",
-        "who":  "Anonymous tester 8f18c7",
-        "title":  "1902 Britain vs Japan - 1 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.999"
     }
