@@ -8631,13 +8631,6 @@
         "ver":  "1.2.78-beta.1012"
     },
     {
-        "file":  "370d70ce_1918-04_20261215_122149_battle.jsonl",
-        "who":  "Aidan",
-        "title":  "1918 USA vs Netherlands - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1001"
-    },
-    {
         "file":  "0223e177_1921-11_20261215_205654_battle.jsonl",
         "who":  "Anonymous tester 0223e1",
         "title":  "1921 USA vs France - 2 sunk",
@@ -8708,13 +8701,6 @@
         "ver":  "1.2.78-beta.992"
     },
     {
-        "file":  "88df318b_1896-01_20261215_122415_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1896 France vs China - 3 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.995"
-    },
-    {
         "file":  "fd0b6872_1909-06_20261215_212753_battle.jsonl",
         "who":  "Bariett",
         "title":  "1909 China vs Netherlands - 13 sunk",
@@ -8727,13 +8713,6 @@
         "title":  "1899 Britain vs Austria - 4 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.993"
-    },
-    {
-        "file":  "1909d19c_1938-07_20261215_121845_battle.jsonl",
-        "who":  "Anonymous tester 1909d1",
-        "title":  "1938 USA vs France - 3 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.988 (Riveted and welded hull plating)"
     },
     {
         "file":  "55c63557_1890-01_20261215_215545_battle.jsonl",
@@ -8804,13 +8783,6 @@
         "title":  "1955 Britain vs Japan - 2 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1011"
-    },
-    {
-        "file":  "f0527bbb_1902-02_20261215_121531_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1902 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.992"
     },
     {
         "file":  "ec1ccb46_1955-03_20261215_133600_battle.jsonl",
@@ -9089,20 +9061,6 @@
         "file":  "b37536ad_1945-05_20261215_124946_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1945 Germany vs Sweden vs Britain - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1005"
-    },
-    {
-        "file":  "b37536ad_1945-04_20261215_122208_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1945 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1005"
-    },
-    {
-        "file":  "b37536ad_1945-04_20261215_121544_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1945 Germany vs Britain - 2 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1005"
     },
