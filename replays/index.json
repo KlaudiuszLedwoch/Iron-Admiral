@@ -9058,13 +9058,6 @@
         "ver":  "1.2.78-beta.1008"
     },
     {
-        "file":  "1820a549_1891-07_20261215_052416_battle.jsonl",
-        "who":  "Anonymous tester 1820a5",
-        "title":  "1891 Japan vs China - 2 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "b37536ad_1945-05_20261215_124946_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1945 Germany vs Sweden vs Britain - 1 sunk",
@@ -9086,25 +9079,11 @@
         "ver":  "1.2.78-beta.1005"
     },
     {
-        "file":  "29df5be8_1925-12_20261215_050517_battle.jsonl",
-        "who":  "Anonymous tester 29df5b",
-        "title":  "1925 Denmark vs Spain - 5 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1007"
-    },
-    {
         "file":  "b37536ad_1945-03_20261215_112422_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1945 Britain vs Germany - 11 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1005"
-    },
-    {
-        "file":  "29df5be8_1925-03_20261215_042815_battle.jsonl",
-        "who":  "Anonymous tester 29df5b",
-        "title":  "1925 Germany vs Denmark - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1007"
     },
     {
         "file":  "44ac4b9e_1910-07_20261215_171107_battle.jsonl",
@@ -9254,27 +9233,6 @@
         "ver":  "1.2.78-beta.1000"
     },
     {
-        "file":  "7ca66714_1905-02_20261215_051825_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1905 Russia vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1000"
-    },
-    {
-        "file":  "7ca66714_1904-12_20261215_044952_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1904 Russia vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1000"
-    },
-    {
-        "file":  "7ca66714_1904-12_20261215_042900_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1904 Russia vs Ottoman Empire - 6 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1000"
-    },
-    {
         "file":  "8f18c77c_1902-06_20261215_103640_battle.jsonl",
         "who":  "Anonymous tester 8f18c7",
         "title":  "1902 USA vs Japan - 3 sunk",
@@ -9308,12 +9266,5 @@
         "title":  "1902 Japan vs USA - 8 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.997"
-    },
-    {
-        "file":  "b7976e6b_1926-04_20261215_050905_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1926 Russia vs Netherlands - 24 sunk",
-        "date":  "2026-12-14",
-        "ver":  "1.2.78-beta.996"
     }
 ]
