@@ -1,0 +1,243 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia]","type":"bb","nation":"russia","player":true,"tons":16500},{"id":1,"name":"TB Jiujiang (Jiujiang) [china]","type":"tb","nation":"china","player":false,"tons":418},{"id":2,"name":"TB Tangjiayuanzi (Jiujiang) [china]","type":"tb","nation":"china","player":false,"tons":418},{"id":3,"name":"TB Karamay (Jiujiang) [china]","type":"tb","nation":"china","player":false,"tons":418},{"id":4,"name":"TB Hegang (Hegang) [china]","type":"tb","nation":"china","player":false,"tons":296},{"id":5,"name":"TB Ürümqi (Hegang) [china]","type":"tb","nation":"china","player":false,"tons":296},{"id":6,"name":"TB Jintonglu (Jintonglu) [china]","type":"tb","nation":"china","player":false,"tons":410}]}
+{"t":0.0,"s":[[0,0,0,300,0.0,0,"a"],[1,-42,4000,270,0.0,0,"a"],[2,910,4011,267,0.0,0,"a"],[3,-996,3046,270,0.0,0,"a"],[4,-528,3046,269,0.0,0,"a"],[5,-66,3058,273,0.0,0,"a"],[6,434,4000,269,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"charge","msg":"TB Jiujiang (Jiujiang) [china]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"TB Jiujiang (Jiujiang) [china] (tb): massed torpedo attack - charges BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] from 4000 m (torpedoes 1006 m, by day - the target is closing on the flotillas); alone it wou"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"TB Jiujiang (Jiujiang) [china]: speed check at the charge - SpeedMax(fff) 12.5, (ttt) 33.9, (tff) 33.9, (ftf) 12.5, (fft) 12.5, moving 32.0; target 10.7"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"TB Jiujiang (Jiujiang) [china] (tb) charges BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] (bb) at 4000 m, torpedo range 1006 m, massed attack"}
+{"t":0.0,"ev":"ai","k":"target","msg":"TB Jiujiang (Jiujiang) [china]: sector starboard bow of BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] (division 1 on this target)"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"TB Karamay (Jiujiang) [china]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"TB Karamay (Jiujiang) [china] (tb): massed torpedo attack - charges BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] from 3205 m (torpedoes 1006 m, by day - the target is closing on the flotillas); alone it woul"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"TB Karamay (Jiujiang) [china]: speed check at the charge - SpeedMax(fff) 12.5, (ttt) 33.9, (tff) 33.9, (ftf) 12.5, (fft) 12.5, moving 10.0; target 10.7"}
+{"t":0.0,"ev":"ai","k":"charge","msg":"TB Karamay (Jiujiang) [china] (tb) charges BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] (bb) at 3205 m, torpedo range 1006 m, massed attack"}
+{"t":0.0,"ev":"ai","k":"target","msg":"TB Karamay (Jiujiang) [china]: sector port bow of BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] (division 2 on this target)"}
+{"t":1.8,"ev":"ai","k":"target","msg":"[SideCheck] TB Jintonglu (Jintonglu) [china] enemies (127 mm): the game's own target BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] is on her port - OPPOSITE (so far 5 match, 7 opposite)"}
+{"t":1.9,"ev":"ai","k":"target","msg":"[SideCheck] TB Tangjiayuanzi (Jiujiang) [china] enemies (102 mm): the game's own target BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] is on her port - OPPOSITE (so far 5 match, 8 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] TB Karamay (Jiujiang) [china] enemies (102 mm): the game's own target BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] is on her port - OPPOSITE (so far 5 match, 9 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] TB Hegang (Hegang) [china] enemies (102 mm): the game's own target BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] is on her port - OPPOSITE (so far 5 match, 10 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemies (229 mm): the game's own target TB Ürümqi (Hegang) [china] is on her starboard - matches (so far 6 match, 10 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemies (102 mm): the game's own target TB Ürümqi (Hegang) [china] is on her starboard - matches (so far 7 match, 10 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemies (102 mm): the game's own target TB Ürümqi (Hegang) [china] is on her starboard - matches (so far 8 match, 10 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] secondary guns (102 mm): target TB Ürümqi (Hegang) [china] (tb, dmg 0.00) instead of TB Hegang (Hegang) [china] [1 changes]"}
+{"t":2.0,"ev":"ai","k":"target","msg":"BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] secondary guns (102 mm): target TB Ürümqi (Hegang) [china] (tb, dmg 0.00) instead of TB Hegang (Hegang) [china] [2 changes]"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] TB Jiujiang (Jiujiang) [china] enemies (102 mm): the game's own target BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] is on her port - OPPOSITE (so far 8 match, 11 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] TB Ürümqi (Hegang) [china] enemies (102 mm): the game's own target BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] is on her port - OPPOSITE (so far 8 match, 12 opposite)"}
+{"t":5.0,"s":[[0,-40,23,300,5.8,0,"a"],[1,-202,3998,268,19.6,0,"a"],[2,752,4003,268,19.4,0,"a"],[3,-1126,3044,268,19.6,0,"a"],[4,-630,3044,269,15.6,0,"a"],[5,-148,3062,272,12.5,0,"a"],[6,322,3998,270,15.7,0,"a"]]}
+{"t":10.0,"ev":"ai","k":"smoke","msg":"TB Jiujiang (Jiujiang) [china]: 1 ship(s) lay a smoke screen"}
+{"t":10.0,"ev":"ai","k":"target","msg":"TB Jiujiang (Jiujiang) [china]: torpedo run-in to the nearest launch point (0.7 km from BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia]), own speed 11.1 vs target 9.4, 235 s to the launch point"}
+{"t":10.0,"ev":"ai","k":"smoke","msg":"TB Karamay (Jiujiang) [china]: 1 ship(s) lay a smoke screen"}
+{"t":10.0,"ev":"ai","k":"target","msg":"TB Karamay (Jiujiang) [china]: torpedo run-in to a bow launch station (0.7 km from BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia]), own speed 11.1 vs target 9.4, 150 s to the launch point"}
+{"t":10.0,"s":[[0,-82,47,300,5.9,0,"a"],[1,-359,3988,263,18.8,0,"a"],[2,597,3998,269,18.6,0,"a"],[3,-1283,3034,263,18.8,0,"a"],[4,-755,3042,269,15.0,0,"a"],[5,-249,3064,270,12.0,0,"a"],[6,196,3998,269,15.1,0,"a"]]}
+{"t":15.0,"s":[[0,-133,75,298,7.7,0,"a"],[1,-511,3961,257,19.0,0,"a"],[2,444,3998,270,18.7,0,"a"],[3,-1434,3005,255,18.9,0,"a"],[4,-878,3039,268,15.1,0,"a"],[5,-347,3060,266,12.1,0,"a"],[6,72,3995,268,15.2,0,"a"]]}
+{"t":20.0,"s":[[0,-189,104,295,7.9,0,"a"],[1,-656,3919,251,18.5,0,"a"],[2,295,3997,270,18.3,0,"a"],[3,-1577,2958,249,18.4,0,"a"],[4,-998,3031,264,14.8,0,"a"],[5,-443,3051,263,11.8,0,"a"],[6,-48,3989,266,14.8,0,"a"]]}
+{"t":25.1,"s":[[0,-249,130,292,8.0,0,"a"],[1,-797,3866,247,18.4,0,"a"],[2,146,3996,269,18.2,0,"a"],[3,-1713,2895,242,18.4,0,"a"],[4,-1117,3014,260,14.7,0,"a"],[5,-538,3038,261,11.7,0,"a"],[6,-169,3980,264,14.8,0,"a"]]}
+{"t":30.0,"ev":"ai","k":"charge","msg":"TB Jiujiang (Jiujiang) [china]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":30.0,"ev":"ai","k":"charge","msg":"TB Karamay (Jiujiang) [china]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":30.1,"s":[[0,-311,152,287,8.2,0,"a"],[1,-933,3801,242,18.5,0,"a"],[2,-2,3990,267,18.2,0,"a"],[3,-1840,2818,236,18.4,0,"a"],[4,-1234,2989,256,14.7,0,"a"],[5,-632,3021,260,11.8,0,"a"],[6,-288,3963,260,14.8,0,"a"]]}
+{"t":35.1,"s":[[0,-376,169,283,7.9,0,"a"],[1,-1062,3728,238,17.3,0,"a"],[2,-148,3979,265,17.0,0,"a"],[3,-1959,2730,231,17.2,0,"a"],[4,-1347,2956,251,13.8,0,"a"],[5,-725,3004,259,10.9,0,"a"],[6,-404,3941,258,13.8,0,"a"]]}
+{"t":38.5,"ev":"ai","k":"target","msg":"player order: BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] all guns fire at TB Hegang (Hegang) [china] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":40.1,"s":[[0,-442,181,279,8.2,0,"a"],[1,-1183,3647,235,17.5,0,"a"],[2,-290,3961,260,17.3,0,"a"],[3,-2068,2634,227,17.5,0,"a"],[4,-1456,2914,247,14.0,0,"a"],[5,-814,2987,259,10.8,0,"a"],[6,-517,3912,253,14.0,0,"a"]]}
+{"t":45.1,"s":[[0,-510,190,275,8.4,0,"a"],[1,-1297,3561,231,17.4,0,"a"],[2,-429,3934,258,17.2,0,"a"],[3,-2168,2532,223,17.3,0,"a"],[4,-1559,2866,243,13.9,0,"a"],[5,-901,2971,260,10.7,0,"a"],[6,-625,3874,250,13.9,0,"a"]]}
+{"t":50.2,"s":[[0,-578,194,271,8.4,0,"a"],[1,-1405,3469,228,17.4,0,"a"],[2,-564,3899,253,17.2,0,"a"],[3,-2260,2426,219,17.3,0,"a"],[4,-1657,2810,239,13.9,0,"a"],[5,-985,2957,261,10.5,0,"a"],[6,-730,3830,245,13.9,0,"a"]]}
+{"t":55.2,"s":[[0,-645,193,268,8.2,0,"a"],[1,-1507,3374,226,16.9,0,"a"],[2,-693,3853,247,16.7,0,"a"],[3,-2342,2315,214,16.9,0,"a"],[4,-1750,2750,235,13.5,0,"a"],[5,-1067,2945,261,10.1,0,"a"],[6,-829,3779,241,13.6,0,"a"]]}
+{"t":60.1,"ev":"ai","k":"charge","msg":"TB Jiujiang (Jiujiang) [china]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":60.1,"ev":"ai","k":"charge","msg":"TB Karamay (Jiujiang) [china]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":60.1,"ev":"ai","k":"smoke","msg":"TB Karamay (Jiujiang) [china]: hit during the approach to BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] at 2638 m (division damage 0.00 -> 0.03) - smoke"}
+{"t":60.2,"s":[[0,-712,189,264,8.1,0,"a"],[1,-1604,3277,224,16.6,0,"a"],[2,-815,3793,241,16.4,0,"a"],[3,-2415,2199,211,16.6,0,"a"],[4,-1837,2684,231,13.3,0,"a"],[5,-1148,2932,261,9.8,0,"a"],[6,-923,3723,238,13.3,0,"a"]]}
+{"t":65.3,"s":[[0,-777,180,261,7.8,0,"a"],[1,-1695,3177,221,16.1,0,"a"],[2,-923,3726,235,14.3,0,"a"],[3,-2480,2081,207,16.0,0,"a"],[4,-1920,2615,228,12.8,0,"a"],[5,-1226,2918,259,9.4,0,"a"],[6,-1019,3661,236,14.4,0,"a"]]}
+{"t":70.1,"ev":"ai","k":"target","msg":"TB Jiujiang (Jiujiang) [china]: torpedo run-in to a bow launch station (0.7 km from BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia]), own speed 21.7 vs target 12.9, 132 s to the launch point"}
+{"t":70.1,"ev":"ai","k":"target","msg":"TB Karamay (Jiujiang) [china]: torpedo run-in to a bow launch station (0.7 km from BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia]), own speed 21.7 vs target 12.9, 66 s to the launch point"}
+{"t":70.3,"s":[[0,-841,169,258,7.9,0,"a"],[1,-1781,3075,219,16.1,0,"a"],[2,-1023,3651,232,15.7,0,"a"],[3,-2536,1961,204,16.0,0,"a"],[4,-1996,2542,225,12.8,0,"a"],[5,-1302,2902,257,9.4,0,"a"],[6,-1111,3597,234,13.0,0,"a"]]}
+{"t":75.3,"s":[[0,-904,154,255,7.9,0,"a"],[1,-1860,2972,217,15.8,0,"a"],[2,-1124,3572,233,15.5,0,"a"],[3,-2586,1842,201,15.7,0,"a"],[4,-2067,2466,222,12.6,0,"a"],[5,-1374,2883,253,9.0,0,"a"],[6,-1194,3534,232,12.6,0,"a"]]}
+{"t":80.3,"s":[[0,-967,136,253,7.9,0,"a"],[1,-1934,2868,214,15.5,0,"a"],[2,-1225,3497,234,15.2,0,"a"],[3,-2630,1722,199,15.4,0,"a"],[4,-2132,2388,217,12.3,0,"a"],[5,-1442,2860,250,8.7,0,"a"],[6,-1274,3470,231,12.5,0,"a"]]}
+{"t":82.1,"ev":"ai","k":"target","msg":"player order: BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] all guns fire at TB Karamay (Jiujiang) [china] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":85.3,"s":[[0,-1029,115,250,8.3,0,"a"],[1,-2005,2762,213,15.9,0,"a"],[2,-1325,3422,233,15.7,0,"a"],[3,-2670,1603,197,15.9,0,"a"],[4,-2188,2304,209,12.7,0,"a"],[5,-1508,2833,246,8.9,0,"a"],[6,-1356,3409,234,12.8,0,"a"]]}
+{"t":90.2,"ev":"ai","k":"charge","msg":"TB Jiujiang (Jiujiang) [china]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":90.2,"ev":"ai","k":"charge","msg":"TB Karamay (Jiujiang) [china]: group losses 0% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":90.4,"s":[[0,-1092,90,248,8.2,0,"a"],[1,-2071,2655,211,15.1,0,"a"],[2,-1425,3349,235,14.9,0,"a"],[3,-2705,1482,196,15.0,0,"a"],[4,-2228,2214,197,11.9,0,"a"],[5,-1571,2802,242,8.4,0,"a"],[6,-1438,3350,233,12.1,0,"a"]]}
+{"t":95.4,"s":[[0,-1156,63,246,8.3,0,"a"],[1,-2133,2549,209,14.7,0,"a"],[2,-1522,3277,236,14.5,0,"a"],[3,-2736,1364,194,14.6,0,"a"],[4,-2246,2120,184,11.3,0,"a"],[5,-1629,2769,239,7.9,0,"a"],[6,-1518,3292,233,11.8,0,"a"]]}
+{"t":98.4,"ev":"ai","k":"target","msg":"player order: BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] - TB Karamay (Jiujiang) [china] is out of the fight, the mod picks targets again"}
+{"t":98.4,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemies (229 mm): the game's own target TB Hegang (Hegang) [china] is on her starboard - matches (so far 9 match, 12 opposite)"}
+{"t":98.4,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemies (102 mm): the game's own target TB Hegang (Hegang) [china] is on her starboard - matches (so far 10 match, 12 opposite)"}
+{"t":98.4,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemies (102 mm): the game's own target TB Hegang (Hegang) [china] is on her starboard - matches (so far 11 match, 12 opposite)"}
+{"t":100.3,"ev":"ai","k":"target","msg":"player order: BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] all guns fire at TB Hegang (Hegang) [china] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":100.4,"ev":"sunk","id":3}
+{"t":100.4,"ev":"withdraw","id":4}
+{"t":100.4,"ev":"withdraw","id":5}
+{"t":100.4,"s":[[0,-1219,33,243,8.4,0,"a"],[1,-2189,2444,208,14.3,0,"a"],[2,-1618,3210,235,14.1,0,"a"],[3,-2764,1254,193,14.0,0,"x"],[4,-2242,2030,170,10.8,0,"r"],[5,-1682,2734,235,7.6,0,"r"],[6,-1596,3237,236,11.5,0,"a"]]}
+{"t":105.4,"s":[[0,-1282,0,242,8.8,0,"a"],[1,-2244,2338,208,14.7,0,"a"],[2,-1714,3144,237,14.4,0,"a"],[3,-2790,1143,193,13.8,0,"x"],[4,-2219,1945,157,11.0,0,"r"],[5,-1734,2698,231,7.8,0,"r"],[6,-1676,3182,235,12.0,0,"a"]]}
+{"t":110.5,"s":[[0,-1344,-35,240,8.8,0,"a"],[1,-2298,2234,207,14.2,0,"a"],[2,-1811,3081,239,14.1,0,"a"],[3,-2813,1046,193,12.2,0,"x"],[4,-2178,1868,144,10.5,0,"r"],[5,-1781,2659,229,7.4,0,"r"],[6,-1755,3128,234,11.7,0,"a"]]}
+{"t":115.5,"s":[[0,-1407,-71,240,8.7,0,"a"],[1,-2349,2132,206,13.7,0,"a"],[2,-1907,3020,238,13.4,0,"a"],[3,-2832,969,194,9.6,0,"x"],[4,-2123,1806,131,9.8,0,"r"],[5,-1824,2619,227,6.9,0,"r"],[6,-1836,3074,238,11.7,0,"a"]]}
+{"t":119.0,"ev":"ai","k":"target","msg":"player order: BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] all guns fire at TB Jiujiang (Jiujiang) [china] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":120.3,"ev":"ai","k":"charge","msg":"TB Jiujiang (Jiujiang) [china]: group losses 17% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":120.3,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 17% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":120.5,"s":[[0,-1469,-107,240,9.0,0,"a"],[1,-2397,2031,205,13.9,0,"a"],[2,-2000,2964,240,13.7,0,"a"],[3,-2849,899,194,8.8,0,"x"],[4,-2058,1760,118,9.9,0,"r"],[5,-1865,2581,226,6.9,0,"r"],[6,-1920,3026,241,12.1,0,"a"]]}
+{"t":125.6,"s":[[0,-1532,-143,240,8.8,0,"a"],[1,-2443,1930,204,13.5,0,"a"],[2,-2096,2913,245,13.2,0,"a"],[3,-2861,846,194,6.6,0,"x"],[4,-1986,1729,105,9.4,0,"r"],[5,-1904,2543,226,6.6,0,"r"],[6,-2003,2978,239,11.7,0,"a"]]}
+{"t":130.3,"ev":"ai","k":"target","msg":"TB Jiujiang (Jiujiang) [china]: torpedo run-in to the nearest launch point (0.7 km from BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia]), own speed 16.7 vs target 14.2, 185 s to the launch point"}
+{"t":130.6,"s":[[0,-1595,-179,240,8.8,0,"a"],[1,-2487,1828,203,13.4,0,"a"],[2,-2193,2869,247,12.8,0,"a"],[3,-2868,820,194,3.3,0,"x"],[4,-1912,1717,92,8.9,0,"r"],[5,-1943,2507,227,6.3,0,"r"],[6,-2086,2929,240,11.6,0,"a"]]}
+{"t":135.6,"s":[[0,-1657,-216,238,8.8,0,"a"],[1,-2529,1726,202,13.4,0,"a"],[2,-2288,2829,247,12.4,0,"a"],[3,-2871,804,194,2.0,0,"x"],[4,-1842,1721,79,8.4,0,"r"],[5,-1979,2473,228,5.9,0,"r"],[6,-2169,2885,244,11.4,0,"a"]]}
+{"t":140.6,"s":[[0,-1718,-255,237,9.1,0,"a"],[1,-2569,1623,201,13.8,0,"a"],[2,-2382,2790,247,12.6,0,"a"],[3,-2873,797,194,0.8,0,"x"],[4,-1776,1741,66,8.5,0,"r"],[5,-2016,2442,230,6.0,0,"r"],[6,-2255,2847,248,11.7,0,"a"]]}
+{"t":145.6,"s":[[0,-1780,-296,236,8.7,0,"a"],[1,-2609,1520,202,12.8,0,"a"],[2,-2475,2753,249,11.7,0,"a"],[3,-2874,793,194,0.5,0,"x"],[4,-1718,1773,54,7.8,0,"r"],[5,-2053,2413,232,5.5,0,"r"],[6,-2344,2813,248,11.1,0,"a"]]}
+{"t":150.4,"ev":"ai","k":"charge","msg":"TB Jintonglu (Jintonglu) [china]: group losses 17% since the charge began - launch at 0.8 km (75% of 1.0 km)"}
+{"t":150.4,"ev":"ai","k":"smoke","msg":"TB Jintonglu (Jintonglu) [china]: hit during the approach to BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] at 3171 m (division damage 0.00 -> 0.02) - smoke"}
+{"t":150.4,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 17% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":150.7,"s":[[0,-1842,-339,235,9.2,0,"a"],[1,-2648,1421,201,12.8,0,"a"],[2,-2568,2721,252,11.8,0,"a"],[3,-2874,792,195,0.2,0,"x"],[4,-1670,1815,42,7.5,0,"r"],[5,-2088,2387,235,5.3,0,"r"],[6,-2429,2777,247,11.1,0,"a"]]}
+{"t":155.7,"s":[[0,-1904,-384,234,9.5,0,"a"],[1,-2687,1327,202,12.6,0,"a"],[2,-2657,2691,252,11.7,0,"a"],[3,-2874,792,195,0.1,0,"x"],[4,-1635,1862,31,7.2,0,"r"],[5,-2123,2365,237,5.0,0,"r"],[6,-2511,2741,246,11.2,0,"a"]]}
+{"t":158.9,"ev":"ai","k":"target","msg":"player order: BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] all guns fire at TB Tangjiayuanzi (Jiujiang) [china] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":160.7,"s":[[0,-1965,-430,233,9.2,0,"a"],[1,-2733,1238,207,12.0,0,"a"],[2,-2746,2663,252,11.1,0,"a"],[3,-2874,791,195,0.0,0,"x"],[4,-1611,1913,20,6.8,0,"r"],[5,-2157,2345,241,4.7,0,"r"],[6,-2595,2700,241,11.3,0,"a"]]}
+{"t":165.8,"s":[[0,-2027,-477,232,9.2,0,"a"],[1,-2791,1157,215,11.6,0,"a"],[2,-2833,2632,249,10.9,0,"a"],[3,-2874,791,195,0.0,0,"x"],[4,-1596,1967,9,6.5,0,"r"],[5,-2191,2328,246,4.4,0,"r"],[6,-2676,2649,234,11.2,0,"a"]]}
+{"t":170.8,"s":[[0,-2087,-524,231,9.4,0,"a"],[1,-2854,1093,226,11.0,0,"a"],[2,-2916,2596,243,11.1,0,"a"],[3,-2874,791,195,0.0,0,"x"],[4,-1593,2018,359,6.1,0,"r"],[5,-2222,2317,255,3.8,0,"r"],[6,-2749,2592,230,11.6,0,"a"]]}
+{"t":175.8,"s":[[0,-2146,-573,230,9.2,0,"a"],[1,-2926,1051,238,9.7,0,"a"],[2,-2992,2550,235,10.8,0,"a"],[3,-2874,791,195,0.0,0,"x"],[4,-1598,2065,349,5.7,0,"r"],[5,-2249,2313,265,3.2,0,"r"],[6,-2819,2528,226,11.4,0,"a"]]}
+{"t":180.5,"ev":"ai","k":"smoke","msg":"TB Jiujiang (Jiujiang) [china]: 1 ship(s) lay a smoke screen"}
+{"t":180.5,"ev":"ai","k":"withdraw","msg":"TB Jintonglu (Jintonglu) [china]: badly damaged ship(s) TB Jiujiang (Jiujiang) [china] 4% leave the division and withdraw"}
+{"t":180.5,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 33% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":180.5,"ev":"ai","k":"charge","msg":"TB Jiujiang (Jiujiang) [china]: damaged beyond the charge limit - escapes on its own bearing (-20 deg off straight away) under smoke"}
+{"t":180.5,"ev":"ai","k":"smoke","msg":"TB Jiujiang (Jiujiang) [china]: too damaged - escaping under smoke"}
+{"t":180.8,"s":[[0,-2203,-622,228,9.1,0,"a"],[1,-2996,1021,249,9.0,0,"a"],[2,-3062,2494,228,10.7,0,"a"],[3,-2874,791,195,0.0,0,"x"],[4,-1610,2109,340,5.5,0,"r"],[5,-2273,2314,278,2.9,0,"r"],[6,-2885,2460,223,11.4,0,"a"]]}
+{"t":185.8,"s":[[0,-2259,-673,227,9.2,0,"a"],[1,-3065,1006,259,8.0,0,"a"],[2,-3122,2430,219,10.7,0,"a"],[3,-2874,791,194,0.0,0,"x"],[4,-1627,2149,332,5.1,0,"r"],[5,-2295,2319,289,2.7,0,"r"],[6,-2947,2390,220,11.5,0,"a"]]}
+{"t":190.5,"ev":"ai","k":"charge","msg":"TB Jintonglu (Jintonglu) [china]: group losses 33% since the charge began - launch at 0.8 km (80% of 1.0 km)"}
+{"t":190.5,"ev":"ai","k":"target","msg":"TB Jintonglu (Jintonglu) [china]: torpedo run-in to the nearest launch point (0.7 km from BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia]), own speed 17.2 vs target 15.1, 485 s to the launch point"}
+{"t":190.9,"s":[[0,-2314,-725,226,9.2,0,"a"],[1,-3125,1003,265,7.2,0,"a"],[2,-3170,2357,208,10.6,0,"a"],[3,-2874,791,192,0.0,0,"x"],[4,-1648,2182,324,4.6,0,"r"],[5,-2316,2329,298,2.9,0,"r"],[6,-3007,2316,218,11.5,0,"a"]]}
+{"t":195.9,"s":[[0,-2369,-779,225,9.5,0,"a"],[1,-3180,1004,270,6.8,0,"a"],[2,-3202,2277,196,10.8,0,"a"],[3,-2874,791,191,0.0,0,"x"],[4,-1671,2209,317,4.4,0,"r"],[5,-2335,2342,305,2.7,0,"r"],[6,-3063,2238,214,11.9,0,"a"]]}
+{"t":200.9,"s":[[0,-2423,-834,224,9.3,0,"a"],[1,-3232,1010,274,6.0,0,"a"],[2,-3218,2191,185,10.5,0,"a"],[3,-2874,791,188,0.0,0,"x"],[4,-1696,2234,310,4.2,0,"r"],[5,-2355,2359,313,3.1,0,"r"],[6,-3115,2157,212,11.6,0,"a"]]}
+{"t":205.9,"s":[[0,-2477,-890,223,9.6,0,"a"],[1,-3275,1021,279,5.1,0,"a"],[2,-3219,2105,176,10.5,0,"a"],[3,-2874,791,184,0.0,0,"x"],[4,-1720,2255,304,3.8,0,"r"],[5,-2372,2376,319,3.4,0,"r"],[6,-3165,2076,212,11.7,0,"a"]]}
+{"t":210.6,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 33% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":211.0,"ev":"withdraw","id":2}
+{"t":211.0,"ev":"withdraw","id":6}
+{"t":211.0,"s":[[0,-2530,-948,222,9.7,0,"a"],[1,-3308,1033,281,3.9,0,"a"],[2,-3217,2026,181,9.4,0,"r"],[3,-2874,791,179,0.0,0,"x"],[4,-1742,2270,299,3.2,0,"r"],[5,-2388,2398,325,3.4,0,"r"],[6,-3205,1987,202,12.2,0,"r"]]}
+{"t":216.0,"ev":"sunk","id":6}
+{"t":216.0,"s":[[0,-2583,-1007,221,9.8,0,"a"],[1,-3335,1041,282,3.4,0,"a"],[2,-3232,1947,191,10.2,0,"r"],[3,-2874,791,173,0.0,0,"x"],[4,-1763,2280,295,2.7,0,"r"],[5,-2402,2420,330,3.4,0,"r"],[6,-3235,1907,201,10.5,0,"x"]]}
+{"t":220.6,"ev":"ai","k":"charge","msg":"TB Tangjiayuanzi (Jiujiang) [china]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":221.0,"s":[[0,-2634,-1066,221,9.6,0,"a"],[1,-3359,1048,280,2.6,0,"a"],[2,-3254,1867,194,10.1,0,"r"],[3,-2874,791,167,0.0,0,"x"],[4,-1781,2289,291,2.5,0,"r"],[5,-2415,2445,335,3.5,0,"r"],[6,-3265,1828,201,10.3,0,"x"]]}
+{"t":221.8,"ev":"ai","k":"target","msg":"player order: BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] all guns fire at TB Tangjiayuanzi (Jiujiang) [china] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":226.0,"s":[[0,-2686,-1127,220,9.9,0,"a"],[1,-3373,1058,275,1.8,0,"a"],[2,-3279,1787,194,10.3,0,"r"],[3,-2874,791,162,0.0,0,"x"],[4,-1800,2297,287,2.4,0,"r"],[5,-2426,2472,339,3.6,0,"r"],[6,-3292,1760,201,9.0,0,"x"]]}
+{"t":231.0,"s":[[0,-2737,-1188,220,9.4,0,"a"],[1,-3377,1069,267,1.3,0,"a"],[2,-3303,1708,191,9.7,0,"r"],[3,-2874,791,162,0.0,0,"x"],[4,-1815,2302,287,1.8,0,"r"],[5,-2435,2500,343,3.4,0,"r"],[6,-3315,1702,201,7.6,0,"x"]]}
+{"t":236.1,"s":[[0,-2788,-1249,220,9.7,0,"a"],[1,-3384,1071,261,0.9,0,"a"],[2,-3319,1627,185,10.0,0,"r"],[3,-2874,791,162,0.0,0,"x"],[4,-1826,2307,288,1.5,0,"r"],[5,-2443,2528,346,3.6,0,"r"],[6,-3331,1658,201,5.6,0,"x"]]}
+{"t":240.6,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":241.1,"s":[[0,-2839,-1309,222,9.7,0,"a"],[1,-3382,1077,257,1.4,0,"a"],[2,-3327,1545,178,10.1,0,"r"],[3,-2874,791,162,0.0,0,"x"],[4,-1838,2311,290,1.5,0,"r"],[5,-2449,2558,349,3.7,0,"r"],[6,-3349,1613,201,5.9,0,"x"]]}
+{"t":246.1,"s":[[0,-2892,-1366,224,9.4,0,"a"],[1,-3367,1098,256,3.7,0,"a"],[2,-3325,1464,174,9.9,0,"r"],[3,-2874,791,162,0.0,0,"x"],[4,-1847,2314,292,0.9,0,"r"],[5,-2454,2585,350,3.3,0,"r"],[6,-3362,1579,201,4.5,0,"x"]]}
+{"t":250.7,"ev":"ai","k":"charge","msg":"TB Tangjiayuanzi (Jiujiang) [china]: group losses 50% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":251.1,"s":[[0,-2946,-1420,226,9.3,0,"a"],[1,-3350,1122,254,3.5,0,"a"],[2,-3316,1384,173,9.8,0,"r"],[3,-2874,791,162,0.0,0,"x"],[4,-1853,2324,294,1.7,0,"r"],[5,-2457,2615,353,3.7,0,"r"],[6,-3372,1555,201,3.2,0,"x"]]}
+{"t":256.1,"s":[[0,-3002,-1471,228,9.0,0,"a"],[1,-3348,1128,253,0.4,0,"a"],[2,-3306,1305,172,9.5,0,"r"],[3,-2874,791,162,0.0,0,"x"],[4,-1859,2333,296,1.1,0,"r"],[5,-2458,2645,354,3.6,0,"r"],[6,-3375,1546,202,1.1,0,"x"]]}
+{"t":261.1,"s":[[0,-3058,-1521,230,9.2,0,"a"],[1,-3343,1136,252,1.9,0,"a"],[2,-3294,1227,170,9.7,0,"r"],[3,-2874,791,162,0.0,0,"x"],[4,-1866,2335,297,0.9,0,"r"],[5,-2460,2674,356,3.7,0,"r"],[6,-3376,1543,202,0.3,0,"x"]]}
+{"t":266.2,"ev":"sunk","id":1}
+{"t":266.2,"s":[[0,-3115,-1568,231,9.0,0,"a"],[1,-3342,1141,251,0.2,0,"x"],[2,-3277,1151,166,9.2,0,"r"],[3,-2874,791,162,0.0,0,"x"],[4,-1869,2339,299,0.8,0,"r"],[5,-2461,2704,358,3.6,0,"r"],[6,-3376,1542,202,0.1,0,"x"]]}
+{"t":270.7,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for china: enemy combat tonnage 16500 t vs own 1010 t, 3 torpedo craft vs 1 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":270.7,"ev":"ai","k":"scatter","msg":"china: lost 55% of its force without an answer - 2 division(s) scatter on separate bearings"}
+{"t":270.7,"ev":"ai","k":"scatter","msg":"TB Tangjiayuanzi (Jiujiang) [china]: scattering - heavy losses without an answer"}
+{"t":270.7,"ev":"ai","k":"scatter","msg":"TB Ürümqi (Hegang) [china]: scattering - heavy losses without an answer"}
+{"t":271.2,"s":[[0,-3174,-1614,233,9.1,0,"a"],[1,-3342,1141,251,0.0,0,"x"],[2,-3255,1080,159,9.0,0,"a"],[3,-2874,791,162,0.0,0,"x"],[4,-1872,2346,300,1.0,0,"a"],[5,-2462,2733,360,3.6,0,"a"],[6,-3376,1542,202,0.1,0,"x"]]}
+{"t":276.2,"s":[[0,-3235,-1659,234,8.9,0,"a"],[1,-3342,1141,251,0.0,0,"x"],[2,-3225,1013,153,8.7,0,"a"],[3,-2874,791,162,0.0,0,"x"],[4,-1877,2350,302,0.7,0,"a"],[5,-2462,2764,1,3.5,0,"a"],[6,-3377,1542,202,0.0,0,"x"]]}
+{"t":280.7,"ev":"ai","k":"charge","msg":"TB Tangjiayuanzi (Jiujiang) [china]: group losses 67% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":280.7,"ev":"ai","k":"charge","msg":"TB Tangjiayuanzi (Jiujiang) [china]: charge on BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] not started - 2658 m beyond start distance 3204 m at 3.0 vs 8.8 (under half its speed) - fighting with guns"}
+{"t":280.7,"ev":"ai","k":"scatter","msg":"TB Hegang (Hegang) [china]: scattering - heavy losses without an answer"}
+{"t":281.2,"s":[[0,-3297,-1703,236,9.6,0,"a"],[1,-3342,1141,251,0.0,0,"x"],[2,-3190,952,150,8.6,0,"a"],[3,-2874,791,162,0.0,0,"x"],[4,-1882,2354,303,0.8,0,"a"],[5,-2462,2793,357,3.5,0,"a"],[6,-3377,1542,203,0.0,0,"x"]]}
+{"t":286.3,"s":[[0,-3361,-1745,237,8.9,0,"a"],[1,-3342,1141,251,0.0,0,"x"],[2,-3157,896,148,7.2,0,"a"],[3,-2874,791,162,0.0,0,"x"],[4,-1886,2358,303,0.7,0,"a"],[5,-2464,2819,350,3.0,0,"a"],[6,-3377,1542,203,0.0,0,"x"]]}
+{"t":290.7,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 67% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":290.7,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: speed check at the charge - SpeedMax(fff) 4.4, (ttt) 23.5, (tff) 6.0, (ftf) 4.4, (fft) 10.3, moving 5.1; target 8.8"}
+{"t":290.7,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china] (tb) charges BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] (bb) at 4718 m, torpedo range 1006 m, start distance 3204 m"}
+{"t":290.8,"ev":"ai","k":"smoke","msg":"TB Hegang (Hegang) [china]: 1 ship(s) lay a smoke screen"}
+{"t":290.8,"ev":"ai","k":"charge","msg":"TB Hegang (Hegang) [china]: damaged beyond the charge limit - escapes on its own bearing (0 deg off straight away) under smoke"}
+{"t":290.8,"ev":"ai","k":"smoke","msg":"TB Hegang (Hegang) [china]: too damaged - escaping under smoke"}
+{"t":291.3,"s":[[0,-3426,-1786,238,9.2,0,"a"],[1,-3342,1141,251,0.0,0,"x"],[2,-3125,848,147,6.8,0,"a"],[3,-2874,791,162,0.0,0,"x"],[4,-1890,2363,301,0.7,0,"a"],[5,-2470,2844,342,3.1,0,"a"],[6,-3377,1542,204,0.0,0,"x"]]}
+{"t":296.4,"s":[[0,-3491,-1825,241,9.6,0,"a"],[1,-3342,1141,250,0.0,0,"x"],[2,-3095,802,146,6.9,0,"a"],[3,-2874,791,162,0.0,0,"x"],[4,-1895,2366,300,0.7,0,"a"],[5,-2479,2868,337,3.4,0,"a"],[6,-3377,1542,204,0.0,0,"x"]]}
+{"t":300.7,"ev":"ai","k":"charge","msg":"TB Tangjiayuanzi (Jiujiang) [china]: damaged beyond the charge limit - escapes on its own bearing (+40 deg off straight away) under smoke"}
+{"t":300.7,"ev":"ai","k":"smoke","msg":"TB Tangjiayuanzi (Jiujiang) [china]: too damaged - escaping under smoke"}
+{"t":301.4,"ev":"withdraw","id":5}
+{"t":301.4,"s":[[0,-3557,-1860,244,9.2,0,"a"],[1,-3342,1141,250,0.0,0,"x"],[2,-3066,760,146,6.1,0,"a"],[3,-2874,791,162,0.0,0,"x"],[4,-1899,2370,299,0.7,0,"a"],[5,-2491,2891,329,3.1,0,"r"],[6,-3377,1542,205,0.0,0,"x"]]}
+{"t":306.4,"ev":"sunk","id":2}
+{"t":306.4,"s":[[0,-3624,-1891,246,9.1,0,"a"],[1,-3342,1141,249,0.0,0,"x"],[2,-3043,725,146,4.9,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1904,2374,297,0.8,0,"a"],[5,-2505,2912,325,3.4,0,"r"],[6,-3377,1542,205,0.0,0,"x"]]}
+{"t":307.2,"ev":"ai","k":"target","msg":"player order: BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] - TB Tangjiayuanzi (Jiujiang) [china] is out of the fight, the mod picks targets again"}
+{"t":307.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemies (229 mm): the game's own target TB Hegang (Hegang) [china] is on her starboard - matches (so far 12 match, 12 opposite)"}
+{"t":307.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemies (102 mm): the game's own target TB Hegang (Hegang) [china] is on her starboard - matches (so far 13 match, 12 opposite)"}
+{"t":307.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemies (102 mm): the game's own target TB Hegang (Hegang) [china] is on her starboard - matches (so far 14 match, 12 opposite)"}
+{"t":310.7,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: charge on BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] not feasible (4986 m, start distance 3204 m, speed 4.4 vs 8.8) - fighting with guns"}
+{"t":310.7,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: charge not feasible - guns"}
+{"t":311.5,"s":[[0,-3690,-1919,249,8.9,0,"a"],[1,-3342,1141,248,0.0,0,"x"],[2,-3024,697,146,4.2,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1908,2378,296,0.7,0,"a"],[5,-2522,2937,325,3.7,0,"a"],[6,-3377,1542,206,0.0,0,"x"]]}
+{"t":316.5,"s":[[0,-3757,-1943,251,8.6,0,"a"],[1,-3342,1141,247,0.0,0,"x"],[2,-3007,673,146,3.5,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1913,2382,294,0.7,0,"a"],[5,-2539,2962,324,3.6,0,"a"],[6,-3377,1542,207,0.0,0,"x"]]}
+{"t":320.8,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 83% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":321.5,"s":[[0,-3825,-1964,254,8.6,0,"a"],[1,-3342,1141,246,0.0,0,"x"],[2,-2994,654,146,2.8,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1917,2386,293,0.8,0,"a"],[5,-2555,2984,319,3.2,0,"a"],[6,-3377,1542,208,0.0,0,"x"]]}
+{"t":326.5,"s":[[0,-3894,-1983,256,8.8,0,"a"],[1,-3342,1141,244,0.0,0,"x"],[2,-2985,641,146,1.9,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1921,2388,292,0.6,0,"a"],[5,-2574,3003,313,3.3,0,"a"],[6,-3377,1542,209,0.0,0,"x"]]}
+{"t":331.5,"s":[[0,-3965,-1999,258,8.7,0,"a"],[1,-3342,1141,242,0.0,0,"x"],[2,-2979,631,146,1.5,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1924,2393,291,0.6,0,"a"],[5,-2595,3021,307,3.3,0,"a"],[6,-3377,1542,210,0.0,0,"x"]]}
+{"t":336.6,"s":[[0,-4037,-2014,260,8.9,0,"a"],[1,-3342,1141,239,0.0,0,"x"],[2,-2976,628,146,0.5,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1926,2396,291,0.5,0,"a"],[5,-2618,3038,302,3.5,0,"a"],[6,-3377,1542,212,0.0,0,"x"]]}
+{"t":341.6,"s":[[0,-4110,-2025,262,9.1,0,"a"],[1,-3342,1141,236,0.0,0,"x"],[2,-2975,626,147,0.3,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1927,2396,290,0.3,0,"a"],[5,-2644,3052,297,3.8,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":346.6,"s":[[0,-4183,-2035,263,9.0,0,"a"],[1,-3342,1141,232,0.0,0,"x"],[2,-2975,626,147,0.1,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1925,2397,290,0.7,0,"a"],[5,-2672,3066,293,3.9,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":350.9,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 83% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":351.6,"s":[[0,-4256,-2043,265,9.2,0,"a"],[1,-3342,1141,226,0.0,0,"x"],[2,-2975,626,148,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1919,2397,290,0.4,0,"a"],[5,-2703,3078,289,4.1,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":356.7,"s":[[0,-4330,-2048,266,9.1,0,"a"],[1,-3342,1141,219,0.0,0,"x"],[2,-2975,625,149,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1917,2397,290,0.1,0,"a"],[5,-2735,3088,285,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":361.7,"s":[[0,-4404,-2052,268,9.4,0,"a"],[1,-3342,1141,209,0.0,0,"x"],[2,-2975,625,150,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1915,2397,289,0.4,0,"a"],[5,-2769,3096,282,4.4,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":366.7,"s":[[0,-4478,-2054,269,9.0,0,"a"],[1,-3342,1141,195,0.0,0,"x"],[2,-2975,625,152,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1913,2398,289,0.1,0,"a"],[5,-2804,3104,279,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":371.8,"s":[[0,-4553,-2055,270,9.3,0,"a"],[1,-3342,1141,178,0.0,0,"x"],[2,-2975,625,154,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1909,2398,289,0.8,0,"a"],[5,-2838,3110,277,4.4,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":376.8,"s":[[0,-4628,-2054,271,9.1,0,"a"],[1,-3342,1141,159,0.0,0,"x"],[2,-2975,625,157,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1901,2398,289,0.8,0,"a"],[5,-2873,3114,275,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":381.0,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 83% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":381.8,"s":[[0,-4705,-2051,272,9.2,0,"a"],[1,-3342,1141,142,0.0,0,"x"],[2,-2975,625,161,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1902,2398,288,0.2,0,"a"],[5,-2908,3116,273,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":386.8,"s":[[0,-4782,-2047,274,9.5,0,"a"],[1,-3342,1141,128,0.0,0,"x"],[2,-2975,625,166,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1897,2398,288,0.9,0,"a"],[5,-2943,3119,271,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":391.9,"s":[[0,-4859,-2041,275,9.3,0,"a"],[1,-3342,1141,117,0.0,0,"x"],[2,-2975,625,172,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1887,2398,288,0.9,0,"a"],[5,-2978,3119,269,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":396.9,"s":[[0,-4935,-2034,276,9.3,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,180,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1886,2398,288,0.4,0,"a"],[5,-3013,3119,268,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":401.9,"s":[[0,-5011,-2025,278,9.4,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,190,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1877,2398,288,0.7,0,"a"],[5,-3048,3117,267,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":406.9,"s":[[0,-5087,-2014,279,9.3,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,201,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1872,2398,288,0.6,0,"a"],[5,-3083,3115,266,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":411.1,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 83% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":412.0,"s":[[0,-5162,-2001,280,9.0,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,212,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1870,2398,288,0.0,0,"a"],[5,-3118,3113,265,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":417.0,"s":[[0,-5235,-1986,283,9.1,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,223,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1858,2397,287,2.2,0,"a"],[5,-3153,3110,264,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":422.0,"s":[[0,-5306,-1968,286,8.9,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,232,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1850,2397,287,0.4,0,"a"],[5,-3188,3106,264,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":427.0,"s":[[0,-5375,-1946,289,8.8,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,239,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1845,2397,287,1.2,0,"a"],[5,-3223,3103,264,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":432.1,"s":[[0,-5442,-1921,292,8.8,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,243,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1834,2397,287,2.1,0,"a"],[5,-3258,3100,263,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":437.1,"s":[[0,-5506,-1893,295,8.2,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1825,2396,287,0.3,0,"a"],[5,-3292,3096,263,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":441.1,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 83% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":442.1,"s":[[0,-5568,-1863,298,8.4,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1815,2396,287,1.7,0,"a"],[5,-3327,3092,260,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":447.1,"s":[[0,-5629,-1829,301,8.5,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1811,2396,287,0.0,0,"a"],[5,-3361,3085,258,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":452.1,"s":[[0,-5687,-1792,304,8.2,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1794,2395,286,2.9,0,"a"],[5,-3395,3077,256,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":457.1,"s":[[0,-5740,-1752,309,8.3,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1783,2395,285,0.9,0,"a"],[5,-3429,3068,254,4.4,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":462.1,"s":[[0,-5790,-1709,313,7.8,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1782,2396,284,0.5,0,"a"],[5,-3463,3059,253,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":467.2,"s":[[0,-5836,-1663,317,7.9,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1777,2396,283,1.7,0,"a"],[5,-3497,3049,251,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":471.2,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 83% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":472.2,"s":[[0,-5877,-1615,321,7.3,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1758,2396,282,1.7,0,"a"],[5,-3530,3038,251,4.1,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":477.2,"s":[[0,-5914,-1566,325,7.5,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1754,2397,282,0.1,0,"a"],[5,-3563,3027,250,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":482.2,"s":[[0,-5948,-1515,328,7.4,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1758,2398,281,0.8,0,"a"],[5,-3597,3019,250,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":487.2,"s":[[0,-5979,-1463,331,7.2,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1735,2399,281,3.4,0,"a"],[5,-3631,3010,250,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":492.2,"s":[[0,-6006,-1412,334,7.1,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1716,2400,280,1.9,0,"a"],[5,-3664,2998,250,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":492.6,"ev":"ai","k":"target","msg":"[SideCheck] TB Ürümqi (Hegang) [china] enemies (102 mm): the game's own target BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] is on her port - OPPOSITE (so far 14 match, 13 opposite)"}
+{"t":497.2,"s":[[0,-6030,-1359,337,7.2,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1697,2401,279,2.9,0,"a"],[5,-3697,2987,250,4.4,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":501.2,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 83% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":502.2,"s":[[0,-6051,-1307,339,6.7,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1685,2402,279,0.4,0,"a"],[5,-3731,2978,250,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":507.2,"s":[[0,-6069,-1256,342,6.6,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1685,2403,278,0.3,0,"a"],[5,-3764,2966,250,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":511.2,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: speed check at the charge - SpeedMax(fff) 5.0, (ttt) 23.5, (tff) 7.0, (ftf) 5.0, (fft) 10.3, moving 7.0; target 8.8"}
+{"t":511.2,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china] (tb) charges BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] (bb) at 4760 m, torpedo range 1006 m, start distance 3204 m"}
+{"t":512.2,"s":[[0,-6084,-1205,346,6.5,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1663,2404,278,1.7,0,"a"],[5,-3797,2955,251,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":517.0,"ev":"ai","k":"target","msg":"BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] secondary guns (102 mm): target TB Ürümqi (Hegang) [china] (tb, dmg 0.05) instead of TB Hegang (Hegang) [china] [3 changes]"}
+{"t":517.0,"ev":"ai","k":"target","msg":"BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] secondary guns (102 mm): target TB Ürümqi (Hegang) [china] (tb, dmg 0.05) instead of TB Hegang (Hegang) [china] [4 changes]"}
+{"t":517.3,"s":[[0,-6095,-1153,350,6.4,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1639,2407,277,2.4,0,"a"],[5,-3831,2945,251,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":522.3,"ev":"withdraw","id":5}
+{"t":522.3,"s":[[0,-6103,-1103,353,6.2,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1638,2407,276,0.3,0,"a"],[5,-3864,2934,251,4.3,0,"r"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":527.3,"s":[[0,-6107,-1054,356,5.9,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1617,2410,277,2.3,0,"a"],[5,-3897,2923,251,4.2,0,"r"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":531.2,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 83% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":531.2,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: speed check at the charge - SpeedMax(fff) 5.0, (ttt) 23.5, (tff) 7.0, (ftf) 5.0, (fft) 10.3, moving 6.6; target 8.8"}
+{"t":531.2,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china] (tb) charges BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] (bb) at 4498 m, torpedo range 1006 m, start distance 3204 m"}
+{"t":531.2,"ev":"ai","k":"target","msg":"TB Ürümqi (Hegang) [china]: torpedo run-in to the nearest launch point (0.8 km from BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia]), own speed 5.8 vs target 10.1, 533 s to the launch point"}
+{"t":532.3,"s":[[0,-6110,-1005,359,5.9,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1594,2412,276,2.9,0,"a"],[5,-3929,2914,256,4.0,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":537.3,"s":[[0,-6109,-958,2,5.6,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1587,2413,276,0.1,0,"a"],[5,-3963,2907,258,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":542.3,"s":[[0,-6107,-912,4,5.5,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1587,2414,276,0.7,0,"a"],[5,-3998,2901,257,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":547.3,"s":[[0,-6103,-868,7,5.5,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1569,2416,275,2.1,0,"a"],[5,-4032,2893,255,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":552.3,"s":[[0,-6097,-824,9,5.4,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1555,2418,275,1.5,0,"a"],[5,-4066,2884,254,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":557.4,"s":[[0,-6090,-781,11,5.2,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1551,2419,275,0.2,0,"a"],[5,-4099,2875,253,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":559.2,"ev":"ai","k":"target","msg":"BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] main guns (229 mm): target TB Ürümqi (Hegang) [china] (tb, dmg 0.05) instead of TB Hegang (Hegang) [china] [5 changes]"}
+{"t":561.2,"ev":"ai","k":"charge","msg":"TB Ürümqi (Hegang) [china]: group losses 83% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":562.4,"s":[[0,-6081,-738,13,5.4,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1560,2418,275,1.2,0,"a"],[5,-4133,2866,252,4.3,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":567.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemiesLeftSide (102 mm): the game's own target TB Ürümqi (Hegang) [china] is on her starboard - OPPOSITE (so far 14 match, 14 opposite)"}
+{"t":567.1,"ev":"ai","k":"target","msg":"[SideCheck] BB Velikii Knyaz Mikhail (Velikii Knyaz Mikhail) [russia] enemiesLeftSide (102 mm): the game's own target TB Ürümqi (Hegang) [china] is on her starboard - OPPOSITE (so far 14 match, 15 opposite)"}
+{"t":567.4,"ev":"sunk","id":4}
+{"t":567.4,"s":[[0,-6070,-694,15,5.4,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2419,275,0.7,0,"x"],[5,-4166,2857,249,4.2,0,"a"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":571.2,"ev":"ai","k":"withdraw","msg":"TB Ürümqi (Hegang) [china] (tb): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":571.2,"ev":"ai","k":"withdraw","msg":"TB Ürümqi (Hegang) [china]: withdrawing under cover"}
+{"t":572.4,"ev":"withdraw","id":5}
+{"t":572.4,"s":[[0,-6058,-651,16,5.5,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2420,275,0.0,0,"x"],[5,-4199,2844,248,4.3,0,"r"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":577.4,"s":[[0,-6045,-608,18,5.6,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2420,275,0.0,0,"x"],[5,-4232,2832,249,4.3,0,"r"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":582.4,"s":[[0,-6030,-564,20,5.6,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2420,275,0.0,0,"x"],[5,-4264,2822,254,4.1,0,"r"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":587.5,"s":[[0,-6014,-521,21,5.7,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2420,275,0.0,0,"x"],[5,-4293,2817,263,3.4,0,"r"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":592.5,"s":[[0,-5997,-478,23,5.7,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2420,274,0.0,0,"x"],[5,-4317,2818,276,2.9,0,"r"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":597.5,"s":[[0,-5979,-435,24,5.6,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2420,273,0.0,0,"x"],[5,-4340,2823,289,2.9,0,"r"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":602.5,"s":[[0,-5959,-393,26,5.6,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2420,273,0.0,0,"x"],[5,-4360,2837,302,2.9,0,"r"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":607.5,"ev":"sunk","id":5}
+{"t":607.5,"s":[[0,-5939,-352,27,5.7,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2420,271,0.0,0,"x"],[5,-4379,2853,311,3.2,0,"x"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":612.5,"s":[[0,-5917,-310,28,5.7,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2420,270,0.0,0,"x"],[5,-4395,2868,311,2.7,0,"x"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":617.5,"s":[[0,-5895,-269,29,5.8,0,"a"],[1,-3342,1141,115,0.0,0,"x"],[2,-2975,625,245,0.0,0,"x"],[3,-2874,791,162,0.0,0,"x"],[4,-1553,2420,268,0.0,0,"x"],[5,-4408,2879,311,2.1,0,"x"],[6,-3377,1542,214,0.0,0,"x"]]}
+{"t":619.1,"ev":"end"}
