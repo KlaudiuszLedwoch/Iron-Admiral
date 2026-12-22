@@ -9093,13 +9093,6 @@
         "ver":  "1.2.78-beta.1003"
     },
     {
-        "file":  "d0ba1907_1900-07_20261215_034655_battle.jsonl",
-        "who":  "Anonymous tester d0ba19",
-        "title":  "1900 USA vs Colombia - 28 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1004 (Load Game lists your campaigns at once)"
-    },
-    {
         "file":  "29df5be8_1925-03_20261215_042815_battle.jsonl",
         "who":  "Anonymous tester 29df5b",
         "title":  "1925 Germany vs Denmark - 1 sunk",
@@ -9147,13 +9140,6 @@
         "title":  "1944 Germany vs Britain - 1 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1005"
-    },
-    {
-        "file":  "d0ba1907_1900-06_20261215_034051_battle.jsonl",
-        "who":  "Anonymous tester d0ba19",
-        "title":  "1900 USA vs Colombia - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1004 (Load Game lists your campaigns at once)"
     },
     {
         "file":  "b37536ad_1944-10_20261215_080908_battle.jsonl",
@@ -9285,13 +9271,6 @@
         "file":  "7ca66714_1904-12_20261215_042158_battle.jsonl",
         "who":  "Gronus",
         "title":  "1904 Russia vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1000"
-    },
-    {
-        "file":  "7ca66714_1904-10_20261215_040500_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1904 Russia vs Ottoman Empire - 2 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1000"
     },
