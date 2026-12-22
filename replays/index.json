@@ -8435,13 +8435,6 @@
         "ver":  "1.2.78-beta.1011"
     },
     {
-        "file":  "370d70ce_1920-04_20261215_182634_battle.jsonl",
-        "who":  "Aidan",
-        "title":  "1920 USA vs Germany - 2 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "067055c5_1898-09_20261215_202355_battle.jsonl",
         "who":  "Anonymous tester 067055",
         "title":  "1898 Britain vs Belgium vs Germany - 2 sunk",
@@ -8540,25 +8533,11 @@
         "ver":  "1.2.78-beta.1011"
     },
     {
-        "file":  "f0527bbb_1904-07_20261215_184134_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1904 Germany vs Britain - 4 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.992"
-    },
-    {
         "file":  "ec1ccb46_1956-11_20261215_195715_battle.jsonl",
         "who":  "Anonymous tester ec1ccb",
         "title":  "1956 Britain vs Japan - 1 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1011"
-    },
-    {
-        "file":  "f0527bbb_1904-07_20261215_183550_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1904 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.992"
     },
     {
         "file":  "5689f325_1910-01_20261215_191331_battle.jsonl",
@@ -8568,25 +8547,11 @@
         "ver":  "1.2.78-beta.1012"
     },
     {
-        "file":  "6c80bc81_1902-03_20261215_182003_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1902 Austria vs Ottoman Empire - 8 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "ec1ccb46_1956-03_20261215_191625_battle.jsonl",
         "who":  "Anonymous tester ec1ccb",
         "title":  "1956 Britain vs Japan - 1 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1011"
-    },
-    {
-        "file":  "5689f325_1915-01_20261215_182700_battle.jsonl",
-        "who":  "Anonymous tester 5689f3",
-        "title":  "1915 USA vs Britain - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
     },
     {
         "file":  "b7976e6b_1927-01_20261216_045207_battle.jsonl",
@@ -8757,34 +8722,6 @@
         "ver":  "1.2.78-beta.1011"
     },
     {
-        "file":  "6ae4fb32_1940-01_20261215_185938_battle.jsonl",
-        "who":  "oblo",
-        "title":  "1940 Italy vs Britain - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1010"
-    },
-    {
-        "file":  "6ae4fb32_1940-01_20261215_184758_battle.jsonl",
-        "who":  "oblo",
-        "title":  "1940 Italy vs Britain - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1010"
-    },
-    {
-        "file":  "b37536ad_1945-10_20261215_183344_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1945 Germany vs Denmark - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1009"
-    },
-    {
-        "file":  "b37536ad_1945-10_20261215_182025_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1945 Sweden vs Germany vs Denmark - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1009"
-    },
-    {
         "file":  "55c63557_1893-12_20261215_201337_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1893 Germany vs Denmark - 2 sunk",
@@ -8827,30 +8764,9 @@
         "ver":  "1.2.78-beta.1008"
     },
     {
-        "file":  "4e0d3c65_1890-01_20261215_183638_battle.jsonl",
-        "who":  "Anonymous tester 4e0d3c",
-        "title":  "1890 USA vs Spain - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.988"
-    },
-    {
         "file":  "55c63557_1893-07_20261215_191238_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1893 Germany vs Denmark - 3 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1008"
-    },
-    {
-        "file":  "55c63557_1893-04_20261215_190137_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1893 Germany vs Denmark - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1008"
-    },
-    {
-        "file":  "55c63557_1893-02_20261215_183607_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1893 Germany vs Denmark - 6 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1008"
     },
