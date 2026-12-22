@@ -1,0 +1,555 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Ettore Fieramosca (Giulio Germanico) [italy]","type":"cl","nation":"italy","player":false,"tons":7525},{"id":1,"name":"CL Paolo Emilio (Giulio Germanico) [italy]","type":"cl","nation":"italy","player":false,"tons":7525},{"id":2,"name":"CL Attilio Regolo (Giulio Germanico) [italy]","type":"cl","nation":"italy","player":false,"tons":7525},{"id":3,"name":"CA Prinz Adalbert (Scharnhorst) [germany]","type":"ca","nation":"germany","player":true,"tons":15000}]}
+{"t":0.0,"s":[[0,3272,8258,230,0.0,0,"a"],[1,2821,7915,233,0.0,0,"a"],[2,2378,7562,231,0.0,0,"a"],[3,-537,-7156,350,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: no visible capital target"}
+{"t":5.0,"s":[[0,2123,3339,231,15.6,0,"a"],[1,1636,2948,231,19.5,0,"a"],[2,1144,2553,230,24.5,0,"a"],[3,-562,-7004,351,23.6,0,"a"]]}
+{"t":10.1,"s":[[0,2017,3254,231,16.5,0,"a"],[1,1503,2842,231,20.6,0,"a"],[2,986,2411,226,25.8,0,"a"],[3,-588,-6800,354,25.0,0,"a"]]}
+{"t":13.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Attilio Regolo (Giulio Germanico) [italy] enemies (178 mm): the game's own target CA Prinz Adalbert (Scharnhorst) [germany] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":13.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Attilio Regolo (Giulio Germanico) [italy] enemies (127 mm): the game's own target CA Prinz Adalbert (Scharnhorst) [germany] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":13.5,"ev":"ai","k":"target","msg":"[SideCheck] TR Dessau (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 1 match, 2 opposite)"}
+{"t":13.5,"ev":"ai","k":"target","msg":"[SideCheck] TR Dessau (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 2 match, 2 opposite)"}
+{"t":13.7,"ev":"ai","k":"target","msg":"[SideCheck] TR Prinzess Wilhelm (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 3 match, 2 opposite)"}
+{"t":13.7,"ev":"ai","k":"target","msg":"[SideCheck] TR Prinzess Wilhelm (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 4 match, 2 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] TR Freya (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 5 match, 2 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] TR Freya (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 6 match, 2 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] TR Seeadler (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 7 match, 2 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] TR Seeadler (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 8 match, 2 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] TR Siegfried (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 9 match, 2 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] TR Siegfried (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 10 match, 2 opposite)"}
+{"t":14.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Ettore Fieramosca (Giulio Germanico) [italy] enemies (178 mm): the game's own target CA Prinz Adalbert (Scharnhorst) [germany] is on her port - OPPOSITE (so far 10 match, 3 opposite)"}
+{"t":14.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Ettore Fieramosca (Giulio Germanico) [italy] enemies (127 mm): the game's own target CA Prinz Adalbert (Scharnhorst) [germany] is on her port - OPPOSITE (so far 10 match, 4 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] TR Stralsund (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 11 match, 4 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] TR Stralsund (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 12 match, 4 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] TR Beowulf (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 13 match, 4 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] TR Beowulf (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 14 match, 4 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] TR Sperber (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 15 match, 4 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] TR Sperber (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 16 match, 4 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Prinz Adalbert (Scharnhorst) [germany] enemies (229 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 17 match, 4 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Prinz Adalbert (Scharnhorst) [germany] enemies (127 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 18 match, 4 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Paolo Emilio (Giulio Germanico) [italy] enemies (178 mm): the game's own target CA Prinz Adalbert (Scharnhorst) [germany] is on her port - OPPOSITE (so far 18 match, 5 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Paolo Emilio (Giulio Germanico) [italy] enemies (127 mm): the game's own target CA Prinz Adalbert (Scharnhorst) [germany] is on her port - OPPOSITE (so far 18 match, 6 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy] secondary guns (76 mm): target CA Prinz Adalbert (Scharnhorst) [germany] (ca, dmg 0.00) instead of none [1 changes]"}
+{"t":14.3,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy] secondary guns (76 mm): target CA Prinz Adalbert (Scharnhorst) [germany] (ca, dmg 0.00) instead of none [2 changes]"}
+{"t":14.5,"ev":"ai","k":"target","msg":"[SideCheck] TR Bremse (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 19 match, 6 opposite)"}
+{"t":14.5,"ev":"ai","k":"target","msg":"[SideCheck] TR Bremse (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 20 match, 6 opposite)"}
+{"t":15.1,"s":[[0,1912,3170,231,16.5,0,"a"],[1,1373,2736,230,20.6,0,"a"],[2,843,2256,220,25.8,0,"a"],[3,-599,-6597,360,25.0,0,"a"]]}
+{"t":16.0,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":20.1,"s":[[0,1808,3086,231,16.1,0,"a"],[1,1245,2628,229,20.1,0,"a"],[2,718,2089,215,25.2,0,"a"],[3,-587,-6395,7,24.4,0,"a"]]}
+{"t":20.4,"ev":"ai","k":"target","msg":"[SideCheck] TR Beowulf (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 20 match, 7 opposite)"}
+{"t":22.5,"ev":"ai","k":"target","msg":"[SideCheck] TR Beowulf (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 20 match, 8 opposite)"}
+{"t":24.1,"ev":"ai","k":"target","msg":"[SideCheck] TR Sperber (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 20 match, 9 opposite)"}
+{"t":24.3,"ev":"ai","k":"target","msg":"[SideCheck] CA Prinz Adalbert (Scharnhorst) [germany] enemies (127 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 20 match, 10 opposite)"}
+{"t":24.6,"ev":"ai","k":"target","msg":"[SideCheck] TR Beowulf (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 20 match, 11 opposite)"}
+{"t":25.1,"s":[[0,1704,3003,231,16.3,0,"a"],[1,1120,2519,228,20.3,0,"a"],[2,604,1915,212,25.4,0,"a"],[3,-547,-6197,16,24.6,0,"a"]]}
+{"t":25.7,"ev":"ai","k":"target","msg":"TR Dessau (Siegfried) [germany] main guns (102 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [3 changes]"}
+{"t":25.9,"ev":"ai","k":"target","msg":"TR Freya (Siegfried) [germany] main guns (102 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [4 changes]"}
+{"t":26.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Sperber (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 20 match, 12 opposite)"}
+{"t":26.3,"ev":"ai","k":"target","msg":"TR Sperber (Siegfried) [germany] secondary guns (76 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [5 changes]"}
+{"t":26.5,"ev":"ai","k":"target","msg":"TR Bremse (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [6 changes]"}
+{"t":28.5,"ev":"ai","k":"target","msg":"TR Sperber (Siegfried) [germany] secondary guns (76 mm): target CL Attilio Regolo (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Ettore Fieramosca (Giulio Germanico) [italy] [7 changes]"}
+{"t":30.1,"s":[[0,1601,2919,231,15.6,0,"a"],[1,998,2406,226,19.5,0,"a"],[2,495,1740,212,24.4,0,"a"],[3,-480,-6008,23,23.7,0,"a"]]}
+{"t":31.4,"ev":"ai","k":"target","msg":"CL Attilio Regolo (Giulio Germanico) [italy] secondary guns (76 mm): target CA Prinz Adalbert (Scharnhorst) [germany] (ca, dmg 0.00) instead of none [8 changes]"}
+{"t":31.4,"ev":"ai","k":"target","msg":"CL Attilio Regolo (Giulio Germanico) [italy] secondary guns (76 mm): target CA Prinz Adalbert (Scharnhorst) [germany] (ca, dmg 0.00) instead of none [9 changes]"}
+{"t":31.9,"ev":"ai","k":"target","msg":"TR Seeadler (Siegfried) [germany] main guns (102 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [10 changes]"}
+{"t":32.2,"ev":"ai","k":"target","msg":"TR Stralsund (Siegfried) [germany] main guns (102 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [11 changes]"}
+{"t":35.2,"s":[[0,1500,2836,230,13.1,0,"a"],[1,882,2292,225,16.3,0,"a"],[2,382,1569,215,20.4,0,"a"],[3,-394,-5829,28,19.8,0,"a"]]}
+{"t":39.8,"ev":"ai","k":"target","msg":"TR Beowulf (Siegfried) [germany] main guns (102 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [12 changes]"}
+{"t":39.8,"ev":"ai","k":"target","msg":"TR Sperber (Siegfried) [germany] main guns (102 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [13 changes]"}
+{"t":40.3,"s":[[0,1398,2749,229,12.0,0,"a"],[1,766,2170,223,15.0,0,"a"],[2,255,1403,220,18.8,0,"a"],[3,-292,-5653,31,18.2,0,"a"]]}
+{"t":44.3,"ev":"ai","k":"target","msg":"TR Prinzess Wilhelm (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [14 changes]"}
+{"t":44.6,"ev":"ai","k":"target","msg":"TR Freya (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [15 changes]"}
+{"t":45.3,"s":[[0,1300,2664,229,17.0,0,"a"],[1,658,2050,221,21.2,0,"a"],[2,115,1256,226,26.5,0,"a"],[3,-188,-5484,32,26.2,0,"a"]]}
+{"t":48.4,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":48.9,"ev":"ai","k":"target","msg":"CL Ettore Fieramosca (Giulio Germanico) [italy] secondary guns (76 mm): target CA Prinz Adalbert (Scharnhorst) [germany] (ca, dmg 0.00) instead of none [16 changes]"}
+{"t":48.9,"ev":"ai","k":"target","msg":"CL Ettore Fieramosca (Giulio Germanico) [italy] secondary guns (76 mm): target CA Prinz Adalbert (Scharnhorst) [germany] (ca, dmg 0.00) instead of none [17 changes]"}
+{"t":49.5,"ev":"ai","k":"target","msg":"TR Dessau (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [18 changes]"}
+{"t":50.4,"ev":"ai","k":"target","msg":"TR Siegfried (Siegfried) [germany] main guns (102 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [19 changes]"}
+{"t":50.4,"s":[[0,1202,2577,228,20.1,0,"a"],[1,552,1925,220,25.1,0,"a"],[2,-38,1122,230,31.3,0,"a"],[3,-81,-5309,31,31.5,0,"a"]]}
+{"t":50.5,"ev":"ai","k":"target","msg":"TR Bremse (Siegfried) [germany] main guns (102 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [20 changes]"}
+{"t":54.4,"ev":"ai","k":"target","msg":"TR Prinzess Wilhelm (Siegfried) [germany] secondary guns (76 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Paolo Emilio (Giulio Germanico) [italy] [21 changes]"}
+{"t":55.2,"ev":"ai","k":"target","msg":"TR Bremse (Siegfried) [germany] secondary guns (76 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Paolo Emilio (Giulio Germanico) [italy] [22 changes]"}
+{"t":55.5,"s":[[0,1108,2490,227,27.7,0,"a"],[1,450,1801,219,34.6,0,"a"],[2,-195,996,232,43.2,0,"a"],[3,18,-5132,27,43.5,0,"a"]]}
+{"t":60.5,"s":[[0,1016,2402,226,16.8,0,"a"],[1,350,1677,220,20.9,0,"a"],[2,-350,871,230,26.2,0,"a"],[3,102,-4950,22,26.4,0,"a"]]}
+{"t":65.5,"s":[[0,927,2312,225,15.2,0,"a"],[1,247,1557,222,19.0,0,"a"],[2,-500,743,229,23.7,0,"a"],[3,166,-4762,16,23.9,0,"a"]]}
+{"t":65.6,"ev":"ai","k":"target","msg":"TR Dessau (Siegfried) [germany] secondary guns (76 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Paolo Emilio (Giulio Germanico) [italy] [23 changes]"}
+{"t":69.8,"ev":"ai","k":"target","msg":"TR Freya (Siegfried) [germany] secondary guns (76 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Paolo Emilio (Giulio Germanico) [italy] [24 changes]"}
+{"t":70.5,"s":[[0,839,2221,223,15.3,0,"a"],[1,140,1441,223,19.2,0,"a"],[2,-647,612,228,24.0,0,"a"],[3,211,-4569,11,24.2,0,"a"]],"tp":[[99,-4659,1],[117,-4661,1],[109,-4618,1],[115,-4577,1],[124,-4588,1],[108,-4585,1],[121,-4577,1],[101,-4684,1],[112,-4690,1],[125,-4571,1]]}
+{"t":71.9,"ev":"ai","k":"target","msg":"TR Prinzess Wilhelm (Siegfried) [germany] secondary guns (76 mm): target CL Attilio Regolo (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Ettore Fieramosca (Giulio Germanico) [italy] [25 changes]"}
+{"t":75.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Stralsund (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her starboard - matches (so far 21 match, 12 opposite)"}
+{"t":75.3,"ev":"ai","k":"target","msg":"TR Stralsund (Siegfried) [germany] main guns (102 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [26 changes]"}
+{"t":75.5,"s":[[0,755,2129,222,15.2,0,"a"],[1,33,1328,224,19.1,0,"a"],[2,-794,483,230,23.8,0,"a"],[3,241,-4374,7,24.0,0,"a"]],"tp":[[-91,-4582,1],[-78,-4584,1],[-74,-4543,1],[-71,-4504,1],[-65,-4516,1],[-88,-4508,1],[-73,-4503,1],[-85,-4598,1],[-79,-4620,1],[-59,-4503,1]]}
+{"t":75.6,"ev":"ai","k":"target","msg":"[SideCheck] TR Freya (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 21 match, 13 opposite)"}
+{"t":75.7,"ev":"ai","k":"target","msg":"[SideCheck] TR Sperber (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 21 match, 14 opposite)"}
+{"t":76.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Bremse (Siegfried) [germany] enemies (102 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 21 match, 15 opposite)"}
+{"t":77.4,"ev":"ai","k":"target","msg":"[SideCheck] TR Dessau (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 21 match, 16 opposite)"}
+{"t":77.5,"ev":"ai","k":"target","msg":"[SideCheck] TR Freya (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 21 match, 17 opposite)"}
+{"t":78.2,"ev":"ai","k":"target","msg":"[SideCheck] TR Bremse (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 21 match, 18 opposite)"}
+{"t":79.3,"ev":"ai","k":"target","msg":"TR Stralsund (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [27 changes]"}
+{"t":79.4,"ev":"ai","k":"target","msg":"[SideCheck] TR Freya (Siegfried) [germany] enemies (76 mm): the game's own target CL Attilio Regolo (Giulio Germanico) [italy] is on her port - OPPOSITE (so far 21 match, 19 opposite)"}
+{"t":79.5,"ev":"ai","k":"target","msg":"player order: CA Prinz Adalbert (Scharnhorst) [germany] all guns fire at CL Paolo Emilio (Giulio Germanico) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":80.5,"s":[[0,672,2037,222,15.1,0,"a"],[1,-76,1217,225,18.9,0,"a"],[2,-946,361,233,23.6,0,"a"],[3,263,-4178,6,24.1,0,"a"]],"tp":[[-278,-4506,1],[-270,-4508,1],[-254,-4470,1],[-255,-4432,1],[-252,-4445,1],[-283,-4432,1],[-266,-4430,1],[-268,-4511,1],[-269,-4551,1],[-241,-4435,1]]}
+{"t":81.4,"ev":"ai","k":"target","msg":"TR Freya (Siegfried) [germany] main guns (102 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [28 changes]"}
+{"t":85.5,"s":[[0,588,1945,223,15.3,0,"a"],[1,-187,1109,226,19.1,0,"a"],[2,-1104,250,237,23.9,0,"a"],[3,284,-3979,7,24.8,0,"a"]],"tp":[[-466,-4430,1],[-462,-4432,1],[-435,-4396,1],[-439,-4360,1],[-439,-4374,1],[-478,-4356,1],[-458,-4356,1],[-451,-4424,1],[-458,-4482,1],[-423,-4368,1]]}
+{"t":86.8,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":86.8,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 13.5, (ttt) 38.3, (tff) 38.3, (ftf) 13.5, (fft) 13.5, moving 30.9; target 14.0"}
+{"t":86.8,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 5032 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":86.8,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: sector port bow of CA Prinz Adalbert (Scharnhorst) [germany] (division 1 on this target)"}
+{"t":86.8,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: torpedo run-in to a bow launch station (2.6 km from CA Prinz Adalbert (Scharnhorst) [germany]), own speed 38.6 vs target 40.1, 22 s to the launch point"}
+{"t":87.7,"ev":"ai","k":"target","msg":"TR Sperber (Siegfried) [germany] main guns (102 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [29 changes]"}
+{"t":89.1,"ev":"ai","k":"target","msg":"TR Freya (Siegfried) [germany] secondary guns (76 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [30 changes]"}
+{"t":90.4,"ev":"ai","k":"target","msg":"TR Bremse (Siegfried) [germany] main guns (102 mm): target CL Ettore Fieramosca (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [31 changes]"}
+{"t":90.5,"ev":"withdraw","id":2}
+{"t":90.5,"s":[[0,503,1854,223,15.1,0,"a"],[1,-301,1002,227,18.8,0,"a"],[2,-1270,150,241,23.2,0,"r"],[3,311,-3780,9,24.0,0,"a"]],"tp":[[-654,-4354,1],[-655,-4356,1],[-616,-4323,1],[-623,-4288,1],[-672,-4279,1],[-651,-4283,1],[-634,-4337,1],[-648,-4414,1],[-605,-4301,1]]}
+{"t":90.9,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":90.9,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 8.7, (ttt) 38.3, (tff) 16.3, (ftf) 8.7, (fft) 13.5, moving 38.5; target 14.0"}
+{"t":90.9,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 4224 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":90.9,"ev":"ai","k":"target","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: sector starboard bow of CA Prinz Adalbert (Scharnhorst) [germany] (division 2 on this target)"}
+{"t":95.5,"s":[[0,415,1761,224,15.8,0,"a"],[1,-417,892,225,19.7,0,"a"],[2,-1440,60,242,23.5,0,"r"],[3,351,-3584,13,24.3,0,"a"]],"tp":[[-842,-4278,1],[-847,-4279,1],[-796,-4249,1],[-807,-4216,1],[-867,-4203,1],[-843,-4209,1],[-817,-4249,1],[-837,-4345,1],[-787,-4233,1]]}
+{"t":100.6,"s":[[0,324,1666,224,15.9,0,"a"],[1,-532,775,224,19.9,0,"a"],[2,-1611,-26,244,23.0,0,"r"],[3,398,-3391,14,23.9,0,"a"]],"tp":[[-1031,-4201,1],[-1042,-4202,1],[-979,-4175,1],[-995,-4149,1],[-1063,-4126,1],[-1038,-4135,1],[-1000,-4159,1],[-1029,-4276,1],[-971,-4165,1]]}
+{"t":105.6,"s":[[0,231,1569,224,16.6,0,"a"],[1,-649,654,224,20.8,0,"a"],[2,-1786,-103,248,23.3,0,"r"],[3,447,-3195,14,24.7,0,"a"]],"tp":[[-1219,-4125,1],[-1234,-4126,1],[-1159,-4101,1],[-1188,-4111,1],[-1258,-4050,1],[-1230,-4062,1],[-1176,-4057,1],[-1218,-4208,1],[-1153,-4098,1]]}
+{"t":109.6,"ev":"ai","k":"target","msg":"TR Freya (Siegfried) [germany] secondary guns (76 mm): target CL Attilio Regolo (Giulio Germanico) [italy] (cl, dmg 0.01) instead of CL Ettore Fieramosca (Giulio Germanico) [italy] [32 changes]"}
+{"t":110.6,"s":[[0,135,1470,224,16.8,0,"a"],[1,-770,531,225,20.9,0,"a"],[2,-1964,-167,252,23.0,0,"r"],[3,491,-2999,12,24.4,0,"a"]],"tp":[[-1407,-4049,1],[-1427,-4050,1],[-1340,-4028,1],[-1384,-4081,1],[-1453,-3974,1],[-1423,-3988,1],[-1349,-3952,1],[-1408,-4139,1],[-1336,-4030,1]]}
+{"t":115.6,"s":[[0,38,1369,224,16.5,0,"a"],[1,-893,409,226,20.6,0,"a"],[2,-2146,-215,257,22.2,0,"r"],[3,530,-2801,11,24.0,0,"a"]],"tp":[[-1595,-3973,1],[-1619,-3974,1],[-1521,-3954,1],[-1579,-4053,1],[-1647,-3897,1],[-1615,-3915,1],[-1522,-3846,1],[-1597,-4071,1],[-1518,-3963,1]]}
+{"t":118.9,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":119.9,"ev":"ai","k":"target","msg":"TR Sperber (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [33 changes]"}
+{"t":120.6,"s":[[0,-61,1267,224,17.4,0,"a"],[1,-1019,289,226,21.3,0,"a"],[2,-2331,-250,261,22.8,0,"r"],[3,571,-2602,12,24.8,0,"a"]],"tp":[[-1782,-3897,1],[-1812,-3898,1],[-1701,-3880,1],[-1775,-4026,1],[-1842,-3821,1],[-1808,-3841,1],[-1695,-3741,1],[-1787,-4002,1],[-1700,-3896,1]]}
+{"t":121.6,"ev":"ai","k":"target","msg":"TR Freya (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [34 changes]"}
+{"t":121.8,"ev":"ai","k":"target","msg":"TR Dessau (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [35 changes]"}
+{"t":122.9,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":124.0,"ev":"ai","k":"target","msg":"TR Seeadler (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [36 changes]"}
+{"t":124.7,"ev":"ai","k":"target","msg":"TR Beowulf (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [37 changes]"}
+{"t":125.0,"ev":"ai","k":"target","msg":"TR Prinzess Wilhelm (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [38 changes]"}
+{"t":125.0,"ev":"ai","k":"target","msg":"TR Bremse (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [39 changes]"}
+{"t":125.6,"s":[[0,-163,1163,225,16.7,0,"a"],[1,-1144,167,225,19.8,0,"a"],[2,-2516,-274,263,21.1,0,"r"],[3,612,-2402,12,23.2,0,"a"]],"tp":[[-900,173,0],[-1972,-3820,1],[-2006,-3821,1],[-1884,-3806,1],[-1973,-3998,1],[-2039,-3744,1],[-2002,-3767,1],[-1869,-3634,1],[-1978,-3933,1],[-1884,-3828,1]]}
+{"t":125.7,"ev":"ai","k":"target","msg":"TR Siegfried (Siegfried) [germany] secondary guns (76 mm): target CL Paolo Emilio (Giulio Germanico) [italy] (cl, dmg 0.00) instead of CL Attilio Regolo (Giulio Germanico) [italy] [40 changes]"}
+{"t":130.6,"s":[[0,-268,1057,225,18.4,0,"a"],[1,-1265,42,222,21.2,0,"a"],[2,-2700,-293,264,22.6,0,"r"],[3,653,-2202,12,24.9,0,"a"]],"tp":[[-651,129,0],[-2160,-3744,1],[-2198,-3744,1],[-2064,-3733,1],[-2169,-3972,1],[-2233,-3668,1],[-2195,-3693,1],[-2042,-3528,1],[-2168,-3865,1],[-2066,-3760,1]]}
+{"t":135.6,"s":[[0,-376,946,224,17.3,0,"a"],[1,-1377,-91,219,19.3,0,"a"],[2,-2885,-310,265,20.6,0,"r"],[3,695,-2002,12,22.7,0,"a"]],"tp":[[-402,94,0],[-2348,-3668,1],[-2391,-3668,1],[-2245,-3659,1],[-2366,-3959,1],[-2428,-3592,1],[-2387,-3620,1],[-2215,-3422,1],[-2357,-3796,1],[-2248,-3693,1]]}
+{"t":140.7,"s":[[0,-485,832,223,19.4,0,"a"],[1,-1480,-229,215,21.1,0,"a"],[2,-3068,-321,268,22.5,0,"r"],[3,736,-1804,12,24.8,0,"a"]],"tp":[[-149,61,0],[-2537,-3591,1],[-2585,-3591,1],[-2428,-3585,1],[-2565,-3948,1],[-2625,-3515,1],[-2581,-3546,1],[-2390,-3315,1],[-2549,-3727,1],[-2432,-3625,1]]}
+{"t":145.7,"s":[[0,-596,714,222,19.8,0,"a"],[1,-1570,-375,208,20.8,0,"a"],[2,-3251,-322,271,22.2,0,"r"],[3,779,-1607,13,24.5,0,"a"]],"tp":[[-511,692,0],[101,28,0],[-2725,-3515,1],[-2778,-3515,1],[-2608,-3511,1],[-2762,-3939,1],[-2819,-3439,1],[-2774,-3472,1],[-2563,-3210,1],[-2738,-3658,1],[-2614,-3557,1]]}
+{"t":150.7,"s":[[0,-705,589,220,20.3,0,"a"],[1,-1638,-529,199,20.6,0,"a"],[2,-3432,-315,273,22.0,0,"r"],[3,830,-1413,17,24.3,0,"a"]],"tp":[[-285,592,0],[351,-5,0],[-2913,-3439,1],[-2970,-3439,1],[-2789,-3438,1],[-2960,-3929,1],[-3014,-3362,1],[-2966,-3399,1],[-2736,-3104,1],[-2928,-3590,1],[-2796,-3490,1]]}
+{"t":151.0,"ev":"ai","k":"charge","msg":"CL Ettore Fieramosca (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":155.0,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":155.7,"s":[[0,-812,457,218,20.9,0,"a"],[1,-1678,-693,188,20.5,0,"a"],[2,-3612,-302,274,22.0,0,"r"],[3,895,-1225,22,24.3,0,"a"]],"tp":[[-60,493,0],[601,-38,0],[-3100,-3363,1],[-3163,-3362,1],[-2969,-3364,1],[-3157,-3920,1],[-3209,-3286,1],[-3159,-3325,1],[-2909,-2998,1],[-3117,-3521,1],[-2978,-3423,1]]}
+{"t":160.6,"ev":"ai","k":"target","msg":"player order: CA Prinz Adalbert (Scharnhorst) [germany] secondary guns fire at CL Ettore Fieramosca (Giulio Germanico) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":160.7,"s":[[0,-913,317,214,20.9,0,"a"],[1,-1684,-859,176,20.1,0,"a"],[2,-3790,-286,275,21.7,0,"r"],[3,981,-1046,30,24.0,0,"a"]],"tp":[[168,392,0],[853,-71,0],[-3290,-3286,1],[-3357,-3285,1],[-3152,-3290,1],[-3356,-3910,1],[-3406,-3211,1],[-3353,-3251,1],[-3083,-2891,1],[-3309,-3452,1],[-3161,-3353,1]]}
+{"t":165.7,"s":[[0,-1000,170,207,21.0,0,"a"],[1,-1656,-1021,164,20.1,0,"a"],[2,-3968,-270,275,21.8,0,"r"],[3,1093,-883,39,24.2,0,"a"]],"tp":[[394,293,0],[-3478,-3210,1],[-3549,-3209,1],[-3333,-3216,1],[-3554,-3901,1],[-3603,-3142,1],[-3546,-3178,1],[-3256,-2786,1],[-3498,-3384,1],[-3340,-3277,1]]}
+{"t":170.7,"s":[[0,-1067,13,199,23.2,0,"a"],[1,-1596,-1172,153,22.2,0,"a"],[2,-4144,-254,275,24.1,0,"r"],[3,1230,-743,49,26.8,0,"a"]],"tp":[[619,193,0],[-3666,-3134,1],[-3513,-3143,1],[-3751,-3891,1],[-3801,-3076,1],[-3738,-3104,1],[-3429,-2680,1],[-3688,-3315,1],[-3517,-3198,1]]}
+{"t":175.7,"s":[[0,-1107,-151,188,20.5,0,"a"],[1,-1508,-1306,141,19.5,0,"a"],[2,-4318,-238,275,21.2,0,"r"],[3,1389,-628,59,23.8,0,"a"]],"tp":[[845,95,0],[-3853,-3058,1],[-3694,-3069,1],[-3949,-3882,1],[-4000,-3010,1],[-3931,-3031,1],[-3602,-2574,1],[-3877,-3247,1],[-3695,-3119,1]]}
+{"t":180.7,"s":[[0,-1116,-318,178,20.7,0,"a"],[1,-1396,-1419,129,19.5,0,"a"],[2,-4489,-222,275,21.2,0,"a"],[3,1563,-541,68,24.0,0,"a"]],"tp":[[1080,20,0],[-4041,-2982,1],[-3875,-2996,1],[-4146,-3872,1],[-4198,-2944,1],[-4123,-2957,1],[-3775,-2468,1],[-4067,-3178,1],[-3872,-3040,1]]}
+{"t":180.9,"ev":"ai","k":"target","msg":"player order: CA Prinz Adalbert (Scharnhorst) [germany] all guns fire at CL Ettore Fieramosca (Giulio Germanico) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":183.1,"ev":"ai","k":"charge","msg":"CL Ettore Fieramosca (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":185.7,"s":[[0,-1098,-485,169,20.9,0,"a"],[1,-1265,-1505,117,19.6,0,"a"],[2,-4660,-207,274,21.4,0,"a"],[3,1747,-482,76,24.3,0,"a"]],"tp":[[1317,-46,0],[-4229,-2906,1],[-4055,-2922,1],[-4343,-3863,1],[-4396,-2878,1],[-4316,-2884,1],[-3948,-2362,1],[-4256,-3110,1],[-4049,-2961,1]]}
+{"t":190.8,"s":[[0,-1054,-645,160,20.6,0,"a"],[1,-1122,-1561,106,19.1,0,"a"],[2,-4829,-194,274,20.9,0,"a"],[3,1938,-451,85,23.9,0,"a"]],"tp":[[1558,-111,0],[-4419,-2829,1],[-4238,-2848,1],[-4543,-3853,1],[-4594,-2805,1],[-4510,-2809,1],[-4122,-2256,1],[-4448,-3040,1],[-4228,-2881,1]]}
+{"t":195.8,"s":[[0,-985,-794,150,20.3,0,"a"],[1,-973,-1587,94,18.7,0,"a"],[2,-4995,-183,273,20.5,0,"a"],[3,2129,-447,93,23.7,0,"a"]],"tp":[[1796,-174,0],[-4606,-2753,1],[-4418,-2774,1],[-4740,-3844,1],[-4779,-2707,1],[-4703,-2736,1],[-4295,-2150,1],[-4637,-2972,1],[-4406,-2802,1]]}
+{"t":200.8,"s":[[0,-890,-927,140,20.2,0,"a"],[1,-821,-1582,82,18.7,0,"a"],[2,-5160,-173,273,20.3,0,"a"],[3,2319,-468,100,23.6,0,"a"]],"tp":[[2034,-238,0],[-4794,-2677,1],[-4599,-2701,1],[-4937,-3834,1],[-4959,-2601,1],[-4895,-2662,1],[-4468,-2044,1],[-4827,-2903,1],[-4583,-2723,1]]}
+{"t":205.8,"s":[[0,-780,-1046,134,19.9,0,"a"],[1,-673,-1546,71,18.7,0,"a"],[2,-5323,-164,273,19.9,0,"a"],[3,2504,-514,108,23.2,0,"a"]],"tp":[[2272,-302,0],[-4982,-2601,1],[-4780,-2627,1],[-5135,-3825,1],[-5139,-2494,1],[-5088,-2589,1],[-4641,-1938,1],[-5016,-2835,1],[-4760,-2644,1]]}
+{"t":210.8,"s":[[0,-658,-1155,130,19.9,0,"a"],[1,-535,-1482,60,18.4,0,"a"],[2,-5484,-153,273,19.3,0,"a"],[3,2680,-584,116,22.7,0,"a"]],"tp":[[2513,-366,0],[-5171,-2524,1],[-4962,-2553,1],[-5334,-3815,1],[-5320,-2386,1],[-5282,-2515,1],[-4816,-1832,1],[-5207,-2766,1],[-4940,-2565,1]]}
+{"t":215.1,"ev":"ai","k":"charge","msg":"CL Ettore Fieramosca (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":215.8,"s":[[0,-528,-1259,127,20.0,0,"a"],[1,-412,-1394,50,18.3,0,"a"],[2,-5643,-143,273,19.2,0,"a"],[3,2843,-676,123,22.7,0,"a"]],"tp":[[2751,-429,0],[-5359,-2448,1],[-5143,-2479,1],[-5531,-3806,1],[-5500,-2279,1],[-5475,-2441,1],[-4989,-1726,1],[-5397,-2697,1],[-5117,-2486,1]]}
+{"t":220.9,"s":[[0,-409,-1346,125,17.7,0,"a"],[1,-301,-1289,20,18.6,0,"a"],[2,-5801,-133,273,19.4,0,"a"],[3,2994,-789,131,23.1,0,"a"]],"tp":[[2992,-494,0],[-5549,-2371,1],[-5325,-2405,1],[-5731,-3796,1],[-5681,-2171,1],[-5669,-2367,1],[-5163,-1619,1],[-5588,-2628,1],[-5296,-2406,1]]}
+{"t":225.9,"s":[[0,-271,-1441,124,21.9,0,"a"],[1,-257,-1147,14,19.2,0,"a"],[2,-5957,-124,273,19.8,0,"a"],[3,3129,-918,137,23.9,0,"a"]],"tp":[[3230,-557,0],[-5737,-2295,1],[-5506,-2331,1],[-5928,-3787,1],[-5861,-2064,1],[-5862,-2293,1],[-5336,-1513,1],[-5778,-2559,1],[-5473,-2327,1]]}
+{"t":230.9,"s":[[0,-130,-1540,127,21.3,0,"a"],[1,-228,-1001,9,18.2,0,"a"],[2,-6110,-114,274,18.8,0,"a"],[3,3250,-1059,141,22.7,0,"a"]],"tp":[[3470,-622,0],[-5926,-2218,1],[-5688,-2257,1],[-6127,-3777,1],[-6042,-1956,1],[-6056,-2219,1],[-5511,-1406,1],[-5969,-2490,1],[-5652,-2247,1]]}
+{"t":235.9,"s":[[0,4,-1648,131,21.1,0,"a"],[1,-208,-855,7,17.9,0,"a"],[2,-6261,-102,274,18.5,0,"a"],[3,3362,-1205,143,22.6,0,"a"]],"tp":[[3709,-685,0],[-6114,-2142,1],[-5869,-2183,1],[-6325,-3768,1],[-6222,-1849,1],[-6248,-2146,1],[-5684,-1301,1],[-6159,-2422,1],[-5830,-2168,1]]}
+{"t":240.9,"ev":"withdraw","id":0}
+{"t":240.9,"ev":"withdraw","id":1}
+{"t":240.9,"s":[[0,128,-1767,136,21.0,0,"r"],[1,-190,-713,7,17.5,0,"r"],[2,-6410,-89,275,18.2,0,"a"],[3,3468,-1355,146,22.4,0,"a"]],"tp":[[-6302,-2066,1],[-6050,-2110,1],[-6441,-2072,1],[-6348,-2353,1],[-6007,-2089,1]]}
+{"t":245.9,"s":[[0,245,-1891,137,20.9,0,"r"],[1,-173,-572,7,17.3,0,"r"],[2,-6557,-74,276,18.1,0,"a"],[3,3563,-1511,152,22.4,0,"a"]],"tp":[[-6489,-1990,1],[-6633,-1999,1],[-6538,-2285,1],[-6184,-2010,1]]}
+{"t":247.3,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":251.0,"s":[[0,361,-2014,136,20.4,0,"r"],[1,-159,-434,4,16.7,0,"r"],[2,-6702,-58,276,17.5,0,"a"],[3,3640,-1675,159,21.8,0,"a"]],"tp":[[-6679,-1913,1],[-6828,-1925,1],[-6364,-1930,1]]}
+{"t":256.0,"s":[[0,482,-2131,132,20.6,0,"r"],[1,-153,-298,1,16.7,0,"r"],[2,-6844,-40,277,17.5,0,"a"],[3,3694,-1847,166,22.1,0,"a"]]}
+{"t":261.0,"s":[[0,612,-2236,125,20.4,0,"r"],[1,-155,-163,358,16.4,0,"r"],[2,-6984,-19,278,17.2,0,"a"],[3,3727,-2023,173,21.9,0,"a"]]}
+{"t":266.0,"s":[[0,755,-2321,116,20.5,0,"r"],[1,-163,-31,355,16.4,0,"r"],[2,-7121,2,279,17.2,0,"a"],[3,3740,-2201,179,22.0,0,"a"]]}
+{"t":271.0,"s":[[0,910,-2378,104,20.5,0,"r"],[1,-176,99,354,16.2,0,"r"],[2,-7257,24,280,17.0,0,"a"],[3,3732,-2378,186,22.1,0,"a"]]}
+{"t":276.0,"s":[[0,1072,-2401,92,20.1,0,"r"],[1,-189,227,354,15.7,0,"r"],[2,-7391,49,280,16.6,0,"a"],[3,3702,-2552,193,21.6,0,"a"]]}
+{"t":279.4,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":281.0,"s":[[0,1234,-2389,80,19.9,0,"r"],[1,-204,354,352,15.6,0,"r"],[2,-7521,75,281,16.2,0,"a"],[3,3651,-2720,201,21.4,0,"a"]]}
+{"t":286.0,"s":[[0,1390,-2343,68,17.5,0,"r"],[1,-225,480,349,13.7,0,"r"],[2,-7650,103,282,14.2,0,"a"],[3,3580,-2880,207,18.8,0,"a"]]}
+{"t":291.0,"s":[[0,1531,-2266,55,19.7,0,"r"],[1,-253,603,345,15.4,0,"r"],[2,-7778,132,283,16.0,0,"a"],[3,3492,-3029,214,21.2,0,"a"]]}
+{"t":291.4,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: torpedo run-in to the nearest launch point (2.6 km from CA Prinz Adalbert (Scharnhorst) [germany]), own speed 29.2 vs target 35.0, 585 s to the launch point"}
+{"t":291.4,"ev":"ai","k":"smoke","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: hit during the approach to CA Prinz Adalbert (Scharnhorst) [germany] at 5227 m (division damage 0.00 -> 0.02) - smoke"}
+{"t":296.1,"s":[[0,1654,-2163,44,19.5,0,"a"],[1,-292,723,339,15.2,0,"a"],[2,-7904,162,284,15.8,0,"a"],[3,3389,-3168,219,21.0,0,"a"]]}
+{"t":301.1,"s":[[0,1754,-2039,34,19.3,0,"a"],[1,-343,834,331,14.8,0,"a"],[2,-8030,194,284,15.8,0,"a"],[3,3274,-3296,224,20.8,0,"a"]]}
+{"t":306.1,"s":[[0,1831,-1902,25,19.2,0,"a"],[1,-410,932,320,14.4,0,"a"],[2,-8156,227,285,15.9,0,"a"],[3,3153,-3418,226,21.1,0,"a"]]}
+{"t":311.1,"s":[[0,1887,-1756,17,19.0,0,"a"],[1,-494,1013,308,14.1,0,"a"],[2,-8281,262,286,15.8,0,"a"],[3,3027,-3540,226,21.5,0,"a"]]}
+{"t":311.5,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":316.0,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":316.0,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: charge on CA Prinz Adalbert (Scharnhorst) [germany] not feasible (11981 m, start distance 5229 m, speed 11.0 vs 13.1) - fighting with guns"}
+{"t":316.0,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: charge not feasible - guns"}
+{"t":316.1,"ev":"withdraw","id":0}
+{"t":316.1,"ev":"withdraw","id":1}
+{"t":316.1,"s":[[0,1921,-1604,9,19.1,0,"r"],[1,-589,1074,298,13.8,0,"r"],[2,-8405,299,287,16.0,0,"a"],[3,2902,-3666,224,21.8,0,"a"]]}
+{"t":319.5,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 10.9, (ttt) 38.3, (tff) 26.3, (ftf) 10.9, (fft) 13.5, moving 21.9; target 13.1"}
+{"t":319.5,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 5976 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":321.1,"s":[[0,1936,-1449,2,18.9,0,"r"],[1,-691,1118,289,13.3,0,"r"],[2,-8530,338,286,15.9,0,"a"],[3,2783,-3798,220,21.6,0,"a"]]}
+{"t":326.1,"s":[[0,1932,-1295,356,19.1,0,"a"],[1,-795,1150,284,13.6,0,"a"],[2,-8654,375,286,16.1,0,"a"],[3,2672,-3935,218,22.0,0,"a"]]}
+{"t":331.2,"s":[[0,1913,-1144,350,17.7,0,"a"],[1,-902,1173,281,12.7,0,"a"],[2,-8778,412,286,15.0,0,"a"],[3,2562,-4076,218,20.7,0,"a"]]}
+{"t":333.6,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 10.8, (ttt) 38.3, (tff) 26.0, (ftf) 10.8, (fft) 13.5, moving 21.9; target 13.1"}
+{"t":333.6,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 6352 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":336.2,"ev":"withdraw","id":0}
+{"t":336.2,"ev":"withdraw","id":1}
+{"t":336.2,"s":[[0,1878,-997,344,18.2,0,"r"],[1,-1010,1192,279,13.2,0,"r"],[2,-8901,451,287,15.5,0,"a"],[3,2449,-4213,221,21.4,0,"a"]]}
+{"t":341.2,"s":[[0,1830,-854,339,18.4,0,"a"],[1,-1119,1210,280,13.5,0,"a"],[2,-9023,490,288,15.8,0,"a"],[3,2328,-4343,225,21.7,0,"a"]]}
+{"t":346.2,"s":[[0,1770,-717,334,18.0,0,"a"],[1,-1227,1230,282,13.3,0,"a"],[2,-9145,532,289,15.6,0,"a"],[3,2197,-4459,232,21.2,0,"a"]]}
+{"t":351.2,"s":[[0,1700,-586,330,18.1,0,"a"],[1,-1334,1257,286,13.5,0,"a"],[2,-9267,576,290,15.8,0,"a"],[3,2053,-4560,238,21.4,0,"a"]]}
+{"t":356.2,"s":[[0,1621,-462,326,17.8,0,"a"],[1,-1440,1291,291,13.4,0,"a"],[2,-9388,621,291,15.7,0,"a"],[3,1900,-4643,244,21.1,0,"a"]]}
+{"t":361.2,"s":[[0,1535,-344,322,17.7,0,"a"],[1,-1542,1335,296,13.5,0,"a"],[2,-9508,669,292,15.7,0,"a"],[3,1740,-4710,250,20.9,0,"a"]]}
+{"t":366.2,"s":[[0,1442,-233,318,17.7,0,"a"],[1,-1640,1388,301,13.6,0,"a"],[2,-9628,718,293,15.8,0,"a"],[3,1577,-4764,253,21.0,0,"a"]]}
+{"t":371.2,"s":[[0,1343,-128,315,17.9,0,"a"],[1,-1734,1448,305,13.9,0,"a"],[2,-9747,770,294,16.1,0,"a"],[3,1409,-4812,255,21.8,0,"a"]]}
+{"t":376.2,"s":[[0,1240,-28,313,17.4,0,"a"],[1,-1825,1515,308,13.7,0,"a"],[2,-9865,823,294,15.8,0,"a"],[3,1238,-4860,254,21.7,0,"a"]]}
+{"t":381.3,"s":[[0,1133,66,310,17.0,0,"a"],[1,-1911,1588,312,13.5,0,"a"],[2,-9983,878,295,15.6,0,"a"],[3,1068,-4914,251,21.3,0,"a"]]}
+{"t":386.3,"s":[[0,1023,154,308,17.2,0,"a"],[1,-1993,1666,315,13.8,0,"a"],[2,-10100,934,296,15.9,0,"a"],[3,902,-4977,248,21.6,0,"a"]]}
+{"t":391.3,"s":[[0,911,238,306,16.9,0,"a"],[1,-2071,1748,318,13.7,0,"a"],[2,-10216,993,297,15.7,0,"a"],[3,739,-5047,247,21.7,0,"a"]]}
+{"t":396.3,"s":[[0,797,318,304,16.1,0,"a"],[1,-2145,1835,321,13.2,0,"a"],[2,-10332,1053,297,15.1,0,"a"],[3,573,-5118,248,20.9,0,"a"]]}
+{"t":401.3,"s":[[0,682,394,303,17.1,0,"a"],[1,-2215,1925,324,14.2,0,"a"],[2,-10447,1115,298,16.1,0,"a"],[3,406,-5183,249,22.2,0,"a"]]}
+{"t":406.0,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":406.0,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 10.7, (ttt) 38.3, (tff) 25.3, (ftf) 10.7, (fft) 13.5, moving 22.9; target 13.1"}
+{"t":406.0,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 7682 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":406.3,"ev":"withdraw","id":0}
+{"t":406.3,"ev":"withdraw","id":1}
+{"t":406.3,"s":[[0,567,468,302,17.1,0,"r"],[1,-2281,2019,326,14.3,0,"r"],[2,-10560,1178,299,16.2,0,"a"],[3,240,-5246,249,22.1,0,"a"]]}
+{"t":406.6,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":411.3,"s":[[0,450,539,301,16.6,0,"r"],[1,-2343,2115,328,14.0,0,"r"],[2,-10674,1241,298,15.8,0,"a"],[3,75,-5309,250,21.6,0,"a"]]}
+{"t":414.0,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: charge on CA Prinz Adalbert (Scharnhorst) [germany] not feasible (7869 m, start distance 5229 m, speed 10.7 vs 13.1) - fighting with guns"}
+{"t":414.0,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: charge not feasible - guns"}
+{"t":416.3,"s":[[0,333,608,301,16.3,0,"a"],[1,-2401,2213,330,13.7,0,"a"],[2,-10788,1300,295,15.4,0,"a"],[3,-92,-5365,253,21.1,0,"a"]]}
+{"t":421.3,"s":[[0,217,677,301,16.4,0,"a"],[1,-2458,2312,330,13.8,0,"a"],[2,-10905,1347,289,15.2,0,"a"],[3,-261,-5409,258,21.1,0,"a"]]}
+{"t":426.0,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: no visible capital target"}
+{"t":426.3,"s":[[0,100,747,301,16.2,0,"a"],[1,-2518,2410,326,13.7,0,"a"],[2,-11026,1379,280,14.8,0,"a"],[3,-434,-5435,265,20.8,0,"a"]]}
+{"t":426.6,"ev":"ai","k":"target","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: no visible capital target"}
+{"t":431.3,"s":[[0,-16,818,302,16.7,0,"a"],[1,-2586,2501,320,13.8,0,"a"],[2,-11148,1389,268,15.0,0,"a"],[3,-607,-5436,275,21.3,0,"a"]]}
+{"t":436.3,"s":[[0,-132,890,302,16.4,0,"a"],[1,-2663,2580,311,13.2,0,"a"],[2,-11267,1373,256,14.5,0,"a"],[3,-776,-5405,286,20.7,0,"a"]]}
+{"t":441.3,"s":[[0,-246,963,303,16.5,0,"a"],[1,-2749,2642,300,12.8,0,"a"],[2,-11379,1334,244,14.3,0,"a"],[3,-936,-5343,297,20.8,0,"a"]]}
+{"t":446.6,"s":[[0,-365,1040,303,13.5,0,"a"],[1,-2846,2687,290,10.0,0,"a"],[2,-11481,1270,232,11.4,0,"a"],[3,-1086,-5248,307,16.8,0,"a"]]}
+{"t":451.7,"s":[[0,-481,1116,303,16.3,0,"a"],[1,-2943,2713,281,11.8,0,"a"],[2,-11564,1189,219,13.4,0,"a"],[3,-1213,-5132,317,20.2,0,"a"]]}
+{"t":456.7,"s":[[0,-596,1190,303,16.2,0,"a"],[1,-3042,2724,273,11.8,0,"a"],[2,-11626,1096,208,13.2,0,"a"],[3,-1316,-4999,327,20.0,0,"a"]]}
+{"t":461.8,"s":[[0,-712,1265,302,15.7,0,"a"],[1,-3143,2722,265,11.4,0,"a"],[2,-11669,994,198,12.5,0,"a"],[3,-1398,-4850,336,19.2,0,"a"]]}
+{"t":466.8,"s":[[0,-827,1337,302,12.5,0,"a"],[1,-3241,2708,259,9.2,0,"a"],[2,-11695,891,190,9.8,0,"a"],[3,-1455,-4695,344,15.2,0,"a"]]}
+{"t":471.8,"s":[[0,-943,1407,301,15.1,0,"a"],[1,-3338,2684,253,11.1,0,"a"],[2,-11705,787,182,11.6,0,"a"],[3,-1489,-4533,352,18.3,0,"a"]]}
+{"t":476.9,"s":[[0,-1062,1477,300,15.1,0,"a"],[1,-3434,2650,248,11.2,0,"a"],[2,-11701,682,175,11.5,0,"a"],[3,-1502,-4368,359,18.2,0,"a"]]}
+{"t":478.5,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":478.5,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 10.7, (ttt) 38.3, (tff) 25.4, (ftf) 10.7, (fft) 13.5, moving 20.1; target 13.1"}
+{"t":478.5,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 7231 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":478.5,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: torpedo run-in to a bow launch station (2.6 km from CA Prinz Adalbert (Scharnhorst) [germany]), own speed 25.0 vs target 30.7, 10 s to the launch point"}
+{"t":479.0,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":482.0,"s":[[0,-1182,1544,299,15.6,0,"a"],[1,-3526,2607,243,11.6,0,"a"],[2,-11686,579,168,11.9,0,"a"],[3,-1495,-4204,5,18.7,0,"a"]]}
+{"t":487.0,"s":[[0,-1302,1608,297,17.3,0,"a"],[1,-3615,2559,239,12.8,0,"a"],[2,-11659,479,162,13.2,0,"a"],[3,-1473,-4043,9,20.5,0,"a"]]}
+{"t":492.3,"s":[[0,-1430,1672,296,13.1,0,"a"],[1,-3706,2502,238,9.8,0,"a"],[2,-11622,375,159,10.0,0,"a"],[3,-1442,-3876,11,15.5,0,"a"]]}
+{"t":497.3,"s":[[0,-1553,1730,295,16.5,0,"a"],[1,-3791,2448,238,12.4,0,"a"],[2,-11585,278,159,12.7,0,"a"],[3,-1411,-3719,11,19.5,0,"a"]]}
+{"t":502.5,"s":[[0,-1681,1787,293,15.2,0,"a"],[1,-3882,2393,240,11.4,0,"a"],[2,-11549,176,162,11.7,0,"a"],[3,-1383,-3557,8,17.8,0,"a"]]}
+{"t":507.5,"s":[[0,-1808,1839,291,15.2,0,"a"],[1,-3972,2343,242,11.5,0,"a"],[2,-11521,74,167,11.8,0,"a"],[3,-1364,-3399,6,17.7,0,"a"]]}
+{"t":512.5,"s":[[0,-1935,1886,290,16.9,0,"a"],[1,-4064,2299,247,12.8,0,"a"],[2,-11503,-29,174,13.0,0,"a"],[3,-1347,-3243,6,19.6,0,"a"]]}
+{"t":517.6,"s":[[0,-2065,1931,288,15.1,0,"a"],[1,-4162,2263,253,11.5,0,"a"],[2,-11500,-133,183,11.4,0,"a"],[3,-1327,-3086,9,17.4,0,"a"]]}
+{"t":522.6,"s":[[0,-2196,1971,286,13.2,0,"a"],[1,-4263,2239,261,10.1,0,"a"],[2,-11514,-233,193,9.7,0,"a"],[3,-1297,-2933,13,15.0,0,"a"]]}
+{"t":527.7,"s":[[0,-2330,2007,284,15.3,0,"a"],[1,-4368,2230,269,11.5,0,"a"],[2,-11546,-328,204,11.0,0,"a"],[3,-1252,-2782,20,17.3,0,"a"]]}
+{"t":532.8,"s":[[0,-2465,2040,283,16.1,0,"a"],[1,-4472,2236,277,12.1,0,"a"],[2,-11594,-413,214,11.2,0,"a"],[3,-1188,-2640,28,18.0,0,"a"]]}
+{"t":537.9,"s":[[0,-2600,2069,281,14.6,0,"a"],[1,-4575,2254,283,11.0,0,"a"],[2,-11655,-489,223,10.4,0,"a"],[3,-1105,-2509,36,16.3,0,"a"]]}
+{"t":543.0,"s":[[0,-2734,2094,280,16.2,0,"a"],[1,-4674,2282,288,12.3,0,"a"],[2,-11726,-556,230,11.6,0,"a"],[3,-1008,-2393,43,18.0,0,"a"]]}
+{"t":548.0,"s":[[0,-2870,2116,279,13.7,0,"a"],[1,-4772,2319,293,10.5,0,"a"],[2,-11805,-614,237,9.8,0,"a"],[3,-897,-2289,50,15.2,0,"a"]]}
+{"t":548.1,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":553.1,"s":[[0,-3005,2136,278,15.5,0,"a"],[1,-4867,2362,296,11.8,0,"a"],[2,-11889,-664,242,11.1,0,"a"],[3,-777,-2199,55,17.0,0,"a"]]}
+{"t":558.1,"s":[[0,-3139,2155,278,17.9,0,"a"],[1,-4959,2411,299,13.7,0,"a"],[2,-11978,-707,246,12.9,0,"a"],[3,-652,-2118,58,19.5,0,"a"]]}
+{"t":563.2,"s":[[0,-3277,2175,278,16.9,0,"a"],[1,-5051,2465,302,13.0,0,"a"],[2,-12071,-743,250,12.2,0,"a"],[3,-524,-2040,59,18.2,0,"a"]]}
+{"t":568.3,"s":[[0,-3413,2195,279,15.5,0,"a"],[1,-5140,2523,304,12.0,0,"a"],[2,-12167,-773,254,11.3,0,"a"],[3,-398,-1962,57,16.6,0,"a"]]}
+{"t":573.4,"s":[[0,-3550,2217,280,16.6,0,"a"],[1,-5228,2583,305,12.9,0,"a"],[2,-12265,-798,257,12.1,0,"a"],[3,-277,-1878,53,17.7,0,"a"]]}
+{"t":578.5,"s":[[0,-3686,2242,281,16.2,0,"a"],[1,-5316,2647,306,12.6,0,"a"],[2,-12365,-818,260,11.9,0,"a"],[3,-163,-1783,47,17.2,0,"a"]]}
+{"t":583.6,"s":[[0,-3820,2269,282,15.5,0,"a"],[1,-5401,2711,307,12.2,0,"a"],[2,-12465,-834,262,11.5,0,"a"],[3,-64,-1679,40,16.4,0,"a"]]}
+{"t":588.6,"s":[[0,-3951,2297,283,15.5,0,"a"],[1,-5485,2776,308,12.4,0,"a"],[2,-12565,-846,264,11.7,0,"a"],[3,22,-1565,34,16.5,0,"a"]]}
+{"t":593.7,"s":[[0,-4082,2329,284,16.5,0,"a"],[1,-5571,2843,308,13.3,0,"a"],[2,-12667,-855,265,12.6,0,"a"],[3,96,-1443,28,17.5,0,"a"]]}
+{"t":595.7,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":596.6,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":596.6,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 10.7, (ttt) 38.3, (tff) 25.4, (ftf) 10.7, (fft) 13.5, moving 21.3; target 13.1"}
+{"t":596.6,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 7147 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":598.7,"ev":"withdraw","id":0}
+{"t":598.7,"ev":"withdraw","id":1}
+{"t":598.7,"s":[[0,-4209,2363,285,15.4,0,"r"],[1,-5655,2908,307,12.4,0,"r"],[2,-12768,-862,266,11.9,0,"a"],[3,157,-1317,23,16.4,0,"a"]]}
+{"t":603.8,"s":[[0,-4336,2399,287,14.7,0,"a"],[1,-5741,2972,307,12.0,0,"a"],[2,-12870,-870,265,11.5,0,"a"],[3,206,-1185,17,15.7,0,"a"]]}
+{"t":608.8,"s":[[0,-4462,2439,288,12.0,0,"a"],[1,-5828,3037,306,9.9,0,"a"],[2,-12973,-882,262,9.5,0,"a"],[3,240,-1049,12,12.8,0,"a"]]}
+{"t":614.0,"s":[[0,-4586,2481,289,18.4,0,"a"],[1,-5916,3100,305,15.4,0,"a"],[2,-13076,-897,261,14.7,0,"a"],[3,263,-911,8,19.6,0,"a"]]}
+{"t":619.0,"s":[[0,-4706,2525,291,15.1,0,"a"],[1,-6006,3162,304,12.8,0,"a"],[2,-13179,-913,262,12.3,0,"a"],[3,280,-775,6,16.2,0,"a"]]}
+{"t":624.1,"s":[[0,-4825,2572,292,15.0,0,"a"],[1,-6097,3223,303,12.9,0,"a"],[2,-13283,-927,263,12.4,0,"a"],[3,294,-638,5,16.1,0,"a"]]}
+{"t":629.1,"s":[[0,-4939,2619,293,16.0,0,"a"],[1,-6187,3281,302,14.0,0,"a"],[2,-13386,-938,264,13.4,0,"a"],[3,304,-505,2,17.3,0,"a"]]}
+{"t":634.2,"s":[[0,-5053,2669,294,14.9,0,"a"],[1,-6280,3339,302,13.3,0,"a"],[2,-13491,-948,265,12.7,0,"a"],[3,304,-371,358,16.2,0,"a"]]}
+{"t":639.3,"s":[[0,-5163,2721,296,14.4,0,"a"],[1,-6374,3396,301,13.0,0,"a"],[2,-13596,-956,266,12.5,0,"a"],[3,297,-237,356,15.8,0,"a"]]}
+{"t":644.3,"s":[[0,-5270,2774,297,14.2,0,"a"],[1,-6469,3450,300,13.1,0,"a"],[2,-13700,-964,266,12.6,0,"a"],[3,287,-107,355,15.7,0,"a"]]}
+{"t":649.3,"s":[[0,-5373,2828,298,14.3,0,"a"],[1,-6564,3503,299,13.5,0,"a"],[2,-13805,-971,266,13.0,0,"a"],[3,273,22,352,16.0,0,"a"]]}
+{"t":654.4,"s":[[0,-5478,2883,298,16.5,0,"a"],[1,-6663,3557,298,15.8,0,"a"],[2,-13913,-979,265,15.2,0,"a"],[3,251,153,350,18.5,0,"a"]]}
+{"t":659.4,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":659.4,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 10.7, (ttt) 38.3, (tff) 25.4, (ftf) 10.7, (fft) 13.5, moving 22.0; target 13.1"}
+{"t":659.4,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 7739 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":659.4,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: torpedo run-in to the nearest launch point (2.6 km from CA Prinz Adalbert (Scharnhorst) [germany]), own speed 19.5 vs target 24.0, 190 s to the launch point"}
+{"t":659.4,"s":[[0,-5577,2937,299,12.8,0,"a"],[1,-6760,3608,297,12.6,0,"a"],[2,-14019,-988,265,12.1,0,"a"],[3,230,278,351,14.6,0,"a"]]}
+{"t":659.5,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":664.4,"s":[[0,-5675,2991,299,13.2,0,"a"],[1,-6859,3659,297,13.1,0,"a"],[2,-14125,-996,265,12.7,0,"a"],[3,211,405,352,15.1,0,"a"]]}
+{"t":669.6,"s":[[0,-5772,3045,299,12.7,0,"a"],[1,-6960,3709,296,13.0,0,"a"],[2,-14234,-1005,265,12.5,0,"a"],[3,192,532,351,14.7,0,"a"]]}
+{"t":674.7,"s":[[0,-5869,3099,299,11.8,0,"a"],[1,-7063,3758,295,12.1,0,"a"],[2,-14344,-1014,265,11.8,0,"a"],[3,167,658,347,13.7,0,"a"]]}
+{"t":679.7,"s":[[0,-5962,3150,299,14.7,0,"a"],[1,-7165,3804,294,15.6,0,"a"],[2,-14452,-1023,265,15.1,0,"a"],[3,133,778,342,17.4,0,"a"]]}
+{"t":684.9,"s":[[0,-6056,3202,299,10.7,0,"a"],[1,-7271,3850,293,11.6,0,"a"],[2,-14564,-1034,264,11.2,0,"a"],[3,91,899,340,12.8,0,"a"]]}
+{"t":689.9,"s":[[0,-6146,3251,298,12.3,0,"a"],[1,-7374,3894,292,13.7,0,"a"],[2,-14672,-1046,264,13.3,0,"a"],[3,48,1014,340,14.9,0,"a"]]}
+{"t":695.1,"s":[[0,-6236,3300,298,20.6,0,"a"],[1,-7482,3937,292,23.5,0,"a"],[2,-14783,-1058,263,22.8,0,"a"],[3,4,1131,339,25.3,0,"a"]]}
+{"t":700.1,"s":[[0,-6322,3345,298,11.9,0,"a"],[1,-7587,3979,291,13.8,0,"a"],[2,-14892,-1071,263,13.3,0,"a"],[3,-38,1243,339,14.6,0,"a"]]}
+{"t":702.0,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":702.0,"ev":"ai","k":"charge","msg":"CL Ettore Fieramosca (Giulio Germanico) [italy]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":702.0,"ev":"ai","k":"charge","msg":"CL Ettore Fieramosca (Giulio Germanico) [italy]: charge on CA Prinz Adalbert (Scharnhorst) [germany] not started - 6634 m beyond start distance 5229 m at 2.4 vs 13.1 (under half its speed) - fighting with guns"}
+{"t":703.9,"ev":"ai","k":"target","msg":"player order: CA Prinz Adalbert (Scharnhorst) [germany] main guns fire at CL Paolo Emilio (Giulio Germanico) [italy] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":705.2,"s":[[0,-6408,3390,297,11.8,0,"a"],[1,-7693,4019,291,13.9,0,"a"],[2,-15002,-1084,263,13.5,0,"a"],[3,-80,1354,339,14.6,0,"a"]]}
+{"t":710.2,"s":[[0,-6493,3434,297,11.7,0,"a"],[1,-7799,4059,290,14.0,0,"a"],[2,-15111,-1098,262,13.6,0,"a"],[3,-122,1465,339,14.5,0,"a"]]}
+{"t":715.2,"s":[[0,-6579,3477,295,11.7,0,"a"],[1,-7907,4097,289,13.9,0,"a"],[2,-15221,-1113,262,13.5,0,"a"],[3,-165,1574,338,14.2,0,"a"]]}
+{"t":720.3,"s":[[0,-6667,3516,294,6.9,0,"a"],[1,-8018,4135,289,8.5,0,"a"],[2,-15334,-1129,262,8.3,0,"a"],[3,-213,1683,334,8.6,0,"a"]]}
+{"t":725.4,"ev":"sunk","id":0}
+{"t":725.4,"s":[[0,-6742,3548,292,8.1,0,"x"],[1,-8127,4172,288,14.2,0,"a"],[2,-15445,-1141,265,13.9,0,"a"],[3,-268,1784,329,14.2,0,"a"]]}
+{"t":730.5,"s":[[0,-6799,3572,292,7.4,0,"x"],[1,-8237,4208,289,15.3,0,"a"],[2,-15557,-1144,272,14.7,0,"a"],[3,-334,1879,321,15.2,0,"a"]]}
+{"t":735.2,"ev":"ai","k":"target","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: no visible capital target"}
+{"t":735.2,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: no visible capital target"}
+{"t":735.5,"s":[[0,-6842,3590,292,5.6,0,"x"],[1,-8345,4247,291,13.2,0,"a"],[2,-15665,-1133,281,12.4,0,"a"],[3,-411,1962,313,12.9,0,"a"]]}
+{"t":740.6,"s":[[0,-6884,3607,292,5.5,0,"x"],[1,-8453,4291,293,13.2,0,"a"],[2,-15769,-1102,292,12.1,0,"a"],[3,-498,2035,306,12.8,0,"a"]]}
+{"t":745.7,"s":[[0,-6916,3620,292,4.1,0,"x"],[1,-8561,4336,292,13.8,0,"a"],[2,-15861,-1051,305,12.4,0,"a"],[3,-593,2095,299,13.2,0,"a"]]}
+{"t":750.7,"s":[[0,-6937,3629,292,2.7,0,"x"],[1,-8669,4376,288,13.8,0,"a"],[2,-15939,-984,317,12.1,0,"a"],[3,-692,2143,293,13.1,0,"a"]]}
+{"t":755.8,"s":[[0,-6949,3634,292,1.6,0,"x"],[1,-8780,4405,281,14.5,0,"a"],[2,-15999,-905,329,12.7,0,"a"],[3,-795,2179,287,13.8,0,"a"]]}
+{"t":760.8,"s":[[0,-6954,3636,292,0.7,0,"x"],[1,-8891,4418,272,13.3,0,"a"],[2,-16041,-815,341,11.8,0,"a"],[3,-900,2205,282,13.1,0,"a"]]}
+{"t":765.9,"s":[[0,-6957,3637,292,0.4,0,"x"],[1,-8999,4412,263,13.0,0,"a"],[2,-16063,-722,352,11.7,0,"a"],[3,-1005,2224,279,13.0,0,"a"]]}
+{"t":770.9,"s":[[0,-6958,3638,292,0.2,0,"x"],[1,-9100,4391,254,12.1,0,"a"],[2,-16068,-628,2,11.0,0,"a"],[3,-1110,2241,279,12.3,0,"a"]]}
+{"t":775.9,"s":[[0,-6959,3638,292,0.1,0,"x"],[1,-9198,4356,247,12.1,0,"a"],[2,-16058,-531,10,11.6,0,"a"],[3,-1214,2259,281,12.2,0,"a"]]}
+{"t":781.1,"s":[[0,-6959,3638,292,0.0,0,"x"],[1,-9293,4309,240,11.6,0,"a"],[2,-16032,-432,18,11.2,0,"a"],[3,-1317,2283,285,11.6,0,"a"]]}
+{"t":786.2,"s":[[0,-6959,3638,292,0.0,0,"x"],[1,-9382,4250,234,12.9,0,"a"],[2,-15994,-336,25,12.5,0,"a"],[3,-1419,2312,286,13.0,0,"a"]]}
+{"t":791.3,"s":[[0,-6959,3638,292,0.0,0,"x"],[1,-9463,4184,228,9.7,0,"a"],[2,-15946,-245,31,9.4,0,"a"],[3,-1524,2342,285,10.1,0,"a"]]}
+{"t":796.3,"s":[[0,-6959,3638,292,0.0,0,"x"],[1,-9538,4110,223,11.8,0,"a"],[2,-15890,-160,36,11.5,0,"a"],[3,-1633,2370,284,12.9,0,"a"]]}
+{"t":801.4,"s":[[0,-6959,3638,291,0.0,0,"x"],[1,-9607,4029,218,8.9,0,"a"],[2,-15827,-79,40,8.6,0,"a"],[3,-1748,2399,284,9.9,0,"a"]]}
+{"t":806.4,"s":[[0,-6959,3638,291,0.0,0,"x"],[1,-9668,3944,214,12.8,0,"a"],[2,-15757,-3,44,12.5,0,"a"],[3,-1865,2428,284,14.7,0,"a"]]}
+{"t":811.5,"s":[[0,-6959,3638,291,0.0,0,"x"],[1,-9724,3853,209,12.4,0,"a"],[2,-15683,68,48,12.1,0,"a"],[3,-1987,2459,284,14.9,0,"a"]]}
+{"t":816.5,"s":[[0,-6959,3638,290,0.0,0,"x"],[1,-9773,3758,205,13.2,0,"a"],[2,-15603,136,51,12.9,0,"a"],[3,-2115,2491,284,16.4,0,"a"]]}
+{"t":821.9,"s":[[0,-6959,3638,290,0.0,0,"x"],[1,-9818,3654,201,13.0,0,"a"],[2,-15516,203,54,12.6,0,"a"],[3,-2252,2526,284,16.4,0,"a"]]}
+{"t":826.9,"s":[[0,-6959,3638,290,0.0,0,"x"],[1,-9853,3554,198,12.5,0,"a"],[2,-15431,263,56,12.2,0,"a"],[3,-2386,2559,284,16.3,0,"a"]]}
+{"t":832.0,"s":[[0,-6959,3638,289,0.0,0,"x"],[1,-9882,3449,194,13.3,0,"a"],[2,-15342,320,58,13.0,0,"a"],[3,-2527,2595,284,17.9,0,"a"]]}
+{"t":837.0,"s":[[0,-6959,3638,289,0.0,0,"x"],[1,-9905,3343,190,12.9,0,"a"],[2,-15251,375,60,12.5,0,"a"],[3,-2670,2631,284,17.7,0,"a"]]}
+{"t":842.0,"s":[[0,-6959,3638,288,0.0,0,"x"],[1,-9920,3236,187,12.2,0,"a"],[2,-15159,426,62,11.9,0,"a"],[3,-2817,2668,284,17.2,0,"a"]]}
+{"t":847.0,"s":[[0,-6959,3638,288,0.0,0,"x"],[1,-9929,3129,183,11.3,0,"a"],[2,-15066,475,63,11.1,0,"a"],[3,-2968,2706,284,16.4,0,"a"]]}
+{"t":852.1,"s":[[0,-6959,3638,287,0.0,0,"x"],[1,-9931,3018,179,13.2,0,"a"],[2,-14969,523,64,12.9,0,"a"],[3,-3125,2745,284,19.5,0,"a"]]}
+{"t":857.1,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":857.1,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":857.1,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 10.7, (ttt) 38.3, (tff) 25.4, (ftf) 10.7, (fft) 13.5, moving 21.7; target 13.1"}
+{"t":857.1,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 6650 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":857.2,"s":[[0,-6959,3638,286,0.0,0,"x"],[1,-9926,2909,176,13.5,0,"a"],[2,-14873,569,65,13.2,0,"a"],[3,-3285,2786,284,20.6,0,"a"]]}
+{"t":862.3,"s":[[0,-6959,3638,285,0.0,0,"x"],[1,-9915,2798,173,13.6,0,"a"],[2,-14775,616,64,13.3,0,"a"],[3,-3451,2830,286,21.1,0,"a"]]}
+{"t":867.3,"s":[[0,-6959,3638,285,0.0,0,"x"],[1,-9899,2690,171,12.5,0,"a"],[2,-14679,665,61,12.3,0,"a"],[3,-3613,2882,290,19.4,0,"a"]]}
+{"t":872.4,"s":[[0,-6959,3638,284,0.0,0,"x"],[1,-9880,2580,170,10.7,0,"a"],[2,-14586,722,56,10.5,0,"a"],[3,-3772,2948,296,16.5,0,"a"]]}
+{"t":877.5,"s":[[0,-6959,3638,282,0.0,0,"x"],[1,-9859,2470,170,13.7,0,"a"],[2,-14500,788,49,13.2,0,"a"],[3,-3920,3032,303,20.9,0,"a"]]}
+{"t":882.6,"s":[[0,-6959,3638,281,0.0,0,"x"],[1,-9841,2358,172,13.5,0,"a"],[2,-14426,866,39,12.7,0,"a"],[3,-4058,3135,310,20.4,0,"a"]]}
+{"t":887.6,"s":[[0,-6959,3638,280,0.0,0,"x"],[1,-9830,2248,177,13.8,0,"a"],[2,-14370,952,28,12.7,0,"a"],[3,-4178,3248,316,20.6,0,"a"]]}
+{"t":892.6,"s":[[0,-6959,3638,279,0.0,0,"x"],[1,-9829,2137,182,13.6,0,"a"],[2,-14333,1044,16,12.2,0,"a"],[3,-4285,3373,322,20.1,0,"a"]]}
+{"t":897.7,"s":[[0,-6959,3638,277,0.0,0,"x"],[1,-9840,2027,189,13.7,0,"a"],[2,-14315,1142,4,12.2,0,"a"],[3,-4381,3509,327,20.4,0,"a"]]}
+{"t":902.7,"s":[[0,-6959,3638,276,0.0,0,"x"],[1,-9866,1920,197,12.5,0,"a"],[2,-14319,1239,352,11.2,0,"a"],[3,-4468,3652,329,19.5,0,"a"]]}
+{"t":907.8,"s":[[0,-6959,3638,274,0.0,0,"x"],[1,-9905,1819,204,12.1,0,"a"],[2,-14342,1333,340,10.7,0,"a"],[3,-4556,3801,330,19.5,0,"a"]]}
+{"t":912.8,"s":[[0,-6959,3638,272,0.0,0,"x"],[1,-9955,1722,210,15.5,0,"a"],[2,-14382,1418,330,13.4,0,"a"],[3,-4647,3953,328,25.3,0,"a"]]}
+{"t":917.9,"s":[[0,-6959,3638,270,0.0,0,"x"],[1,-10014,1629,215,7.9,0,"a"],[2,-14438,1497,320,6.9,0,"a"],[3,-4747,4101,324,12.7,0,"a"]]}
+{"t":923.1,"s":[[0,-6959,3638,268,0.0,0,"x"],[1,-10081,1540,219,13.0,0,"a"],[2,-14508,1568,312,11.8,0,"a"],[3,-4861,4241,318,20.8,0,"a"]]}
+{"t":923.7,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":923.7,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":923.7,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 10.7, (ttt) 38.3, (tff) 25.4, (ftf) 10.7, (fft) 13.5, moving 21.8; target 13.1"}
+{"t":923.7,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 5884 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":923.7,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: torpedo run-in to the nearest launch point (2.8 km from CA Prinz Adalbert (Scharnhorst) [germany]), own speed 29.3 vs target 36.0, 207 s to the launch point"}
+{"t":928.1,"ev":"withdraw","id":1}
+{"t":928.1,"s":[[0,-6959,3638,265,0.0,0,"x"],[1,-10153,1457,223,14.7,0,"r"],[2,-14587,1631,305,13.6,0,"a"],[3,-4988,4361,309,23.4,0,"a"]]}
+{"t":931.9,"ev":"ai","k":"target","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: no visible capital target"}
+{"t":931.9,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: no visible capital target"}
+{"t":933.2,"s":[[0,-6959,3638,262,0.0,0,"x"],[1,-10230,1380,227,14.7,0,"a"],[2,-14673,1687,302,14.0,0,"a"],[3,-5132,4459,299,24.0,0,"a"]]}
+{"t":938.2,"s":[[0,-6959,3638,259,0.0,0,"x"],[1,-10311,1310,232,12.7,0,"a"],[2,-14760,1741,301,12.1,0,"a"],[3,-5290,4531,290,20.5,0,"a"]]}
+{"t":943.3,"s":[[0,-6959,3638,256,0.0,0,"x"],[1,-10399,1250,240,12.1,0,"a"],[2,-14847,1796,304,11.7,0,"a"],[3,-5456,4577,281,19.6,0,"a"]]}
+{"t":948.4,"s":[[0,-6959,3638,253,0.0,0,"x"],[1,-10494,1206,250,11.9,0,"a"],[2,-14930,1857,309,12.0,0,"a"],[3,-5628,4597,273,19.9,0,"a"]]}
+{"t":953.5,"s":[[0,-6959,3638,249,0.0,0,"x"],[1,-10591,1182,262,9.9,0,"a"],[2,-15006,1928,318,10.3,0,"a"],[3,-5799,4593,265,17.1,0,"a"]]}
+{"t":958.5,"s":[[0,-6959,3638,245,0.0,0,"x"],[1,-10687,1180,274,11.7,0,"a"],[2,-15066,2009,329,12.4,0,"a"],[3,-5966,4569,259,20.9,0,"a"]]}
+{"t":963.5,"s":[[0,-6959,3638,240,0.0,0,"x"],[1,-10778,1196,286,11.4,0,"a"],[2,-15108,2099,341,12.2,0,"a"],[3,-6129,4531,255,20.8,0,"a"]]}
+{"t":968.3,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":968.3,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":968.3,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 10.7, (ttt) 38.3, (tff) 25.4, (ftf) 10.7, (fft) 13.5, moving 17.4; target 13.1"}
+{"t":968.3,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 5619 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":968.6,"s":[[0,-6959,3638,236,0.0,0,"x"],[1,-10861,1229,298,11.0,0,"a"],[2,-15131,2193,351,12.0,0,"a"],[3,-6291,4485,254,21.1,0,"a"]]}
+{"t":973.7,"s":[[0,-6959,3638,231,0.0,0,"x"],[1,-10936,1279,309,11.6,0,"a"],[2,-15137,2290,0,12.5,0,"a"],[3,-6461,4435,253,22.8,0,"a"]]}
+{"t":978.7,"s":[[0,-6959,3638,226,0.0,0,"x"],[1,-11000,1342,319,14.3,0,"a"],[2,-15131,2390,6,16.0,0,"a"],[3,-6631,4384,253,27.9,0,"a"]]}
+{"t":983.8,"s":[[0,-6959,3638,221,0.0,0,"x"],[1,-11056,1418,328,13.4,0,"a"],[2,-15117,2494,9,14.9,0,"a"],[3,-6806,4333,254,25.8,0,"a"]]}
+{"t":984.9,"ev":"ai","k":"target","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: torpedo run-in to a bow launch station (2.8 km from CA Prinz Adalbert (Scharnhorst) [germany]), own speed 30.1 vs target 37.0, 7 s to the launch point"}
+{"t":988.8,"s":[[0,-6959,3638,215,0.0,0,"x"],[1,-11100,1500,336,11.9,0,"a"],[2,-15098,2596,11,13.1,0,"a"],[3,-6979,4285,256,22.7,0,"a"]],"tp":[[-6939,4303,1],[-6933,4293,1],[-6937,4299,1],[-7056,4279,1],[-7053,4266,1],[-7059,4271,1]]}
+{"t":993.8,"s":[[0,-6959,3638,210,0.0,0,"x"],[1,-11133,1590,344,11.6,0,"a"],[2,-15078,2698,11,12.7,0,"a"],[3,-7153,4246,260,21.8,0,"a"]],"tp":[[-7191,4251,1],[-7181,4230,1],[-7190,4238,1],[-7215,4244,1],[-7210,4222,1],[-7221,4238,1],[-7149,4286,1],[-7137,4264,1],[-7147,4277,1],[-7250,4264,1],[-7249,4235,1],[-7262,4245,1]]}
+{"t":998.9,"s":[[0,-6959,3638,205,0.0,0,"x"],[1,-11152,1683,353,11.6,0,"a"],[2,-15059,2801,9,12.7,0,"a"],[3,-7330,4223,266,21.5,0,"a"]],"tp":[[-7310,4206,1],[-7306,4194,1],[-7313,4201,1],[-7399,4241,1],[-7379,4198,1],[-7399,4214,1],[-7411,4227,1],[-7403,4183,1],[-7428,4216,1],[-7361,4268,1],[-7342,4236,1],[-7360,4255,1],[-7446,4250,1],[-7446,4204,1],[-7466,4218,1]]}
+{"t":1000.9,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":1003.9,"s":[[0,-6959,3638,200,0.0,0,"x"],[1,-11155,1776,4,11.3,0,"a"],[2,-15043,2904,8,12.8,0,"a"],[3,-7505,4223,274,21.5,0,"a"]],"tp":[[-7506,4190,1],[-7499,4154,1],[-7523,4178,1],[-7604,4231,1],[-7575,4166,1],[-7605,4190,1],[-7605,4211,1],[-7594,4144,1],[-7632,4194,1],[-7572,4251,1],[-7546,4207,1],[-7570,4233,1],[-7641,4236,1],[-7641,4173,1],[-7669,4191,1]]}
+{"t":1008.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11140,1866,15,10.7,0,"a"],[2,-15031,3009,5,12.7,0,"a"],[3,-7679,4248,282,21.1,0,"a"]],"tp":[[-7702,4173,1],[-7693,4115,1],[-7733,4154,1],[-7810,4221,1],[-7771,4134,1],[-7812,4165,1],[-7799,4194,1],[-7785,4105,1],[-7836,4172,1],[-7782,4234,1],[-7750,4178,1],[-7780,4211,1],[-7835,4223,1],[-7837,4142,1],[-7871,4164,1]]}
+{"t":1013.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11109,1949,26,10.9,0,"a"],[2,-15026,3114,0,12.9,0,"a"],[3,-7847,4296,290,21.2,0,"a"]],"tp":[[-7898,4157,1],[-7887,4076,1],[-7942,4130,1],[-8016,4212,1],[-7967,4102,1],[-8019,4141,1],[-7993,4177,1],[-7977,4067,1],[-8041,4150,1],[-7992,4217,1],[-7954,4150,1],[-7991,4190,1],[-8029,4209,1],[-8032,4111,1],[-8074,4137,1]]}
+{"t":1018.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11063,2028,34,11.1,0,"a"],[2,-15032,3220,354,12.8,0,"a"],[3,-8005,4365,297,20.9,0,"a"]],"tp":[[-8096,4140,1],[-8083,4036,1],[-8155,4105,1],[-8223,4202,1],[-8166,4070,1],[-8227,4117,1],[-8189,4160,1],[-8170,4027,1],[-8247,4127,1],[-8205,4199,1],[-8160,4118,1],[-8203,4168,1],[-8225,4196,1],[-8230,4080,1],[-8279,4110,1]]}
+{"t":1023.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11008,2102,39,11.5,0,"a"],[2,-15049,3324,347,12.9,0,"a"],[3,-8153,4454,305,21.2,0,"a"]],"tp":[[-8292,4124,1],[-8277,3996,1],[-8365,4082,1],[-8429,4192,1],[-8362,4038,1],[-8434,4093,1],[-8383,4143,1],[-8361,3989,1],[-8452,4105,1],[-8415,4182,1],[-8359,4068,1],[-8414,4146,1],[-8420,4182,1],[-8425,4050,1],[-8481,4084,1]]}
+{"t":1027.7,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":1028.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10946,2172,44,11.6,0,"a"],[2,-15079,3423,339,12.6,0,"a"],[3,-8288,4559,311,21.0,0,"a"]],"tp":[[-8488,4107,1],[-8470,3957,1],[-8574,4058,1],[-8635,4182,1],[-8558,4006,1],[-8640,4069,1],[-8577,4126,1],[-8553,3950,1],[-8656,4083,1],[-8625,4165,1],[-8558,4014,1],[-8624,4124,1],[-8614,4169,1],[-8620,4019,1],[-8684,4057,1]]}
+{"t":1033.1,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":1033.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10879,2239,47,11.5,0,"a"],[2,-15122,3516,332,12.3,0,"a"],[3,-8409,4679,318,20.6,0,"a"]],"tp":[[-10850,2366,0],[-8684,4091,1],[-8664,3917,1],[-8784,4034,1],[-8840,4172,1],[-8754,3974,1],[-8847,4044,1],[-8771,4109,1],[-8744,3911,1],[-8836,4148,1],[-8756,3959,1],[-8834,4103,1],[-8808,4156,1],[-8816,3988,1],[-8886,4030,1]]}
+{"t":1039.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10807,2302,49,11.5,0,"a"],[2,-15174,3604,328,12.3,0,"a"],[3,-8516,4811,324,20.4,0,"a"]],"tp":[[-10864,2616,0],[-8882,4074,1],[-8860,3878,1],[-8996,4010,1],[-9048,4162,1],[-8952,3941,1],[-9055,4020,1],[-8967,4092,1],[-8937,3872,1],[-9048,4130,1],[-8957,3903,1],[-9047,4081,1],[-9005,4142,1],[-9013,3957,1],[-9091,4003,1]]}
+{"t":1044.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10735,2364,49,11.8,0,"a"],[2,-15230,3690,327,12.6,0,"a"],[3,-8608,4952,330,20.7,0,"a"]],"tp":[[-10879,2863,0],[-9078,4058,1],[-9054,3838,1],[-9206,3986,1],[-9254,4153,1],[-9148,3909,1],[-9262,3996,1],[-9161,4075,1],[-9128,3833,1],[-9258,4113,1],[-9155,3847,1],[-9257,4059,1],[-9199,4129,1],[-9209,3926,1],[-9293,3976,1]]}
+{"t":1049.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10664,2428,47,11.7,0,"a"],[2,-15286,3776,328,12.5,0,"a"],[3,-8687,5099,333,20.3,0,"a"]],"tp":[[-10893,3111,0],[-9274,4041,1],[-9248,3799,1],[-9416,3962,1],[-9459,4143,1],[-9345,3877,1],[-9469,3972,1],[-9355,4058,1],[-9320,3794,1],[-9468,4096,1],[-9353,3790,1],[-9467,4037,1],[-9393,4116,1],[-9404,3896,1],[-9496,3950,1]]}
+{"t":1054.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10594,2494,47,11.7,0,"a"],[2,-15338,3866,333,12.6,0,"a"],[3,-8761,5253,335,20.9,0,"a"]],"tp":[[-10908,3358,0],[-9470,4025,1],[-9442,3759,1],[-9626,3938,1],[-9665,4133,1],[-9541,3845,1],[-9675,3948,1],[-9549,4042,1],[-9511,3755,1],[-9679,4078,1],[-9549,3726,1],[-9678,4015,1],[-9588,4105,1],[-9599,3865,1],[-9698,3923,1]]}
+{"t":1059.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10523,2560,48,11.0,0,"a"],[2,-15381,3960,339,11.8,0,"a"],[3,-8836,5410,334,20.0,0,"a"]],"tp":[[-10922,3606,0],[-9666,4008,1],[-9635,3720,1],[-9836,3914,1],[-9871,4123,1],[-9737,3814,1],[-9882,3923,1],[-9743,4025,1],[-9702,3717,1],[-9889,4061,1],[-9743,3659,1],[-9888,3994,1],[-9782,4095,1],[-9795,3834,1],[-9901,3896,1]]}
+{"t":1064.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10451,2624,49,11.8,0,"a"],[2,-15413,4059,345,12.7,0,"a"],[3,-8916,5567,331,21.4,0,"a"]],"tp":[[-10936,3853,0],[-9863,3992,1],[-9829,3681,1],[-10046,3890,1],[-10076,4113,1],[-9933,3782,1],[-10088,3899,1],[-9937,4008,1],[-9894,3678,1],[-10099,4044,1],[-9938,3592,1],[-10098,3972,1],[-9977,4085,1],[-9990,3803,1],[-10103,3869,1]]}
+{"t":1065.2,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1069.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10378,2688,49,11.8,0,"a"],[2,-15438,4161,348,12.7,0,"a"],[3,-9006,5717,326,21.2,0,"a"]],"tp":[[-10951,4100,0],[-10059,3975,1],[-10023,3641,1],[-10256,3866,1],[-10282,4103,1],[-10129,3750,1],[-10295,3875,1],[-10131,3991,1],[-10085,3639,1],[-10309,4027,1],[-10133,3525,1],[-10309,3950,1],[-10171,4075,1],[-10186,3773,1],[-10306,3843,1]]}
+{"t":1074.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10305,2753,48,12.5,0,"a"],[2,-15456,4264,351,13.5,0,"a"],[3,-9110,5856,320,22.3,0,"a"]],"tp":[[-10965,4348,0],[-10255,3959,1],[-10217,3602,1],[-10466,3842,1],[-10488,4094,1],[-10326,3718,1],[-10501,3851,1],[-10326,3974,1],[-10276,3600,1],[-10520,4009,1],[-10327,3458,1],[-10519,3929,1],[-10366,4065,1],[-10381,3742,1],[-10509,3816,1]]}
+{"t":1079.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10234,2820,45,12.2,0,"a"],[2,-15472,4368,353,13.1,0,"a"],[3,-9232,5978,310,21.4,0,"a"]],"tp":[[-10980,4595,0],[-10451,3942,1],[-10411,3562,1],[-10676,3818,1],[-10693,4084,1],[-10522,3686,1],[-10708,3827,1],[-10520,3957,1],[-10468,3561,1],[-10730,3992,1],[-10522,3389,1],[-10729,3907,1],[-10560,4054,1],[-10576,3711,1],[-10711,3789,1]]}
+{"t":1084.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10168,2892,40,11.9,0,"a"],[2,-15485,4473,353,12.9,0,"a"],[3,-9372,6078,301,21.0,0,"a"]],"tp":[[-10994,4843,0],[-10647,3926,1],[-10605,3523,1],[-10886,3795,1],[-10899,4074,1],[-10718,3654,1],[-10915,3805,1],[-10714,3940,1],[-10659,3523,1],[-10940,3975,1],[-10714,3315,1],[-10940,3885,1],[-10755,4042,1],[-10772,3680,1],[-10914,3763,1]]}
+{"t":1089.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10110,2967,36,12.0,0,"a"],[2,-15502,4578,351,13.5,0,"a"],[3,-9526,6153,292,21.7,0,"a"]],"tp":[[-11008,5085,0],[-10839,3909,1],[-10795,3484,1],[-11092,3772,1],[-11100,4064,1],[-10910,3622,1],[-11118,3789,1],[-10904,3924,1],[-10846,3485,1],[-11146,3958,1],[-10901,3241,1],[-11146,3864,1],[-10945,4030,1],[-10963,3650,1],[-11112,3736,1]]}
+{"t":1094.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10056,3046,33,11.4,0,"a"],[2,-15523,4685,348,13.3,0,"a"],[3,-9693,6205,283,21.1,0,"a"]],"tp":[[-11024,5345,0],[-11045,3892,1],[-10998,3443,1],[-11313,3757,1],[-11316,4054,1],[-11116,3589,1],[-11336,3773,1],[-11108,3906,1],[-11047,3444,1],[-11367,3940,1],[-11102,3161,1],[-11367,3841,1],[-11149,4017,1],[-11169,3618,1],[-11325,3708,1]]}
+{"t":1097.4,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":1099.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10008,3126,30,10.7,0,"a"],[2,-15549,4792,344,12.6,0,"a"],[3,-9864,6232,275,20.0,0,"a"]],"tp":[[-11038,5592,0],[-11241,3876,1],[-11192,3403,1],[-11524,3747,1],[-11522,4044,1],[-11312,3557,1],[-11543,3757,1],[-11302,3889,1],[-11239,3405,1],[-11577,3923,1],[-11294,3085,1],[-11577,3819,1],[-11344,4005,1],[-11364,3587,1],[-11527,3682,1]]}
+{"t":1104.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-9964,3205,27,11.7,0,"a"],[2,-15583,4893,339,13.9,0,"a"],[3,-10032,6235,267,21.7,0,"a"]],"tp":[[-11053,5840,0],[-11437,3859,1],[-11386,3364,1],[-11736,3736,1],[-11728,4034,1],[-11509,3525,1],[-11750,3742,1],[-11496,3872,1],[-11430,3366,1],[-11788,3905,1],[-11485,3009,1],[-11787,3798,1],[-11538,3993,1],[-11559,3557,1],[-11730,3655,1]]}
+{"t":1109.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-9926,3289,23,13.0,0,"a"],[2,-15628,4990,331,15.0,0,"a"],[3,-10200,6216,260,23.7,0,"a"]],"tp":[[-11067,6087,0],[-11633,3843,1],[-11580,3325,1],[-11947,3726,1],[-11933,4025,1],[-11705,3493,1],[-11958,3726,1],[-11690,3856,1],[-11621,3328,1],[-11998,3888,1],[-11676,2933,1],[-11998,3776,1],[-11732,3981,1],[-11755,3526,1],[-11933,3628,1]]}
+{"t":1114.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-9895,3375,16,11.1,0,"a"],[2,-15686,5077,322,12.4,0,"a"],[3,-10362,6179,254,19.9,0,"a"]],"tp":[[-11082,6347,0],[-11839,3825,1],[-11783,3283,1],[-12168,3716,1],[-12149,4014,1],[-11911,3459,1],[-12176,3710,1],[-11893,3838,1],[-11822,3287,1],[-12219,3870,1],[-11877,2854,1],[-12219,3753,1],[-11937,3968,1],[-11960,3494,1],[-12145,3600,1]]}
+{"t":1119.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-9876,3466,7,11.4,0,"a"],[2,-15755,5152,314,12.4,0,"a"],[3,-10518,6124,248,20.2,0,"a"]],"tp":[[-11097,6594,0],[-12035,3809,1],[-11977,3244,1],[-12379,3706,1],[-12355,4005,1],[-12107,3427,1],[-12383,3695,1],[-12088,3821,1],[-12013,3248,1],[-12429,3853,1],[-12069,2777,1],[-12429,3731,1],[-12131,3956,1],[-12155,3463,1],[-12348,3573,1]]}
+{"t":1124.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-9874,3557,356,11.0,0,"a"],[2,-15832,5218,307,12.5,0,"a"],[3,-10667,6056,243,20.1,0,"a"]],"tp":[[-12231,3792,1],[-12171,3204,1],[-12591,3696,1],[-12561,3995,1],[-12303,3395,1],[-12590,3679,1],[-12282,3804,1],[-12205,3209,1],[-12639,3835,1],[-12260,2701,1],[-12639,3710,1],[-12325,3943,1],[-12351,3432,1],[-12550,3547,1]]}
+{"t":1129.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-9889,3642,344,10.7,0,"a"],[2,-15917,5275,301,12.5,0,"a"],[3,-10815,5977,241,20.6,0,"a"]],"tp":[[-12427,3776,1],[-12365,3165,1],[-12802,3686,1],[-12766,3985,1],[-12499,3364,1],[-12798,3664,1],[-12476,3787,1],[-12396,3170,1],[-12849,3818,1],[-12452,2625,1],[-12850,3688,1],[-12520,3931,1],[-12546,3401,1],[-12753,3520,1]]}
+{"t":1129.5,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":1134.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-9921,3720,332,10.3,0,"a"],[2,-16007,5324,296,12.6,0,"a"],[3,-10963,5893,241,21.0,0,"a"]],"tp":[[-12625,3759,1],[-12561,3125,1],[-13015,3676,1],[-12974,3975,1],[-12697,3331,1],[-13007,3648,1],[-12672,3770,1],[-12589,3131,1],[-13062,3801,1],[-12645,2549,1],[-13062,3666,1],[-12716,3919,1],[-12744,3370,1],[-12957,3493,1]]}
+{"t":1139.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-9969,3792,321,10.3,0,"a"],[2,-16101,5365,292,12.5,0,"a"],[3,-11116,5810,243,21.1,0,"a"]],"tp":[[-12822,3742,1],[-12754,3086,1],[-13226,3666,1],[-13180,3965,1],[-12894,3299,1],[-13215,3633,1],[-12866,3753,1],[-12780,3092,1],[-13272,3784,1],[-12836,2473,1],[-13273,3647,1],[-12910,3906,1],[-12939,3340,1],[-13158,3456,1]]}
+{"t":1144.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10028,3852,311,10.2,0,"a"],[2,-16198,5399,288,12.6,0,"a"],[3,-11273,5735,247,21.2,0,"a"]],"tp":[[-13018,3726,1],[-12948,3046,1],[-13437,3656,1],[-13385,3955,1],[-13090,3267,1],[-13422,3617,1],[-13060,3736,1],[-12972,3054,1],[-13482,3767,1],[-13028,2396,1],[-13484,3641,1],[-13105,3894,1],[-13134,3309,1],[-13352,3393,1]]}
+{"t":1149.5,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10094,3899,301,8.3,0,"a"],[2,-16298,5429,285,10.6,0,"a"],[3,-11436,5675,253,17.6,0,"a"]],"tp":[[-13210,3710,1],[-13138,3008,1],[-13644,3646,1],[-13587,3946,1],[-13282,3236,1],[-13625,3602,1],[-13250,3720,1],[-13159,3016,1],[-13689,3750,1],[-13215,2322,1],[-13691,3639,1],[-13295,3882,1],[-13326,3279,1],[-13541,3324,1]]}
+{"t":1154.6,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10169,3938,293,11.0,0,"a"],[2,-16401,5454,283,13.5,0,"a"],[3,-11605,5632,259,22.2,0,"a"]],"tp":[[-13416,3692,1],[-13342,2966,1],[-13866,3636,1],[-13803,3935,1],[-13488,3202,1],[-13843,3586,1],[-13454,3702,1],[-13360,2975,1],[-13909,3732,1],[-13416,2242,1],[-13913,3637,1],[-13531,3246,1],[-13742,3250,1]]}
+{"t":1159.2,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":1159.2,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 11.0, (ttt) 38.3, (tff) 26.6, (ftf) 11.0, (fft) 13.5, moving 20.9; target 13.1"}
+{"t":1159.2,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 4740 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":1159.2,"ev":"ai","k":"target","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: torpedo run-in to a bow launch station (2.8 km from CA Prinz Adalbert (Scharnhorst) [germany]), own speed 28.0 vs target 33.4, 53 s to the launch point"}
+{"t":1159.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10250,3963,283,9.0,0,"a"],[2,-16506,5476,281,11.5,0,"a"],[3,-11778,5606,263,18.7,0,"a"]],"tp":[[-13612,3676,1],[-13536,2927,1],[-14077,3626,1],[-13684,3170,1],[-14051,3570,1],[-13648,3685,1],[-13551,2936,1],[-14125,3636,1],[-13933,3178,1]]}
+{"t":1161.7,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1164.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10331,3976,274,9.3,0,"a"],[2,-16611,5494,281,12.1,0,"a"],[3,-11950,5590,266,19.7,0,"a"]],"tp":[[-13808,3659,1],[-13729,2887,1],[-14288,3616,1],[-13880,3139,1],[-13743,2897,1],[-14336,3634,1]]}
+{"t":1169.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10410,3976,267,8.8,0,"a"],[2,-16714,5516,283,11.9,0,"a"],[3,-12123,5578,266,19.8,0,"a"]],"tp":[[-14004,3643,1],[-13923,2848,1],[-14499,3606,1]]}
+{"t":1174.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10484,3968,261,8.6,0,"a"],[2,-16815,5545,289,12.2,0,"a"],[3,-12298,5564,264,20.2,0,"a"]],"tp":[[-14200,3626,1],[-14117,2808,1]]}
+{"t":1179.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10556,3953,256,11.3,0,"a"],[2,-16911,5587,298,16.6,0,"a"],[3,-12474,5540,261,28.1,0,"a"]]}
+{"t":1184.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10621,3933,251,8.4,0,"a"],[2,-16996,5643,309,12.4,0,"a"],[3,-12645,5508,259,21.2,0,"a"]]}
+{"t":1189.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10683,3910,248,8.0,0,"a"],[2,-17066,5713,320,12.4,0,"a"],[3,-12819,5472,259,22.4,0,"a"]]}
+{"t":1191.7,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.1 km (80% of 3.9 km)"}
+{"t":1194.2,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 33% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1195.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10742,3885,245,7.6,0,"a"],[2,-17123,5795,331,11.9,0,"a"],[3,-12999,5439,260,21.9,0,"a"]],"tp":[[-13007,5506,1],[-13013,5492,1],[-13010,5498,1],[-13063,5498,1],[-13066,5488,1],[-13061,5491,1]]}
+{"t":1200.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10797,3858,243,5.0,0,"a"],[2,-17163,5883,339,7.9,0,"a"],[3,-13176,5411,261,14.8,0,"a"]],"tp":[[-13231,5471,1],[-13234,5457,1],[-13230,5462,1],[-13187,5611,1],[-13207,5576,1],[-13195,5589,1],[-13245,5599,1],[-13244,5603,1],[-13241,5584,1]]}
+{"t":1202.4,"ev":"ai","k":"withdraw","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl): every ship badly damaged (CL Paolo Emilio (Giulio Germanico) [italy] 56%) - the division withdraws"}
+{"t":1202.4,"ev":"ai","k":"withdraw","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: withdrawing - badly damaged"}
+{"t":1202.4,"ev":"ai","k":"smoke","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: 1 ship(s) lay a smoke screen"}
+{"t":1205.0,"ev":"withdraw","id":1}
+{"t":1205.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10850,3828,240,6.9,0,"r"],[2,-17190,5975,347,11.1,0,"a"],[3,-13353,5382,261,20.6,0,"a"]],"tp":[[-13290,5449,1],[-13292,5438,1],[-13294,5442,1],[-13407,5584,1],[-13417,5549,1],[-13401,5559,1],[-13366,5716,1],[-13400,5661,1],[-13380,5681,1],[-13427,5699,1],[-13417,5725,1],[-13421,5676,1]]}
+{"t":1206.4,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl): damage 0.44 over the charge limit, but it cannot get away and CA Prinz Adalbert (Scharnhorst) [germany] is at 2974 m (torpedoes 3899 m) - presses the attack to fire the lo"}
+{"t":1206.4,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 3.5, (ttt) 38.3, (tff) 4.6, (ftf) 3.5, (fft) 13.5, moving 11.7; target 13.1"}
+{"t":1206.4,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 2974 m, torpedo range 3899 m, start distance 5229 m"}
+{"t":1210.1,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10900,3799,238,6.4,0,"a"],[2,-17204,6071,355,10.7,0,"a"],[3,-13531,5352,261,19.8,0,"a"]],"tp":[[-13578,5419,1],[-13577,5432,1],[-13465,5575,1],[-13472,5549,1],[-13494,5535,1],[-13592,5702,1],[-13608,5646,1],[-13581,5661,1],[-13555,5827,1],[-13603,5749,1],[-13574,5777,1],[-13619,5805,1],[-13597,5856,1],[-13610,5774,1]]}
+{"t":1215.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10949,3768,238,6.7,0,"a"],[2,-17206,6169,2,11.5,0,"a"],[3,-13711,5323,261,21.4,0,"a"]],"tp":[[-13750,5511,1],[-13742,5556,1],[-13633,5696,1],[-13643,5654,1],[-13689,5614,1],[-13768,5814,1],[-13791,5738,1],[-13752,5757,1],[-13734,5932,1],[-13797,5833,1],[-13759,5868,1],[-13801,5906,1],[-13768,5980,1],[-13790,5866,1]]}
+{"t":1220.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-10995,3739,239,6.7,0,"a"],[2,-17197,6265,8,11.9,0,"a"],[3,-13890,5293,261,22.4,0,"a"]],"tp":[[-13834,5440,1],[-13850,5433,1],[-13847,5428,1],[-13924,5598,1],[-13907,5681,1],[-13800,5816,1],[-13814,5759,1],[-13884,5692,1],[-13944,5927,1],[-13973,5830,1],[-13923,5854,1],[-13914,6037,1],[-13990,5918,1],[-13944,5959,1],[-13984,6006,1],[-13940,6104,1],[-13969,5959,1]]}
+{"t":1224.3,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 67% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1225.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11041,3714,242,6.1,0,"a"],[2,-17179,6360,14,11.3,0,"a"],[3,-14069,5264,261,21.2,0,"a"]],"tp":[[-17139,6343,0],[-13976,5577,1],[-14013,5568,1],[-14017,5539,1],[-14098,5684,1],[-14072,5805,1],[-13967,5937,1],[-14120,6040,1],[-14156,5922,1],[-14095,5951,1],[-14093,6142,1],[-14183,6002,1],[-14129,6051,1],[-14166,6107,1],[-14111,6229,1],[-14149,6051,1]]}
+{"t":1226.6,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 67% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1230.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11085,3691,243,6.3,0,"a"],[2,-17150,6452,21,12.2,0,"a"],[3,-14249,5234,261,23.0,0,"a"]],"tp":[[-16951,6201,0],[-14117,5713,1],[-14175,5702,1],[-14188,5646,1],[-14273,5769,1],[-14237,5929,1],[-14134,6057,1],[-14296,6152,1],[-14338,6014,1],[-14266,6048,1],[-14273,6247,1],[-14377,6086,1],[-14313,6142,1],[-14349,6208,1],[-14283,6353,1],[-14329,6144,1]]}
+{"t":1235.3,"ev":"withdraw","id":1}
+{"t":1235.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11128,3668,242,5.9,0,"r"],[2,-17108,6538,31,12.0,0,"a"],[3,-14429,5204,261,23.1,0,"a"]],"tp":[[-16759,6065,0],[-14259,5849,1],[-14337,5837,1],[-14360,5752,1],[-14448,5855,1],[-14402,6053,1],[-14301,6178,1],[-14472,6265,1],[-14521,6106,1],[-14437,6145,1],[-14452,6352,1],[-14570,6170,1],[-14498,6233,1],[-14531,6308,1],[-14454,6477,1],[-14509,6236,1]]}
+{"t":1240.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11168,3647,241,6.5,0,"r"],[2,-17053,6613,42,13.4,0,"a"],[3,-14608,5175,261,26.3,0,"a"]],"tp":[[-16567,5931,0],[-14401,5986,1],[-14499,5971,1],[-14532,5859,1],[-14622,5941,1],[-14567,6177,1],[-14468,6298,1],[-14648,6377,1],[-14703,6198,1],[-14608,6242,1],[-14631,6457,1],[-14764,6255,1],[-14683,6325,1],[-14713,6409,1],[-14625,6602,1],[-14689,6329,1]]}
+{"t":1245.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11206,3624,239,5.2,0,"r"],[2,-16985,6675,53,11.0,0,"a"],[3,-14791,5145,261,22.3,0,"a"]],"tp":[[-16364,5790,0],[-14550,6129,1],[-14669,6112,1],[-14712,5970,1],[-14806,6031,1],[-14740,6307,1],[-14643,6424,1],[-14833,6495,1],[-14895,6294,1],[-14788,6344,1],[-14820,6567,1],[-14967,6343,1],[-14878,6421,1],[-14905,6515,1],[-14805,6732,1],[-14877,6426,1]]}
+{"t":1246.9,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: charge aborted (damage 0.46) - keeps fighting with guns (cannot escape)"}
+{"t":1250.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11242,3602,238,5.7,0,"a"],[2,-16908,6724,62,12.3,0,"a"],[3,-14973,5115,261,25.1,0,"a"]],"tp":[[-16172,5656,0],[-14692,6265,1],[-14832,6247,1],[-14884,6076,1],[-14981,6117,1],[-14810,6545,1],[-15009,6608,1],[-15077,6386,1],[-14960,6441,1],[-14999,6672,1],[-15160,6427,1],[-15062,6512,1],[-15087,6615,1],[-14977,6856,1],[-15057,6518,1]]}
+{"t":1250.9,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: damaged beyond the charge limit - escapes on its own bearing (0 deg off straight away) under smoke"}
+{"t":1250.9,"ev":"ai","k":"smoke","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: too damaged - escaping under smoke"}
+{"t":1255.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11277,3581,240,4.9,0,"a"],[2,-16820,6762,71,12.1,0,"a"],[3,-15161,5083,260,22.7,0,"a"]],"tp":[[-15969,5515,0],[-14841,6408,1],[-15002,6388,1],[-15065,6188,1],[-15164,6207,1],[-14986,6671,1],[-15193,6726,1],[-15269,6483,1],[-15139,6542,1],[-15189,6779,1],[-15363,6516,1],[-15257,6608,1],[-15279,6721,1],[-15160,6982,1],[-15246,6616,1]]}
+{"t":1256.8,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 67% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1260.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11311,3563,245,5.4,0,"a"],[2,-16725,6788,79,14.3,0,"a"],[3,-15342,5050,258,26.7,0,"a"]],"tp":[[-15776,5380,0],[-14983,6544,1],[-15164,6523,1],[-15236,6294,1],[-15339,6293,1],[-15153,6792,1],[-15369,6839,1],[-15453,6571,1],[-15311,6639,1],[-15376,6870,1],[-15557,6600,1],[-15442,6699,1],[-15461,6822,1],[-15349,7077,1],[-15426,6708,1]]}
+{"t":1265.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11344,3549,248,4.4,0,"a"],[2,-16627,6800,88,12.2,0,"a"],[3,-15520,5006,254,22.9,0,"a"]],"tp":[[-15576,5241,0],[-15130,6686,1],[-15333,6662,1],[-15415,6405,1],[-15520,6382,1],[-15327,6917,1],[-15552,6956,1],[-15653,6643,1],[-15489,6740,1],[-15572,6962,1],[-15758,6688,1],[-15634,6794,1],[-15651,6926,1],[-15549,7169,1],[-15613,6804,1]]}
+{"t":1270.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11375,3537,250,4.0,0,"a"],[2,-16532,6797,98,11.6,0,"a"],[3,-15690,4948,248,22.0,0,"a"]],"tp":[[-15381,5105,0],[-15273,6824,1],[-15497,6798,1],[-15589,6512,1],[-15697,6469,1],[-15496,7039,1],[-15730,7069,1],[-15849,6709,1],[-15662,6838,1],[-15763,7050,1],[-15953,6773,1],[-15821,6887,1],[-15835,7028,1],[-15744,7258,1],[-15794,6898,1]]}
+{"t":1275.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11404,3525,251,3.8,0,"a"],[2,-16437,6777,107,12.2,0,"a"],[3,-15851,4869,239,22.0,0,"a"]],"tp":[[-15188,4971,0],[-15415,6960,1],[-15659,6933,1],[-15761,6618,1],[-15872,6555,1],[-15663,7159,1],[-15906,7182,1],[-16043,6773,1],[-15833,6935,1],[-16147,6857,1],[-16006,6978,1],[-16018,7129,1],[-15937,7345,1],[-15974,6990,1]]}
+{"t":1280.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11432,3516,252,3.5,0,"a"],[2,-16343,6744,112,12.1,0,"a"],[3,-15996,4765,229,21.7,0,"a"]],"tp":[[-14995,4836,0],[-15557,7097,1],[-15821,7067,1],[-15933,6725,1],[-16046,6641,1],[-15830,7280,1],[-16082,7295,1],[-16237,6837,1],[-16004,7032,1],[-16340,6941,1],[-16191,7069,1],[-16200,7229,1],[-16130,7433,1],[-16154,7083,1]]}
+{"t":1285.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11457,3508,255,3.0,0,"a"],[2,-16252,6704,115,12.2,0,"a"],[3,-16121,4640,221,21.7,0,"a"]],"tp":[[-14803,4702,0],[-15699,7233,1],[-15983,7202,1],[-16104,6831,1],[-16221,6726,1],[-15997,7400,1],[-16258,7407,1],[-16431,6901,1],[-16176,7128,1],[-16534,7025,1],[-16379,7153,1],[-16383,7328,1],[-16323,7520,1],[-16334,7175,1]]}
+{"t":1289.1,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 67% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1290.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11480,3502,259,2.7,0,"a"],[2,-16161,6663,115,12.2,0,"a"],[3,-16229,4500,215,21.5,0,"a"]],"tp":[[-14608,4566,0],[-15842,7371,1],[-16147,7338,1],[-16278,6938,1],[-16397,6813,1],[-16166,7522,1],[-16436,7521,1],[-16627,6965,1],[-16349,7226,1],[-16729,7110,1],[-16581,7205,1],[-16571,7423,1],[-16517,7608,1],[-16515,7269,1]]}
+{"t":1295.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11498,3499,264,2.3,0,"a"],[2,-16069,6621,115,12.2,0,"a"],[3,-16323,4353,211,21.3,0,"a"]],"tp":[[-14415,4432,0],[-15984,7507,1],[-16309,7472,1],[-16450,7044,1],[-16572,6899,1],[-16333,7642,1],[-16612,7633,1],[-16821,7029,1],[-16520,7323,1],[-16922,7195,1],[-16782,7249,1],[-16758,7516,1],[-16710,7695,1],[-16695,7361,1]]}
+{"t":1300.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11518,3497,268,2.7,0,"a"],[2,-15978,6580,116,13.3,0,"a"],[3,-16409,4201,209,23.0,0,"a"]],"tp":[[-14222,4298,0],[-16125,7643,1],[-16471,7607,1],[-16622,7151,1],[-16747,6985,1],[-16500,7763,1],[-16788,7746,1],[-17015,7093,1],[-17116,7279,1],[-16984,7291,1],[-16944,7608,1],[-16903,7783,1],[-16875,7454,1]]}
+{"t":1305.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11540,3497,271,2.6,0,"a"],[2,-15886,6534,118,12.4,0,"a"],[3,-16492,4046,209,21.2,0,"a"]],"tp":[[-14034,4166,0],[-16264,7777,1],[-16630,7739,1],[-16790,7255,1],[-16918,7069,1],[-16664,7881,1],[-16960,7856,1],[-17206,7156,1],[-17305,7361,1],[-17182,7332,1],[-17127,7698,1],[-17092,7868,1],[-17051,7545,1]]}
+{"t":1311.1,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11563,3498,274,2.6,0,"a"],[2,-15796,6482,123,12.2,0,"a"],[3,-16581,3892,211,20.7,0,"a"]],"tp":[[-13831,4025,0],[-16413,7920,1],[-16801,7880,1],[-16971,7366,1],[-17101,7159,1],[-16839,8007,1],[-17145,7974,1],[-17410,7223,1],[-17508,7450,1],[-17394,7376,1],[-17324,7795,1],[-17295,7960,1],[-17240,7642,1]]}
+{"t":1316.1,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11585,3500,277,2.3,0,"a"],[2,-15713,6422,129,11.0,0,"a"],[3,-16677,3746,216,18.8,0,"a"]],"tp":[[-16555,8056,1],[-16963,8014,1],[-17143,7473,1],[-17276,7245,1],[-17006,8128,1],[-17321,8087,1],[-17604,7287,1],[-17702,7534,1],[-17596,7417,1],[-17510,7887,1],[-17420,7734,1]]}
+{"t":1321.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11605,3503,281,2.6,0,"a"],[2,-15638,6355,135,12.6,0,"a"],[3,-16786,3612,222,21.8,0,"a"]],"tp":[[-16697,8193,1],[-17125,8149,1],[-17315,7579,1],[-17451,7331,1],[-17173,8248,1],[-17496,8202,1],[-17798,7351,1],[-17895,7618,1],[-17798,7459,1],[-17697,7980,1],[-17600,7827,1]]}
+{"t":1321.3,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 67% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1326.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11625,3508,285,2.5,0,"a"],[2,-15571,6282,139,12.2,0,"a"],[3,-16910,3494,230,21.1,0,"a"]],"tp":[[-16839,8329,1],[-17287,8283,1],[-17486,7685,1],[-17625,7417,1],[-17340,8369,1],[-17666,8322,1],[-17992,7415,1],[-18089,7703,1],[-18000,7501,1],[-17884,8072,1],[-17780,7919,1]]}
+{"t":1331.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11645,3514,289,2.6,0,"a"],[2,-15508,6204,144,12.0,0,"a"],[3,-17050,3392,237,20.7,0,"a"]],"tp":[[-16988,8472,1],[-17458,8425,1],[-17667,7797,1],[-17809,7507,1],[-17516,8495,1],[-17845,8450,1],[-18196,7482,1],[-18292,7791,1],[-18212,7545,1],[-18080,8169,1],[-17968,8017,1]]}
+{"t":1336.5,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11665,3521,293,2.9,0,"a"],[2,-15452,6121,149,14.4,0,"a"],[3,-17198,3304,241,24.5,0,"a"]],"tp":[[-17130,8608,1],[-17620,8559,1],[-17839,7903,1],[-17983,7592,1],[-17683,8616,1],[-18014,8572,1],[-18390,7546,1],[-18485,7875,1],[-18414,7586,1],[-18267,8261,1],[-18148,8109,1]]}
+{"t":1341.6,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11682,3529,298,2.1,0,"a"],[2,-15405,6032,156,11.6,0,"a"],[3,-17349,3225,243,19.6,0,"a"]],"tp":[[-17279,8752,1],[-17790,8700,1],[-18030,7993,1],[-18167,7683,1],[-17858,8742,1],[-18192,8700,1],[-18594,7613,1],[-18688,7964,1],[-18627,7630,1],[-18463,8358,1],[-18337,8206,1]]}
+{"t":1346.6,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11697,3538,304,2.1,0,"a"],[2,-15371,5939,165,11.4,0,"a"],[3,-17498,3150,243,19.4,0,"a"]],"tp":[[-17420,8888,1],[-17952,8835,1],[-18221,8061,1],[-18342,7768,1],[-18026,8863,1],[-18362,8822,1],[-18788,7677,1],[-18882,8048,1],[-18829,7672,1],[-18650,8450,1],[-18517,8299,1]]}
+{"t":1351.7,"ev":"withdraw","id":2}
+{"t":1351.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11712,3549,310,2.3,0,"a"],[2,-15353,5842,173,11.9,0,"r"],[3,-17650,3069,241,20.9,0,"a"]],"tp":[[-17562,9024,1],[-18114,8969,1],[-18412,8125,1],[-18516,7854,1],[-18193,8983,1],[-18531,8945,1],[-18982,7740,1],[-19075,8132,1],[-19031,7713,1],[-18837,8542,1],[-18697,8391,1]]}
+{"t":1353.8,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 67% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1356.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11726,3562,315,2.0,0,"a"],[2,-15347,5747,178,10.2,0,"r"],[3,-17793,2982,236,17.9,0,"a"]],"tp":[[-17704,9161,1],[-18277,9104,1],[-18604,8189,1],[-18691,7940,1],[-18360,9104,1],[-18701,9067,1],[-19176,7804,1],[-19269,8217,1],[-19233,7755,1],[-19023,8635,1],[-18876,8484,1]]}
+{"t":1361.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11740,3577,319,2.7,0,"a"],[2,-15347,5651,181,12.2,0,"r"],[3,-17927,2881,230,21.5,0,"a"]],"tp":[[-17853,9304,1],[-18447,9245,1],[-18806,8256,1],[-18874,8030,1],[-18535,9230,1],[-18879,9195,1],[-19380,7872,1],[-19472,8305,1],[-19445,7799,1],[-19065,8581,1]]}
+{"t":1366.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11754,3594,321,2.8,0,"a"],[2,-15348,5555,181,11.5,0,"r"],[3,-18047,2763,221,20.3,0,"a"]],"tp":[[-17995,9440,1],[-18609,9380,1],[-18997,8320,1],[-19049,8116,1],[-18702,9351,1],[-19048,9317,1],[-19574,7935,1],[-19665,8389,1],[-19647,7840,1]]}
+{"t":1372.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11769,3612,322,2.9,0,"a"],[2,-15349,5462,180,11.9,0,"r"],[3,-18142,2627,210,21.2,0,"a"]],"tp":[[-18137,9576,1],[-18771,9514,1],[-19189,8384,1],[-19224,8202,1],[-18869,9471,1],[-19218,9439,1],[-19859,8474,1]]}
+{"t":1377.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11782,3630,324,2.7,0,"a"],[2,-15350,5371,180,11.0,0,"r"],[3,-18208,2478,198,19.9,0,"a"]],"tp":[[-18279,9713,1],[-18933,9649,1],[-19381,8449,1]]}
+{"t":1382.1,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11795,3648,327,2.6,0,"a"],[2,-15350,5281,180,10.7,0,"r"],[3,-18244,2317,187,19.8,0,"a"]],"tp":[[-18427,9856,1],[-19104,9790,1],[-19581,8517,1]]}
+{"t":1386.2,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 67% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1387.1,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11806,3667,330,2.6,0,"a"],[2,-15350,5196,180,10.4,0,"r"],[3,-18247,2155,176,20.0,0,"a"]],"tp":[[-18569,9992,1],[-19266,9924,1],[-19773,8581,1]]}
+{"t":1392.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11817,3686,333,2.5,0,"a"],[2,-15350,5108,179,9.8,0,"r"],[3,-18221,1993,166,18.0,0,"a"]],"tp":[[-19428,10059,1],[-19964,8646,1]]}
+{"t":1397.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11827,3707,335,2.6,0,"a"],[2,-15345,5018,176,10.2,0,"r"],[3,-18167,1838,156,18.6,0,"a"]]}
+{"t":1402.5,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11837,3728,334,2.2,0,"a"],[2,-15336,4929,172,8.4,0,"r"],[3,-18091,1698,147,15.1,0,"a"]]}
+{"t":1407.6,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11847,3748,332,2.0,0,"a"],[2,-15322,4841,169,8.0,0,"r"],[3,-17996,1571,139,14.2,0,"a"]]}
+{"t":1412.6,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11858,3768,333,2.7,0,"a"],[2,-15305,4756,168,10.5,0,"r"],[3,-17884,1460,131,19.0,0,"a"]]}
+{"t":1417.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11868,3789,335,2.7,0,"a"],[2,-15286,4672,167,10.4,0,"r"],[3,-17758,1364,124,19.3,0,"a"]]}
+{"t":1418.6,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 67% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1423.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11877,3809,338,2.7,0,"a"],[2,-15268,4588,167,10.0,0,"r"],[3,-17619,1284,117,18.8,0,"a"]]}
+{"t":1428.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11884,3830,341,2.9,0,"a"],[2,-15249,4508,166,11.0,0,"r"],[3,-17478,1223,110,20.4,0,"a"]]}
+{"t":1433.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11891,3851,344,2.5,0,"a"],[2,-15227,4425,164,9.7,0,"r"],[3,-17332,1179,103,17.0,0,"a"]]}
+{"t":1438.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11897,3873,344,2.3,0,"a"],[2,-15201,4343,161,8.6,0,"r"],[3,-17182,1156,95,15.4,0,"a"]]}
+{"t":1443.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11904,3895,342,4.4,0,"a"],[2,-15171,4263,158,16.1,0,"r"],[3,-17025,1155,87,29.4,0,"a"]]}
+{"t":1448.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11911,3916,340,2.9,0,"a"],[2,-15139,4190,156,10.2,0,"r"],[3,-16877,1172,80,19.3,0,"a"]]}
+{"t":1451.2,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 67% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1453.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11919,3937,340,2.6,0,"a"],[2,-15106,4118,155,9.6,0,"a"],[3,-16732,1207,73,17.5,0,"a"]]}
+{"t":1458.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11927,3959,340,2.5,0,"a"],[2,-15072,4044,156,8.8,0,"a"],[3,-16593,1258,67,16.1,0,"a"]]}
+{"t":1463.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11935,3980,341,2.8,0,"a"],[2,-15041,3970,157,9.8,0,"a"],[3,-16459,1323,61,18.5,0,"a"]]}
+{"t":1468.5,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11943,4002,340,2.7,0,"a"],[2,-15011,3899,156,9.0,0,"a"],[3,-16329,1402,57,18.1,0,"a"]]}
+{"t":1473.5,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11951,4023,338,2.6,0,"a"],[2,-14980,3831,154,8.5,0,"a"],[3,-16199,1489,55,18.2,0,"a"]]}
+{"t":1478.6,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11960,4044,336,2.9,0,"a"],[2,-14948,3766,152,9.0,0,"a"],[3,-16066,1580,56,20.4,0,"a"]]}
+{"t":1483.6,"ev":"ai","k":"charge","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: group losses 67% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1483.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11969,4065,335,2.9,0,"a"],[2,-14914,3705,151,8.7,0,"a"],[3,-15928,1669,59,20.6,0,"a"]]}
+{"t":1488.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11978,4085,337,2.8,0,"a"],[2,-14881,3646,149,8.3,0,"a"],[3,-15787,1748,62,19.8,0,"a"]]}
+{"t":1493.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11987,4106,339,2.5,0,"a"],[2,-14846,3588,148,7.4,0,"a"],[3,-15635,1827,63,18.8,0,"a"]]}
+{"t":1498.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-11995,4128,341,2.9,0,"a"],[2,-14809,3534,143,8.3,0,"a"],[3,-15485,1905,62,21.8,0,"a"]]}
+{"t":1503.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12002,4149,343,2.9,0,"a"],[2,-14768,3485,136,8.1,0,"a"],[3,-15336,1987,60,21.8,0,"a"]]}
+{"t":1504.0,"ev":"ai","k":"withdraw","msg":"CL Attilio Regolo (Giulio Germanico) [italy] (cl): every ship badly damaged (CL Attilio Regolo (Giulio Germanico) [italy] 42%) - the division withdraws"}
+{"t":1504.0,"ev":"ai","k":"withdraw","msg":"CL Attilio Regolo (Giulio Germanico) [italy]: withdrawing - badly damaged"}
+{"t":1509.0,"ev":"sunk","id":2}
+{"t":1509.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12008,4171,343,2.4,0,"a"],[2,-14727,3449,129,5.3,0,"x"],[3,-15187,2071,61,17.7,0,"a"]]}
+{"t":1510.1,"ev":"ai","k":"withdraw","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":1510.1,"ev":"ai","k":"withdraw","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: withdrawing under cover"}
+{"t":1514.0,"ev":"withdraw","id":1}
+{"t":1514.0,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12015,4191,342,2.4,0,"r"],[2,-14698,3424,129,4.7,0,"x"],[3,-15040,2153,61,19.9,0,"a"]]}
+{"t":1514.3,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for italy: enemy combat tonnage 15000 t vs own 7525 t, 1 torpedo craft vs 1 targets (needed 3 per target at night) - short of the full strength: delaying attack with at least one craft per target"}
+{"t":1514.3,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 100% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1514.3,"ev":"ai","k":"massattack","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl): massed torpedo attack - charges CA Prinz Adalbert (Scharnhorst) [germany] from 3646 m (torpedoes 3899 m, night); alone it would not get through, part of the attack will"}
+{"t":1514.3,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: speed check at the charge - SpeedMax(fff) 3.4, (ttt) 38.3, (tff) 4.5, (ftf) 3.4, (fft) 13.5, moving 3.8; target 12.9"}
+{"t":1514.3,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy] (cl) charges CA Prinz Adalbert (Scharnhorst) [germany] (ca) at 3646 m, torpedo range 3899 m, massed attack"}
+{"t":1519.1,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12021,4212,344,2.7,0,"r"],[2,-14669,3401,129,4.4,0,"x"],[3,-14890,2237,61,20.6,0,"a"]]}
+{"t":1524.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12027,4234,347,2.6,0,"a"],[2,-14646,3382,129,3.6,0,"x"],[3,-14739,2321,61,20.0,0,"a"]]}
+{"t":1529.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12031,4254,351,2.7,0,"a"],[2,-14632,3371,129,2.2,0,"x"],[3,-14591,2404,61,21.7,0,"a"]]}
+{"t":1534.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12034,4275,354,2.6,0,"a"],[2,-14623,3363,129,1.5,0,"x"],[3,-14441,2487,61,20.9,0,"a"]]}
+{"t":1539.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12036,4297,357,2.8,0,"a"],[2,-14617,3359,129,0.8,0,"x"],[3,-14290,2572,61,22.6,0,"a"]]}
+{"t":1544.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12036,4319,359,2.3,0,"a"],[2,-14615,3357,129,0.3,0,"x"],[3,-14140,2656,61,17.5,0,"a"]]}
+{"t":1546.8,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 100% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1549.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12037,4342,358,1.6,0,"a"],[2,-14614,3356,129,0.2,0,"x"],[3,-13987,2741,61,12.3,0,"a"]]}
+{"t":1554.5,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12039,4364,357,2.6,0,"a"],[2,-14614,3356,129,0.1,0,"x"],[3,-13834,2826,61,20.3,0,"a"]]}
+{"t":1559.6,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12040,4387,357,2.5,0,"a"],[2,-14614,3356,129,0.0,0,"x"],[3,-13680,2912,61,19.8,0,"a"]]}
+{"t":1564.6,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12041,4408,359,2.7,0,"a"],[2,-14614,3355,129,0.0,0,"x"],[3,-13526,2996,62,22.4,0,"a"]]}
+{"t":1569.6,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12041,4429,1,2.4,0,"a"],[2,-14614,3355,128,0.0,0,"x"],[3,-13372,3072,66,20.2,0,"a"]]}
+{"t":1574.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12040,4450,3,2.5,0,"a"],[2,-14614,3355,128,0.0,0,"x"],[3,-13211,3135,71,20.6,0,"a"]]}
+{"t":1579.1,"ev":"ai","k":"charge","msg":"CL Paolo Emilio (Giulio Germanico) [italy]: group losses 100% since the charge began - launch at 3.5 km (90% of 3.9 km)"}
+{"t":1579.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12038,4471,5,2.2,0,"a"],[2,-14614,3355,128,0.0,0,"x"],[3,-13047,3180,77,18.2,0,"a"]]}
+{"t":1584.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12036,4492,6,2.7,0,"a"],[2,-14614,3355,128,0.0,0,"x"],[3,-12877,3209,83,21.5,0,"a"]]}
+{"t":1589.9,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12034,4512,7,2.4,0,"a"],[2,-14614,3355,127,0.0,0,"x"],[3,-12706,3227,85,20.3,0,"a"]]}
+{"t":1595.2,"ev":"sunk","id":1}
+{"t":1595.2,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12032,4526,6,1.0,0,"x"],[2,-14614,3355,127,0.0,0,"x"],[3,-12526,3240,86,6.0,0,"a"]]}
+{"t":1595.6,"ev":"ai","k":"target","msg":"player order: CA Prinz Adalbert (Scharnhorst) [germany] - CL Paolo Emilio (Giulio Germanico) [italy] is out of the fight, the mod picks targets again"}
+{"t":1600.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12031,4537,6,1.3,0,"x"],[2,-14614,3355,126,0.0,0,"x"],[3,-12357,3253,84,20.5,0,"a"]]}
+{"t":1605.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4544,6,0.8,0,"x"],[2,-14614,3355,126,0.0,0,"x"],[3,-12189,3275,81,21.7,0,"a"]]}
+{"t":1610.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4547,7,0.4,0,"x"],[2,-14614,3355,125,0.0,0,"x"],[3,-12026,3311,75,24.7,0,"a"]]}
+{"t":1615.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4548,7,0.1,0,"x"],[2,-14614,3355,125,0.0,0,"x"],[3,-11866,3364,69,19.9,0,"a"]]}
+{"t":1620.5,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4548,7,0.0,0,"x"],[2,-14614,3355,124,0.0,0,"x"],[3,-11710,3431,65,20.1,0,"a"]]}
+{"t":1631.3,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4549,7,0.0,0,"x"],[2,-14614,3355,122,0.0,0,"x"],[3,-11387,3582,66,1.3,0,"a"]]}
+{"t":1639.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4549,7,0.0,0,"x"],[2,-14614,3355,120,0.0,0,"x"],[3,-11121,3672,73,0.1,0,"a"]]}
+{"t":1645.4,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4549,7,0.0,0,"x"],[2,-14614,3355,119,0.0,0,"x"],[3,-10937,3716,77,23.8,0,"a"]]}
+{"t":1650.5,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4549,7,0.0,0,"x"],[2,-14614,3355,118,0.0,0,"x"],[3,-10772,3752,78,4.6,0,"a"]]}
+{"t":1655.6,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4549,7,0.0,0,"x"],[2,-14614,3355,117,0.0,0,"x"],[3,-10604,3787,78,20.8,0,"a"]]}
+{"t":1660.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4549,7,0.0,0,"x"],[2,-14614,3355,115,0.0,0,"x"],[3,-10436,3827,75,22.9,0,"a"]]}
+{"t":1665.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4549,8,0.0,0,"x"],[2,-14614,3355,114,0.0,0,"x"],[3,-10274,3877,70,20.6,0,"a"]]}
+{"t":1670.7,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4549,8,0.0,0,"x"],[2,-14614,3355,112,0.0,0,"x"],[3,-10117,3940,66,20.5,0,"a"]]}
+{"t":1675.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4549,8,0.0,0,"x"],[2,-14614,3355,110,0.0,0,"x"],[3,-9963,4013,64,21.0,0,"a"]]}
+{"t":1680.8,"s":[[0,-6959,3638,195,0.0,0,"x"],[1,-12030,4549,8,0.0,0,"x"],[2,-14614,3355,108,0.0,0,"x"],[3,-9813,4087,64,20.8,0,"a"]]}
+{"t":1684.7,"ev":"end"}
