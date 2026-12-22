@@ -1,0 +1,25 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"DD Hasu (Hasu) [japan]","type":"dd","nation":"japan","player":true,"tons":2431},{"id":1,"name":"TR Cymophane (Cymophane) [usa]","type":"tr","nation":"usa","player":false,"tons":12411}]}
+{"t":0.0,"s":[[0,-832,832,123,0.0,0,"a"],[1,220,7738,109,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for usa: enemy combat tonnage 2431 t vs own 0 t, 0 torpedo craft vs 0 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] DD Hasu (Hasu) [japan] enemies (127 mm): the game's own target TR Cymophane (Cymophane) [usa] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":4.0,"ev":"ai","k":"scatter","msg":"TR Cymophane (Cymophane) [usa]: convoy defence - escort attacks / convoy scatters"}
+{"t":5.0,"s":[[0,-645,710,122,30.5,0,"a"],[1,262,7724,108,6.0,0,"a"]],"tp":[[-695,822,1],[-698,825,1],[-703,825,1],[-708,826,1],[-701,826,1]]}
+{"t":10.0,"s":[[0,-425,582,118,31.1,0,"a"],[1,309,7710,106,6.1,0,"a"]],"tp":[[-581,1153,1],[-591,1179,1],[-611,1174,1],[-640,1181,1],[-608,1181,1]]}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] TR Cymophane (Cymophane) [usa] enemies (51 mm): the game's own target DD Hasu (Hasu) [japan] is on her starboard - matches (so far 1 match, 1 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] TR Cymophane (Cymophane) [usa] enemies (76 mm): the game's own target DD Hasu (Hasu) [japan] is on her starboard - matches (so far 2 match, 1 opposite)"}
+{"t":15.0,"s":[[0,-195,480,109,30.6,0,"a"],[1,358,7698,102,6.0,0,"a"]],"tp":[[-467,1485,1],[-483,1532,1],[-520,1523,1],[-571,1537,1],[-515,1537,1]]}
+{"t":16.0,"ev":"ai","k":"scatter","msg":"usa: own salvo 0.0 range 0 m torpedoes 0 m speed 0.0 (0 ships, 0 t) vs enemy salvo 6.1 range 13687 m torpedoes 15496 m speed 16.7 (1 ships, 2431 t) - enemy better in guns True, torpedoes True, speed True -> scatters in a"}
+{"t":16.0,"ev":"ai","k":"scatter","msg":"usa: lost 0% of its force without an answer - 1 division(s) scatter on separate bearings"}
+{"t":16.0,"ev":"ai","k":"scatter","msg":"TR Cymophane (Cymophane) [usa]: scattering - no chance against this enemy"}
+{"t":20.0,"s":[[0,46,423,97,25.9,0,"a"],[1,406,7690,96,5.1,0,"a"]],"tp":[[-353,1816,1],[-376,1885,1],[-429,1872,1],[-502,1892,1],[-422,1892,1]]}
+{"t":25.0,"s":[[0,292,420,84,30.0,0,"a"],[1,455,7688,90,5.9,0,"a"]],"tp":[[-239,2148,1],[-268,2239,1],[-337,2221,1],[-434,2247,1],[-329,2247,1]]}
+{"t":30.1,"s":[[0,532,469,73,29.9,0,"a"],[1,503,7690,85,5.9,0,"a"]],"tp":[[-123,2482,1],[-160,2596,1],[-245,2573,1],[-365,2606,1],[-235,2606,1]]}
+{"t":35.1,"s":[[0,756,563,62,29.5,0,"a"],[1,550,7697,79,5.7,0,"a"]],"tp":[[-9,2814,1],[-52,2949,1],[-154,2922,1],[-296,2962,1],[-142,2961,1]]}
+{"t":40.1,"s":[[0,955,695,52,29.0,0,"a"],[1,595,7707,74,5.5,0,"a"]],"tp":[[105,3145,1],[55,3303,1],[-62,3271,1],[-227,3317,1],[-49,3317,1]]}
+{"t":45.1,"s":[[0,1128,856,42,28.8,0,"a"],[1,636,7722,69,5.3,0,"a"]],"tp":[[219,3477,1],[162,3656,1],[29,3620,1],[-159,3672,1],[44,3672,1]]}
+{"t":50.1,"s":[[0,1272,1042,34,28.7,0,"a"],[1,673,7738,64,4.9,0,"a"]],"tp":[[334,3811,1],[271,4013,1],[121,3973,1],[-90,4031,1],[138,4031,1]]}
+{"t":55.1,"ev":"sunk","id":1}
+{"t":55.1,"s":[[0,1387,1245,26,28.3,0,"a"],[1,708,7756,63,4.8,0,"x"]],"tp":[[448,4143,1],[378,4366,1],[213,4322,1],[-21,4387,1],[231,4386,1]]}
+{"t":60.1,"s":[[0,1472,1458,18,25.8,0,"a"],[1,739,7772,63,4.3,0,"x"]],"tp":[[562,4474,1],[486,4720,1],[304,4671,1],[48,4742,1],[324,4742,1]]}
+{"t":65.1,"s":[[0,1529,1677,12,27.6,0,"a"],[1,765,7785,63,3.6,0,"x"]],"tp":[[677,4806,1],[593,5073,1],[395,5020,1],[116,5097,1],[417,5097,1]]}
+{"t":65.4,"ev":"end"}
