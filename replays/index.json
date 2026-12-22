@@ -8876,13 +8876,6 @@
         "ver":  "1.2.78-beta.1003"
     },
     {
-        "file":  "f0527bbb_1901-01_20261215_110637_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1901 Britain vs Libya vs Italy - 3 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.992"
-    },
-    {
         "file":  "55c63557_1893-12_20261215_201337_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1893 Germany vs Denmark - 2 sunk",
@@ -9124,13 +9117,6 @@
         "file":  "b37536ad_1945-04_20261215_121544_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1945 Germany vs Britain - 2 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1005"
-    },
-    {
-        "file":  "b37536ad_1945-03_20261215_112422_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1945 Britain vs Germany - 11 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1005"
     },
