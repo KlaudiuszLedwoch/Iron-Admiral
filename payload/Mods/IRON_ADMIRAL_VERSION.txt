@@ -1,4 +1,4 @@
-1.2.78-beta.1031
-DIP_GG_Fixes 1.11.2304
-2026-12-22 18:43
-Spotting aircraft search for the enemy
+1.2.78-beta.1032
+DIP_GG_Fixes 1.11.2305
+2026-12-22 21:27
+Spotting aircraft: safer way home
