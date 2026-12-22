@@ -9156,13 +9156,6 @@
         "ver":  "1.2.78-beta.1005"
     },
     {
-        "file":  "b37536ad_1944-10_20261215_080908_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1944 Germany vs Britain - 39 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "7ca66714_1906-07_20261215_083130_battle.jsonl",
         "who":  "Gronus",
         "title":  "1906 Russia vs Japan - 1 sunk",
@@ -9173,13 +9166,6 @@
         "file":  "7ca66714_1906-05_20261215_081629_battle.jsonl",
         "who":  "Gronus",
         "title":  "1906 Russia vs Japan - 2 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
-        "file":  "7ca66714_1906-05_20261215_080900_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1906 Russia vs Japan - 1 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1003"
     },
