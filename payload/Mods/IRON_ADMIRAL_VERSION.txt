@@ -1,4 +1,4 @@
-1.2.78-beta.1027
-DIP_GG_Fixes 1.11.2300
-2026-12-22 09:00
-Correct size of distant aircraft
+1.2.78-beta.1028
+DIP_GG_Fixes 1.11.2301
+2026-12-22 12:52
+Full aircraft models at every distance
