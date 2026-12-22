@@ -8547,13 +8547,6 @@
         "ver":  "1.2.78-beta.992"
     },
     {
-        "file":  "370d70ce_1919-05_20261215_163246_battle.jsonl",
-        "who":  "Aidan",
-        "title":  "1919 USA vs Germany - 3 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "5689f325_1910-01_20261215_191331_battle.jsonl",
         "who":  "Anonymous tester 5689f3",
         "title":  "1910 China vs Britain - 1 sunk",
@@ -8680,13 +8673,6 @@
         "ver":  "1.2.78-beta.1011"
     },
     {
-        "file":  "ec1ccb46_1955-11_20261215_162232_battle.jsonl",
-        "who":  "Anonymous tester ec1ccb",
-        "title":  "1955 Britain vs Japan - 7 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1011"
-    },
-    {
         "file":  "4a97794f_1915-03_20261215_223838_battle.jsonl",
         "who":  "Anonymous tester 4a9779",
         "title":  "1915 Japan vs China - 2 sunk",
@@ -8734,13 +8720,6 @@
         "title":  "1926 Russia vs China - 4 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "ec1ccb46_1955-11_20261215_161821_battle.jsonl",
-        "who":  "Anonymous tester ec1ccb",
-        "title":  "1955 Britain vs Japan - 1 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1011"
     },
     {
         "file":  "b7976e6b_1926-09_20261216_041311_battle.jsonl",
@@ -9103,13 +9082,6 @@
         "file":  "b7976e6b_1926-08_20261215_170028_battle.jsonl",
         "who":  "Fabyanskifab",
         "title":  "1926 Denmark vs Russia - 3 sunk",
-        "date":  "2026-12-15",
-        "ver":  "1.2.78-beta.1006"
-    },
-    {
-        "file":  "b7976e6b_1926-07_20261215_163157_battle.jsonl",
-        "who":  "Fabyanskifab",
-        "title":  "1926 Denmark vs Russia - 35 sunk",
         "date":  "2026-12-15",
         "ver":  "1.2.78-beta.1006"
     }
