@@ -7343,13 +7343,6 @@
         "ver":  "1.2.78-beta.1017"
     },
     {
-        "file":  "07bd366b_1893-02_20261216_133314_battle.jsonl",
-        "who":  "Anonymous tester 07bd36",
-        "title":  "1893 Ottoman Empire vs Spain - 7 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
         "file":  "55c63557_1895-01_20261216_235351_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1895 Germany vs Britain - 24 sunk",
@@ -7686,30 +7679,9 @@
         "ver":  "1.2.78-beta.1016"
     },
     {
-        "file":  "7ca66714_1898-07_20261216_133229_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1898 Germany vs Ottoman Empire - 32 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1016"
-    },
-    {
         "file":  "b37536ad_1946-07_20261216_135842_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1946 Germany vs Britain - 3 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1016"
-    },
-    {
-        "file":  "b37536ad_1946-07_20261216_133119_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1946 Sweden vs Germany vs Britain - 6 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1016"
-    },
-    {
-        "file":  "b37536ad_1946-07_20261216_133119_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1946 Sweden vs Germany vs Britain - 6 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1016"
     },
@@ -7819,13 +7791,6 @@
         "ver":  "1.2.78-beta.1015 (Help: questions from players)"
     },
     {
-        "file":  "a3387041_1933-05_20261216_133316_battle.jsonl",
-        "who":  "Anonymous tester a33870",
-        "title":  "1933 France vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1013"
-    },
-    {
         "file":  "55c63557_1895-04_20261216_134519_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1895 Germany vs Netherlands - 1 sunk",
@@ -7906,13 +7871,6 @@
         "file":  "44ac4b9e_1921-06_20261216_134518_battle.jsonl",
         "who":  "Anonymous tester 44ac4b",
         "title":  "1921 USA vs Japan - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "44ac4b9e_1903-03_20261216_132659_battle.jsonl",
-        "who":  "Anonymous tester 44ac4b",
-        "title":  "1903 Russia vs Japan - 1 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1012"
     }
