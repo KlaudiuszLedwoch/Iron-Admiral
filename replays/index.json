@@ -7336,13 +7336,6 @@
         "ver":  "1.2.78-beta.1017"
     },
     {
-        "file":  "370d70ce_1928-04_20261216_200138_battle.jsonl",
-        "who":  "Aidan",
-        "title":  "1928 Austria vs USA - 11 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
         "file":  "29df5be8_1932-07_20261216_215728_battle.jsonl",
         "who":  "Anonymous tester 29df5b",
         "title":  "1932 Denmark vs Italy - 9 sunk",
@@ -7446,13 +7439,6 @@
         "title":  "1898 France vs Ottoman Empire - 7 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "067055c5_1899-03_20261216_200127_battle.jsonl",
-        "who":  "Anonymous tester 067055",
-        "title":  "1899 Germany vs Belgium vs Britain - 5 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
     },
     {
         "file":  "7888e876_1897-12_20261217_045740_battle.jsonl",
@@ -7700,13 +7686,6 @@
         "ver":  "1.2.78-beta.1016"
     },
     {
-        "file":  "55c63557_1892-06_20261216_200456_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1892 Germany vs Japan - 2 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1016"
-    },
-    {
         "file":  "ffa8dba8_1912-09_20261217_005301_battle.jsonl",
         "who":  "Anonymous tester ffa8db",
         "title":  "1912 Germany vs Spain - 11 sunk",
@@ -7749,23 +7728,9 @@
         "ver":  "1.2.78-beta.1015"
     },
     {
-        "file":  "eeb68db2_1890-01_20261216_195641_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1890 USA vs Spain - 5 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1015 (Help: questions from players)"
-    },
-    {
         "file":  "5e887048_1914-05_20261216_200950_battle.jsonl",
         "who":  "Anonymous tester 5e8870",
         "title":  "1914 Japan vs China - 7 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1015"
-    },
-    {
-        "file":  "5e887048_1914-04_20261216_200103_battle.jsonl",
-        "who":  "Anonymous tester 5e8870",
-        "title":  "1914 Japan vs China - 2 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1015"
     }
