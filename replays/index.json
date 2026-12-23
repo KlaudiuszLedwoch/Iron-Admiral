@@ -7798,13 +7798,6 @@
         "ver":  "1.2.78-beta.1015 (Help: questions from players)"
     },
     {
-        "file":  "55c63557_1895-04_20261216_134519_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1895 Germany vs Netherlands - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "a889328d_1912-01_20261216_172607_battle.jsonl",
         "who":  "Anonymous tester a88932",
         "title":  "1912 Austria vs Japan - 2 sunk",
@@ -7873,12 +7866,5 @@
         "title":  "1910 Japan vs China - 22 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.988"
-    },
-    {
-        "file":  "44ac4b9e_1921-06_20261216_134518_battle.jsonl",
-        "who":  "Anonymous tester 44ac4b",
-        "title":  "1921 USA vs Japan - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
     }
 ]
