@@ -7931,25 +7931,11 @@
         "ver":  "1.2.78-beta.1012"
     },
     {
-        "file":  "a68f1ad2_1894-01_20261216_024458_battle.jsonl",
-        "who":  "Anonymous tester a68f1a",
-        "title":  "1894 Spain vs USA - 32 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1007"
-    },
-    {
         "file":  "a3387041_1933-02_20261216_101305_battle.jsonl",
         "who":  "Anonymous tester a33870",
         "title":  "1933 Ottoman Empire vs France - 4 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.971"
-    },
-    {
-        "file":  "a68f1ad2_1894-01_20261216_023813_battle.jsonl",
-        "who":  "Anonymous tester a68f1a",
-        "title":  "1894 Spain vs USA - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1007"
     },
     {
         "file":  "d7d2d21c_1919-02_20261216_085334_battle.jsonl",
@@ -8060,13 +8046,6 @@
         "file":  "7ca66714_1896-10_20261216_025949_battle.jsonl",
         "who":  "Gronus",
         "title":  "1896 Germany vs China - 4 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "7ca66714_1896-10_20261216_024856_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1896 Germany vs China - 1 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1012"
     },
