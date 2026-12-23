@@ -7623,20 +7623,6 @@
         "ver":  "1.2.78-beta.1012"
     },
     {
-        "file":  "5689f325_1905-01_20261216_172841_battle.jsonl",
-        "who":  "Anonymous tester 5689f3",
-        "title":  "1905 Britain vs Italy - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1016"
-    },
-    {
-        "file":  "969801a7_1915-01_20261216_172846_battle.jsonl",
-        "who":  "Anonymous tester 969801",
-        "title":  "1915 Japan vs Britain - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
         "file":  "55c63557_1895-01_20261216_235351_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1895 Germany vs Britain - 24 sunk",
@@ -7791,13 +7777,6 @@
         "ver":  "1.2.78-beta.1016"
     },
     {
-        "file":  "a223110c_1925-05_20261216_172914_battle.jsonl",
-        "who":  "Anonymous tester a22311",
-        "title":  "1925 USA vs Japan - 4 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.780"
-    },
-    {
         "file":  "ffa8dba8_1912-06_20261217_003931_battle.jsonl",
         "who":  "Anonymous tester ffa8db",
         "title":  "1912 Germany vs Spain - 1 sunk",
@@ -7901,19 +7880,5 @@
         "title":  "1890 Spain vs USA - 1 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1015 (Help: questions from players)"
-    },
-    {
-        "file":  "a889328d_1912-01_20261216_172607_battle.jsonl",
-        "who":  "Anonymous tester a88932",
-        "title":  "1912 Austria vs Japan - 2 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.709"
-    },
-    {
-        "file":  "6365c8f6_1891-08_20261216_172732_battle.jsonl",
-        "who":  "Onix",
-        "title":  "1891 Spain vs USA - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1014"
     }
 ]
