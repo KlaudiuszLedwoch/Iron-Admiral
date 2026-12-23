@@ -7469,13 +7469,6 @@
         "ver":  "1.2.78-beta.1019"
     },
     {
-        "file":  "f0527bbb_1891-04_20261216_190309_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1891 Heligoland vs Russia - 2 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1016 (Cheaper barrel elevation, help answers in place)"
-    },
-    {
         "file":  "f7a1ea63_1902-07_20261216_193154_battle.jsonl",
         "who":  "Anonymous tester f7a1ea",
         "title":  "1902 USA vs Japan - 5 sunk",
@@ -7511,25 +7504,11 @@
         "ver":  "1.2.78-beta.1019"
     },
     {
-        "file":  "f7a1ea63_1901-05_20261216_190036_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1901 USA vs France - 2 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "2f75ffdc_1941-10_20261217_004424_battle.jsonl",
         "who":  "Anonymous tester 2f75ff",
         "title":  "1941 France vs Germany - 11 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1019"
-    },
-    {
-        "file":  "f7a1ea63_1901-04_20261216_185556_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1901 USA vs France - 3 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
     },
     {
         "file":  "4a97794f_1919-10_20261217_014703_battle.jsonl",
