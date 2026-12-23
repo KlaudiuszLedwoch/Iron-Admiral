@@ -1,0 +1,215 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"DD Téméraire (Tátra) [france]","type":"dd","nation":"france","player":false,"tons":653},{"id":1,"name":"CL Montcalm (Rauma) [france]","type":"cl","nation":"france","player":false,"tons":3374},{"id":2,"name":"CA Implacable (TRA 1893) [france]","type":"ca","nation":"france","player":false,"tons":6500},{"id":3,"name":"BB Shifan (Haimen (Nov. 1904)) [china]","type":"bb","nation":"china","player":true,"tons":9358}]}
+{"t":0.0,"s":[[0,-8330,957,113,16.9,0,"a"],[1,-6851,3372,113,7.6,0,"a"],[2,-7198,3725,113,12.7,0,"a"],[3,7179,-2027,293,2.9,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for france: enemy combat tonnage 9358 t vs own 10527 t, 2 torpedo craft vs 1 targets (needed 4 per target by day)"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CA Implacable (TRA 1893) [france]: no visible capital target"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Montcalm (Rauma) [france]: no visible capital target"}
+{"t":0.0,"ev":"ai","k":"target","msg":"DD Téméraire (Tátra) [france]: no visible capital target"}
+{"t":5.0,"s":[[0,317,-1831,113,6.4,0,"a"],[1,1812,579,112,10.1,0,"a"],[2,1518,909,112,18.7,0,"a"],[3,7081,-1986,293,13.7,0,"a"]]}
+{"t":8.0,"ev":"ai","k":"target","msg":"CA Implacable (TRA 1893) [france]: no retreat yet from BB Shifan (Haimen (Nov. 1904)) [china] - target not identified"}
+{"t":8.0,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":8.0,"ev":"ai","k":"smoke","msg":"DD Téméraire (Tátra) [france]: under fire - waiting not allowed (waiting; BB Shifan (Haimen (Nov. 1904)) [china] at 6.7 km, guns 17.6 km) - leaving the guns under smoke chosen"}
+{"t":10.0,"s":[[0,371,-1854,113,7.4,0,"a"],[1,1890,547,111,10.3,0,"a"],[2,1661,852,111,18.8,0,"a"],[3,6978,-1941,294,13.7,0,"a"]]}
+{"t":15.0,"s":[[0,465,-1897,118,13.6,0,"a"],[1,1970,518,110,10.4,0,"a"],[2,1804,799,109,18.6,0,"a"],[3,6878,-1893,298,13.5,0,"a"]]}
+{"t":16.0,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france] (cl) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 5430 m, torpedo range 670 m, goes in at once"}
+{"t":16.0,"ev":"ai","k":"target","msg":"CL Montcalm (Rauma) [france]: sector port bow of BB Shifan (Haimen (Nov. 1904)) [china] (division 1 on this target)"}
+{"t":20.0,"ev":"ai","k":"massattack","msg":"CL Montcalm (Rauma) [france] (cl): massed torpedo attack called off - the charge is broken off (5273 m from the nearest enemy), it would go in alone"}
+{"t":20.0,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: massed attack off - charge broken off"}
+{"t":20.0,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: charge broken off - no new charge for 30 s"}
+{"t":20.0,"s":[[0,569,-1962,126,15.3,0,"a"],[1,2052,491,107,10.6,0,"a"],[2,1949,754,106,18.4,0,"a"],[3,6783,-1837,303,13.4,0,"a"]]}
+{"t":25.0,"s":[[0,672,-2052,134,18.6,0,"a"],[1,2137,467,104,11.6,0,"a"],[2,2094,717,103,19.9,0,"a"],[3,6695,-1772,310,14.4,0,"a"]]}
+{"t":30.0,"s":[[0,774,-2158,137,18.2,0,"a"],[1,2223,448,101,10.9,0,"a"],[2,2240,687,100,18.2,0,"a"],[3,6615,-1699,316,13.2,0,"a"]]}
+{"t":35.1,"s":[[0,877,-2268,135,18.4,0,"a"],[1,2311,432,99,10.9,0,"a"],[2,2386,664,98,17.9,0,"a"],[3,6544,-1619,321,13.1,0,"a"]]}
+{"t":38.0,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; BB Shifan (Haimen (Nov. 1904)) [china] at 4.6 km, guns 17.6 km, cannot get out) - attack on BB Shifan (Haimen (N"}
+{"t":38.0,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":38.0,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france] (dd) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 5617 m, torpedo range 3899 m, start distance 6074 m"}
+{"t":38.0,"ev":"ai","k":"target","msg":"DD Téméraire (Tátra) [france]: sector starboard bow of BB Shifan (Haimen (Nov. 1904)) [china] (division 2 on this target)"}
+{"t":38.0,"ev":"ai","k":"target","msg":"DD Téméraire (Tátra) [france]: torpedo run-in to a bow launch station (2.6 km from BB Shifan (Haimen (Nov. 1904)) [china]), own speed 29.0 vs target 21.5, 89 s to the launch point"}
+{"t":40.1,"s":[[0,988,-2372,132,18.7,0,"a"],[1,2399,419,97,11.0,0,"a"],[2,2531,647,95,17.9,0,"a"],[3,6482,-1533,326,13.0,0,"a"]]}
+{"t":42.0,"ev":"ai","k":"massattack","msg":"DD Téméraire (Tátra) [france] (dd): massed torpedo attack called off - the charge is broken off (5502 m from the nearest enemy), it would go in alone"}
+{"t":42.0,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: massed attack off - charge broken off"}
+{"t":42.0,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: charge broken off - no new charge for 30 s"}
+{"t":42.0,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; BB Shifan (Haimen (Nov. 1904)) [china] at 5.5 km, guns 17.6 km) - leaving the guns under smoke chosen"}
+{"t":44.1,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: charge broken off - no new charge for 30 s"}
+{"t":45.1,"s":[[0,1110,-2473,129,19.6,0,"a"],[1,2488,410,95,11.0,0,"a"],[2,2674,636,93,17.5,0,"a"],[3,6427,-1443,331,12.8,0,"a"]]}
+{"t":50.1,"s":[[0,1243,-2581,130,21.4,0,"a"],[1,2579,403,93,11.1,0,"a"],[2,2816,630,92,17.3,0,"a"],[3,6381,-1349,337,12.7,0,"a"]]}
+{"t":52.1,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france] (cl) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 4123 m, torpedo range 670 m, goes in at once"}
+{"t":52.1,"ev":"ai","k":"target","msg":"CL Montcalm (Rauma) [france]: torpedo run-in to a bow launch station (0.5 km from BB Shifan (Haimen (Nov. 1904)) [china]), own speed 19.9 vs target 20.9, 97 s to the launch point"}
+{"t":55.1,"s":[[0,1386,-2699,129,22.9,0,"a"],[1,2670,399,92,11.0,0,"a"],[2,2957,629,90,17.0,0,"a"],[3,6345,-1252,342,12.5,0,"a"]]}
+{"t":56.1,"ev":"ai","k":"massattack","msg":"CL Montcalm (Rauma) [france] (cl): massed torpedo attack called off - the charge is broken off (4000 m from the nearest enemy), it would go in alone"}
+{"t":56.1,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: massed attack off - charge broken off"}
+{"t":56.1,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: charge broken off - no new charge for 30 s"}
+{"t":60.1,"s":[[0,1536,-2818,128,21.0,0,"a"],[1,2760,398,90,9.7,0,"a"],[2,3096,635,88,15.1,0,"a"],[3,6317,-1153,347,11.2,0,"a"]]}
+{"t":65.1,"s":[[0,1688,-2932,126,23.2,0,"a"],[1,2847,400,88,10.6,0,"a"],[2,3232,648,87,16.5,0,"a"],[3,6298,-1054,351,12.3,0,"a"]]}
+{"t":68.1,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; BB Shifan (Haimen (Nov. 1904)) [china] at 3.7 km, guns 17.6 km, cannot get out) - attack on BB Shifan (Haimen (N"}
+{"t":70.2,"s":[[0,1844,-3042,124,23.2,0,"a"],[1,2934,404,86,10.5,0,"a"],[2,3364,664,86,16.1,0,"a"],[3,6287,-954,356,12.2,0,"a"]]}
+{"t":72.0,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":72.0,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france] (dd) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 4887 m, torpedo range 3899 m, start distance 6074 m"}
+{"t":75.2,"s":[[0,2005,-3146,122,23.6,0,"a"],[1,3020,412,84,10.7,0,"a"],[2,3494,680,84,16.1,0,"a"],[3,6283,-854,359,12.2,0,"a"]]}
+{"t":76.1,"ev":"ai","k":"massattack","msg":"DD Téméraire (Tátra) [france] (dd): massed torpedo attack called off - the charge is broken off (4845 m from the nearest enemy), it would go in alone"}
+{"t":76.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: massed attack off - charge broken off"}
+{"t":76.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: charge broken off - no new charge for 30 s"}
+{"t":76.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; BB Shifan (Haimen (Nov. 1904)) [china] at 4.8 km, guns 17.6 km) - leaving the guns under smoke chosen"}
+{"t":76.2,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: charge broken off - no new charge for 30 s"}
+{"t":80.2,"s":[[0,2171,-3247,120,23.5,0,"a"],[1,3105,421,82,10.3,0,"a"],[2,3621,697,83,15.3,0,"a"],[3,6285,-755,3,11.9,0,"a"]],"tp":[[6240,-724,1]]}
+{"t":85.2,"s":[[0,2337,-3341,118,23.4,0,"a"],[1,3187,434,80,10.1,0,"a"],[2,3743,716,82,15.0,0,"a"],[3,6292,-657,6,12.0,0,"a"]],"tp":[[6119,-549,1]]}
+{"t":88.3,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france] (cl) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 3237 m, torpedo range 670 m, goes in at once"}
+{"t":90.3,"s":[[0,2507,-3429,116,23.1,0,"a"],[1,3266,450,77,9.7,0,"a"],[2,3859,741,81,14.4,0,"a"],[3,6305,-560,9,12.0,0,"a"]],"tp":[[6005,-365,1]]}
+{"t":95.3,"s":[[0,2678,-3510,114,23.0,0,"a"],[1,3343,469,75,9.5,0,"a"],[2,3974,765,80,14.3,0,"a"],[3,6323,-463,12,12.0,0,"a"]],"tp":[[5895,-183,1]]}
+{"t":100.3,"s":[[0,2852,-3585,112,23.3,0,"a"],[1,3416,491,72,9.2,0,"a"],[2,4088,789,80,14.1,0,"a"],[3,6345,-367,14,12.1,0,"a"]],"tp":[[5786,-1,1]]}
+{"t":105.3,"s":[[0,3030,-3654,110,23.3,0,"a"],[1,3486,515,70,8.9,0,"a"],[2,4200,814,79,13.9,0,"a"],[3,6371,-271,16,12.1,0,"a"]],"tp":[[5676,181,1]]}
+{"t":106.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":106.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france] (dd) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 4756 m, torpedo range 3899 m, start distance 6074 m"}
+{"t":106.1,"ev":"ai","k":"target","msg":"DD Téméraire (Tátra) [france]: torpedo run-in to the nearest launch point (2.6 km from BB Shifan (Haimen (Nov. 1904)) [china]), own speed 26.4 vs target 19.6, 513 s to the launch point"}
+{"t":110.1,"ev":"ai","k":"massattack","msg":"DD Téméraire (Tátra) [france] (dd): massed torpedo attack called off - the charge is broken off (4764 m from the nearest enemy), it would go in alone"}
+{"t":110.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: massed attack off - charge broken off"}
+{"t":110.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: charge broken off - no new charge for 30 s"}
+{"t":110.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; BB Shifan (Haimen (Nov. 1904)) [china] at 4.8 km, guns 17.6 km) - leaving the guns under smoke chosen"}
+{"t":110.3,"s":[[0,3211,-3714,106,23.1,0,"a"],[1,3554,541,68,8.8,0,"a"],[2,4310,840,78,13.8,0,"a"],[3,6401,-175,18,12.2,0,"a"]],"tp":[[5567,363,1]]}
+{"t":112.3,"ev":"ai","k":"target","msg":"CL Montcalm (Rauma) [france]: torpedo run-in to the nearest launch point (0.5 km from BB Shifan (Haimen (Nov. 1904)) [china]), own speed 16.6 vs target 20.2, 752 s to the launch point"}
+{"t":115.3,"s":[[0,3394,-3764,105,24.5,0,"a"],[1,3619,569,66,9.0,0,"a"],[2,4417,874,77,14.5,0,"a"],[3,6433,-79,19,13.0,0,"a"]],"tp":[[5457,545,1]]}
+{"t":120.4,"s":[[0,3579,-3812,104,23.2,0,"a"],[1,3681,599,63,8.3,0,"a"],[2,4522,910,76,13.5,0,"a"],[3,6465,17,19,12.3,0,"a"]]}
+{"t":125.4,"s":[[0,3764,-3855,102,23.0,0,"a"],[1,3739,630,60,7.9,0,"a"],[2,4625,946,76,13.1,0,"a"],[3,6498,112,19,12.2,0,"a"]]}
+{"t":130.4,"s":[[0,3952,-3892,100,23.2,0,"a"],[1,3794,665,57,7.8,0,"a"],[2,4728,982,75,13.1,0,"a"],[3,6531,209,19,12.4,0,"a"]]}
+{"t":135.4,"s":[[0,4141,-3923,98,23.3,0,"a"],[1,3846,701,54,7.6,0,"a"],[2,4828,1016,74,12.8,0,"a"],[3,6565,306,19,12.6,0,"a"]]}
+{"t":140.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":140.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france] (dd) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 4904 m, torpedo range 3899 m, start distance 6074 m"}
+{"t":140.5,"s":[[0,4332,-3947,96,23.2,0,"a"],[1,3895,738,52,7.4,0,"a"],[2,4925,1054,73,12.6,0,"a"],[3,6600,404,19,12.6,0,"a"]]}
+{"t":144.1,"ev":"ai","k":"massattack","msg":"DD Téméraire (Tátra) [france] (dd): massed torpedo attack called off - the charge is broken off (4931 m from the nearest enemy), it would go in alone"}
+{"t":144.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: massed attack off - charge broken off"}
+{"t":144.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: charge broken off - no new charge for 30 s"}
+{"t":144.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; BB Shifan (Haimen (Nov. 1904)) [china] at 4.9 km, guns 17.6 km) - leaving the guns under smoke chosen"}
+{"t":145.5,"s":[[0,4522,-3963,93,23.0,0,"a"],[1,3944,777,51,7.6,0,"a"],[2,5017,1099,73,12.3,0,"a"],[3,6635,502,20,12.6,0,"a"]]}
+{"t":150.5,"s":[[0,4713,-3969,91,23.3,0,"a"],[1,3992,816,50,7.5,0,"a"],[2,5107,1144,72,12.0,0,"a"],[3,6669,600,20,12.6,0,"a"]]}
+{"t":155.5,"s":[[0,4907,-3972,90,23.7,0,"a"],[1,4038,856,48,7.3,0,"a"],[2,5194,1187,71,11.7,0,"a"],[3,6704,698,20,12.7,0,"a"]]}
+{"t":160.5,"s":[[0,5099,-3970,89,25.8,0,"a"],[1,4080,896,44,7.7,0,"a"],[2,5277,1229,70,12.4,0,"a"],[3,6740,797,20,14.1,0,"a"]]}
+{"t":160.6,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":165.6,"s":[[0,5290,-3963,87,23.5,0,"a"],[1,4117,937,41,6.8,0,"a"],[2,5358,1268,69,10.9,0,"a"],[3,6775,896,20,12.9,0,"a"]]}
+{"t":170.6,"s":[[0,5482,-3949,85,23.2,0,"a"],[1,4151,979,37,6.3,0,"a"],[2,5431,1318,68,10.5,0,"a"],[3,6811,996,20,12.9,0,"a"]]}
+{"t":172.7,"ev":"ai","k":"target","msg":"CL Montcalm (Rauma) [france]: torpedo run-in to the nearest launch point (0.5 km from BB Shifan (Haimen (Nov. 1904)) [china]), own speed 10.1 vs target 21.0, 1200 s to the launch point"}
+{"t":174.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":174.1,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france] (dd) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 5150 m, torpedo range 3899 m, start distance 6074 m"}
+{"t":174.1,"ev":"ai","k":"target","msg":"DD Téméraire (Tátra) [france]: torpedo run-in to the nearest launch point (2.6 km from BB Shifan (Haimen (Nov. 1904)) [china]), own speed 28.6 vs target 21.2, 596 s to the launch point"}
+{"t":175.6,"s":[[0,5671,-3930,83,23.1,0,"a"],[1,4181,1019,35,6.1,0,"a"],[2,5496,1372,66,10.0,0,"a"],[3,6847,1097,20,13.0,0,"a"]]}
+{"t":178.2,"ev":"ai","k":"massattack","msg":"DD Téméraire (Tátra) [france] (dd): massed torpedo attack called off - the charge is broken off (5181 m from the nearest enemy), it would go in alone"}
+{"t":178.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: massed attack off - charge broken off"}
+{"t":178.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: charge broken off - no new charge for 30 s"}
+{"t":178.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; BB Shifan (Haimen (Nov. 1904)) [china] at 5.2 km, guns 17.6 km) - leaving the guns under smoke chosen"}
+{"t":180.6,"s":[[0,5859,-3900,80,23.0,0,"a"],[1,4209,1060,34,5.9,0,"a"],[2,5549,1419,65,8.2,0,"a"],[3,6883,1197,20,13.0,0,"a"]]}
+{"t":180.7,"ev":"ai","k":"withdraw","msg":"CA Implacable (TRA 1893) [france] (ca): every ship badly damaged (CA Implacable (TRA 1893) [france] 45%) - the division withdraws"}
+{"t":180.7,"ev":"ai","k":"withdraw","msg":"CA Implacable (TRA 1893) [france]: withdrawing - badly damaged"}
+{"t":180.7,"ev":"ai","k":"smoke","msg":"CL Montcalm (Rauma) [france]: hit during the approach to BB Shifan (Haimen (Nov. 1904)) [china] at 2678 m (division damage 0.00 -> 0.05) - smoke"}
+{"t":185.7,"s":[[0,6049,-3864,79,23.7,0,"a"],[1,4236,1100,34,5.8,0,"a"],[2,5600,1460,62,7.7,0,"a"],[3,6920,1298,20,13.1,0,"a"]]}
+{"t":190.7,"s":[[0,6237,-3825,78,23.4,0,"a"],[1,4261,1139,32,5.6,0,"a"],[2,5647,1498,60,7.2,0,"a"],[3,6958,1397,23,12.9,0,"a"]]}
+{"t":192.7,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":195.7,"s":[[0,6424,-3780,76,27.0,0,"a"],[1,4283,1178,29,6.3,0,"a"],[2,5693,1535,59,8.2,0,"a"],[3,7002,1494,27,14.9,0,"a"]]}
+{"t":200.7,"s":[[0,6608,-3729,74,23.1,0,"a"],[1,4303,1216,25,5.2,0,"a"],[2,5732,1570,57,6.2,0,"a"],[3,7054,1586,33,12.7,0,"a"]]}
+{"t":205.8,"s":[[0,6789,-3673,72,23.1,0,"a"],[1,4320,1255,22,5.1,0,"a"],[2,5770,1605,55,6.2,0,"a"],[3,7116,1669,40,12.7,0,"a"]]}
+{"t":208.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":208.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france] (dd) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 5357 m, torpedo range 3899 m, start distance 6074 m"}
+{"t":210.8,"s":[[0,6969,-3611,70,23.5,0,"a"],[1,4334,1292,20,4.9,0,"a"],[2,5802,1638,53,5.5,0,"a"],[3,7188,1743,49,12.6,0,"a"]]}
+{"t":212.2,"ev":"ai","k":"massattack","msg":"DD Téméraire (Tátra) [france] (dd): massed torpedo attack called off - the charge is broken off (5356 m from the nearest enemy), it would go in alone"}
+{"t":212.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: massed attack off - charge broken off"}
+{"t":212.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: charge broken off - no new charge for 30 s"}
+{"t":212.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; BB Shifan (Haimen (Nov. 1904)) [china] at 5.4 km, guns 17.6 km) - leaving the guns under smoke chosen"}
+{"t":215.8,"s":[[0,7145,-3538,66,23.0,0,"a"],[1,4347,1329,19,4.6,0,"a"],[2,5830,1670,51,4.7,0,"a"],[3,7269,1804,57,12.3,0,"a"]]}
+{"t":220.8,"s":[[0,7322,-3459,66,23.5,0,"a"],[1,4359,1364,20,4.5,0,"a"],[2,5853,1700,50,4.5,0,"a"],[3,7357,1853,65,12.2,0,"a"]]}
+{"t":224.9,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":225.8,"s":[[0,7499,-3380,65,23.6,0,"a"],[1,4372,1397,22,4.2,0,"a"],[2,5870,1728,49,3.6,0,"a"],[3,7451,1888,74,12.1,0,"a"]]}
+{"t":230.9,"s":[[0,7673,-3297,64,23.4,0,"a"],[1,4385,1429,22,4.1,0,"a"],[2,5883,1754,48,3.3,0,"a"],[3,7548,1909,82,12.0,0,"a"]]}
+{"t":233.0,"ev":"ai","k":"target","msg":"CL Montcalm (Rauma) [france]: torpedo run-in to the nearest launch point (0.5 km from BB Shifan (Haimen (Nov. 1904)) [china]), own speed 7.7 vs target 19.6, 1200 s to the launch point"}
+{"t":235.9,"s":[[0,7845,-3210,63,27.1,0,"a"],[1,4396,1457,22,4.2,0,"a"],[2,5893,1777,47,3.7,0,"a"],[3,7645,1916,90,13.8,0,"a"]]}
+{"t":240.9,"s":[[0,8014,-3118,61,23.5,0,"a"],[1,4407,1484,22,3.4,0,"a"],[2,5902,1798,46,2.6,0,"a"],[3,7742,1908,98,11.8,0,"a"]]}
+{"t":242.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":242.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france] (dd) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 5008 m, torpedo range 3899 m, start distance 6074 m"}
+{"t":242.2,"ev":"ai","k":"target","msg":"DD Téméraire (Tátra) [france]: torpedo run-in to the nearest launch point (2.6 km from BB Shifan (Haimen (Nov. 1904)) [china]), own speed 26.0 vs target 19.2, 90 s to the launch point"}
+{"t":245.9,"s":[[0,8180,-3023,59,23.3,0,"a"],[1,4416,1507,22,3.1,0,"a"],[2,5904,1815,46,2.0,0,"a"],[3,7835,1888,106,11.7,0,"a"]]}
+{"t":246.2,"ev":"ai","k":"massattack","msg":"DD Téméraire (Tátra) [france] (dd): massed torpedo attack called off - the charge is broken off (4917 m from the nearest enemy), it would go in alone"}
+{"t":246.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: massed attack off - charge broken off"}
+{"t":246.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: charge broken off - no new charge for 30 s"}
+{"t":246.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; BB Shifan (Haimen (Nov. 1904)) [china] at 4.9 km, guns 17.6 km) - leaving the guns under smoke chosen"}
+{"t":250.9,"s":[[0,8346,-2924,59,21.4,0,"a"],[1,4425,1529,24,2.5,0,"a"],[2,5905,1833,46,2.4,0,"a"],[3,7925,1857,112,10.4,0,"a"]]}
+{"t":256.0,"s":[[0,8511,-2823,57,23.5,0,"a"],[1,4434,1548,27,2.6,0,"a"],[2,5900,1850,46,2.1,0,"a"],[3,8011,1819,116,11.4,0,"a"]]}
+{"t":257.1,"ev":"ai","k":"massattack","msg":"CL Montcalm (Rauma) [france] (cl): massed torpedo attack called off - the charge is broken off (3602 m from the nearest enemy), it would go in alone"}
+{"t":257.1,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: massed attack off - charge broken off"}
+{"t":257.1,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":257.1,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: charge broken off - no new charge for 30 s"}
+{"t":257.1,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: under fire - waiting not allowed (charge broken off - no new charge for 30 s; BB Shifan (Haimen (Nov. 1904)) [china] at 3.6 km, guns 17.6 km, cannot get out) - attack on BB Shifan (Haimen (N"}
+{"t":261.0,"s":[[0,8673,-2717,56,23.1,0,"a"],[1,4444,1566,29,2.6,0,"a"],[2,5893,1862,47,1.4,0,"a"],[3,8095,1775,118,11.4,0,"a"]]}
+{"t":261.1,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: charge broken off - no new charge for 30 s"}
+{"t":266.0,"s":[[0,8832,-2608,55,23.6,0,"a"],[1,4457,1588,30,3.2,0,"a"],[2,5889,1869,47,1.0,0,"a"],[3,8177,1730,120,11.6,0,"a"]]}
+{"t":271.1,"s":[[0,8988,-2496,54,23.5,0,"a"],[1,4470,1611,28,3.4,0,"a"],[2,5882,1874,47,1.0,0,"a"],[3,8260,1681,122,11.7,0,"a"]]}
+{"t":276.1,"s":[[0,9143,-2380,53,23.2,0,"a"],[1,4486,1642,27,4.3,0,"a"],[2,5875,1877,48,0.5,0,"a"],[3,8339,1627,126,11.5,0,"a"]]}
+{"t":276.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: group losses 0% since the charge began - launch at 2.9 km (75% of 3.9 km)"}
+{"t":276.2,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france] (dd) charges BB Shifan (Haimen (Nov. 1904)) [china] (bb) at 4083 m, torpedo range 3899 m, start distance 6074 m"}
+{"t":281.1,"ev":"withdraw","id":2}
+{"t":281.1,"s":[[0,9293,-2260,49,22.7,0,"a"],[1,4503,1675,27,4.5,0,"a"],[2,5870,1878,48,0.5,0,"r"],[3,8414,1568,131,11.2,0,"a"]]}
+{"t":286.1,"s":[[0,9429,-2127,41,23.2,0,"a"],[1,4520,1708,28,4.5,0,"a"],[2,5866,1879,48,0.7,0,"a"],[3,8482,1502,136,11.5,0,"a"]]}
+{"t":291.2,"s":[[0,9547,-1977,35,22.9,0,"a"],[1,4536,1737,31,3.8,0,"a"],[2,5859,1879,48,1.1,0,"a"],[3,8544,1432,141,11.3,0,"a"]]}
+{"t":296.2,"s":[[0,9650,-1820,31,22.7,0,"a"],[1,4554,1766,32,4.3,0,"a"],[2,5853,1880,48,0.5,0,"a"],[3,8601,1356,145,11.5,0,"a"]],"tp":[[9633,-1794,0],[9637,-1794,0]]}
+{"t":301.3,"s":[[0,9742,-1656,28,20.1,0,"a"],[1,4574,1797,33,3.9,0,"a"],[2,5848,1881,48,0.4,0,"a"],[3,8654,1275,149,10.5,0,"a"]],"tp":[[9566,-1554,0],[9585,-1550,0]]}
+{"t":304.4,"ev":"ai","k":"smoke","msg":"DD Téméraire (Tátra) [france]: under fire - waiting not allowed (reloading torpedoes; BB Shifan (Haimen (Nov. 1904)) [china] at 3.0 km, guns 17.6 km) - leaving the guns under smoke chosen"}
+{"t":306.3,"s":[[0,9821,-1491,24,23.7,0,"a"],[1,4593,1826,34,4.5,0,"a"],[2,5843,1881,49,0.5,0,"a"],[3,8701,1191,153,12.4,0,"a"]],"tp":[[9741,-1479,0],[9743,-1471,0],[9737,-1456,0],[9739,-1449,0],[9501,-1318,0],[9534,-1311,0]]}
+{"t":311.3,"s":[[0,9894,-1326,25,21.8,0,"a"],[1,4612,1853,35,4.0,0,"a"],[2,5838,1882,49,0.6,0,"a"],[3,8740,1105,159,11.4,0,"a"]],"tp":[[9657,-1262,0],[9660,-1235,0],[9653,-1231,0],[9654,-1212,0],[9435,-1081,0],[9483,-1072,0]]}
+{"t":316.3,"s":[[0,9975,-1166,30,19.7,0,"a"],[1,4630,1878,37,3.3,0,"a"],[2,5834,1883,49,0.5,0,"a"],[3,8769,1016,165,10.3,0,"a"]],"tp":[[9574,-1045,0],[9577,-1000,0],[9569,-1007,0],[9568,-976,0],[9369,-845,0],[9432,-833,0]]}
+{"t":321.3,"s":[[0,10070,-1015,34,21.9,0,"a"],[1,4646,1898,40,2.9,0,"a"],[2,5827,1882,49,1.0,0,"a"],[3,8788,925,171,11.4,0,"a"]],"tp":[[8974,957,1],[9490,-829,0],[9493,-765,0],[9485,-782,0],[9483,-739,0],[9304,-609,0],[9381,-594,0]]}
+{"t":321.4,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":321.4,"ev":"ai","k":"charge","msg":"CL Montcalm (Rauma) [france]: charge on BB Shifan (Haimen (Nov. 1904)) [china] not started - 4255 m beyond start distance 2969 m at 4.4 vs 10.1 (under half its speed) - fighting with guns"}
+{"t":326.4,"s":[[0,10177,-872,39,21.8,0,"a"],[1,4661,1915,43,3.0,0,"a"],[2,5822,1883,49,0.6,0,"a"],[3,8796,834,179,11.2,0,"a"]],"tp":[[9186,914,1],[9405,-607,0],[9408,-525,0],[9400,-553,0],[9396,-498,0],[9237,-369,0],[9329,-351,0]]}
+{"t":331.4,"s":[[0,10293,-738,43,21.7,0,"a"],[1,4679,1934,44,3.1,0,"a"],[2,5818,1884,50,0.5,0,"a"],[3,8792,743,187,11.1,0,"a"]],"tp":[[9393,871,1],[9322,-390,0],[9325,-289,0],[9316,-328,0],[9311,-262,0],[9171,-132,0],[9303,-108,0]]}
+{"t":336.4,"s":[[0,10416,-610,46,21.6,0,"a"],[1,4695,1950,45,2.8,0,"a"],[2,5811,1884,50,1.2,0,"a"],[3,8774,655,195,11.0,0,"a"]],"tp":[[9601,828,1],[9238,-173,0],[9241,-54,0],[9225,-107,0],[9226,-25,0],[9105,104,0],[9292,136,0]]}
+{"t":341.4,"s":[[0,10548,-496,49,21.3,0,"a"],[1,4711,1966,46,2.6,0,"a"],[2,5803,1884,50,0.6,0,"a"],[3,8746,571,202,10.8,0,"a"]],"tp":[[9809,786,1],[9155,43,0],[9158,181,0],[9101,98,0],[9141,211,0],[9040,340,0],[9283,380,0]]}
+{"t":346.5,"s":[[0,10684,-390,52,20.6,0,"a"],[1,4725,1979,48,2.3,0,"a"],[2,5799,1885,50,0.4,0,"a"],[3,8709,489,206,10.8,0,"a"]],"tp":[[10021,742,1],[9070,265,0],[9073,421,0],[8966,302,0],[9054,452,0],[8973,580,0],[9274,629,0]]}
+{"t":351.5,"s":[[0,10821,-292,54,19.8,0,"a"],[1,4738,1990,50,2.0,0,"a"],[2,5793,1885,51,0.8,0,"a"],[3,8666,409,209,11.0,0,"a"]],"tp":[[10228,699,1],[8986,482,0],[8989,657,0],[8833,501,0],[8969,689,0],[8907,817,0],[9266,873,0]]}
+{"t":356.5,"s":[[0,10958,-202,57,20.2,0,"a"],[1,4750,2000,52,1.7,0,"a"],[2,5787,1885,51,0.8,0,"a"],[3,8619,327,210,11.8,0,"a"]],"tp":[[10436,656,1],[8903,699,0],[8906,892,0],[8699,700,0],[8884,925,0],[8841,1053,0],[9257,1118,0]]}
+{"t":361.5,"s":[[0,11102,-127,59,19.5,0,"a"],[1,4759,2006,55,1.3,0,"a"],[2,5781,1887,52,0.7,0,"a"],[3,8571,244,210,11.6,0,"a"]],"tp":[[10644,614,1],[8819,915,0],[8822,1127,0],[8565,898,0],[8799,1162,0],[8776,1289,0],[9249,1362,0]]}
+{"t":361.5,"ev":"ai","k":"withdraw","msg":"CL Montcalm (Rauma) [france] (cl): every ship badly damaged (CL Montcalm (Rauma) [france] 50%) - the division withdraws"}
+{"t":361.5,"ev":"ai","k":"withdraw","msg":"CL Montcalm (Rauma) [france]: withdrawing - badly damaged"}
+{"t":362.6,"ev":"ai","k":"withdraw","msg":"DD Téméraire (Tátra) [france] (dd): every ship badly damaged (DD Téméraire (Tátra) [france] 23%) - the division withdraws"}
+{"t":362.6,"ev":"ai","k":"withdraw","msg":"DD Téméraire (Tátra) [france]: withdrawing - badly damaged"}
+{"t":366.5,"ev":"withdraw","id":0}
+{"t":366.5,"s":[[0,11242,-61,62,15.7,0,"r"],[1,4761,2008,56,0.0,0,"a"],[2,5777,1889,52,0.5,0,"a"],[3,8525,159,207,9.9,0,"a"]],"tp":[[10852,571,1],[8736,1132,0],[8740,1363,0],[8437,1101,0],[8713,1398,0],[8710,1525,0],[9241,1606,0]]}
+{"t":366.6,"ev":"ai","k":"charge","msg":"DD Téméraire (Tátra) [france]: damaged beyond the charge limit - escapes on its own bearing (+20 deg off straight away) under smoke"}
+{"t":366.6,"ev":"ai","k":"smoke","msg":"DD Téméraire (Tátra) [france]: too damaged - escaping under smoke"}
+{"t":370.6,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for france: enemy combat tonnage 9358 t vs own 7153 t, 1 torpedo craft vs 1 targets (needed 3 per target at night) - short of the full strength: delaying attack with at least one craft per target"}
+{"t":371.5,"ev":"sunk","id":1}
+{"t":371.5,"s":[[0,11378,-3,65,18.0,0,"a"],[1,4760,2009,56,0.1,0,"x"],[2,5772,1890,53,0.9,0,"a"],[3,8484,72,203,11.8,0,"a"]],"tp":[[11059,528,1],[8653,1349,0],[8663,1601,0],[8340,1320,0],[8625,1633,0],[8644,1761,0],[9232,1850,0]]}
+{"t":373.6,"ev":"ai","k":"withdraw","msg":"CA Implacable (TRA 1893) [france] (ca): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":373.6,"ev":"ai","k":"withdraw","msg":"CA Implacable (TRA 1893) [france]: withdrawing under cover"}
+{"t":376.5,"ev":"withdraw","id":2}
+{"t":376.5,"s":[[0,11510,44,69,16.9,0,"a"],[1,4760,2009,56,0.0,0,"x"],[2,5765,1891,53,0.7,0,"r"],[3,8451,-17,197,11.6,0,"a"]],"tp":[[11265,486,1],[8570,1564,0],[8590,1837,0],[8252,1540,0],[8537,1866,0],[8579,1995,0],[9224,2092,0]]}
+{"t":381.6,"ev":"sunk","id":0}
+{"t":381.6,"s":[[0,11622,80,71,13.5,0,"x"],[1,4760,2009,56,0.0,0,"x"],[2,5764,1894,53,0.3,0,"r"],[3,8428,-109,192,11.4,0,"a"]],"tp":[[11477,442,1],[8485,1785,0],[8514,2080,0],[8164,1768,0],[8446,2106,0],[8512,2235,0]]}
+{"t":386.6,"s":[[0,11664,95,71,5.4,0,"x"],[1,4760,2009,56,0.0,0,"x"],[2,5763,1896,53,0.3,0,"r"],[3,8410,-202,189,8.6,0,"a"]],"tp":[[11683,400,1],[8402,2000,0],[8441,2316,0],[8078,1989,0],[8358,2339,0]]}
+{"t":391.6,"s":[[0,11676,99,71,1.6,0,"x"],[1,4760,2009,56,0.0,0,"x"],[2,5758,1898,52,0.6,0,"r"],[3,8396,-296,188,11.5,0,"a"]],"tp":[[11894,356,1],[8317,2221,0],[8365,2559,0],[8268,2579,0]]}
+{"t":396.6,"s":[[0,11678,100,71,0.2,0,"x"],[1,4760,2009,56,0.0,0,"x"],[2,5755,1899,51,0.4,0,"r"],[3,8383,-391,188,11.8,0,"a"]],"tp":[[12100,314,1],[8180,2811,0]]}
+{"t":401.7,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,55,0.0,0,"x"],[2,5751,1900,50,0.5,0,"r"],[3,8367,-486,191,11.7,0,"a"]]}
+{"t":406.9,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,55,0.0,0,"x"],[2,5750,1901,48,0.3,0,"r"],[3,8346,-582,195,9.2,0,"a"]]}
+{"t":411.9,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,55,0.0,0,"x"],[2,5747,1903,47,0.5,0,"r"],[3,8316,-672,201,11.8,0,"a"]]}
+{"t":416.9,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,54,0.0,0,"x"],[2,5742,1903,46,0.7,0,"r"],[3,8278,-758,207,11.2,0,"a"]]}
+{"t":421.9,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,54,0.0,0,"x"],[2,5739,1904,44,0.2,0,"r"],[3,8231,-838,213,11.1,0,"a"]]}
+{"t":426.9,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,53,0.0,0,"x"],[2,5733,1906,43,1.1,0,"r"],[3,8178,-913,218,11.2,0,"a"]]}
+{"t":432.0,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,52,0.0,0,"x"],[2,5727,1907,42,0.9,0,"r"],[3,8118,-982,223,11.3,0,"a"]]}
+{"t":437.0,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,51,0.0,0,"x"],[2,5721,1908,41,0.7,0,"r"],[3,8052,-1048,227,11.4,0,"a"]]}
+{"t":442.0,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,50,0.0,0,"x"],[2,5716,1908,40,0.5,0,"r"],[3,7980,-1110,231,11.5,0,"a"]]}
+{"t":447.0,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,49,0.0,0,"x"],[2,5713,1908,39,0.5,0,"r"],[3,7904,-1168,235,11.6,0,"a"]]}
+{"t":452.1,"s":[[0,11678,100,71,0.0,0,"x"],[1,4760,2009,48,0.0,0,"x"],[2,5708,1907,38,0.7,0,"r"],[3,7825,-1221,238,11.4,0,"a"]]}
+{"t":457.1,"s":[[0,11678,100,72,0.0,0,"x"],[1,4760,2009,46,0.0,0,"x"],[2,5705,1907,37,0.2,0,"r"],[3,7742,-1269,242,11.6,0,"a"]]}
+{"t":462.1,"s":[[0,11678,100,72,0.0,0,"x"],[1,4760,2009,45,0.0,0,"x"],[2,5700,1906,36,0.7,0,"r"],[3,7656,-1310,247,11.5,0,"a"]]}
+{"t":467.2,"s":[[0,11678,100,73,0.0,0,"x"],[1,4760,2009,43,0.0,0,"x"],[2,5697,1905,35,0.3,0,"r"],[3,7568,-1344,251,11.3,0,"a"]]}
+{"t":472.2,"s":[[0,11678,100,73,0.0,0,"x"],[1,4760,2009,41,0.0,0,"x"],[2,5694,1905,34,0.4,0,"r"],[3,7477,-1373,254,11.9,0,"a"]]}
+{"t":477.2,"s":[[0,11678,100,74,0.0,0,"x"],[1,4760,2009,39,0.0,0,"x"],[2,5690,1905,33,0.5,0,"r"],[3,7384,-1396,258,12.5,0,"a"]]}
+{"t":482.2,"ev":"sunk","id":2}
+{"t":482.2,"s":[[0,11678,100,75,0.0,0,"x"],[1,4760,2009,36,0.0,0,"x"],[2,5689,1905,33,0.1,0,"x"],[3,7291,-1414,261,12.6,0,"a"]]}
+{"t":487.3,"s":[[0,11678,100,77,0.0,0,"x"],[1,4760,2009,34,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,7195,-1427,264,11.7,0,"a"]]}
+{"t":492.3,"s":[[0,11678,100,78,0.0,0,"x"],[1,4760,2009,31,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,7098,-1435,266,11.8,0,"a"]]}
+{"t":497.3,"s":[[0,11678,100,80,0.0,0,"x"],[1,4760,2009,28,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,7001,-1440,269,11.9,0,"a"]]}
+{"t":502.3,"s":[[0,11678,100,82,0.0,0,"x"],[1,4760,2009,25,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,6903,-1440,271,11.9,0,"a"]]}
+{"t":507.3,"s":[[0,11678,100,85,0.0,0,"x"],[1,4760,2009,22,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,6805,-1437,273,12.0,0,"a"]]}
+{"t":512.4,"s":[[0,11678,100,87,0.0,0,"x"],[1,4760,2009,19,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,6706,-1431,275,14.6,0,"a"]]}
+{"t":517.4,"s":[[0,11678,100,87,0.0,0,"x"],[1,4760,2009,15,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,6607,-1421,276,12.1,0,"a"]]}
+{"t":522.5,"s":[[0,11678,100,87,0.0,0,"x"],[1,4760,2009,12,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,6508,-1409,278,12.3,0,"a"]]}
+{"t":527.5,"s":[[0,11678,100,87,0.0,0,"x"],[1,4760,2009,9,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,6409,-1394,279,12.2,0,"a"]]}
+{"t":532.5,"s":[[0,11678,100,87,0.0,0,"x"],[1,4760,2009,5,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,6310,-1377,280,12.2,0,"a"]]}
+{"t":537.5,"s":[[0,11678,100,87,0.0,0,"x"],[1,4760,2009,2,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,6211,-1358,282,12.2,0,"a"]]}
+{"t":542.6,"s":[[0,11678,100,87,0.0,0,"x"],[1,4760,2009,358,0.0,0,"x"],[2,5689,1905,33,0.0,0,"x"],[3,6111,-1336,283,12.4,0,"a"]]}
+{"t":543.9,"ev":"end"}
