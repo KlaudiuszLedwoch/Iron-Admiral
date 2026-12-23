@@ -163,7 +163,7 @@
 [*][b]Seen is not identified:[/b] in battle an enemy ship is first only an "unidentified ship (large)" and then a "probable battlecruiser?" - no name, class, guns or armour - not even in the ship panel - until your ships close in. Night, bad weather and smoke shorten the range at which you can tell what you are fighting.
 [*][b]The enemy is in the same fog:[/b] the AI judges your strength by what it has seen and identified, and may attack or withdraw on a wrong picture.
 [*][b]Interceptions need intelligence:[/b] a force at sea that nobody has found cannot be intercepted - for you and for the AI.
-[*][b]Problem report in one click:[/b] F10 > Tools > "Create problem report" puts the logs, your mod settings and a check of your Mods folder into one zip on your desktop - attach it to your post and the problem can be found much faster. Nothing is sent by the mod. Optional usage counters stay on your PC; the mod asks once whether you want them.
+[*][b]Problem report in one click:[/b] F10 > Tools > "Create problem report" puts the logs, your mod settings and a check of your Mods folder into one zip on your desktop - attach it to your post and the problem can be found much faster. The mod does not send the report. Optional usage counters stay on your PC; the mod asks once whether you want them.
 [*][b]Ready-made ship designs:[/b] 50 shared designs from the author's campaigns (1890-1941, several nations) now come with the mod and appear in the game's shared designs - your own designs are never overwritten.
 [*][b]Battle report:[/b] after a fought battle a panel beside the result window tells what happened - who charged, who broke off, whose crew panicked, who surrendered or sank, which ships were taken as prizes.
 [*][b]Cut off from the sea, not out of the war:[/b] a great power that loses all its ports is no longer erased - its fleet moves to allied ports, and it fights to regain its coast: through a rising, a land offensive, peace terms or an ally. This applies to your nation too.
@@ -193,7 +193,7 @@
 [*][b]Bankrupt AI powers build cheap ships:[/b] no battleships or battlecruisers while broke; cruisers, destroyers and torpedo boats instead.
 [*][b]AI that saves up for ships:[/b] research spending balanced against income, no shipyard expansion in deficit, balance-of-power grants only for solvent nations - AI powers actually order fleets again.
 [*][b]Prizes and conquests:[/b] surrendered ships are captured by the winner; a conquered nation's fleet passes to whoever takes the port.
-[*][b]Built-in updater:[/b] at game start the mod checks for a newer version and offers a Download button; nothing is downloaded without your click, the package is SHA-256 verified. Development is intensive - sometimes several versions a day - and save games are kept compatible wherever possible.
+[*][b]Built-in updater:[/b] at game start the mod checks for a newer version and offers a Download button; the new version is downloaded only after your click, or by itself if you switched that on (F10 227); the package is SHA-256 verified. Development is intensive - sometimes several versions a day - and save games are kept compatible wherever possible.
 [/list]
 
 [b]Coming next[/b]
@@ -279,7 +279,7 @@ Iron Admiral is an extended edition of the Dreadnought Improvement Project "The 
 [list]
 [*][b]Problem report:[/b] F10 > Tools writes logs, settings and a Mods folder check to one zip on your desktop for bug reports; nothing is sent.
 [*]The add-on catches two bugs in the game's own code that aborted turn processing in DIP ("An item with the same key has already been added").
-[*][b]Update check and one-click update.[/b] At start the add-on compares the installed version with the GitHub repository and shows a message when a newer build exists - one HTTPS request, nothing sent. The message has a Download button: only after you click it the Mods package is fetched from the GitHub release, verified (SHA-256) and installed; restart the game afterwards. Switches: CheckForUpdates, UpdateDownloadButton.
+[*][b]Update check and one-click update.[/b] At start the add-on compares the installed version with the GitHub repository and shows a message when a newer build exists; it only reads the version number. The message has a Download button: only after you click it the Mods package is fetched from the GitHub release, verified (SHA-256) and installed; restart the game afterwards. Switches: CheckForUpdates, UpdateDownloadButton.
 [*]Every add-on feature has a switch and values in UserData\MelonPreferences.cfg [DIP_GG_Fixes]; doctrines in Mods\battleDoctrines.csv, research profiles in Mods\techBonuses.csv. Nothing is forced.
 [*]Every change is documented with reasoning, sources and test status in CHANGELOG_EN.txt (103 sections). Source code included. From 1.2.48 the author's own work is under the terms in LICENSE (versions up to 1.2.47: Apache 2.0). Extension by Klaudiusz Ledwoch (Steam: Klod76). Built on DIP (Brother Munro & team, Apache 2.0), TweaksAndFixes (NathanKell, MIT) and MelonLoader (LavaGang, Apache 2.0).
 [/list]
@@ -581,7 +581,7 @@ Feedback and logs (MelonLoader\Latest.log) welcome in this thread.
 [*][b]Wykryty to nie rozpoznany:[/b] w bitwie okręt wroga to najpierw tylko "niezidentyfikowany okręt (duży)", potem "prawdopodobnie krążownik liniowy?" - bez nazwy, klasy, dział i pancerza - także w panelu okrętu - dopóki twoje okręty się nie zbliżą. Noc, zła pogoda i dym skracają dystans, z którego wiesz, z kim walczysz.
 [*][b]Przeciwnik w tej samej mgle:[/b] AI ocenia twoje siły według tego, co zobaczyło i rozpoznało, i może zaatakować albo się wycofać na podstawie błędnego obrazu.
 [*][b]Przechwycenie wymaga wywiadu:[/b] zespołu na morzu, którego nikt nie odnalazł, nie da się przechwycić - dotyczy ciebie i AI.
-[*][b]Raport problemu jednym kliknięciem:[/b] F10 > Tools > "Create problem report" zbiera logi, ustawienia moda i sprawdzenie folderu Mods do jednego zipa na pulpicie - dołącz go do posta, a problem da się znaleźć dużo szybciej. Mod niczego nie wysyła. Opcjonalne liczniki użycia zostają na twoim komputerze; mod raz pyta, czy ich chcesz.
+[*][b]Raport problemu jednym kliknięciem:[/b] F10 > Tools > "Create problem report" zbiera logi, ustawienia moda i sprawdzenie folderu Mods do jednego zipa na pulpicie - dołącz go do posta, a problem da się znaleźć dużo szybciej. Mod nie wysyła raportu. Opcjonalne liczniki użycia zostają na twoim komputerze; mod raz pyta, czy ich chcesz.
 [*][b]Gotowe projekty okrętów:[/b] 50 współdzielonych projektów z kampanii autora (1890-1941, kilka nacji) jest teraz w paczce moda i pojawia się w projektach współdzielonych gry - twoje własne projekty nigdy nie są nadpisywane.
 [*][b]Raport z bitwy:[/b] po rozegranej bitwie panel obok okna wyniku opisuje, co się działo - kto szarżował, kto się wycofał, czyja załoga wpadła w panikę, kto skapitulował lub zatonął, które okręty przejęto jako pryzy.
 [*][b]Odcięte od morza, ale nie pokonane:[/b] mocarstwo, które straci wszystkie porty, nie znika - jego flota przechodzi do portów sojuszników, a ono walczy o odzyskanie wybrzeża: przez powstanie, ofensywę lądową, warunki pokoju albo dzięki sojusznikowi. Dotyczy to także twojego państwa.
@@ -611,7 +611,7 @@ Feedback and logs (MelonLoader\Latest.log) welcome in this thread.
 [*][b]Zbankrutowane mocarstwa AI budują tanie okręty:[/b] bez pancerników i krążowników liniowych, w zamian krążowniki, niszczyciele i torpedowce.
 [*][b]AI, które odkłada na okręty:[/b] wydatki na badania równoważone z dochodem, bez rozbudowy stoczni przy deficycie, granty równowagi sił tylko dla wypłacalnych - mocarstwa AI znów zamawiają floty.
 [*][b]Pryzy i podboje:[/b] okręty, które się poddały, przejmuje zwycięzca; flota podbitego państwa przechodzi do tego, kto zajmie port.
-[*][b]Wbudowane aktualizacje:[/b] przy starcie gry mod sprawdza, czy jest nowsza wersja, i pokazuje przycisk Download; nic nie jest pobierane bez kliknięcia, paczka jest sprawdzana sumą SHA-256. Prace idą intensywnie - czasem kilka wersji dziennie - a zapisy gry pozostają zgodne wszędzie, gdzie to możliwe.
+[*][b]Wbudowane aktualizacje:[/b] przy starcie gry mod sprawdza, czy jest nowsza wersja, i pokazuje przycisk Download; nowa wersja jest pobierana dopiero po kliknięciu albo sama, jeśli gracz to włączył (F10 227); paczka jest sprawdzana sumą SHA-256. Prace idą intensywnie - czasem kilka wersji dziennie - a zapisy gry pozostają zgodne wszędzie, gdzie to możliwe.
 [/list]
 
 [b]Wkrótce[/b]
@@ -697,7 +697,7 @@ Iron Admiral to rozszerzona edycja Dreadnought Improvement Project "The Great Ga
 [list]
 [*][b]Raport problemu:[/b] F10 > Tools zapisuje logi, ustawienia i sprawdzenie folderu Mods do jednego zipa na pulpicie do zgłoszeń błędów; nic nie jest wysyłane.
 [*]Dodatek łapie dwa błędy w kodzie gry, które w DIP przerywały przeliczanie tury ("An item with the same key has already been added").
-[*][b]Sprawdzanie aktualizacji i aktualizacja jednym kliknięciem.[/b] Przy starcie dodatek porównuje zainstalowaną wersję z repozytorium GitHub i pokazuje komunikat, gdy jest nowsza - jedno żądanie HTTPS, nic nie jest wysyłane. Komunikat ma przycisk Pobierz: dopiero po kliknięciu paczka Mods jest pobierana z wydania GitHub, weryfikowana (SHA-256) i instalowana; potem restart gry. Wyłączniki: CheckForUpdates, UpdateDownloadButton.
+[*][b]Sprawdzanie aktualizacji i aktualizacja jednym kliknięciem.[/b] Przy starcie dodatek porównuje zainstalowaną wersję z repozytorium GitHub i pokazuje komunikat, gdy jest nowsza; odczytuje tylko numer wersji. Komunikat ma przycisk Pobierz: dopiero po kliknięciu paczka Mods jest pobierana z wydania GitHub, weryfikowana (SHA-256) i instalowana; potem restart gry. Wyłączniki: CheckForUpdates, UpdateDownloadButton.
 [*]Każda funkcja dodatku ma przełącznik i wartości w UserData\MelonPreferences.cfg [DIP_GG_Fixes]; doktryny w Mods\battleDoctrines.csv, profile badań w Mods\techBonuses.csv. Nic nie jest narzucone.
 [*]Każda zmiana jest opisana z uzasadnieniem, źródłami i statusem testów w CHANGELOG_PL.txt (103 sekcji). Kod źródłowy w paczce. Od 1.2.48 własna praca autora na warunkach z LICENSE (wersje do 1.2.47: Apache 2.0). Rozszerzenie: Klaudiusz Ledwoch (Steam: Klod76). Zbudowane na DIP (Brother Munro i zespół, Apache 2.0), TweaksAndFixes (NathanKell, MIT) i MelonLoaderze (LavaGang, Apache 2.0).
 [/list]

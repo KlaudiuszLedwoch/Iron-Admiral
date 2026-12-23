@@ -61,7 +61,7 @@ Short summary field: DIP "The Great Game" 1.3.5 with a battle AI that plans, air
 [/list]
 [b]Please note[/b]
 [list]
-[*]A window in the main menu asks whether you want to send logs to the author. Yes also switches on beta versions and the instant update: new versions, betas included, then install themselves when the game starts. If you say no, nothing changes, and the window comes back at the next start. Each has its own switch: F10 158, 154 and 227.
+[*]A window in the main menu asks whether you want to send logs and your ship designs to the author. Yes also switches on beta versions and the instant update: new versions, betas included, then install themselves when the game starts. If you say no, nothing changes, and the window comes back at the next start. Each has its own switch: F10 158 (logs), 637 (designs), 154 and 227.
 [*]Beta versions and the instant update are now off until you say yes. If you play betas already, you stay on them.
 [*]You can share replays of your battles: ships, positions and events, shown on the mod's Discord and web page. This is off by default (F10 488); if you play betas, it stays as you have it.
 [*]The mod shows on your Discord profile what you are doing in the game, through the Discord app on your PC. You can switch this off in F10.
@@ -92,7 +92,7 @@ The file INSTALL_MANUAL_EN_PL.txt in the manual package describes every step, al
 The number is the switch in the settings window (F10).
 [list]
 [*][b]On from the start, can be switched off:[/b] it asks GitHub for a new version (155), and a red button at the upper left of the main menu and on the campaign map shows it. The button downloads the new version at once; it is active after the next start of the game. The mod also downloads the 3D models of carriers and aircraft, about 170 MB, once (376), and designs shared by players (319).
-[*][b]Only if you switch it on or click:[/b] logs and battle records for the author (158); beta versions (154) and updates that install themselves (227); replays of battles with a ship sunk, which may be shown on the mod's Discord and web page (488); ReShade for the film look (147), a saved game or your aircraft positions on a carrier.
+[*][b]Only if you switch it on or click:[/b] logs for the author (158); with them also the ship designs you save and their battle records (637) - accepted designs are published on GitHub and go to every player, with your name or a random number; beta versions (154) and updates that install themselves (227); replays of battles with a ship sunk, which may be shown on the mod's Discord and web page (488); ReShade for the film look (147), a saved game or your aircraft positions on a carrier.
 [*]The status on your Discord profile goes only through the Discord app on your PC and can be switched off in F10.
 [/list]
 
@@ -154,7 +154,7 @@ Built on DIP "The Great Game" and TweaksAndFixes - many thanks to their authors.
 [/list]
 [b]Warto wiedzieć[/b]
 [list]
-[*]Okno w menu głównym pyta, czy wysyłać logi do autora. Odpowiedź „tak” włącza też wersje beta i natychmiastową aktualizację: nowe wersje, także beta, instalują się wtedy same przy starcie gry. Odpowiedź „nie” niczego nie zmienia, a okno wraca przy następnym starcie. Każda z tych rzeczy ma własny przełącznik: F10 158, 154 i 227.
+[*]Okno w menu głównym pyta, czy wysyłać do autora logi i projekty okrętów. Odpowiedź „tak” włącza też wersje beta i natychmiastową aktualizację: nowe wersje, także beta, instalują się wtedy same przy starcie gry. Odpowiedź „nie” niczego nie zmienia, a okno wraca przy następnym starcie. Każda z tych rzeczy ma własny przełącznik: F10 158 (logi), 637 (projekty), 154 i 227.
 [*]Wersje beta i natychmiastowa aktualizacja są teraz wyłączone, dopóki gracz się nie zgodzi. Kto już gra w bety, zostaje przy nich.
 [*]Można udostępniać powtórki swoich bitew: okręty, pozycje i zdarzenia, pokazywane na Discordzie i stronie moda. Domyślnie jest to wyłączone (F10 488); u graczy bet zostaje tak, jak było.
 [*]Mod pokazuje na profilu Discord, co gracz robi w grze, przez aplikację Discord na jego komputerze. Można to wyłączyć w F10.
@@ -185,7 +185,7 @@ Plik INSTALL_MANUAL_EN_PL.txt w paczce do ręcznej instalacji opisuje każdy kro
 Liczba to numer przełącznika w oknie ustawień (F10).
 [list]
 [*][b]Włączone od początku, można wyłączyć:[/b] pyta GitHuba o nową wersję (155), a pokazuje ją czerwony przycisk po lewej stronie u góry menu głównego i na mapie kampanii. Przycisk od razu ją pobiera; nowa wersja działa po następnym uruchomieniu gry. Mod pobiera też jeden raz modele 3D lotniskowców i samolotów, około 170 MB (376), oraz projekty udostępnione przez graczy (319).
-[*][b]Tylko po włączeniu albo kliknięciu:[/b] logi i zapisy bitew dla autora (158); wersje beta (154) i aktualizacje, które instalują się same (227); powtórki bitew z zatopionym okrętem, które mogą być pokazane na Discordzie i stronie moda (488); ReShade dla filmowego obrazu (147), zapis gry albo położenie samolotów na lotniskowcu.
+[*][b]Tylko po włączeniu albo kliknięciu:[/b] logi dla autora (158); razem z nimi także zapisane projekty okrętów i ich wyniki w bitwach (637) - przyjęte projekty są publikowane na GitHubie i trafiają do każdego gracza, z podaną nazwą albo losowym numerem; wersje beta (154) i aktualizacje, które instalują się same (227); powtórki bitew z zatopionym okrętem, które mogą być pokazane na Discordzie i stronie moda (488); ReShade dla filmowego obrazu (147), zapis gry albo położenie samolotów na lotniskowcu.
 [*]Status na profilu Discord przechodzi tylko przez aplikację Discord na komputerze gracza i można go wyłączyć w F10.
 [/list]
 

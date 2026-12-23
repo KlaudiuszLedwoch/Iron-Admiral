@@ -218,8 +218,8 @@ Instalacja jednym kliknięciem, pełne odinstalowanie, kod źródłowy w paczce.
 - Dodatek łapie dwa błędy w kodzie gry, które w DIP przerywały przeliczanie
   tury ("An item with the same key has already been added").
 - Sprawdzanie aktualizacji i aktualizacja jednym kliknięciem. Przy starcie
-  dodatek porównuje zainstalowaną wersję z repozytorium GitHub - jedno
-  żądanie HTTPS, nic nie jest wysyłane. Nowszą wersję pokazuje czerwony
+  dodatek porównuje zainstalowaną wersję z repozytorium GitHub;
+  odczytuje tylko numer wersji. Nowszą wersję pokazuje czerwony
   przycisk po lewej stronie u góry menu głównego i na mapie kampanii.
   Przycisk od razu pobiera paczkę Mods z wydania GitHub, sprawdza ją
   (SHA-256) i instaluje; nowa wersja działa po następnym uruchomieniu gry.
@@ -712,8 +712,8 @@ files cannot reach. One-click install, full uninstall, source code included.
 - The add-on catches two bugs in the game's own code that aborted turn
   processing in DIP ("An item with the same key has already been added").
 - Update check and one-click update. At start the add-on compares the
-  installed version with the GitHub repository - one HTTPS request, nothing
-  sent. A red button at the upper left of the main menu and on the campaign
+  installed version with the GitHub repository; it only reads the version
+  number. A red button at the upper left of the main menu and on the campaign
   map shows a newer version. The button downloads the Mods package from the
   GitHub release at once, verifies it (SHA-256) and installs it; the new
   version is active after the next start of the game.

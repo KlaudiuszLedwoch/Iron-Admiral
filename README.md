@@ -41,7 +41,7 @@ Video guide: [How to install Iron Admiral (with only a vanilla 1.7 to start with
 
 ## Battle replays
 
-Every battle is recorded on your PC (UserData\IronAdmiral\Replays): ship positions, headings and damage, torpedoes, aircraft, sinkings and the battle AI's orders. With F10 > Tools > ShareReplays on (F10 488, off by default in the stable version; log sharing is not needed), battles with a ship sunk are shared: an animated replay appears in the Discord channel #replays with a link to the interactive replay. All shared battles, listed by the name set in ShareCreditName: [Iron Admiral battle replays](https://klaudiuszledwoch.github.io/Iron-Admiral/replays/). F10 > Tools > Open replay page opens it from the game.
+Every battle is recorded on your PC (UserData\IronAdmiral\Replays): ship positions, headings and damage, torpedoes, aircraft, sinkings and the battle AI's orders. With F10 > Ministry of News > ShareReplays on (F10 488, off by default in the stable version; log sharing is not needed), battles with a ship sunk are shared: an animated replay appears in the Discord channel #replays with a link to the interactive replay. All shared battles, listed by the name set in ShareCreditName: [Iron Admiral battle replays](https://klaudiuszledwoch.github.io/Iron-Admiral/replays/). F10 > Tools > Open replay page opens it from the game.
 
 ## Videos
 

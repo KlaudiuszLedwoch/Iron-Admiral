@@ -146,7 +146,7 @@ Press **F10** anywhere in the game – main menu, campaign map or battle – to 
 
 A player on the Steam thread asked for the battle AI, crew quality and surrendered ships without the economic layer. That is one panel away: open the *Economy* group and switch off series production, inflation and the treasury crisis, then the treasury panel and reports under *Information and updates*. Nothing else changes – the battle AI, crews, panic, surrender and prizes keep working. The economy never asked for micromanagement in the first place: it runs in the background and mostly decides what the AI can afford.
 
-**Something looks wrong?** Open F10, go to the *Tools* tab and click *Create problem report*. One zip appears on your desktop with the logs, your mod settings and a check of your Mods folder - attach it to your post on Nexus, Steam or GitHub and say what happened. The mod sends nothing by itself.
+**Something looks wrong?** Open F10, go to the *Tools* tab and click *Create problem report*. One zip appears on your desktop with the logs, your mod settings and a check of your Mods folder - attach it to your post on Nexus, Steam or GitHub and say what happened. The mod does not send the report. Logs, ship designs and battle replays are sent only if you switched that on (F10 158, 637, 488).
 
 ## 8. A short checklist for a new campaign
 
@@ -478,9 +478,9 @@ F10 switch: *BattleClimateWeather* (on by default) - off gives the game's own we
 
 Every battle you fight is recorded on your PC in UserData\IronAdmiral\Replays: ship positions, headings and damage every 5 seconds, torpedoes, aircraft, sinkings, surrenders, withdrawals and the battle AI's orders. Nothing leaves your PC unless you allow it.
 
-- F10 > Tools > ShareReplays (F10 488, off by default in the stable version; log sharing is not needed): battles in which a ship was sunk are shared. Within about 10 minutes they appear in the Discord channel #replays as an animated replay with a link to the interactive one.
+- F10 > Ministry of News > ShareReplays (F10 488; up to 1.2.78.1 this switch was missing from F10; off by default in the stable version; log sharing is not needed): battles in which a ship was sunk are shared. Within about 10 minutes they appear in the Discord channel #replays as an animated replay with a link to the interactive one.
 - The interactive replay (play, speed, time slider, follow the action, zoom and drag, ship names and classes, torpedoes, aircraft, list of events, AI decisions): [Iron Admiral battle replays](https://klaudiuszledwoch.github.io/Iron-Admiral/replays/). F10 > Tools > Open replay page opens it from the game.
-- Put a name in F10 > ShareCreditName to have your battles listed under it; without a name they are shown as an anonymous tester.
+- Type a name with the *Name* button at Share logs (F10 158) to have your battles listed under it; without a name they are shown as an anonymous tester.
 - To stop sharing switch ShareReplays off; to stop recording switch BattleRecord (F10 > Display) off.
 
 ## 21. Ports, submarines and battle groups (1.2.78 betas)
