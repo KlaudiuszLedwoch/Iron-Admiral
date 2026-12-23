@@ -6,7 +6,7 @@ Short summary field: DIP "The Great Game" 1.3.5 with a battle AI that plans, air
 [size=5][b]Iron Admiral[/b][/size]
 [i]DIP "The Great Game" 1.3.5 + TweaksAndFixes, with a navy simulation that thinks, fights and remembers.[/i]
 
-[i]Description as of 23 December 2026. Stable: Iron Admiral 1.2.78 (DIP_GG_Fixes 1.11.2307). Betas are for players who switch them on (F10 154, Beta updates - off by default).[/i]
+[i]Description as of 23 December 2026. Stable: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307). Betas are for players who switch them on (F10 154, Beta updates - off by default).[/i]
 
 [b]Download (one-click installer and all packages): [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHub releases[/url][/b] - the files here on Nexus hold the same version of the mod.
 [b]Guide for players: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki]Iron Admiral wiki[/url][/b] | Bug reports and ideas: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/issues]GitHub issues[/url] or the comments here.
@@ -106,7 +106,7 @@ Built on DIP "The Great Game" and TweaksAndFixes - many thanks to their authors.
 [size=5][b]Iron Admiral - wersja polska[/b][/size]
 [i]DIP "The Great Game" 1.3.5 + TweaksAndFixes, z symulacją marynarki, która myśli, walczy i pamięta.[/i]
 
-[i]Stan opisu: 23 grudnia 2026. Wersja stabilna: Iron Admiral 1.2.78 (DIP_GG_Fixes 1.11.2307). Bety dostaje ten, kto je włączy (F10 154, Beta updates - domyślnie wyłączone).[/i]
+[i]Stan opisu: 23 grudnia 2026. Wersja stabilna: Iron Admiral 1.2.78.1 (DIP_GG_Fixes 1.11.2307). Bety dostaje ten, kto je włączy (F10 154, Beta updates - domyślnie wyłączone).[/i]
 
 [b]Pobieranie (instalator i wszystkie paczki): [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHub releases[/url][/b] - pliki tutaj na Nexusie to ta sama wersja.
 [b]Poradnik dla graczy: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki]wiki Iron Admiral[/url][/b] | Błędy i pomysły: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/issues]zgłoszenia na GitHubie[/url] albo komentarze tutaj.

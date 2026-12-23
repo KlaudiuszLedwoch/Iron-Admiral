@@ -1,4 +1,4 @@
-1.2.78
+1.2.78.1
 DIP_GG_Fixes 1.11.2307
-2026-12-23 21:10
-Stable 1.2.78: 8 more nations, new diplomacy, carriers you can design
+2026-12-23 22:13
+Hotfix: no false message about edited data files
