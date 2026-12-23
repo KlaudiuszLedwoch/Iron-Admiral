@@ -1,0 +1,42 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece]","type":"bb","nation":"greece","player":true,"tons":7702},{"id":1,"name":"BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece]","type":"bb","nation":"greece","player":true,"tons":7702},{"id":2,"name":"CL Danzig (Rauma) [germany]","type":"cl","nation":"germany","player":false,"tons":3374}]}
+{"t":0.0,"s":[[0,-11146,3669,109,0.0,0,"a"],[1,-11305,3725,108,0.0,0,"a"],[2,11225,-1762,289,0.0,0,"a"]]}
+{"t":5.0,"ev":"withdraw","id":2}
+{"t":5.0,"s":[[0,5425,-364,109,4.5,0,"a"],[1,5262,-306,108,3.6,0,"a"],[2,5848,-447,290,11.0,0,"r"]]}
+{"t":10.2,"s":[[0,5465,-377,109,5.2,0,"a"],[1,5294,-317,109,4.1,0,"a"],[2,5763,-414,293,10.7,0,"r"]]}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Danzig (Rauma) [germany] enemies (152 mm): the game's own target BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Danzig (Rauma) [germany] enemies (102 mm): the game's own target BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Danzig (Rauma) [germany] enemies (76 mm): the game's own target BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] is on her port - OPPOSITE (so far 0 match, 3 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Danzig (Rauma) [germany] enemies (51 mm): the game's own target BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] is on her port - OPPOSITE (so far 0 match, 4 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Danzig (Rauma) [germany] enemies (76 mm): the game's own target BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] is on her port - OPPOSITE (so far 0 match, 5 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (229 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 6 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (51 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 7 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (203 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 8 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (127 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 9 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (51 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 10 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] BB Selimiye (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (51 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 11 opposite)"}
+{"t":14.4,"ev":"ai","k":"target","msg":"[SideCheck] BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (229 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 12 oppo"}
+{"t":14.4,"ev":"ai","k":"target","msg":"[SideCheck] BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (51 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 13 oppos"}
+{"t":14.4,"ev":"ai","k":"target","msg":"[SideCheck] BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (203 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 14 oppo"}
+{"t":14.4,"ev":"ai","k":"target","msg":"[SideCheck] BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (127 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 15 oppo"}
+{"t":14.4,"ev":"ai","k":"target","msg":"[SideCheck] BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (51 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 16 oppos"}
+{"t":14.4,"ev":"ai","k":"target","msg":"[SideCheck] BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] enemies (51 mm): the game's own target CL Danzig (Rauma) [germany] is on her port - OPPOSITE (so far 0 match, 17 oppos"}
+{"t":15.2,"s":[[0,5507,-392,109,5.5,0,"a"],[1,5328,-329,110,4.4,0,"a"],[2,5686,-377,298,10.4,0,"r"]]}
+{"t":20.2,"s":[[0,5552,-408,109,5.9,0,"a"],[1,5364,-342,111,4.7,0,"a"],[2,5615,-330,304,10.2,0,"r"]]}
+{"t":25.2,"s":[[0,5598,-424,109,5.9,0,"a"],[1,5400,-356,111,4.7,0,"a"],[2,5552,-279,311,9.7,0,"r"]]}
+{"t":26.1,"ev":"ai","k":"target","msg":"CL Danzig (Rauma) [germany] secondary guns (102 mm): target BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] (bb, dmg 0.00) instead of BB Selimiye (Mesudiye (1891/08) (new build) "}
+{"t":26.1,"ev":"ai","k":"target","msg":"CL Danzig (Rauma) [germany] secondary guns (76 mm): target BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] (bb, dmg 0.00) instead of BB Selimiye (Mesudiye (1891/08) (new build) ("}
+{"t":26.1,"ev":"ai","k":"target","msg":"CL Danzig (Rauma) [germany] secondary guns (51 mm): target BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] (bb, dmg 0.00) instead of BB Selimiye (Mesudiye (1891/08) (new build) ("}
+{"t":26.1,"ev":"ai","k":"target","msg":"CL Danzig (Rauma) [germany] secondary guns (76 mm): target BB Peyk-i Seref (Mesudiye (1891/08) (new build) (1894/05) (new build) (1898/11)) [greece] (bb, dmg 0.00) instead of BB Selimiye (Mesudiye (1891/08) (new build) ("}
+{"t":30.2,"s":[[0,5645,-441,109,6.1,0,"a"],[1,5437,-371,111,4.9,0,"a"],[2,5497,-223,317,9.5,0,"r"]]}
+{"t":35.3,"s":[[0,5694,-458,109,6.6,0,"a"],[1,5476,-386,111,5.3,0,"a"],[2,5453,-162,321,9.5,0,"r"]]}
+{"t":36.1,"ev":"ai","k":"scatter","msg":"CL Danzig (Rauma) [germany]: escape mission - scattering"}
+{"t":40.3,"s":[[0,5747,-476,109,6.8,0,"a"],[1,5518,-401,109,5.5,0,"a"],[2,5420,-95,324,8.8,0,"a"]]}
+{"t":45.3,"s":[[0,5799,-494,108,6.8,0,"a"],[1,5560,-415,107,5.5,0,"a"],[2,5392,-30,328,8.7,0,"a"]]}
+{"t":50.3,"s":[[0,5850,-509,106,6.3,0,"a"],[1,5601,-427,107,5.1,0,"a"],[2,5367,30,332,7.6,0,"a"]]}
+{"t":55.3,"s":[[0,5899,-523,104,6.2,0,"a"],[1,5640,-439,107,4.9,0,"a"],[2,5348,87,336,7.2,0,"a"]]}
+{"t":60.3,"s":[[0,5946,-533,101,5.8,0,"a"],[1,5677,-451,107,4.6,0,"a"],[2,5340,132,340,4.5,0,"a"]]}
+{"t":65.3,"s":[[0,5992,-541,100,5.6,0,"a"],[1,5712,-462,108,4.5,0,"a"],[2,5343,163,344,3.6,0,"a"]]}
+{"t":70.3,"ev":"sunk","id":2}
+{"t":70.3,"s":[[0,6035,-548,99,5.2,0,"a"],[1,5745,-472,108,4.2,0,"a"],[2,5336,198,344,4.6,0,"x"]]}
+{"t":75.3,"s":[[0,6081,-555,98,5.4,0,"a"],[1,5780,-484,108,4.3,0,"a"],[2,5327,230,344,4.1,0,"x"]]}
+{"t":78.3,"ev":"end"}
