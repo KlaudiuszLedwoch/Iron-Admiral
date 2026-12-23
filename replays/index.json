@@ -7504,13 +7504,6 @@
         "ver":  "1.2.78-beta.1016"
     },
     {
-        "file":  "51ca567d_1897-05_20261216_100455_battle.jsonl",
-        "who":  "Anonymous tester 51ca56",
-        "title":  "1897 USA vs Spain - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "55c63557_1900-01_20261216_183829_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1900 Germany vs Britain - 5 sunk",
@@ -7530,13 +7523,6 @@
         "title":  "1904 China vs Britain - 8 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1015"
-    },
-    {
-        "file":  "51ca567d_1897-02_20261216_094020_battle.jsonl",
-        "who":  "Anonymous tester 51ca56",
-        "title":  "1897 Russia vs USA - 2 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
     },
     {
         "file":  "969801a7_1920-01_20261216_103912_battle.jsonl",
@@ -8008,13 +7994,6 @@
         "ver":  "1.2.78-beta.709"
     },
     {
-        "file":  "b37536ad_1946-01_20261216_094615_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1946 USA vs Germany - 7 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1013"
-    },
-    {
         "file":  "ffa8dba8_1908-07_20261216_170333_battle.jsonl",
         "who":  "Anonymous tester ffa8db",
         "title":  "1908 Germany vs Netherlands - 2 sunk",
@@ -8034,13 +8013,6 @@
         "title":  "1892 Germany vs Russia - 1 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "b37536ad_1945-11_20261216_092459_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1945 Germany vs Sweden vs Britain - 2 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1013"
     },
     {
         "file":  "ffa8dba8_1908-05_20261216_163156_battle.jsonl",
@@ -8111,13 +8083,6 @@
         "title":  "1906 Germany vs Netherlands - 7 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "44ac4b9e_1919-10_20261216_092914_battle.jsonl",
-        "who":  "Anonymous tester 44ac4b",
-        "title":  "1919 Japan vs USA - 3 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1010"
     },
     {
         "file":  "ffa8dba8_1904-10_20261216_102139_battle.jsonl",
