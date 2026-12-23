@@ -1,4 +1,4 @@
-1.2.78-beta.1032
-DIP_GG_Fixes 1.11.2305
-2026-12-22 21:27
-Spotting aircraft: safer way home
+1.2.78
+DIP_GG_Fixes 1.11.2307
+2026-12-23 21:10
+Stable 1.2.78: 8 more nations, new diplomacy, carriers you can design

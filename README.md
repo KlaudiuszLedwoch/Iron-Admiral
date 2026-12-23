@@ -62,9 +62,9 @@ The in-game update check follows the line you installed. To switch, install the 
 
 ## Install in detail
 
-Download `releases/Iron_Admiral_1.2.77.10_Nexus.zip`, extract anywhere, run `Install.bat` (plain PowerShell, no exe). It backs up your `Mods` folder, installs MelonLoader 0.7.3 if missing or older (downloaded from the official LavaGang release, SHA-256 verified) and copies the mod. `Uninstall.bat` restores the previous state. Start a new campaign.
+Download `releases/Iron_Admiral_1.2.78_Nexus.zip`, extract anywhere, run `Install.bat` (plain PowerShell, no exe). It backs up your `Mods` folder, installs MelonLoader 0.7.3 if missing or older (downloaded from the official LavaGang release, SHA-256 verified) and copies the mod. `Uninstall.bat` restores the previous state. Start a new campaign.
 
-Already running MelonLoader 0.7.3 (or 0.6.6)? Take `releases/Iron_Admiral_1.2.77.10_Mods_only.zip` and extract it into the game folder, so that you get `<game>/Mods/TweaksAndFixes.dll`, `DIP_GG_Fixes.dll` and the CSV files.
+Already running MelonLoader 0.7.3 (or 0.6.6)? Take `releases/Iron_Admiral_1.2.78_Mods_only.zip` and extract it into the game folder, so that you get `<game>/Mods/TweaksAndFixes.dll`, `DIP_GG_Fixes.dll` and the CSV files.
 
 **".NET 6.0 runtime" error at game start:** MelonLoader 0.7.3 runs on .NET 6 - install the [.NET Desktop Runtime 6.0 (x64)](https://dotnet.microsoft.com/download/dotnet/6.0). Back to the unmodded game: `Uninstall.bat` from `<game>/Iron_Admiral_backup`, or delete `version.dll`, `MelonLoader/` and `Mods/` and verify the game files in Steam.
 
