@@ -218,11 +218,12 @@ Instalacja jednym kliknięciem, pełne odinstalowanie, kod źródłowy w paczce.
 - Dodatek łapie dwa błędy w kodzie gry, które w DIP przerywały przeliczanie
   tury ("An item with the same key has already been added").
 - Sprawdzanie aktualizacji i aktualizacja jednym kliknięciem. Przy starcie
-  dodatek porównuje zainstalowaną wersję z repozytorium GitHub i pokazuje
-  komunikat, gdy jest nowsza - jedno żądanie HTTPS, nic nie jest wysyłane.
-  Komunikat ma przycisk Pobierz: dopiero po kliknięciu paczka Mods jest
-  pobierana z wydania GitHub, weryfikowana (SHA-256) i instalowana; potem
-  restart gry. Wyłączniki: CheckForUpdates, UpdateDownloadButton.
+  dodatek porównuje zainstalowaną wersję z repozytorium GitHub - jedno
+  żądanie HTTPS, nic nie jest wysyłane. Nowszą wersję pokazuje czerwony
+  przycisk po lewej stronie u góry menu głównego i na mapie kampanii.
+  Przycisk od razu pobiera paczkę Mods z wydania GitHub, sprawdza ją
+  (SHA-256) i instaluje; nowa wersja działa po następnym uruchomieniu gry.
+  Wyłącznik: CheckForUpdates.
 - Każda funkcja dodatku ma przełącznik i wartości w
   UserData\MelonPreferences.cfg [DIP_GG_Fixes]; doktryny w battleDoctrines.csv,
   profile badań w techBonuses.csv. Nic nie jest narzucone.
@@ -711,11 +712,12 @@ files cannot reach. One-click install, full uninstall, source code included.
 - The add-on catches two bugs in the game's own code that aborted turn
   processing in DIP ("An item with the same key has already been added").
 - Update check and one-click update. At start the add-on compares the
-  installed version with the GitHub repository and shows a message when a
-  newer build exists - one HTTPS request, nothing sent. The message has a
-  Download button: only after you click it the Mods package is fetched from
-  the GitHub release, verified (SHA-256) and installed; restart the game
-  afterwards. Switches: CheckForUpdates, UpdateDownloadButton.
+  installed version with the GitHub repository - one HTTPS request, nothing
+  sent. A red button at the upper left of the main menu and on the campaign
+  map shows a newer version. The button downloads the Mods package from the
+  GitHub release at once, verifies it (SHA-256) and installs it; the new
+  version is active after the next start of the game.
+  Switch: CheckForUpdates.
 - Every add-on feature has a switch and values in
   UserData\MelonPreferences.cfg [DIP_GG_Fixes]; doctrines in
   battleDoctrines.csv, research profiles in techBonuses.csv. Nothing is forced.

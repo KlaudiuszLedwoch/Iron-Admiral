@@ -1,14 +1,14 @@
 Nexus Mods - main Description field (BBCode), bilingual: English first, Polish after the separator.
-Short summary field: DIP "The Great Game" 1.3.5 with a battle AI that fights, aircraft carriers and naval aviation, task force orders, war weariness and treaties, historical economy, ballistics and ship classes. One-click install, every feature switchable in F10.
+Short summary field: DIP "The Great Game" 1.3.5 with a battle AI that plans, aircraft carriers you can design, mines, fuel and embargoes, new diplomacy, eight more playable nations, historical ballistics and ship classes. Every feature can be switched in F10.
 
 ==========================================================================
 
 [size=5][b]Iron Admiral[/b][/size]
 [i]DIP "The Great Game" 1.3.5 + TweaksAndFixes, with a navy simulation that thinks, fights and remembers.[/i]
 
-[i]Description as of 16 November 2026. Stable: Iron Admiral 1.2.77.10 (DIP_GG_Fixes 1.11.8654). Betas follow on GitHub and through the in-game update (F10, Beta updates - on by default).[/i]
+[i]Description as of 23 December 2026. Stable: Iron Admiral 1.2.78 (DIP_GG_Fixes 1.11.2307). Betas are for players who switch them on (F10 154, Beta updates - off by default).[/i]
 
-[b]Download (one-click installer and all packages): [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHub releases[/url][/b] - the files here on Nexus are the same build.
+[b]Download (one-click installer and all packages): [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHub releases[/url][/b] - the files here on Nexus hold the same version of the mod.
 [b]Guide for players: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki]Iron Admiral wiki[/url][/b] | Bug reports and ideas: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/issues]GitHub issues[/url] or the comments here.
 
 [b]Videos - the battle AI in action:[/b]
@@ -26,30 +26,47 @@ Short summary field: DIP "The Great Game" 1.3.5 with a battle AI that fights, ai
 [*][b]Crews, panic and prizes[/b] - crew training works non-linearly, and green crews under heavy fire can panic and break off. Surrendered ships do not vanish: after a won battle (or the fall of the enemy's last port) they pass to the winner as prizes, with their design added to the shipyard.
 [*][b]Historical ballistics and armour[/b] - penetration rebuilt from De Marre's formulas and Nathan Okun's tables for 16-21 in guns; the shell's angle of fall, steel quality (against Krupp cemented armour), radar at night and in storms, and sinking by displacement (no more unsinkable torpedo boats).
 [*][b]Economy, treaties and ship trade (F8, F9)[/b] - series production (an expensive prototype, cheaper sisters), war loans, money printing with inflation, the Washington and London treaty limits, a ship trade panel (F9), and the sovereign territories of the small states restored.
-[*][b]Fleet orders and settings (F10)[/b] - task forces on the campaign map take Patrol, Raid, Shadow, Intercept, Bombard and Blockade orders. Every feature can be switched or tuned in F10, and the game downloads and installs its own updates (stable and the daily betas).
+[*][b]Fleet orders and settings (F10)[/b] - task forces on the campaign map take Patrol, Raid, Shadow, Intercept, Bombard and Blockade orders. Every feature can be switched or tuned in F10, and a red button in the main menu shows a new version.
 [/list]
 
-[size=4][b]What is new in 1.2.77 (8 November 2026)[/b][/size]
+[size=4][b]What is new in 1.2.78[/b][/size]
+[b]Campaign[/b]
 [list]
-[*][b]Aircraft carriers[/b] - own ship type CV and ready historical designs for every nation and era. In the campaign a carrier at sea supports battles within its aircraft's reach (225 km in 1929 to 300 km in 1942), reveals enemy forces within 370 km, and replaces lost aircraft like ammunition. In battle it keeps out of gun range and fights with its aircraft.
-[*][b]Task force orders[/b] - Patrol, Raid, Shadow, Intercept, Bombard, Blockade on the campaign map, from the tags, the tab strip or a right-click. Convoy escorts attack the pursuer while the convoy scatters.
-[*][b]Diplomacy[/b] - war weariness, peace treaties that bind for 5 years, peace returns the war's conquests, naval treaties to sign or refuse, at most two wars, the Ottoman Empire with its own flag and ship names.
-[*][b]Economy and armies[/b] - historical economic growth, true monthly balance, army budget, armies follow the economy and their supply lines, invasions sized by historical armies, coal and oil deposits.
-[*][b]Ships[/b] - 94 new historical classes, historical build times and refits, crews learn at sea, flooding lists and capsizes ships, lighter torpedo launchers.
-[*][b]Shared designs[/b] with their battle record and a design ranking; F10 laid out as ministries; loading-screen tips; beta updates on by default (F10).
+[*]Eight more playable nations in new campaigns: Brazil, Argentina, Chile, Korea, Belgium, Norway, Sweden and Greece.
+[*]New diplomacy: every great power judges the balance of power each month, alliances last, peace treaties hold, and you can give standing orders to improve or worsen relations with a nation.
+[*]Fuel: your navy needs oil and coal at market prices. Suppliers can impose an embargo, a shortage keeps ships in port and slows the economy, and nations with coal can build synthetic oil plants.
+[*]Ship trade: the AI nations sell old ships, order ships abroad and come back for refits.
+[*]Mines in the campaign and in battle. Submarines in the campaign are still experimental and off by default (F10 343); in custom battles from 1900 on, each side has one (F10 518).
+[*]When you start a campaign you choose how much aviation there is and in which year it ends. The ship register keeps the history of every ship.
 [/list]
-
-[size=4][b]What is new in 1.2.76 (1 November 2026)[/b][/size]
+[b]Aircraft carriers[/b]
 [list]
-[*][b]Naval aviation[/b] - a new technology branch with its own budget: air reconnaissance from your ports, spotting aircraft, and torpedo air strikes in campaign battles from carriers and from the shore - all following research. Custom battles 1915-1945 give you a carrier beyond the horizon.
-[*][b]Fog of war[/b] - the sea beyond your reconnaissance is delicately darkened on the campaign map; in battle an enemy not yet identified shows only a grey reported class, e.g. [i]CL?[/i].
-[*][b]Diplomacy and the naval arms race[/b] - a real building programme alarms your rivals and they answer by building; a monthly report tells you who. Scrapping capital ships without growing their tonnage improves relations. A "Naval rivals" panel shows who sees whom as a rival.
-[*][b]Battles[/b] - the faster force chooses the hour, night actions at short range, AI withdrawal and smoke, new orders (Smoke, Keep range, torpedo attack), no more ships outrunning their own torpedoes, one-sided battles no longer end as draws.
-[*][b]Designs[/b] - historical AP shells, new AI designs with the newest researched shell, a service record and ranking for every design, deleted designs stay deleted.
-[*][b]Much shorter end of turn[/b] - foreign navies design their ships while you plan your turn.
+[*]Carriers fight with their aircraft: strikes against ships and ports, fighter patrols, escorts, air combat and anti-aircraft fire, with squadron cards and orders for you.
+[*]You can design your own carriers, with island, guns and air group, or use the ready designs.
 [/list]
-
-[b]In the beta (1.2.77-beta.2):[/b] gun range and rate of fire consistent across calibres, no 30,000 t battleship hulls before 1912, air strike notices before and after a battle, the naval aviation of every great power.
+[b]Battle[/b]
+[list]
+[*]The enemy plans his battle: torpedo craft attack in groups, a weaker fleet withdraws in time, and a damaged ship leaves the line. Admiral Klod76 comments on the enemy's orders in the dispatch log.
+[*]New damage model: layers of armour, a citadel with bulkheads, reserve of buoyancy, capsizing, falling wreckage.
+[*]Orders as icons and formations at the start. Shared battles can be watched as replays on the web page of the mod.
+[/list]
+[b]Ship designer[/b]
+[list]
+[*]Faster and with more information: citadel, stability and capsizing angle. National guns, quadruple turrets and more than a thousand designs by players.
+[/list]
+[b]Picture and speed[/b]
+[list]
+[*]New sea, weather that fits the place and season, plated and weathered hulls, new smoke, fires and wakes. If you like, your own music instead of the game's (F10 519, off by default).
+[*]Large battles, the campaign map and the end of turn need less computing time. Messages without a decision go to a feed at the side of the screen.
+[/list]
+[b]Please note[/b]
+[list]
+[*]A window in the main menu asks whether you want to send logs to the author. Yes also switches on beta versions and the instant update: new versions, betas included, then install themselves when the game starts. If you say no, nothing changes, and the window comes back at the next start. Each has its own switch: F10 158, 154 and 227.
+[*]Beta versions and the instant update are now off until you say yes. If you play betas already, you stay on them.
+[*]You can share replays of your battles: ships, positions and events, shown on the mod's Discord and web page. This is off by default (F10 488); if you play betas, it stays as you have it.
+[*]The mod shows on your Discord profile what you are doing in the game, through the Discord app on your PC. You can switch this off in F10.
+[*]The 3D models of the carriers and aircraft are downloaded after the update, the first time you start the game.
+[/list]
 
 [size=4][b]What the mod does[/b][/size]
 [list]
@@ -62,18 +79,25 @@ Short summary field: DIP "The Great Game" 1.3.5 with a battle AI that fights, ai
 [/list]
 
 [size=4][b]Installation[/b][/size]
+The files here on Nexus hold only the mod: no installer and no scripts.
 [list=1]
-[*]Download the installer zip from [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHub releases[/url] (or the Nexus file).
-[*]Unzip it and right-click [i]Install-IronAdmiral.ps1[/i] > Run with PowerShell. It installs .NET 6, the VC++ Redistributable, MelonLoader 0.7.3 and Iron Admiral.
-[*]Start the game. Updates are offered in the game; the beta line can be switched on in F10.
+[*]Install the [url=https://dotnet.microsoft.com/download/dotnet/6.0].NET Desktop Runtime 6.0 (x64)[/url] and [url=https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3]MelonLoader 0.7.3 (x64)[/url], start the game once and close it.
+[*]Move your old [i]Mods[/i] folder somewhere else as a backup.
+[*]Unzip the file and copy the folder [i]Mods[/i] into the game folder.
+[*]Start the game.
 [/list]
-Manual installation and uninstallation are described on the wiki: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Installation]Installation[/url].
+The file INSTALL_MANUAL_EN_PL.txt in the manual package describes every step, also how to uninstall. An installer is on [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHub[/url].
+
+[size=4][b]What the mod does on the internet[/b][/size]
+The number is the switch in the settings window (F10).
+[list]
+[*][b]On from the start, can be switched off:[/b] it asks GitHub for a new version (155), and a red button at the upper left of the main menu and on the campaign map shows it. The button downloads the new version at once; it is active after the next start of the game. The mod also downloads the 3D models of carriers and aircraft, about 170 MB, once (376), and designs shared by players (319).
+[*][b]Only if you switch it on or click:[/b] logs and battle records for the author (158); beta versions (154) and updates that install themselves (227); replays of battles with a ship sunk, which may be shown on the mod's Discord and web page (488); ReShade for the film look (147), a saved game or your aircraft positions on a carrier.
+[*]The status on your Discord profile goes only through the Discord app on your PC and can be switched off in F10.
+[/list]
 
 [size=4][b]Credits[/b][/size]
 Built on DIP "The Great Game" and TweaksAndFixes - many thanks to their authors. Thanks to everyone who reports bugs and ideas; the players are named in the game's main menu and in the changelog.
-
-[size=4][b]Coming next[/b][/size]
-Logistics: oil, supply and sea routes; carriers in the campaign; crew training and damage control; per-nation gun data; submarines after carriers.
 
 [b]Klaudiusz Ledwoch (Klod76) - Iron Admiral[/b] | [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral]GitHub[/url] | [url=https://discord.gg/EgKHjQ5DB]Discord[/url] | [url=https://www.youtube.com/playlist?list=PLDadyjtzEqhg]YouTube[/url]
 
@@ -82,7 +106,7 @@ Logistics: oil, supply and sea routes; carriers in the campaign; crew training a
 [size=5][b]Iron Admiral - wersja polska[/b][/size]
 [i]DIP "The Great Game" 1.3.5 + TweaksAndFixes, z symulacją marynarki, która myśli, walczy i pamięta.[/i]
 
-[i]Stan opisu: 16 listopada 2026. Wersja stabilna: Iron Admiral 1.2.77.10 (DIP_GG_Fixes 1.11.8654). Bety na GitHubie i przez aktualizację w grze (F10, Beta updates - domyślnie włączone).[/i]
+[i]Stan opisu: 23 grudnia 2026. Wersja stabilna: Iron Admiral 1.2.78 (DIP_GG_Fixes 1.11.2307). Bety dostaje ten, kto je włączy (F10 154, Beta updates - domyślnie wyłączone).[/i]
 
 [b]Pobieranie (instalator i wszystkie paczki): [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHub releases[/url][/b] - pliki tutaj na Nexusie to ta sama wersja.
 [b]Poradnik dla graczy: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki]wiki Iron Admiral[/url][/b] | Błędy i pomysły: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/issues]zgłoszenia na GitHubie[/url] albo komentarze tutaj.
@@ -95,30 +119,47 @@ Logistics: oil, supply and sea routes; carriers in the campaign; crew training a
 [*][b]Załogi, panika i pryzy[/b] - wyszkolenie załóg działa nieliniowo, a niedoświadczone załogi pod silnym ogniem mogą wpaść w panikę i uciec. Poddane okręty nie znikają: po wygranej bitwie (albo po zdobyciu ostatniego portu wroga) przechodzą na własność zwycięzcy jako pryzy, z projektem w stoczni.
 [*][b]Historyczna balistyka i pancerz[/b] - przebijalność przeliczona od nowa ze wzorów De Marre'a i tabel Nathana Okuna dla dział 16-21 cali; kąt upadku pocisku, jakość stali (względem pancerza Kruppa), radar w nocy i w sztormie oraz tonięcie zależne od wyporności (koniec niezatapialnych torpedowców).
 [*][b]Gospodarka, traktaty i handel okrętami (F8, F9)[/b] - produkcja seryjna (drogi prototyp, tańsze kolejne jednostki), pożyczki wojenne, dodruk pieniądza z inflacją, limity traktatów waszyngtońskiego i londyńskiego, panel handlu okrętami (F9) i przywrócone terytoria małych państw.
-[*][b]Rozkazy flot i ustawienia (F10)[/b] - zespoły na mapie kampanii wykonują rozkazy Patrol, Raid, Shadow, Intercept, Bombard i Blockade. Każdą funkcję można włączyć, wyłączyć lub dostroić w F10, a gra sama pobiera i instaluje aktualizacje (stabilne i codzienne bety).
+[*][b]Rozkazy flot i ustawienia (F10)[/b] - zespoły na mapie kampanii wykonują rozkazy Patrol, Raid, Shadow, Intercept, Bombard i Blockade. Każdą funkcję można włączyć, wyłączyć lub dostroić w F10, a czerwony przycisk w menu głównym pokazuje nową wersję.
 [/list]
 
-[size=4][b]Co nowego w 1.2.77 (8 listopada 2026)[/b][/size]
+[size=4][b]Co nowego w 1.2.78[/b][/size]
+[b]Kampania[/b]
 [list]
-[*][b]Lotniskowce[/b] - własny typ okrętu CV i gotowe historyczne projekty dla każdego państwa i epoki. W kampanii lotniskowiec na morzu wspiera bitwy w zasięgu swoich samolotów (225 km w 1929 do 300 km w 1942), odsłania wrogie zespoły w promieniu 370 km i uzupełnia stracone samoloty jak amunicję. W bitwie trzyma się poza zasięgiem dział i walczy samolotami.
-[*][b]Rozkazy zespołów[/b] - Patrol, Raid, Shadow, Intercept, Bombard, Blockade na mapie kampanii, z etykiet, zakładek albo prawym przyciskiem. Eskorta konwoju atakuje ścigającego, a konwój się rozprasza.
-[*][b]Dyplomacja[/b] - zmęczenie wojną, traktaty pokojowe wiążące na 5 lat, pokój zwraca zdobycze wojny, traktaty morskie do podpisania lub odrzucenia, najwyżej dwie wojny, Imperium Osmańskie z własną flagą i nazwami okrętów.
-[*][b]Gospodarka i armie[/b] - historyczny wzrost gospodarki, prawdziwe saldo miesięczne, budżet armii, armie zależne od gospodarki i linii zaopatrzenia, inwazje według historycznych armii, złoża węgla i ropy.
-[*][b]Okręty[/b] - 94 nowe klasy historyczne, historyczne czasy budowy i przebudowy, załogi uczą się na morzu, zalanie przechyla i wywraca okręty, lżejsze wyrzutnie torped.
-[*][b]Wymiana projektów[/b] z zapisem bitew i rankingiem; F10 jako ministerstwa; porady na ekranie ładowania; aktualizacje beta domyślnie włączone (F10).
+[*]Osiem nowych grywalnych państw w nowych kampaniach: Brazylia, Argentyna, Chile, Korea, Belgia, Norwegia, Szwecja i Grecja.
+[*]Nowa dyplomacja: każde mocarstwo co miesiąc ocenia układ sił, sojusze są trwałe, traktaty pokojowe obowiązują, a stałym poleceniem można poprawiać lub pogarszać stosunki z wybranym państwem.
+[*]Paliwo: flota potrzebuje ropy i węgla po cenach rynkowych. Dostawcy mogą nałożyć embargo, niedobór zatrzymuje okręty w portach i spowalnia gospodarkę, a państwa z węglem mogą budować zakłady paliw syntetycznych.
+[*]Handel okrętami: państwa komputera sprzedają stare okręty, zamawiają nowe za granicą i wracają na przebudowy.
+[*]Miny w kampanii i w bitwie. Okręty podwodne w kampanii są nadal eksperymentalne i domyślnie wyłączone (F10 343); w bitwach własnych od 1900 roku każda strona ma jeden (F10 518).
+[*]Na początku kampanii wybiera się zakres lotnictwa i rok jej zakończenia. Rejestr okrętów przechowuje historię każdego okrętu.
 [/list]
-
-[size=4][b]Co nowego w 1.2.76 (1 listopada 2026)[/b][/size]
+[b]Lotniskowce[/b]
 [list]
-[*][b]Lotnictwo morskie[/b] - nowa gałąź technologii z własnym budżetem: rozpoznanie lotnicze z portów, samoloty obserwacyjne i naloty samolotów torpedowych w bitwach kampanii, z lotniskowców i z lądu - wszystko zależne od badań. W bitwach własnych 1915-1945 masz lotniskowiec za horyzontem.
-[*][b]Mgła wojny[/b] - morze poza Twoim rozpoznaniem jest na mapie kampanii delikatnie przyciemnione; w bitwie nierozpoznany wróg pokazuje tylko szarą meldowaną klasę, np. [i]CL?[/i].
-[*][b]Dyplomacja i wyścig zbrojeń[/b] - prawdziwy program budowy niepokoi rywali, a oni odpowiadają budową; miesięczny raport mówi, kto. Złomowanie okrętów liniowych bez wzrostu ich tonażu poprawia stosunki. Panel „Naval rivals” pokazuje rywalizacje.
-[*][b]Bitwy[/b] - szybszy zespół wybiera porę bitwy, nocne starcia z bliska, odwrót i dym AI, nowe rozkazy (Smoke, Keep range, atak torpedowy), okręty nie wyprzedzają już własnych torped, bitwy jednostronne nie kończą się remisem.
-[*][b]Projekty[/b] - historyczne pociski AP, nowe projekty AI z najnowszym opracowanym pociskiem, przebieg służby i ranking każdego projektu, usunięte projekty nie wracają.
-[*][b]Dużo krótszy koniec tury[/b] - obce marynarki projektują okręty, gdy Ty planujesz turę.
+[*]Lotniskowce walczą samolotami: naloty na okręty i porty, patrole myśliwskie, eskorta, walki powietrzne i ogień przeciwlotniczy, z kartami eskadr i rozkazami dla gracza.
+[*]Można projektować własne lotniskowce, z nadbudówką, działami i grupą lotniczą, albo użyć gotowych projektów.
 [/list]
-
-[b]W becie (1.2.77-beta.2):[/b] spójny zasięg i szybkostrzelność dział dla wszystkich kalibrów, brak kadłubów pancerników 30 000 t przed 1912, zapowiedzi i raporty nalotów, lotnictwo morskie każdego mocarstwa.
+[b]Bitwa[/b]
+[list]
+[*]Przeciwnik planuje bitwę: okręty torpedowe atakują grupami, słabsza flota wycofuje się w porę, a uszkodzony okręt opuszcza szyk. Admirał Klod76 komentuje rozkazy przeciwnika w dzienniku meldunków.
+[*]Nowy model uszkodzeń: warstwy pancerza, cytadela z grodziami, zapas pływalności, przewracanie się okrętów, odpadające części.
+[*]Rozkazy w postaci ikon i szyki na początku bitwy. Udostępnione bitwy można obejrzeć jako powtórki na stronie moda.
+[/list]
+[b]Konstruktor[/b]
+[list]
+[*]Szybszy i z większą liczbą informacji: cytadela, stateczność i kąt przewrócenia. Działa narodowe, wieże czterolufowe i ponad tysiąc projektów graczy.
+[/list]
+[b]Obraz i szybkość[/b]
+[list]
+[*]Nowe morze, pogoda zgodna z miejscem i porą roku, kadłuby z blach ze śladami zużycia, nowe dymy, pożary i ślady torowe. Na życzenie własna muzyka zamiast muzyki gry (F10 519, domyślnie wyłączone).
+[*]Duże bitwy, mapa kampanii i koniec tury wymagają mniej obliczeń. Komunikaty bez decyzji trafiają na listę z boku ekranu.
+[/list]
+[b]Warto wiedzieć[/b]
+[list]
+[*]Okno w menu głównym pyta, czy wysyłać logi do autora. Odpowiedź „tak” włącza też wersje beta i natychmiastową aktualizację: nowe wersje, także beta, instalują się wtedy same przy starcie gry. Odpowiedź „nie” niczego nie zmienia, a okno wraca przy następnym starcie. Każda z tych rzeczy ma własny przełącznik: F10 158, 154 i 227.
+[*]Wersje beta i natychmiastowa aktualizacja są teraz wyłączone, dopóki gracz się nie zgodzi. Kto już gra w bety, zostaje przy nich.
+[*]Można udostępniać powtórki swoich bitew: okręty, pozycje i zdarzenia, pokazywane na Discordzie i stronie moda. Domyślnie jest to wyłączone (F10 488); u graczy bet zostaje tak, jak było.
+[*]Mod pokazuje na profilu Discord, co gracz robi w grze, przez aplikację Discord na jego komputerze. Można to wyłączyć w F10.
+[*]Modele 3D lotniskowców i samolotów pobierają się po aktualizacji, przy pierwszym uruchomieniu gry.
+[/list]
 
 [size=4][b]Co robi mod[/b][/size]
 [list]
@@ -131,17 +172,24 @@ Logistics: oil, supply and sea routes; carriers in the campaign; crew training a
 [/list]
 
 [size=4][b]Instalacja[/b][/size]
+Pliki tutaj na Nexusie zawierają tylko mod: bez instalatora i bez skryptów.
 [list=1]
-[*]Pobierz zip z instalatorem z [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHub releases[/url] (albo plik z Nexusa).
-[*]Rozpakuj go i kliknij prawym przyciskiem [i]Install-IronAdmiral.ps1[/i] > Uruchom za pomocą PowerShell. Instalator doinstaluje .NET 6, VC++ Redistributable, MelonLoader 0.7.3 i Iron Admiral.
-[*]Uruchom grę. Aktualizacje gra proponuje sama; linię beta włącza się w F10.
+[*]Zainstaluj [url=https://dotnet.microsoft.com/download/dotnet/6.0].NET Desktop Runtime 6.0 (x64)[/url] i [url=https://github.com/LavaGang/MelonLoader/releases/tag/v0.7.3]MelonLoader 0.7.3 (x64)[/url], uruchom grę raz i zamknij ją.
+[*]Przenieś stary folder [i]Mods[/i] w inne miejsce jako kopię.
+[*]Rozpakuj plik i skopiuj folder [i]Mods[/i] do folderu gry.
+[*]Uruchom grę.
 [/list]
-Instalacja ręczna i odinstalowanie są opisane na wiki: [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/wiki/Installation]Installation[/url].
+Plik INSTALL_MANUAL_EN_PL.txt w paczce do ręcznej instalacji opisuje każdy krok, także odinstalowanie. Instalator jest na [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral/releases]GitHubie[/url].
+
+[size=4][b]Co mod robi w internecie[/b][/size]
+Liczba to numer przełącznika w oknie ustawień (F10).
+[list]
+[*][b]Włączone od początku, można wyłączyć:[/b] pyta GitHuba o nową wersję (155), a pokazuje ją czerwony przycisk po lewej stronie u góry menu głównego i na mapie kampanii. Przycisk od razu ją pobiera; nowa wersja działa po następnym uruchomieniu gry. Mod pobiera też jeden raz modele 3D lotniskowców i samolotów, około 170 MB (376), oraz projekty udostępnione przez graczy (319).
+[*][b]Tylko po włączeniu albo kliknięciu:[/b] logi i zapisy bitew dla autora (158); wersje beta (154) i aktualizacje, które instalują się same (227); powtórki bitew z zatopionym okrętem, które mogą być pokazane na Discordzie i stronie moda (488); ReShade dla filmowego obrazu (147), zapis gry albo położenie samolotów na lotniskowcu.
+[*]Status na profilu Discord przechodzi tylko przez aplikację Discord na komputerze gracza i można go wyłączyć w F10.
+[/list]
 
 [size=4][b]Podziękowania[/b][/size]
 Mod powstał na bazie DIP "The Great Game" i TweaksAndFixes - wielkie podziękowania dla ich autorów. Dziękuję wszystkim, którzy zgłaszają błędy i pomysły; gracze są wymienieni w menu głównym gry i w historii zmian.
-
-[size=4][b]Co dalej[/b][/size]
-Logistyka: ropa, zaopatrzenie i szlaki morskie; lotniskowce w kampanii; wyszkolenie załóg i kontrola uszkodzeń; dane dział osobno dla każdego państwa; okręty podwodne po lotniskowcach.
 
 [b]Klaudiusz Ledwoch (Klod76) - Iron Admiral[/b] | [url=https://github.com/KlaudiuszLedwoch/Iron-Admiral]GitHub[/url] | [url=https://discord.gg/EgKHjQ5DB]Discord[/url] | [url=https://www.youtube.com/playlist?list=PLDadyjtzEqhg]YouTube[/url]
