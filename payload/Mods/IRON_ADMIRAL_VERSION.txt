@@ -1,4 +1,4 @@
-1.2.78.1
-DIP_GG_Fixes 1.11.2307
-2026-12-23 22:13
-Hotfix: no false message about edited data files
+1.2.78.2
+DIP_GG_Fixes 1.11.2308
+2026-12-24 00:18
+Hotfix: ship designs are shared only after your own yes
