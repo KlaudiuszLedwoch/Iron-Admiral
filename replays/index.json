@@ -7539,13 +7539,6 @@
         "ver":  "1.2.78-beta.1012"
     },
     {
-        "file":  "f7a1ea63_1900-12_20261216_182314_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1900 USA vs Japan - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "4a97794f_1919-04_20261217_005044_battle.jsonl",
         "who":  "Anonymous tester 4a9779",
         "title":  "1919 Britain vs Japan - 74 sunk",
@@ -7553,32 +7546,11 @@
         "ver":  "1.2.78-beta.1018"
     },
     {
-        "file":  "f7a1ea63_1900-11_20261216_181236_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1900 USA vs Japan - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "7888e876_1897-07_20261217_031535_battle.jsonl",
         "who":  "Anonymous tester 7888e8",
         "title":  "1897 France vs Britain - 13 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "067055c5_1898-12_20261216_180848_battle.jsonl",
-        "who":  "Anonymous tester 067055",
-        "title":  "1898 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "f7a1ea63_1900-10_20261216_180033_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1900 USA vs Japan - 5 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
     },
     {
         "file":  "7888e876_1897-06_20261217_030405_battle.jsonl",
@@ -7775,13 +7747,6 @@
         "title":  "1892 Germany vs Japan - 2 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1016"
-    },
-    {
-        "file":  "60b12dd7_1905-04_20261216_181027_battle.jsonl",
-        "who":  "Anonymous tester 60b12d",
-        "title":  "1905 Britain vs China - 27 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1015"
     },
     {
         "file":  "ffa8dba8_1912-09_20261217_005301_battle.jsonl",
