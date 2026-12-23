@@ -7903,13 +7903,6 @@
         "ver":  "1.2.78-beta.1007"
     },
     {
-        "file":  "a68f1ad2_1894-03_20261216_033033_battle.jsonl",
-        "who":  "Anonymous tester a68f1a",
-        "title":  "1894 Britain vs USA - 24 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1007"
-    },
-    {
         "file":  "537afd9f_1917-02_20261216_084304_battle.jsonl",
         "who":  "VonTrinkzuviel",
         "title":  "1917 Germany vs USA - 3 sunk",
@@ -7936,13 +7929,6 @@
         "title":  "1908 Germany vs Netherlands - 4 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "d0ba1907_1892-05_20261216_032839_battle.jsonl",
-        "who":  "Anonymous tester d0ba19",
-        "title":  "1892 USA vs Netherlands - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1007"
     },
     {
         "file":  "a3387041_1933-04_20261216_111756_battle.jsonl",
@@ -8039,13 +8025,6 @@
         "file":  "7ca66714_1897-09_20261216_051359_battle.jsonl",
         "who":  "Gronus",
         "title":  "1897 Germany vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "7ca66714_1897-01_20261216_033327_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1897 Germany vs Sweden - 7 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1012"
     },
