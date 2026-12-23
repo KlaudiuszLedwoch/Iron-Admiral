@@ -7490,20 +7490,6 @@
         "ver":  "1.2.78-beta.1019"
     },
     {
-        "file":  "f7a1ea63_1902-07_20261216_193154_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1902 USA vs Japan - 5 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "067055c5_1898-12_20261216_192159_battle.jsonl",
-        "who":  "Anonymous tester 067055",
-        "title":  "1898 Germany vs Britain vs Belgium - 2 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
         "file":  "5689f325_1939-01_20261216_201728_battle.jsonl",
         "who":  "Anonymous tester 5689f3",
         "title":  "1939 Germany vs Italy - 1 sunk",
@@ -7672,27 +7658,6 @@
         "ver":  "1.2.78-beta.1017"
     },
     {
-        "file":  "752d8c1b_1895-09_20261216_192945_battle.jsonl",
-        "who":  "Anonymous tester 752d8c",
-        "title":  "1895 France vs USA - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1016"
-    },
-    {
-        "file":  "0223e177_1922-01_20261216_193034_battle.jsonl",
-        "who":  "Anonymous tester 0223e1",
-        "title":  "1922 France vs USA - 8 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1013"
-    },
-    {
-        "file":  "a223110c_1925-02_20261216_193359_battle.jsonl",
-        "who":  "Anonymous tester a22311",
-        "title":  "1925 USA vs Japan - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1016"
-    },
-    {
         "file":  "55c63557_1892-09_20261216_212708_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1892 Japan vs Germany - 1 sunk",
@@ -7815,13 +7780,6 @@
         "file":  "5e887048_1914-02_20261216_193746_battle.jsonl",
         "who":  "Anonymous tester 5e8870",
         "title":  "1914 Japan vs China - 2 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1015"
-    },
-    {
-        "file":  "5e887048_1913-11_20261216_192151_battle.jsonl",
-        "who":  "Anonymous tester 5e8870",
-        "title":  "1913 Japan vs China - 2 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1015"
     }
