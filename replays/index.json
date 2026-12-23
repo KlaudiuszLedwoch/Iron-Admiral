@@ -7833,13 +7833,6 @@
         "ver":  "1.2.78-beta.1015"
     },
     {
-        "file":  "a3387041_1933-06_20261216_142821_battle.jsonl",
-        "who":  "Anonymous tester a33870",
-        "title":  "1933 France vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1013"
-    },
-    {
         "file":  "5e887048_1913-11_20261216_192151_battle.jsonl",
         "who":  "Anonymous tester 5e8870",
         "title":  "1913 Japan vs China - 2 sunk",
@@ -7901,12 +7894,5 @@
         "title":  "1908 Germany vs Netherlands - 4 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "5e887048_1910-08_20261216_143108_battle.jsonl",
-        "who":  "Anonymous tester 5e8870",
-        "title":  "1910 Japan vs China - 22 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.988"
     }
 ]
