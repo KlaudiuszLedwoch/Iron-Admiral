@@ -7182,13 +7182,6 @@
         "ver":  "1.2.78-beta.1012"
     },
     {
-        "file":  "f0527bbb_1891-06_20261217_141156_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1891 Confederacy vs Antilles - 2 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1016 (Cheaper barrel elevation, help answers in place)"
-    },
-    {
         "file":  "1a7cc34d_1900-10_20261217_200438_battle.jsonl",
         "who":  "Anonymous tester 1a7cc3",
         "title":  "1900 Japan vs France - 16 sunk",
@@ -7224,13 +7217,6 @@
         "ver":  "1.2.78-beta.1017"
     },
     {
-        "file":  "8dd0f979_1899-12_20261217_140543_battle.jsonl",
-        "who":  "Anonymous tester 8dd0f9",
-        "title":  "1899 Spain vs USA - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.797"
-    },
-    {
         "file":  "b37536ad_1947-03_20261217_200314_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1947 Germany vs Britain - 3 sunk",
@@ -7243,13 +7229,6 @@
         "title":  "1900 Britain vs Germany - 21 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "8dd0f979_1899-09_20261217_135749_battle.jsonl",
-        "who":  "Anonymous tester 8dd0f9",
-        "title":  "1899 USA vs Spain - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.797"
     },
     {
         "file":  "1a7cc34d_1900-07_20261217_194258_battle.jsonl",
@@ -7598,13 +7577,6 @@
         "file":  "55c63557_1898-07_20261217_142838_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1898 Germany vs Britain - 3 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
-        "file":  "55c63557_1898-07_20261217_140251_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1898 Germany vs Portugal - 1 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1020"
     },
