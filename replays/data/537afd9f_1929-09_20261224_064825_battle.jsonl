@@ -1,0 +1,176 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"BC Venus (Mars) [germany]","type":"bc","nation":"germany","player":true,"tons":32238},{"id":1,"name":"BC Merkur (Mars) [germany]","type":"bc","nation":"germany","player":true,"tons":32238},{"id":2,"name":"BB Ostfriesland (Hildebrand (Mar. 1924)) [germany]","type":"bb","nation":"germany","player":true,"tons":44000},{"id":3,"name":"BC Dantzig (Algerie) [france]","type":"bc","nation":"france","player":false,"tons":26058},{"id":4,"name":"CV Dupetit-Thouars (Mikuma) [france]","type":"cv","nation":"france","player":false,"tons":9000}]}
+{"t":0.0,"s":[[0,-7633,18951,161,0.0,0,"a"],[1,-7860,19613,157,0.0,0,"a"],[2,-8478,18183,158,0.0,0,"a"],[3,8427,-16358,339,0.0,0,"a"],[4,9200,-17507,339,0.0,0,"a"]]}
+{"t":5.0,"ev":"withdraw","id":3}
+{"t":5.0,"ev":"withdraw","id":4}
+{"t":5.0,"s":[[0,4332,-8075,158,17.3,0,"a"],[1,4114,-7516,159,17.3,0,"a"],[2,5172,-9264,159,5.9,0,"a"],[3,8790,-16872,339,7.8,0,"r"],[4,9444,-18545,341,8.2,0,"r"]]}
+{"t":10.0,"s":[[0,4389,-8210,156,17.9,0,"a"],[1,4167,-7652,159,17.7,0,"a"],[2,5196,-9326,158,8.9,0,"a"],[3,8760,-16788,341,11.5,0,"r"],[4,9422,-18466,349,10.6,0,"r"]]}
+{"t":12.6,"ev":"ai","k":"target","msg":"[SideCheck] BC Dantzig (Algerie) [france] enemies (152 mm): the game's own target BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":12.6,"ev":"ai","k":"target","msg":"[SideCheck] BC Dantzig (Algerie) [france] enemies (330 mm): the game's own target BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":12.6,"ev":"ai","k":"target","msg":"BC Dantzig (Algerie) [france] main guns (330 mm): target BC Venus (Mars) [germany] (bc, dmg 0.00) instead of BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] [1 changes]"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 3 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] secondary guns (203 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [2 changes]"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] enemies (381 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 4 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] enemies (102 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 5 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] secondary guns (102 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [3 changes]"}
+{"t":14.0,"ev":"ai","k":"target","msg":"BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] secondary guns (203 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [4 changes]"}
+{"t":14.0,"ev":"ai","k":"target","msg":"BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] secondary guns (102 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [5 changes]"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] BC Venus (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 6 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"BC Venus (Mars) [germany] secondary guns (203 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [6 changes]"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] BC Venus (Mars) [germany] enemies (381 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 7 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] BC Venus (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 8 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"BC Venus (Mars) [germany] secondary guns (203 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [7 changes]"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] BC Venus (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 9 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"BC Venus (Mars) [germany] secondary guns (203 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [8 changes]"}
+{"t":14.0,"ev":"ai","k":"target","msg":"BC Venus (Mars) [germany] secondary guns (203 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [9 changes]"}
+{"t":14.5,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 10 opposite)"}
+{"t":14.5,"ev":"ai","k":"target","msg":"BC Merkur (Mars) [germany] secondary guns (203 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [10 changes]"}
+{"t":14.5,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (381 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 11 opposite)"}
+{"t":14.5,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 12 opposite)"}
+{"t":14.5,"ev":"ai","k":"target","msg":"BC Merkur (Mars) [germany] secondary guns (203 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [11 changes]"}
+{"t":14.5,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 13 opposite)"}
+{"t":14.5,"ev":"ai","k":"target","msg":"BC Merkur (Mars) [germany] secondary guns (203 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [12 changes]"}
+{"t":14.5,"ev":"ai","k":"target","msg":"BC Merkur (Mars) [germany] secondary guns (203 mm): target CV Dupetit-Thouars (Mikuma) [france] (cv, dmg 0.00) instead of BC Dantzig (Algerie) [france] [13 changes]"}
+{"t":15.0,"s":[[0,4451,-8345,154,18.0,0,"a"],[1,4220,-7787,158,17.5,0,"a"],[2,5226,-9401,158,9.9,0,"a"],[3,8731,-16693,345,12.1,0,"r"],[4,9413,-18373,1,11.4,0,"a"]]}
+{"t":16.2,"ev":"ai","k":"scatter","msg":"BC Dantzig (Algerie) [france]: escape mission - scattering"}
+{"t":17.9,"ev":"ai","k":"target","msg":"[SideCheck] BC Venus (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 0 match, 14 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] BC Venus (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her starboard - matches (so far 1 match, 14 opposite)"}
+{"t":20.0,"s":[[0,4518,-8477,152,18.3,0,"a"],[1,4273,-7922,158,17.6,0,"a"],[2,5256,-9477,158,10.1,0,"a"],[3,8708,-16595,349,12.4,0,"a"],[4,9428,-18280,18,11.7,0,"a"]]}
+{"t":23.3,"ev":"ai","k":"target","msg":"player order: BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] all guns fire at BC Dantzig (Algerie) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":25.0,"s":[[0,4591,-8613,152,19.1,0,"a"],[1,4328,-8055,157,17.6,0,"a"],[2,5288,-9557,158,10.7,0,"a"],[3,8694,-16490,355,13.3,0,"a"],[4,9473,-18192,37,12.3,0,"a"]]}
+{"t":28.4,"ev":"ai","k":"target","msg":"player order: BC Venus (Mars) [germany] all guns fire at CV Dupetit-Thouars (Mikuma) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":28.4,"ev":"ai","k":"target","msg":"player order: BC Merkur (Mars) [germany] all guns fire at CV Dupetit-Thouars (Mikuma) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":30.1,"s":[[0,4665,-8752,152,19.5,0,"a"],[1,4384,-8188,157,17.8,0,"a"],[2,5321,-9639,158,10.9,0,"a"],[3,8690,-16380,1,13.6,0,"a"],[4,9546,-18122,56,12.6,0,"a"]]}
+{"t":35.1,"s":[[0,4738,-8895,154,19.9,0,"a"],[1,4441,-8319,156,17.5,0,"a"],[2,5355,-9722,158,11.1,0,"a"],[3,8698,-16268,8,14.0,0,"a"],[4,9639,-18079,74,12.8,0,"a"]]}
+{"t":40.1,"s":[[0,4809,-9042,154,20.3,0,"a"],[1,4500,-8448,155,17.5,0,"a"],[2,5389,-9806,158,11.2,0,"a"],[3,8721,-16155,15,14.3,0,"a"],[4,9743,-18067,91,13.0,0,"a"]]}
+{"t":45.1,"s":[[0,4882,-9192,154,20.3,0,"a"],[1,4559,-8576,155,17.0,0,"a"],[2,5423,-9891,159,11.1,0,"a"],[3,8760,-16044,23,14.2,0,"a"],[4,9848,-18084,106,13.0,0,"a"]]}
+{"t":46.3,"ev":"ai","k":"target","msg":"player order: BC Venus (Mars) [germany] secondary guns fire at BC Dantzig (Algerie) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":46.3,"ev":"ai","k":"target","msg":"player order: BC Merkur (Mars) [germany] secondary guns fire at BC Dantzig (Algerie) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":50.1,"s":[[0,4960,-9345,152,21.1,0,"a"],[1,4619,-8702,154,17.0,0,"a"],[2,5455,-9978,160,11.4,0,"a"],[3,8814,-15935,30,15.1,0,"a"],[4,9948,-18127,120,13.5,0,"a"]]}
+{"t":55.1,"s":[[0,5043,-9497,150,21.2,0,"a"],[1,4680,-8827,154,17.1,0,"a"],[2,5485,-10067,163,11.5,0,"a"],[3,8882,-15831,36,15.5,0,"a"],[4,10038,-18192,132,13.8,0,"a"]]}
+{"t":60.1,"s":[[0,5135,-9642,146,20.7,0,"a"],[1,4742,-8951,153,16.6,0,"a"],[2,5511,-10157,165,11.3,0,"a"],[3,8963,-15732,43,15.5,0,"a"],[4,10114,-18276,143,13.7,0,"a"]]}
+{"t":65.1,"s":[[0,5236,-9780,142,21.7,0,"a"],[1,4806,-9073,152,17.4,0,"a"],[2,5531,-10249,169,11.8,0,"a"],[3,9055,-15643,50,16.2,0,"a"],[4,10175,-18374,152,14.8,0,"a"]]}
+{"t":70.2,"s":[[0,5346,-9910,138,20.9,0,"a"],[1,4870,-9193,152,16.7,0,"a"],[2,5545,-10340,174,11.3,0,"a"],[3,9157,-15567,57,15.5,0,"a"],[4,10225,-18480,157,14.5,0,"a"]]}
+{"t":75.2,"s":[[0,5463,-10034,135,21.0,0,"a"],[1,4935,-9312,151,16.8,0,"a"],[2,5551,-10432,179,11.2,0,"a"],[3,9266,-15504,63,15.5,0,"a"],[4,10270,-18591,158,14.8,0,"a"]]}
+{"t":80.2,"s":[[0,5586,-10156,134,21.4,0,"a"],[1,5005,-9433,150,17.1,0,"a"],[2,5550,-10523,183,11.1,0,"a"],[3,9383,-15453,69,15.8,0,"a"],[4,10317,-18704,157,15.0,0,"a"]]}
+{"t":85.2,"s":[[0,5715,-10278,133,21.6,0,"a"],[1,5077,-9554,148,17.3,0,"a"],[2,5542,-10612,187,10.9,0,"a"],[3,9508,-15413,75,16.1,0,"a"],[4,10368,-18816,154,15.1,0,"a"]]}
+{"t":88.3,"ev":"ai","k":"scatter","msg":"CV Dupetit-Thouars (Mikuma) [france]: escape mission - scattering"}
+{"t":90.2,"s":[[0,5846,-10402,134,22.2,0,"a"],[1,5154,-9677,147,17.8,0,"a"],[2,5527,-10701,191,10.9,0,"a"],[3,9641,-15383,80,16.7,0,"a"],[4,10427,-18926,152,15.2,0,"a"]]}
+{"t":95.2,"s":[[0,5974,-10529,136,22.1,0,"a"],[1,5234,-9797,145,17.7,0,"a"],[2,5507,-10787,195,10.9,0,"a"],[3,9778,-15365,85,17.0,0,"a"],[4,10489,-19033,151,15.1,0,"a"]]}
+{"t":100.2,"s":[[0,6097,-10661,138,21.8,0,"a"],[1,5319,-9913,142,17.4,0,"a"],[2,5481,-10872,199,10.8,0,"a"],[3,9916,-15359,90,16.7,0,"a"],[4,10551,-19139,151,14.9,0,"a"]]}
+{"t":105.2,"s":[[0,6212,-10798,141,21.0,0,"a"],[1,5410,-10024,139,16.8,0,"a"],[2,5450,-10956,201,10.6,0,"a"],[3,10054,-15365,94,16.1,0,"a"],[4,10611,-19245,151,14.3,0,"a"]]}
+{"t":110.2,"s":[[0,6321,-10938,143,22.5,0,"a"],[1,5508,-10127,134,18.0,0,"a"],[2,5415,-11041,204,11.6,0,"a"],[3,10193,-15380,98,18.0,0,"a"],[4,10670,-19350,152,15.3,0,"a"]]}
+{"t":115.3,"s":[[0,6429,-11082,143,22.1,0,"a"],[1,5614,-10224,131,17.7,0,"a"],[2,5376,-11125,206,11.4,0,"a"],[3,10336,-15401,99,17.8,0,"a"],[4,10729,-19455,152,14.6,0,"a"]]}
+{"t":120.3,"s":[[0,6539,-11228,143,22.4,0,"a"],[1,5725,-10319,129,17.9,0,"a"],[2,5334,-11207,209,11.4,0,"a"],[3,10482,-15427,100,18.2,0,"a"],[4,10785,-19559,153,14.4,0,"a"]]}
+{"t":125.3,"s":[[0,6651,-11372,141,21.9,0,"a"],[1,5839,-10410,128,17.5,0,"a"],[2,5287,-11289,211,11.3,0,"a"],[3,10629,-15454,101,18.0,0,"a"],[4,10837,-19658,154,13.4,0,"a"]]}
+{"t":130.3,"s":[[0,6768,-11511,139,22.0,0,"a"],[1,5953,-10501,129,17.6,0,"a"],[2,5237,-11369,213,11.5,0,"a"],[3,10776,-15482,101,18.2,0,"a"],[4,10889,-19756,154,13.3,0,"a"]]}
+{"t":135.3,"s":[[0,6887,-11646,138,21.9,0,"a"],[1,6065,-10592,130,17.5,0,"a"],[2,5185,-11448,214,11.5,0,"a"],[3,10922,-15512,102,18.2,0,"a"],[4,10940,-19851,154,13.0,0,"a"]]}
+{"t":140.3,"s":[[0,7008,-11780,138,22.1,0,"a"],[1,6173,-10687,132,17.7,0,"a"],[2,5131,-11527,214,11.6,0,"a"],[3,11068,-15545,103,18.1,0,"a"],[4,10989,-19945,154,12.9,0,"a"]]}
+{"t":145.3,"s":[[0,7128,-11916,139,22.1,0,"a"],[1,6277,-10788,136,17.7,0,"a"],[2,5078,-11606,214,11.7,0,"a"],[3,11211,-15578,103,18.0,0,"a"],[4,11038,-20038,154,12.9,0,"a"]]}
+{"t":150.3,"s":[[0,7244,-12053,141,21.9,0,"a"],[1,6373,-10894,140,17.5,0,"a"],[2,5025,-11686,213,11.7,0,"a"],[3,11354,-15611,103,17.9,0,"a"],[4,11085,-20130,154,12.6,0,"a"]]}
+{"t":155.3,"s":[[0,7352,-12195,144,21.8,0,"a"],[1,6462,-11007,144,17.5,0,"a"],[2,4973,-11766,213,11.7,0,"a"],[3,11497,-15645,103,17.8,0,"a"],[4,11137,-20218,154,12.4,0,"a"]]}
+{"t":160.3,"s":[[0,7451,-12344,148,21.9,0,"a"],[1,6543,-11125,147,17.6,0,"a"],[2,4921,-11847,212,11.8,0,"a"],[3,11638,-15677,102,17.7,0,"a"],[4,11187,-20303,155,12.0,0,"a"]]}
+{"t":165.3,"s":[[0,7538,-12498,153,21.8,0,"a"],[1,6619,-11246,148,17.6,0,"a"],[2,4872,-11930,210,11.9,0,"a"],[3,11778,-15705,101,17.5,0,"a"],[4,11236,-20386,155,11.8,0,"a"]]}
+{"t":170.3,"s":[[0,7612,-12659,157,21.3,0,"a"],[1,6694,-11371,149,17.6,0,"a"],[2,4825,-12014,208,11.7,0,"a"],[3,11917,-15730,99,16.9,0,"a"],[4,11282,-20467,155,11.0,0,"a"]]}
+{"t":175.5,"s":[[0,7676,-12827,161,19.3,0,"a"],[1,6772,-11500,149,16.4,0,"a"],[2,4780,-12102,206,10.7,0,"a"],[3,12058,-15752,99,15.3,0,"a"],[4,11326,-20547,155,9.9,0,"a"]]}
+{"t":180.5,"s":[[0,7727,-12994,164,21.5,0,"a"],[1,6851,-11627,147,18.5,0,"a"],[2,4739,-12190,204,11.9,0,"a"],[3,12195,-15774,98,17.1,0,"a"],[4,11369,-20624,155,10.7,0,"a"]]}
+{"t":185.5,"s":[[0,7772,-13164,166,20.4,0,"a"],[1,6937,-11757,146,18.2,0,"a"],[2,4700,-12280,203,11.4,0,"a"],[3,12330,-15795,98,16.0,0,"a"],[4,11410,-20697,155,9.8,0,"a"]]}
+{"t":188.5,"ev":"ai","k":"target","msg":"player order: BC Venus (Mars) [germany] secondary guns fire at CV Dupetit-Thouars (Mikuma) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":188.5,"ev":"ai","k":"target","msg":"player order: BC Merkur (Mars) [germany] secondary guns fire at CV Dupetit-Thouars (Mikuma) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":190.3,"ev":"ai","k":"target","msg":"player order: BC Venus (Mars) [germany] main guns fire at BC Dantzig (Algerie) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":190.3,"ev":"ai","k":"target","msg":"player order: BC Merkur (Mars) [germany] main guns fire at BC Dantzig (Algerie) [france] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":190.5,"s":[[0,7813,-13336,167,22.5,0,"a"],[1,7025,-11888,146,20.2,0,"a"],[2,4664,-12370,201,12.4,0,"a"],[3,12464,-15814,97,16.9,0,"a"],[4,11450,-20770,155,10.4,0,"a"]]}
+{"t":195.5,"s":[[0,7853,-13510,167,22.8,0,"a"],[1,7114,-12023,147,20.6,0,"a"],[2,4631,-12462,198,12.4,0,"a"],[3,12595,-15829,95,16.7,0,"a"],[4,11489,-20839,155,10.0,0,"a"]]}
+{"t":200.6,"s":[[0,7897,-13685,165,21.7,0,"a"],[1,7200,-12164,150,20.2,0,"a"],[2,4602,-12556,196,11.8,0,"a"],[3,12724,-15843,93,15.6,0,"a"],[4,11527,-20906,154,9.4,0,"a"]]}
+{"t":205.6,"s":[[0,7946,-13857,163,20.4,0,"a"],[1,7282,-12313,153,19.5,0,"a"],[2,4577,-12651,194,11.2,0,"a"],[3,12851,-15849,90,14.5,0,"a"],[4,11564,-20970,154,8.3,0,"a"]]}
+{"t":210.6,"s":[[0,8002,-14025,160,21.8,0,"a"],[1,7356,-12470,157,21.4,0,"a"],[2,4556,-12746,192,12.0,0,"a"],[3,12975,-15849,88,15.1,0,"a"],[4,11600,-21030,154,8.6,0,"a"]]}
+{"t":215.6,"s":[[0,8066,-14191,158,21.4,0,"a"],[1,7420,-12635,160,21.4,0,"a"],[2,4538,-12843,189,11.9,0,"a"],[3,13097,-15846,86,14.7,0,"a"],[4,11635,-21086,154,7.9,0,"a"]]}
+{"t":218.1,"ev":"ai","k":"target","msg":"[SideCheck] BC Venus (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 15 opposite)"}
+{"t":218.1,"ev":"ai","k":"target","msg":"[SideCheck] BC Venus (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 16 opposite)"}
+{"t":218.1,"ev":"ai","k":"target","msg":"[SideCheck] BC Venus (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 17 opposite)"}
+{"t":218.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 18 opposite)"}
+{"t":218.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 19 opposite)"}
+{"t":218.2,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 20 opposite)"}
+{"t":220.6,"ev":"sunk","id":4}
+{"t":220.6,"s":[[0,8135,-14355,157,21.9,0,"a"],[1,7476,-12803,162,21.7,0,"a"],[2,4524,-12940,187,11.9,0,"a"],[3,13217,-15838,85,14.7,0,"a"],[4,11667,-21147,154,8.7,0,"x"]]}
+{"t":225.7,"s":[[0,8205,-14522,157,21.4,0,"a"],[1,7529,-12974,164,21.1,0,"a"],[2,4514,-13037,185,11.5,0,"a"],[3,13335,-15828,83,13.8,0,"a"],[4,11696,-21206,154,8.0,0,"x"]]}
+{"t":230.7,"s":[[0,8274,-14690,159,22.2,0,"a"],[1,7579,-13147,164,22.1,0,"a"],[2,4508,-13134,182,11.9,0,"a"],[3,13451,-15813,81,14.2,0,"a"],[4,11723,-21259,154,7.2,0,"x"]]}
+{"t":235.7,"s":[[0,8337,-14859,161,22.0,0,"a"],[1,7632,-13320,163,21.9,0,"a"],[2,4507,-13231,180,11.9,0,"a"],[3,13563,-15794,79,13.8,0,"a"],[4,11746,-21305,154,6.3,0,"x"]]}
+{"t":240.7,"s":[[0,8394,-15029,162,21.9,0,"a"],[1,7688,-13491,161,21.9,0,"a"],[2,4508,-13329,178,11.9,0,"a"],[3,13674,-15773,77,13.6,0,"a"],[4,11765,-21343,154,5.2,0,"x"]]}
+{"t":245.7,"s":[[0,8448,-15200,162,21.7,0,"a"],[1,7753,-13660,158,22.0,0,"a"],[2,4514,-13427,176,11.9,0,"a"],[3,13781,-15749,75,13.2,0,"a"],[4,11778,-21371,154,3.7,0,"x"]]}
+{"t":250.7,"s":[[0,8503,-15371,162,21.9,0,"a"],[1,7827,-13826,154,22.0,0,"a"],[2,4523,-13525,174,11.9,0,"a"],[3,13885,-15722,74,13.0,0,"a"],[4,11786,-21387,153,2.3,0,"x"]]}
+{"t":255.7,"s":[[0,8562,-15542,160,22.1,0,"a"],[1,7909,-13987,152,22.2,0,"a"],[2,4536,-13623,171,12.1,0,"a"],[3,13986,-15692,72,12.9,0,"a"],[4,11791,-21396,153,1.2,0,"x"]]}
+{"t":258.8,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 21 opposite)"}
+{"t":258.8,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 22 opposite)"}
+{"t":258.8,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 23 opposite)"}
+{"t":260.7,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 24 opposite)"}
+{"t":260.7,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 25 opposite)"}
+{"t":260.7,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 26 opposite)"}
+{"t":260.8,"s":[[0,8623,-15712,160,22.2,0,"a"],[1,7995,-14146,151,22.2,0,"a"],[2,4552,-13720,169,12.2,0,"a"],[3,14085,-15661,71,12.6,0,"a"],[4,11793,-21401,153,0.7,0,"x"]]}
+{"t":262.8,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 27 opposite)"}
+{"t":262.8,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 28 opposite)"}
+{"t":262.8,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 29 opposite)"}
+{"t":264.7,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 30 opposite)"}
+{"t":264.7,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 31 opposite)"}
+{"t":264.7,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 32 opposite)"}
+{"t":265.8,"s":[[0,8683,-15881,161,22.0,0,"a"],[1,8083,-14303,151,22.0,0,"a"],[2,4572,-13817,167,12.1,0,"a"],[3,14180,-15627,69,12.3,0,"a"],[4,11794,-21403,153,0.3,0,"x"]]}
+{"t":266.6,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 33 opposite)"}
+{"t":266.6,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 34 opposite)"}
+{"t":266.6,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 35 opposite)"}
+{"t":268.4,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 36 opposite)"}
+{"t":268.4,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 37 opposite)"}
+{"t":268.4,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (51 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 38 opposite)"}
+{"t":270.3,"ev":"ai","k":"target","msg":"[SideCheck] BC Merkur (Mars) [germany] enemies (203 mm): the game's own target BC Dantzig (Algerie) [france] is on her port - OPPOSITE (so far 1 match, 39 opposite)"}
+{"t":270.8,"s":[[0,8743,-16051,161,22.0,0,"a"],[1,8170,-14461,152,22.0,0,"a"],[2,4595,-13913,165,12.0,0,"a"],[3,14272,-15592,67,11.9,0,"a"],[4,11795,-21404,153,0.1,0,"x"]]}
+{"t":275.8,"s":[[0,8803,-16222,161,22.1,0,"a"],[1,8254,-14621,154,22.1,0,"a"],[2,4622,-14009,164,12.1,0,"a"],[3,14362,-15556,66,11.7,0,"a"],[4,11795,-21405,153,0.1,0,"x"]]}
+{"t":280.8,"s":[[0,8863,-16394,161,21.0,0,"a"],[1,8330,-14786,157,21.0,0,"a"],[2,4651,-14104,162,11.5,0,"a"],[3,14449,-15518,64,10.9,0,"a"],[4,11795,-21405,153,0.0,0,"x"]]}
+{"t":285.8,"s":[[0,8923,-16566,161,22.3,0,"a"],[1,8397,-14956,161,22.3,0,"a"],[2,4683,-14198,161,12.2,0,"a"],[3,14534,-15483,63,11.2,0,"a"],[4,11795,-21405,153,0.0,0,"x"]]}
+{"t":290.8,"s":[[0,8983,-16739,161,21.3,0,"a"],[1,8452,-15130,164,21.3,0,"a"],[2,4718,-14292,159,11.7,0,"a"],[3,14618,-15448,61,10.5,0,"a"],[4,11795,-21405,152,0.0,0,"x"]]}
+{"t":295.8,"s":[[0,9044,-16911,161,22.2,0,"a"],[1,8498,-15307,167,22.2,0,"a"],[2,4754,-14386,158,12.1,0,"a"],[3,14699,-15409,60,10.8,0,"a"],[4,11795,-21405,152,0.0,0,"x"]]}
+{"t":300.8,"s":[[0,9105,-17085,161,22.4,0,"a"],[1,8539,-15487,168,22.4,0,"a"],[2,4792,-14479,157,12.3,0,"a"],[3,14777,-15366,59,10.8,0,"a"],[4,11795,-21405,152,0.0,0,"x"]]}
+{"t":305.8,"s":[[0,9165,-17258,161,23.2,0,"a"],[1,8576,-15667,168,23.2,0,"a"],[2,4831,-14571,156,12.7,0,"a"],[3,14855,-15326,57,11.1,0,"a"],[4,11795,-21405,151,0.0,0,"x"]]}
+{"t":310.8,"s":[[0,9226,-17432,161,21.5,0,"a"],[1,8614,-15847,168,21.5,0,"a"],[2,4873,-14663,155,11.8,0,"a"],[3,14930,-15284,56,10.0,0,"a"],[4,11795,-21405,151,0.0,0,"x"]]}
+{"t":315.8,"s":[[0,9288,-17606,160,22.5,0,"a"],[1,8656,-16027,166,22.5,0,"a"],[2,4915,-14754,155,12.3,0,"a"],[3,15006,-15243,54,10.5,0,"a"],[4,11795,-21405,150,0.0,0,"x"]]}
+{"t":320.9,"s":[[0,9355,-17780,158,20.6,0,"a"],[1,8705,-16207,163,20.6,0,"a"],[2,4960,-14847,154,11.4,0,"a"],[3,15082,-15203,53,9.5,0,"a"],[4,11795,-21405,150,0.0,0,"x"]]}
+{"t":326.0,"s":[[0,9428,-17950,155,22.3,0,"a"],[1,8764,-16382,159,22.3,0,"a"],[2,5005,-14940,154,12.4,0,"a"],[3,15151,-15154,51,10.1,0,"a"],[4,11795,-21405,149,0.0,0,"x"]]}
+{"t":331.2,"s":[[0,9513,-18118,151,22.7,0,"a"],[1,8837,-16556,156,22.7,0,"a"],[2,5053,-15034,153,12.7,0,"a"],[3,15219,-15103,50,10.2,0,"a"],[4,11795,-21405,149,0.0,0,"x"]]}
+{"t":336.2,"s":[[0,9607,-18272,146,22.1,0,"a"],[1,8916,-16719,153,22.1,0,"a"],[2,5099,-15124,153,12.5,0,"a"],[3,15284,-15056,49,9.8,0,"a"],[4,11795,-21405,148,0.0,0,"x"]]}
+{"t":341.2,"s":[[0,9715,-18416,141,21.1,0,"a"],[1,9001,-16878,151,21.2,0,"a"],[2,5147,-15215,152,12.0,0,"a"],[3,15346,-15007,49,9.3,0,"a"],[4,11795,-21405,147,0.0,0,"x"]]}
+{"t":346.2,"s":[[0,9836,-18550,135,21.4,0,"a"],[1,9089,-17036,151,21.6,0,"a"],[2,5196,-15305,151,12.3,0,"a"],[3,15406,-14956,47,9.3,0,"a"],[4,11795,-21405,147,0.0,0,"x"]]}
+{"t":351.3,"s":[[0,9967,-18671,130,23.1,0,"a"],[1,9178,-17193,151,23.4,0,"a"],[2,5247,-15394,149,13.2,0,"a"],[3,15464,-14905,46,9.9,0,"a"],[4,11795,-21405,146,0.0,0,"x"]]}
+{"t":356.4,"s":[[0,10111,-18782,125,23.9,0,"a"],[1,9266,-17355,152,24.3,0,"a"],[2,5302,-15482,147,13.6,0,"a"],[3,15521,-14854,45,10.1,0,"a"],[4,11795,-21405,145,0.0,0,"x"]]}
+{"t":361.4,"s":[[0,10260,-18876,120,22.8,0,"a"],[1,9352,-17513,151,23.4,0,"a"],[2,5359,-15566,145,13.1,0,"a"],[3,15576,-14804,44,9.5,0,"a"],[4,11795,-21405,144,0.0,0,"x"]]}
+{"t":366.4,"s":[[0,10417,-18957,115,21.4,0,"a"],[1,9441,-17671,150,22.1,0,"a"],[2,5418,-15649,143,12.4,0,"a"],[3,15630,-14756,44,8.8,0,"a"],[4,11795,-21405,143,0.0,0,"x"]]}
+{"t":371.5,"s":[[0,10580,-19026,110,21.7,0,"a"],[1,9536,-17828,147,22.6,0,"a"],[2,5481,-15731,142,12.7,0,"a"],[3,15684,-14708,43,8.8,0,"a"],[4,11795,-21405,142,0.0,0,"x"]]}
+{"t":376.6,"s":[[0,10749,-19081,106,21.3,0,"a"],[1,9640,-17980,144,22.2,0,"a"],[2,5547,-15811,140,12.5,0,"a"],[3,15735,-14658,43,8.5,0,"a"],[4,11795,-21405,140,0.0,0,"x"]]}
+{"t":381.6,"s":[[0,10917,-19123,102,21.6,0,"a"],[1,9753,-18123,140,22.6,0,"a"],[2,5614,-15888,138,12.7,0,"a"],[3,15782,-14609,42,8.5,0,"a"],[4,11795,-21405,139,0.0,0,"x"]]}
+{"t":386.6,"s":[[0,11088,-19151,98,20.3,0,"a"],[1,9877,-18256,135,21.3,0,"a"],[2,5684,-15963,137,12.0,0,"a"],[3,15830,-14561,41,7.8,0,"a"],[4,11795,-21405,138,0.0,0,"x"]]}
+{"t":391.7,"s":[[0,11262,-19170,95,22.7,0,"a"],[1,10011,-18381,131,23.9,0,"a"],[2,5756,-16038,135,13.6,0,"a"],[3,15877,-14514,40,8.6,0,"a"],[4,11795,-21405,136,0.0,0,"x"]]}
+{"t":396.7,"s":[[0,11434,-19181,93,16.5,0,"a"],[1,10153,-18493,126,17.1,0,"a"],[2,5830,-16110,134,9.8,0,"a"],[3,15921,-14468,40,6.0,0,"a"],[4,11795,-21405,135,0.0,0,"x"]]}
+{"t":401.7,"s":[[0,11611,-19187,92,21.5,0,"a"],[1,10302,-18594,122,21.9,0,"a"],[2,5906,-16181,132,12.6,0,"a"],[3,15965,-14424,39,7.6,0,"a"],[4,11795,-21405,133,0.0,0,"x"]]}
+{"t":406.8,"s":[[0,11793,-19192,92,22.2,0,"a"],[1,10459,-18683,117,21.8,0,"a"],[2,5984,-16250,131,12.6,0,"a"],[3,16010,-14382,39,7.3,0,"a"],[4,11795,-21405,132,0.0,0,"x"]]}
+{"t":411.8,"s":[[0,11974,-19199,93,22.5,0,"a"],[1,10620,-18759,113,22.1,0,"a"],[2,6063,-16317,130,12.9,0,"a"],[3,16052,-14342,38,7.1,0,"a"],[4,11795,-21405,130,0.0,0,"x"]]}
+{"t":416.9,"s":[[0,12158,-19211,95,21.2,0,"a"],[1,10789,-18823,109,20.8,0,"a"],[2,6145,-16384,128,12.2,0,"a"],[3,16091,-14302,37,6.4,0,"a"],[4,11795,-21405,128,0.0,0,"x"]]}
+{"t":421.9,"s":[[0,12339,-19228,96,21.5,0,"a"],[1,10959,-18874,105,21.0,0,"a"],[2,6228,-16448,127,12.5,0,"a"],[3,16128,-14263,36,6.3,0,"a"],[4,11795,-21405,126,0.0,0,"x"]]}
+{"t":426.9,"s":[[0,12517,-19247,96,22.0,0,"a"],[1,11129,-18914,102,21.4,0,"a"],[2,6312,-16510,126,12.8,0,"a"],[3,16161,-14224,36,6.1,0,"a"],[4,11795,-21405,124,0.0,0,"x"]]}
+{"t":432.1,"ev":"ai","k":"target","msg":"BC Dantzig (Algerie) [france] secondary guns (152 mm): target BC Venus (Mars) [germany] (bc, dmg 0.00) instead of BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] [14 changes]"}
+{"t":432.1,"s":[[0,12702,-19263,95,21.9,0,"a"],[1,11306,-18947,100,21.3,0,"a"],[2,6399,-16573,125,12.8,0,"a"],[3,16192,-14185,35,5.9,0,"a"],[4,11795,-21405,122,0.0,0,"x"]]}
+{"t":437.2,"s":[[0,12883,-19275,92,21.8,0,"a"],[1,11481,-18975,99,21.3,0,"a"],[2,6487,-16634,124,12.8,0,"a"],[3,16221,-14147,34,5.6,0,"a"],[4,11795,-21405,119,0.0,0,"x"]]}
+{"t":442.3,"s":[[0,13064,-19277,89,21.7,0,"a"],[1,11656,-19002,99,21.3,0,"a"],[2,6575,-16693,123,12.8,0,"a"],[3,16248,-14112,34,5.2,0,"a"],[4,11795,-21405,117,0.0,0,"x"]]}
+{"t":447.3,"s":[[0,13243,-19270,87,21.2,0,"a"],[1,11829,-19030,100,20.8,0,"a"],[2,6665,-16750,122,12.6,0,"a"],[3,16274,-14080,33,4.7,0,"a"],[4,11795,-21405,114,0.0,0,"x"]]}
+{"t":452.5,"ev":"sunk","id":3}
+{"t":452.5,"s":[[0,13424,-19258,85,19.2,0,"a"],[1,12003,-19062,100,18.6,0,"a"],[2,6757,-16807,121,11.4,0,"a"],[3,16296,-14051,33,3.8,0,"x"],[4,11795,-21405,111,0.0,0,"x"]]}
+{"t":453.3,"ev":"ai","k":"target","msg":"player order: BC Venus (Mars) [germany] - BC Dantzig (Algerie) [france] is out of the fight, the mod picks targets again"}
+{"t":454.5,"ev":"ai","k":"target","msg":"player order: BB Ostfriesland (Hildebrand (Mar. 1924)) [germany] - BC Dantzig (Algerie) [france] is out of the fight, the mod picks targets again"}
+{"t":455.1,"ev":"ai","k":"target","msg":"player order: BC Merkur (Mars) [germany] - BC Dantzig (Algerie) [france] is out of the fight, the mod picks targets again"}
+{"t":457.5,"s":[[0,13604,-19243,85,22.1,0,"a"],[1,12175,-19093,100,21.2,0,"a"],[2,6848,-16862,120,12.9,0,"a"],[3,16309,-14030,33,3.0,0,"x"],[4,11795,-21405,108,0.0,0,"x"]]}
+{"t":462.5,"s":[[0,13785,-19224,83,22.1,0,"a"],[1,12348,-19121,98,21.5,0,"a"],[2,6940,-16913,118,12.8,0,"a"],[3,16323,-14009,33,3.0,0,"x"],[4,11795,-21405,104,0.0,0,"x"]]}
+{"t":467.6,"s":[[0,13965,-19198,80,21.9,0,"a"],[1,12526,-19143,96,21.5,0,"a"],[2,7035,-16960,115,12.7,0,"a"],[3,16332,-13994,33,2.2,0,"x"],[4,11795,-21405,101,0.0,0,"x"]]}
+{"t":472.8,"s":[[0,14149,-19161,76,21.8,0,"a"],[1,12712,-19155,92,21.8,0,"a"],[2,7135,-17003,111,12.6,0,"a"],[3,16339,-13984,33,1.5,0,"x"],[4,11795,-21405,96,0.0,0,"x"]]}
+{"t":477.8,"s":[[0,14321,-19112,72,21.3,0,"a"],[1,12891,-19154,88,21.3,0,"a"],[2,7232,-17037,108,12.3,0,"a"],[3,16343,-13978,33,0.8,0,"x"],[4,11795,-21405,92,0.0,0,"x"]]}
+{"t":482.9,"s":[[0,14489,-19046,66,21.2,0,"a"],[1,13071,-19144,86,21.2,0,"a"],[2,7331,-17066,105,12.2,0,"a"],[3,16345,-13975,33,0.4,0,"x"],[4,11795,-21405,87,0.0,0,"x"]]}
+{"t":488.0,"s":[[0,14648,-18963,59,21.0,0,"a"],[1,13250,-19128,84,21.0,0,"a"],[2,7432,-17090,102,12.1,0,"a"],[3,16345,-13974,33,0.2,0,"x"],[4,11795,-21405,81,0.0,0,"x"]]}
+{"t":493.1,"s":[[0,14796,-18864,54,20.9,0,"a"],[1,13427,-19106,82,21.0,0,"a"],[2,7532,-17109,99,12.0,0,"a"],[3,16346,-13974,33,0.1,0,"x"],[4,11795,-21405,75,0.0,0,"x"]]}
+{"t":498.4,"s":[[0,14939,-18747,49,18.3,0,"a"],[1,13609,-19076,79,18.3,0,"a"],[2,7637,-17123,97,10.5,0,"a"],[3,16346,-13974,33,0.0,0,"x"],[4,11795,-21405,67,0.0,0,"x"]]}
+{"t":503.5,"s":[[0,15068,-18626,45,21.2,0,"a"],[1,13782,-19036,75,21.3,0,"a"],[2,7737,-17132,94,12.1,0,"a"],[3,16346,-13973,33,0.0,0,"x"],[4,11795,-21405,59,0.0,0,"x"]]}
+{"t":508.5,"s":[[0,15187,-18500,42,21.1,0,"a"],[1,13947,-18984,71,21.1,0,"a"],[2,7836,-17138,92,12.1,0,"a"],[3,16346,-13973,33,0.0,0,"x"],[4,11795,-21405,50,0.0,0,"x"]]}
+{"t":512.2,"ev":"end"}
