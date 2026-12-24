@@ -7112,37 +7112,9 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "cffffaa6_1943-01_20261217_213552_battle.jsonl",
-        "who":  "Anonymous tester cffffa",
-        "title":  "1943 Japan vs Britain - 6 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "8ffc790f_1891-06_20261217_212606_battle.jsonl",
-        "who":  "Anonymous tester 8ffc79",
-        "title":  "1891 Japan vs China - 4 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
         "file":  "6365c8f6_1910-08_20261218_113607_battle.jsonl",
         "who":  "Onix",
         "title":  "1910 Japan vs China - 6 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "ec8e0527_1892-09_20261217_213517_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1892 Britain vs Germany - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "ec8e0527_1892-07_20261217_212547_battle.jsonl",
-        "who":  "Anonymous tester ec8e05",
-        "title":  "1892 Germany vs China - 1 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
     },
@@ -7259,13 +7231,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "4aa1d9bb_1890-01_20261217_212622_battle.jsonl",
-        "who":  "Anonymous tester 4aa1d9",
-        "title":  "1890 Netherlands vs Germany - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
-    },
-    {
         "file":  "55c63557_1903-07_20261217_233634_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1903 Norway vs Germany vs Denmark - 4 sunk",
@@ -7360,13 +7325,6 @@
         "file":  "e0389529_1894-05_20261218_013704_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1894 Russia vs Ottoman Empire - 4 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "44ac4b9e_1904-01_20261217_213033_battle.jsonl",
-        "who":  "Anonymous tester 44ac4b",
-        "title":  "1904 Spain vs Germany - 10 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
     },
