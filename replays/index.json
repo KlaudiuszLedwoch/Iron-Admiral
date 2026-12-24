@@ -7245,13 +7245,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "0e114b1d_1912-10_20261217_231637_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1912 Britain vs Germany - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "55c63557_1903-07_20261218_004445_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1903 Germany vs Denmark - 5 sunk",
@@ -7269,13 +7262,6 @@
         "file":  "55c63557_1903-07_20261217_233634_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1903 Norway vs Germany vs Denmark - 4 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "55c63557_1903-07_20261217_232544_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1903 Germany vs Ottoman Empire - 2 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
     },
@@ -7313,13 +7299,6 @@
         "title":  "1919 China vs Germany - 2 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "8bdcd2dc_1920-06_20261217_231828_battle.jsonl",
-        "who":  "Anonymous tester 8bdcd2",
-        "title":  "1920 China vs Japan - 6 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1010"
     },
     {
         "file":  "e0389529_1894-06_20261218_022450_battle.jsonl",
