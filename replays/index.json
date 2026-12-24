@@ -7434,13 +7434,6 @@
         "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
     },
     {
-        "file":  "65e147a0_1947-01_20261217_024627_battle.jsonl",
-        "who":  "Anonymous tester 65e147",
-        "title":  "1947 France vs Japan - 11 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.865 (Carrier mount editor all models)"
-    },
-    {
         "file":  "55c63557_1898-03_20261217_122128_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1898 Germany vs China - 11 sunk",
@@ -7724,13 +7717,6 @@
         "file":  "7888e876_1897-06_20261217_030405_battle.jsonl",
         "who":  "Anonymous tester 7888e8",
         "title":  "1897 France vs Britain - 6 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "7888e876_1897-05_20261217_025004_battle.jsonl",
-        "who":  "Anonymous tester 7888e8",
-        "title":  "1897 France vs Britain - 3 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.961"
     },
