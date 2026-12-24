@@ -241,7 +241,7 @@ Admiral in one go; the old Mods folder is kept as Mods_backup_<date>.
 Right-click > Run with PowerShell, or:
   powershell -ExecutionPolicy Bypass -File .\Install-IronAdmiral.ps1
 
-INSTALLING MELONLOADER BY HAND (Mods_only package, or when the installer
+INSTALLING MELONLOADER BY HAND (MANUAL package, or when the installer
 cannot do it)
 1. Close the game.
 2. Install the .NET Desktop Runtime 6.0 (Windows x64):
@@ -255,7 +255,7 @@ cannot do it)
    Manage > Browse local files), so that the MelonLoader folder,
    version.dll and dobby.dll sit next to "Ultimate Admiral Dreadnoughts.exe".
 6. Start the game once (a few minutes, internet needed), then close it.
-7. Unzip the Mods_only package into the game folder so that
+7. Unzip the MANUAL_Mods_only package into the game folder so that
    <game folder>\Mods\TweaksAndFixes.dll exists, and start the game.
 
 TROUBLESHOOTING
@@ -264,7 +264,7 @@ TROUBLESHOOTING
   https://dotnet.microsoft.com/download/dotnet/6.0 (or: winget install
   Microsoft.DotNet.DesktopRuntime.6). The installer checks this since
   version 1.2.14.
-- Mods_only zip: extract it into the game folder so that you get
+- MANUAL_Mods_only zip: extract it into the game folder so that you get
   <game folder>\Mods\TweaksAndFixes.dll, DIP_GG_Fixes.dll and the CSV
   files. MelonLoader 0.6.6 must already be installed (version.dll and the
   MelonLoader folder next to the game exe). Zips up to version 1.2.13
