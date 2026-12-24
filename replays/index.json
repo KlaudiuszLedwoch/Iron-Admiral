@@ -6951,13 +6951,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "7a3d6cbf_1898-10_20261217_200216_battle.jsonl",
-        "who":  "Anonymous tester 7a3d6c",
-        "title":  "1898 Japan vs Germany - 20 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
         "file":  "d0ba1907_1935-01_20261218_000020_battle.jsonl",
         "who":  "Anonymous tester d0ba19",
         "title":  "1935 USA vs Japan - 1 sunk",
@@ -7259,13 +7252,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "1a7cc34d_1900-10_20261217_200438_battle.jsonl",
-        "who":  "Anonymous tester 1a7cc3",
-        "title":  "1900 Japan vs France - 16 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "b37536ad_1947-05_20261217_202056_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1947 Sweden vs Germany vs Denmark - 2 sunk",
@@ -7278,20 +7264,6 @@
         "title":  "1925 Japan vs USA - 1 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "48538a19_1915-04_20261217_200436_battle.jsonl",
-        "who":  "Anonymous tester 48538a",
-        "title":  "1915 Germany vs Denmark - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "b37536ad_1947-03_20261217_200314_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1947 Germany vs Britain - 3 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
     },
     {
         "file":  "55c63557_1900-07_20261217_204909_battle.jsonl",
