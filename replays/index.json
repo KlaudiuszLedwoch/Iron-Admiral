@@ -7189,20 +7189,6 @@
         "ver":  "1.2.78-beta.1012"
     },
     {
-        "file":  "f7a1ea63_1913-07_20261217_145443_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1913 USA vs France - 3 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "f7a1ea63_1913-07_20261217_144901_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1913 USA vs Britain - 2 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "55c63557_1903-07_20261217_233634_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1903 Norway vs Germany vs Denmark - 4 sunk",
@@ -7474,13 +7460,6 @@
         "title":  "1904 Germany vs Denmark - 19 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "4aa1d9bb_1890-01_20261217_144948_battle.jsonl",
-        "who":  "Anonymous tester 4aa1d9",
-        "title":  "1890 Netherlands vs Japan - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
     },
     {
         "file":  "55c63557_1898-12_20261217_175255_battle.jsonl",
