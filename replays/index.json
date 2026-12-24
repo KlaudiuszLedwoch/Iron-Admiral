@@ -7518,13 +7518,6 @@
         "ver":  "1.2.78-beta.1017"
     },
     {
-        "file":  "9e70fad0_1925-07_20261217_004317_battle.jsonl",
-        "who":  "Anonymous tester 9e70fa",
-        "title":  "1925 Germany vs Italy - 24 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
         "file":  "4f704432_1893-03_20261217_165634_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1893 Germany vs Netherlands - 1 sunk",
@@ -7665,30 +7658,9 @@
         "ver":  "1.2.78-beta.1019"
     },
     {
-        "file":  "2f75ffdc_1941-11_20261217_010250_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1941 France vs Germany - 6 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1019"
-    },
-    {
-        "file":  "2f75ffdc_1941-10_20261217_004424_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1941 France vs Germany - 11 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1019"
-    },
-    {
         "file":  "4a97794f_1919-10_20261217_014703_battle.jsonl",
         "who":  "Anonymous tester 4a9779",
         "title":  "1919 Britain vs Japan - 2 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1018"
-    },
-    {
-        "file":  "4a97794f_1919-04_20261217_005044_battle.jsonl",
-        "who":  "Anonymous tester 4a9779",
-        "title":  "1919 Britain vs Japan - 74 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1018"
     },
@@ -7726,13 +7698,6 @@
         "title":  "1897 France vs Britain - 5 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "d58fde54_1910-04_20261217_004205_battle.jsonl",
-        "who":  "Anonymous tester d58fde",
-        "title":  "1910 China vs Japan - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
     },
     {
         "file":  "7888e876_1897-04_20261217_023053_battle.jsonl",
@@ -7782,19 +7747,5 @@
         "title":  "1898 USA vs Spain - 4 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "ffa8dba8_1912-09_20261217_005301_battle.jsonl",
-        "who":  "Anonymous tester ffa8db",
-        "title":  "1912 Germany vs Spain - 11 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1016"
-    },
-    {
-        "file":  "ffa8dba8_1912-06_20261217_003931_battle.jsonl",
-        "who":  "Anonymous tester ffa8db",
-        "title":  "1912 Germany vs Spain - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.1016"
     }
 ]
