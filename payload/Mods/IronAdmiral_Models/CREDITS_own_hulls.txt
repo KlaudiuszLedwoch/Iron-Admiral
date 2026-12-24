@@ -1,0 +1,66 @@
+Iron Admiral - own hull models
+
+They are changed copies, not the originals. No endorsement by the original authors is implied.
+
+ia_cv_hull
+  "HMS Illustrious (87)" by SB-129 (https://sketchfab.com/hrd4588)
+  Source: https://sketchfab.com/3d-models/hms-illustrious-87-7fb7b077473e48d1801c3c789d169ae9
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+  Changes: scaled to metres, waterline set, cut into bow, middle and stern with closed joints; reduced versions, deck areas and
+  mount positions added; propellers simplified; turrets and aerials taken off.
+
+ia_cv_graf_zeppelin
+  "German Aircraft Carrier Graf Zeppelin (low poly)" by Goetz von Berlichingen (https://sketchfab.com/vonBerlichingen)
+  Source: https://sketchfab.com/3d-models/german-aircraft-carrier-graf-zeppelin-low-poly-826d09ed54ab425a83ba09e82f082c70
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+  Changes: scaled to metres, waterline set, cut into bow, middle and stern with closed joints; reduced versions, deck areas and
+  mount positions added; simplified; aerial masts taken off.
+
+ia_cv_lexington
+  "USS Lexington" by kriss50 (https://sketchfab.com/kriss50)
+  Source: https://sketchfab.com/3d-models/uss-lexington-cc7d287ba3a34c219aa41b7890adbbd7
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+  Changes: scaled to metres, waterline set, cut into bow, middle and stern with closed joints; reduced versions, deck areas and
+  mount positions added; simplified; aerial masts taken off.
+
+ia_cv_essex
+  "USS Essex (CV-9)" by kriss50 (https://sketchfab.com/kriss50)
+  Source: https://sketchfab.com/3d-models/uss-essex-cv-9-a0e0ed780fe6489188622efa8e4bacad
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+  Changes: scaled to metres, waterline set, cut into bow, middle and stern with closed joints; reduced versions, deck areas and
+  mount positions added; simplified.
+
+ia_cv_langley
+  "USS Langley" by kriss50 (https://sketchfab.com/kriss50)
+  Source: https://sketchfab.com/3d-models/uss-langley-0419518f2a544499acece4bb223fe8e9
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+  Changes: scaled to metres, waterline set, cut into bow, middle and stern with closed joints; reduced versions, deck areas and
+  mount positions added; simplified.
+
+ia_cv_shinano
+  "IJN Shinano" by xNotDumb (https://sketchfab.com/xNotDumb)
+  Source: https://sketchfab.com/3d-models/ijn-shinano-23b3cfa42dd04e388da866b58dbf76b3
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+  Changes: scaled to metres, waterline set, cut into bow, middle and stern with closed joints; reduced versions, deck areas and
+  mount positions added; simplified; aerial masts taken off.
+
+ia_cv_soryu
+  "IJN Soryu" by 42manako (https://sketchfab.com/42manako)
+  Source: https://sketchfab.com/3d-models/ijn-soryu-433e0828a4ee4fb68e744e36a8828e3b
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+  Changes: scaled to metres, waterline set, cut into bow, middle and stern with closed joints; reduced versions, deck areas and
+  mount positions added; simplified.
+
+ia_cv_hosho
+  "Japanese Aircraft Carrier Hosho" by kriss50 (https://sketchfab.com/kriss50)
+  Source: https://sketchfab.com/3d-models/japanese-aircraft-carrier-hosho-86d7cfdf955a44ebb033d4b5188f2f22
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+  Changes: scaled to metres, waterline set, cut into bow, middle and stern with closed joints; reduced versions, deck areas and
+  mount positions added; simplified.
+
+ia_ss_hull
+  "WWII Submarine" by Anex (https://sketchfab.com/Anexis)
+  Source: https://sketchfab.com/3d-models/wwii-submarine-5b1417d8eb3e408581e0ad7b87c37f5d
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0) - https://creativecommons.org/licenses/by/4.0/
+  Changes: scaled to metres, waterline set, cut into bow, middle and stern with closed joints; reduced versions, deck areas and
+  mount positions added; inner faces removed; deck gun taken off, conning tower kept as a part of its own.

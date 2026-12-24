@@ -1,4 +1,4 @@
-1.2.79-beta.4
-DIP_GG_Fixes 1.11.2312
-2026-12-24 12:48
-Saves stay safe when the game is closed during loading, aerial torpedoes hit ...
+1.2.79-beta.5
+DIP_GG_Fixes 1.11.2313
+2026-12-24 17:16
+Carriers with their own hulls (experimental, off at first), historical submar...
