@@ -7679,13 +7679,6 @@
         "ver":  "1.2.78-beta.1017"
     },
     {
-        "file":  "7ca66714_1901-02_20261217_112654_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1901 Germany vs Russia - 3 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "eeb68db2_1903-01_20261217_174813_battle.jsonl",
         "who":  "Anonymous tester eeb68d",
         "title":  "1903 China vs Denmark - 2 sunk",
@@ -7796,12 +7789,5 @@
         "title":  "1893 Germany vs Netherlands - 1 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1020"
-    },
-    {
-        "file":  "ffa8dba8_1914-03_20261217_113308_battle.jsonl",
-        "who":  "Anonymous tester ffa8db",
-        "title":  "1914 Germany vs Netherlands - 87 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
     }
 ]
