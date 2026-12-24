@@ -7721,20 +7721,6 @@
         "ver":  "1.2.78-beta.1017"
     },
     {
-        "file":  "74ff0780_1899-06_20261217_043528_battle.jsonl",
-        "who":  "Anonymous tester 74ff07",
-        "title":  "1899 Germany vs Britain - 4 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
-        "file":  "7ca66714_1898-12_20261217_044105_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1898 Ottoman Empire vs Germany - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
         "file":  "ffa8dba8_1914-03_20261217_112146_battle.jsonl",
         "who":  "Anonymous tester ffa8db",
         "title":  "1914 Germany vs Netherlands - 1 sunk",
@@ -7752,13 +7738,6 @@
         "file":  "7888e876_1897-12_20261217_045740_battle.jsonl",
         "who":  "Anonymous tester 7888e8",
         "title":  "1897 France vs Ottoman Empire - 30 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
-        "file":  "7888e876_1897-11_20261217_044327_battle.jsonl",
-        "who":  "Anonymous tester 7888e8",
-        "title":  "1897 France vs Ottoman Empire - 17 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.961"
     },
