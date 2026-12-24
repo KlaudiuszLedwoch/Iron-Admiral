@@ -7105,13 +7105,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "6c80bc81_1903-07_20261217_191141_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1903 Austria vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "969801a7_1935-01_20261217_205948_battle.jsonl",
         "who":  "Anonymous tester 969801",
         "title":  "1935 Japan vs USA - 1 sunk",
@@ -7138,41 +7131,6 @@
         "title":  "1935 Japan vs USA - 1 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "f7a1ea63_1917-05_20261217_192512_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1917 USA vs Spain - 6 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "5689f325_1894-04_20261217_191721_battle.jsonl",
-        "who":  "Anonymous tester 5689f3",
-        "title":  "1894 Britain vs Denmark - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "f7a1ea63_1917-05_20261217_192052_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1917 USA vs Spain - 7 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "f7a1ea63_1917-03_20261217_191142_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1917 USA vs Spain - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
-        "file":  "f7a1ea63_1917-02_20261217_190837_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1917 USA vs Denmark - 3 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1012"
     },
     {
         "file":  "55c63557_1903-09_20261218_013739_battle.jsonl",
@@ -7322,41 +7280,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "b37536ad_1947-02_20261217_192007_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1947 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "48538a19_1914-09_20261217_191813_battle.jsonl",
-        "who":  "Anonymous tester 48538a",
-        "title":  "1914 Germany vs Denmark - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "99e0d339_1934-10_20261217_190642_battle.jsonl",
-        "who":  "Anonymous tester 99e0d3",
-        "title":  "1934 Spain vs USA - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.986"
-    },
-    {
-        "file":  "b37536ad_1947-02_20261217_191651_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1947 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "48538a19_1914-08_20261217_191121_battle.jsonl",
-        "who":  "Anonymous tester 48538a",
-        "title":  "1914 Germany vs Denmark - 4 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
         "file":  "ffa8dba8_1919-08_20261218_010824_battle.jsonl",
         "who":  "Anonymous tester ffa8db",
         "title":  "1919 China vs Germany - 1 sunk",
@@ -7479,13 +7402,6 @@
         "file":  "fae0617a_1900-09_20261217_224617_battle.jsonl",
         "who":  "Anonymous tester fae061",
         "title":  "1900 China vs Japan - 4 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "44ac4b9e_1922-02_20261217_191012_battle.jsonl",
-        "who":  "Anonymous tester 44ac4b",
-        "title":  "1922 Venezuela vs Colombia vs USA vs France - 2 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
     },
