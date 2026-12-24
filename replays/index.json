@@ -7189,13 +7189,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "6c80bc81_1902-08_20261217_131754_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1902 Austria vs USA - 5 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "48538a19_1915-04_20261217_200436_battle.jsonl",
         "who":  "Anonymous tester 48538a",
         "title":  "1915 Germany vs Denmark - 1 sunk",
@@ -7546,23 +7539,9 @@
         "ver":  "1.2.78-beta.1020"
     },
     {
-        "file":  "7ca66714_1901-06_20261217_131402_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1901 Germany vs Russia - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "44ac4b9e_1922-02_20261217_191012_battle.jsonl",
         "who":  "Anonymous tester 44ac4b",
         "title":  "1922 Venezuela vs Colombia vs USA vs France - 2 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "7ca66714_1901-04_20261217_130742_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1901 Germany vs Russia - 2 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
     },
@@ -7637,32 +7616,11 @@
         "ver":  "1.2.78-beta.1017"
     },
     {
-        "file":  "a3387041_1940-08_20261217_132043_battle.jsonl",
-        "who":  "Anonymous tester a33870",
-        "title":  "1940 USA vs Portugal - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "55c63557_1898-06_20261217_132129_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1898 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
         "file":  "eeb68db2_1903-01_20261217_174813_battle.jsonl",
         "who":  "Anonymous tester eeb68d",
         "title":  "1903 China vs Denmark - 2 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1020 (Design check tool)"
-    },
-    {
-        "file":  "55c63557_1898-04_20261217_130519_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1898 Germany vs China - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
     },
     {
         "file":  "0b433c71_1900-12_20261217_174602_battle.jsonl",
