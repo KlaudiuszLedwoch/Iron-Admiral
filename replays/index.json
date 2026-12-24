@@ -7182,13 +7182,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "f7a1ea63_1913-04_20261217_143133_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1913 USA vs Britain - 3 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "55c63557_1903-07_20261217_232544_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1903 Germany vs Ottoman Empire - 2 sunk",
@@ -7588,13 +7581,6 @@
         "ver":  "1.2.78-beta.1020"
     },
     {
-        "file":  "55c63557_1898-07_20261217_142838_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1898 Germany vs Britain - 3 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
         "file":  "eeb68db2_1903-01_20261217_174813_battle.jsonl",
         "who":  "Anonymous tester eeb68d",
         "title":  "1903 China vs Denmark - 2 sunk",
@@ -7647,13 +7633,6 @@
         "file":  "ffa8dba8_1917-12_20261217_152037_battle.jsonl",
         "who":  "Anonymous tester ffa8db",
         "title":  "1917 Germany vs Japan - 10 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "ffa8dba8_1917-10_20261217_143240_battle.jsonl",
-        "who":  "Anonymous tester ffa8db",
-        "title":  "1917 China vs Germany - 4 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1017"
     },
