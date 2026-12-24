@@ -7133,13 +7133,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "7eb91c71_1930-08_20261217_231049_battle.jsonl",
-        "who":  "Anonymous tester 7eb91c",
-        "title":  "1930 USA vs France - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "6365c8f6_1910-12_20261218_120606_battle.jsonl",
         "who":  "Onix",
         "title":  "1910 Japan vs China - 1 sunk",
@@ -7248,27 +7241,6 @@
         "file":  "0e114b1d_1912-10_20261217_231637_battle.jsonl",
         "who":  "Anonymous tester 0e114b",
         "title":  "1912 Britain vs Germany - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "0e114b1d_1912-10_20261217_231114_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1912 Britain vs Germany - 4 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "0e114b1d_1912-10_20261217_230545_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1912 Germany vs Netherlands - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "0e114b1d_1912-08_20261217_225623_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1912 Germany vs Spain - 2 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
     },
