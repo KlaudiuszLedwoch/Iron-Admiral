@@ -7077,13 +7077,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "7ced94db_1891-07_20261217_215427_battle.jsonl",
-        "who":  "Anonymous tester 7ced94",
-        "title":  "1891 Italy vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "6365c8f6_1910-12_20261218_120606_battle.jsonl",
         "who":  "Onix",
         "title":  "1910 Japan vs China - 1 sunk",
@@ -7115,13 +7108,6 @@
         "file":  "6365c8f6_1910-11_20261218_114859_battle.jsonl",
         "who":  "Onix",
         "title":  "1910 Japan vs China - 5 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "7ced94db_1891-07_20261217_214830_battle.jsonl",
-        "who":  "Anonymous tester 7ced94",
-        "title":  "1891 Italy vs Ottoman Empire - 4 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
     },
@@ -7222,13 +7208,6 @@
         "title":  "1912 Germany vs Netherlands - 1 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "4aa1d9bb_1900-01_20261217_215510_battle.jsonl",
-        "who":  "Anonymous tester 4aa1d9",
-        "title":  "1900 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
     },
     {
         "file":  "0e114b1d_1912-08_20261217_225623_battle.jsonl",
