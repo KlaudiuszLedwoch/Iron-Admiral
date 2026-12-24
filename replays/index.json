@@ -7700,13 +7700,6 @@
         "ver":  "1.2.78-beta.961"
     },
     {
-        "file":  "74ff0780_1899-04_20261217_025802_battle.jsonl",
-        "who":  "Anonymous tester 74ff07",
-        "title":  "1899 Germany vs USA - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
         "file":  "7888e876_1897-11_20261217_044327_battle.jsonl",
         "who":  "Anonymous tester 7888e8",
         "title":  "1897 France vs Ottoman Empire - 17 sunk",
@@ -7721,13 +7714,6 @@
         "ver":  "1.2.78-beta.961"
     },
     {
-        "file":  "7888e876_1897-06_20261217_030405_battle.jsonl",
-        "who":  "Anonymous tester 7888e8",
-        "title":  "1897 France vs Britain - 6 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.961"
-    },
-    {
         "file":  "4f704432_1891-07_20261217_103437_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1891 Russia vs Japan - 4 sunk",
@@ -7738,13 +7724,6 @@
         "file":  "9f023193_1899-12_20261217_040204_battle.jsonl",
         "who":  "Anonymous tester 9f0231",
         "title":  "1899 China vs France - 1 sunk",
-        "date":  "2026-12-16",
-        "ver":  "1.2.78-beta.857"
-    },
-    {
-        "file":  "9f023193_1897-09_20261217_025711_battle.jsonl",
-        "who":  "Anonymous tester 9f0231",
-        "title":  "1897 China vs Japan - 13 sunk",
         "date":  "2026-12-16",
         "ver":  "1.2.78-beta.857"
     }
