@@ -7168,13 +7168,6 @@
         "ver":  "1.2.78-beta.1016 (Cheaper barrel elevation, help answers in place)"
     },
     {
-        "file":  "f7a1ea63_1913-01_20261217_133316_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1913 USA vs Italy - 10 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "1a7cc34d_1900-10_20261217_200438_battle.jsonl",
         "who":  "Anonymous tester 1a7cc3",
         "title":  "1900 Japan vs France - 16 sunk",
@@ -7544,13 +7537,6 @@
         "title":  "1900 China vs Japan - 4 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "b37536ad_1946-12_20261217_133357_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1946 Germany vs Britain - 4 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
     },
     {
         "file":  "44ac4b9e_1922-02_20261217_191012_battle.jsonl",
