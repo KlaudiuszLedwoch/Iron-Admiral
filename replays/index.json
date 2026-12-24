@@ -7238,20 +7238,6 @@
         "ver":  "1.2.78-beta.1016 (Cheaper barrel elevation, help answers in place)"
     },
     {
-        "file":  "f0527bbb_1890-05_20261217_122100_battle.jsonl",
-        "who":  "Anonymous tester f0527b",
-        "title":  "1890 Antilles vs Confederacy - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1016 (Cheaper barrel elevation, help answers in place)"
-    },
-    {
-        "file":  "f7a1ea63_1911-04_20261217_122619_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1911 USA vs Britain - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "b37536ad_1947-02_20261217_192007_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1947 Germany vs Britain - 1 sunk",
@@ -7259,25 +7245,11 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "f7a1ea63_1911-03_20261217_122401_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1911 USA vs Britain - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "48538a19_1914-09_20261217_191813_battle.jsonl",
         "who":  "Anonymous tester 48538a",
         "title":  "1914 Germany vs Denmark - 1 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "f7a1ea63_1910-11_20261217_121550_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1910 USA vs Britain - 2 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1012"
     },
     {
         "file":  "99e0d339_1934-10_20261217_190642_battle.jsonl",
@@ -7630,13 +7602,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "b37536ad_1946-11_20261217_123246_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1946 Britain vs Germany - 10 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
         "file":  "e0389529_1897-10_20261217_223254_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1897 Britain vs Ottoman Empire - 2 sunk",
@@ -7719,13 +7684,6 @@
         "title":  "1900 USA vs Britain - 28 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
-    },
-    {
-        "file":  "55c63557_1898-03_20261217_122128_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1898 Germany vs China - 11 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
     },
     {
         "file":  "44ac4b9e_1922-01_20261217_164530_battle.jsonl",
