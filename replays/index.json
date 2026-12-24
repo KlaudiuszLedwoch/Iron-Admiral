@@ -7644,25 +7644,11 @@
         "ver":  "1.2.78-beta.1020"
     },
     {
-        "file":  "2f75ffdc_1911-08_20261217_111246_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1911 USA vs China - 3 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
-    },
-    {
         "file":  "a3387041_1940-10_20261217_135012_battle.jsonl",
         "who":  "Anonymous tester a33870",
         "title":  "1940 USA vs Russia - 8 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "2f75ffdc_1911-05_20261217_105955_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1911 USA vs Colombia - 14 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1020"
     },
     {
         "file":  "a3387041_1940-10_20261217_134311_battle.jsonl",
@@ -7689,13 +7675,6 @@
         "file":  "7ca66714_1901-02_20261217_112654_battle.jsonl",
         "who":  "Gronus",
         "title":  "1901 Germany vs Russia - 3 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "7ca66714_1901-01_20261217_111204_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1901 Germany vs Russia - 4 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
     },
@@ -7815,13 +7794,6 @@
         "file":  "ffa8dba8_1914-03_20261217_113308_battle.jsonl",
         "who":  "Anonymous tester ffa8db",
         "title":  "1914 Germany vs Netherlands - 87 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "ffa8dba8_1914-03_20261217_112146_battle.jsonl",
-        "who":  "Anonymous tester ffa8db",
-        "title":  "1914 Germany vs Netherlands - 1 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1017"
     }
