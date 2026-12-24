@@ -7161,13 +7161,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "6c80bc81_1903-01_20261217_172837_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1903 Austria vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "55c63557_1903-09_20261218_013739_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1903 Ottoman Empire vs Germany - 12 sunk",
@@ -7577,13 +7570,6 @@
         "file":  "0b433c71_1900-12_20261217_174602_battle.jsonl",
         "who":  "Anonymous tester 0b433c",
         "title":  "1900 USA vs Britain - 28 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
-    },
-    {
-        "file":  "0b433c71_1900-11_20261217_172845_battle.jsonl",
-        "who":  "Anonymous tester 0b433c",
-        "title":  "1900 USA vs Britain - 1 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
     }
