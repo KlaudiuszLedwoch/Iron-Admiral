@@ -1,4 +1,4 @@
-1.2.79-beta.2
-DIP_GG_Fixes 1.11.2310
-2026-12-24 09:15
-Tooltips wait 0.5 s before they appear, with a slider from 0 to 3 s in F10, t...
+1.2.79-beta.3
+DIP_GG_Fixes 1.11.2311
+2026-12-24 10:49
+Aerial torpedoes get more reliable and stronger with research, better error r...
