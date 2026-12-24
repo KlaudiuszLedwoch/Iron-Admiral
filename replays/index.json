@@ -7112,13 +7112,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "88df318b_1911-08_20261217_185748_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1911 Britain vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
         "file":  "ffa8dba8_1920-05_20261218_095848_battle.jsonl",
         "who":  "Anonymous tester ffa8db",
         "title":  "1920 China vs Germany - 2 sunk",
@@ -7350,32 +7343,11 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "b37536ad_1947-01_20261217_185945_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1947 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "48538a19_1914-08_20261217_191121_battle.jsonl",
         "who":  "Anonymous tester 48538a",
         "title":  "1914 Germany vs Denmark - 4 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "48538a19_1914-05_20261217_185758_battle.jsonl",
-        "who":  "Anonymous tester 48538a",
-        "title":  "1914 Germany vs Denmark - 4 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1017"
-    },
-    {
-        "file":  "b37536ad_1947-01_20261217_185448_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1947 Germany vs Britain - 3 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
     },
     {
         "file":  "ffa8dba8_1919-08_20261218_010824_battle.jsonl",
@@ -7511,23 +7483,9 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "44ac4b9e_1922-02_20261217_185728_battle.jsonl",
-        "who":  "Anonymous tester 44ac4b",
-        "title":  "1922 USA vs Japan - 7 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "e0389529_1897-10_20261217_225235_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1897 Britain vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "44ac4b9e_1922-02_20261217_185327_battle.jsonl",
-        "who":  "Anonymous tester 44ac4b",
-        "title":  "1922 Venezuela vs USA vs France - 3 sunk",
         "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
     },
