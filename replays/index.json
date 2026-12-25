@@ -6804,13 +6804,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "7ca66714_1909-10_20261218_160814_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs France - 75 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "48538a19_1915-05_20261218_163029_battle.jsonl",
         "who":  "Anonymous tester 48538a",
         "title":  "1915 Germany vs Denmark - 1 sunk",
@@ -6914,13 +6907,6 @@
         "title":  "1908 Britain vs Ottoman Empire - 2 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1020 (Design check tool)"
-    },
-    {
-        "file":  "a3387041_1960-01_20261218_160808_battle.jsonl",
-        "who":  "Anonymous tester a33870",
-        "title":  "1960 USA vs Germany - 6 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
     },
     {
         "file":  "8cff4fec_1890-12_20261218_212133_battle.jsonl",
