@@ -6727,13 +6727,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "e313b546_1931-01_20261218_204147_battle.jsonl",
-        "who":  "Anonymous tester e313b5",
-        "title":  "1931 Russia vs USA - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "adf46113_1931-11_20261219_023115_battle.jsonl",
         "who":  "Anonymous tester adf461",
         "title":  "1931 USA vs Spain - 4 sunk",
@@ -6879,13 +6872,6 @@
         "title":  "1912 Germany vs Netherlands - 1 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "eeb68db2_1908-01_20261218_203558_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1908 Netherlands vs Denmark - 11 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1020 (Design check tool)"
     },
     {
         "file":  "e0389529_1894-09_20261218_225343_battle.jsonl",
