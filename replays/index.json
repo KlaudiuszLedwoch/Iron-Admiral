@@ -6559,13 +6559,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "102120f7_1913-03_20261218_112219_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1913 Britain vs China - 5 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "5b32118e_1943-02_20261218_173437_battle.jsonl",
         "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
         "title":  "1943 Germany vs France - 3 sunk",
@@ -6993,23 +6986,9 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "7ca66714_1909-04_20261218_113350_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs Denmark - 3 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "55c63557_1912-05_20261218_133222_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1912 Germany vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "7ca66714_1909-04_20261218_112501_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs Denmark - 2 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
     },
@@ -7052,13 +7031,6 @@
         "file":  "d7d2d21c_1921-11_20261218_114130_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1921 USA vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "d7d2d21c_1921-08_20261218_113306_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1921 USA vs Ottoman Empire - 4 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
     },
@@ -7164,13 +7136,6 @@
         "file":  "6365c8f6_1910-08_20261218_113607_battle.jsonl",
         "who":  "Onix",
         "title":  "1910 Japan vs China - 6 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "6365c8f6_1910-06_20261218_111537_battle.jsonl",
-        "who":  "Onix",
-        "title":  "1910 Japan vs China - 3 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
     }
