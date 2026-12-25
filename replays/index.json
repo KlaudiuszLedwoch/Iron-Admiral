@@ -6706,13 +6706,6 @@
         "ver":  "1.2.78-beta.1003"
     },
     {
-        "file":  "537afd9f_1918-11_20261218_180153_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1918 Germany vs USA - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "55c63557_1915-06_20261218_201312_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1915 Germany vs Spain - 34 sunk",
@@ -6723,34 +6716,6 @@
         "file":  "5b32118e_1943-04_20261218_182703_battle.jsonl",
         "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
         "title":  "1943 France vs Germany - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "5b32118e_1943-03_20261218_180208_battle.jsonl",
-        "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
-        "title":  "1943 Britain vs Germany - 4 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "7ca66714_1909-11_20261218_180310_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs France - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "7ca66714_1909-11_20261218_175400_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs France - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "5b32118e_1943-03_20261218_175600_battle.jsonl",
-        "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
-        "title":  "1943 Germany vs France - 2 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
     },
