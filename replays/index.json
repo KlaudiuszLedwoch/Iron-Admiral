@@ -6685,13 +6685,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "2fd97fe9_1923-01_20261218_192306_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1923 USA vs Russia - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "adf46113_1931-10_20261219_015514_battle.jsonl",
         "who":  "Anonymous tester adf461",
         "title":  "1931 Spain vs USA - 2 sunk",
@@ -6737,13 +6730,6 @@
         "file":  "a3387041_1933-07_20261218_213332_battle.jsonl",
         "who":  "Anonymous tester a33870",
         "title":  "1933 Ottoman Empire vs France - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "1a7cc34d_1901-08_20261218_191800_battle.jsonl",
-        "who":  "Anonymous tester 1a7cc3",
-        "title":  "1901 Japan vs France - 5 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
     },
@@ -6888,13 +6874,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "44ac4b9e_1905-04_20261218_190514_battle.jsonl",
-        "who":  "Anonymous tester 44ac4b",
-        "title":  "1905 China vs Germany - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "eeb68db2_1904-01_20261218_193427_battle.jsonl",
         "who":  "Anonymous tester eeb68d",
         "title":  "1904 Italy vs Britain - 5 sunk",
@@ -6907,13 +6886,6 @@
         "title":  "1894 Ottoman Empire vs Russia - 1 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "eeb68db2_1904-01_20261218_191254_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1904 Italy vs Britain - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1020 (Design check tool)"
     },
     {
         "file":  "fae0617a_1904-05_20261218_210253_battle.jsonl",
