@@ -6734,13 +6734,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "e313b546_1931-03_20261218_212007_battle.jsonl",
-        "who":  "Anonymous tester e313b5",
-        "title":  "1931 Japan vs USA - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "adf46113_1931-11_20261219_023115_battle.jsonl",
         "who":  "Anonymous tester adf461",
         "title":  "1931 USA vs Spain - 4 sunk",
@@ -6851,13 +6844,6 @@
         "title":  "1908 Britain vs Ottoman Empire - 2 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1020 (Design check tool)"
-    },
-    {
-        "file":  "8cff4fec_1890-12_20261218_212133_battle.jsonl",
-        "who":  "Anonymous tester 8cff4f",
-        "title":  "1890 Britain vs Germany - 2 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
     },
     {
         "file":  "e0389529_1894-09_20261218_225343_battle.jsonl",
