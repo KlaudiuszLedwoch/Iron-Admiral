@@ -6783,13 +6783,6 @@
         "ver":  "1.2.78-beta.1016 (Cheaper barrel elevation, help answers in place)"
     },
     {
-        "file":  "f7a1ea63_1895-12_20261218_224530_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1895 USA vs Colombia - 5 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "102120f7_1914-03_20261218_235814_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1914 Britain vs China - 2 sunk",
@@ -6853,31 +6846,10 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "9f023193_1900-07_20261218_224258_battle.jsonl",
-        "who":  "Anonymous tester 9f0231",
-        "title":  "1900 China vs France - 2 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "8cff4fec_1891-04_20261218_224030_battle.jsonl",
-        "who":  "Anonymous tester 8cff4f",
-        "title":  "1891 Britain vs Germany - 3 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "e0389529_1894-09_20261218_225343_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1894 Russia vs Ottoman Empire - 6 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1894-07_20261218_223610_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1894 Ottoman Empire vs Russia - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
     }
 ]
