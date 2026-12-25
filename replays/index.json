@@ -6741,13 +6741,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "0e114b1d_1913-04_20261218_200831_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1913 Germany vs Netherlands - 4 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "55c63557_1915-08_20261218_210557_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1915 Germany vs Italy - 67 sunk",
@@ -6758,13 +6751,6 @@
         "file":  "a3387041_1933-07_20261218_213332_battle.jsonl",
         "who":  "Anonymous tester a33870",
         "title":  "1933 Ottoman Empire vs France - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "55c63557_1915-06_20261218_201312_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1915 Germany vs Spain - 34 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
     },
