@@ -881,3 +881,4 @@ $IA_SubOrder_Repairing;Repairing
 $IA_SubOrder_Mothballed;Mothballed
 $IA_SubOrder_LowCrew;Low crew
 $IA_SubOrder_InService;In service
+$IA_Invasion_Parts;Needed: {0} t for the landing + {1} t to match the enemy warships near the target

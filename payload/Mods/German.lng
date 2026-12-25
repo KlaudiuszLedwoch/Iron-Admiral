@@ -703,3 +703,4 @@ $IA_SubOrder_Repairing;In Reparatur
 $IA_SubOrder_Mothballed;Eingemottet
 $IA_SubOrder_LowCrew;Zu wenig Besatzung
 $IA_SubOrder_InService;Im Dienst
+$IA_Invasion_Parts;Benötigt: {0} t für die Landung + {1} t gegen die feindlichen Kriegsschiffe nahe dem Ziel

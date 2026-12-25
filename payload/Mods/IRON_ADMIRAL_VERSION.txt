@@ -1,4 +1,4 @@
-1.2.79-beta.10
-DIP_GG_Fixes 1.11.2318
-2026-12-25 10:51
-Mines damage and flood the place they hit, time-of-day window covers less
+1.2.79-beta.11
+DIP_GG_Fixes 1.11.2319
+2026-12-25 11:36
+Result window of submarine battles, tonnage of an invasion shown in two parts
