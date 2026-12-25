@@ -6713,13 +6713,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "537afd9f_1918-03_20261218_135619_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1918 Germany vs USA - 5 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "7ca66714_1909-10_20261218_160814_battle.jsonl",
         "who":  "Gronus",
         "title":  "1909 Germany vs France - 75 sunk",
@@ -6846,13 +6839,6 @@
         "ver":  "1.2.78-beta.1020 (Design check tool)"
     },
     {
-        "file":  "7ca66714_1909-08_20261218_143234_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs Ottoman Empire - 4 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "a3387041_1960-01_20261218_160808_battle.jsonl",
         "who":  "Anonymous tester a33870",
         "title":  "1960 USA vs Germany - 6 sunk",
@@ -6951,23 +6937,9 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "55c63557_1912-12_20261218_142706_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1912 Germany vs France - 4 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "e0389529_1894-07_20261218_223610_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1894 Ottoman Empire vs Russia - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "55c63557_1912-11_20261218_141455_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1912 Germany vs France - 1 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
     },
@@ -7019,20 +6991,6 @@
         "title":  "1925 Germany vs Austria - 1 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "6365c8f6_1911-04_20261218_143429_battle.jsonl",
-        "who":  "Onix",
-        "title":  "1911 Japan vs China - 2 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "6365c8f6_1911-03_20261218_141858_battle.jsonl",
-        "who":  "Onix",
-        "title":  "1911 Japan vs China - 4 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
     },
     {
         "file":  "fae0617a_1902-09_20261218_162605_battle.jsonl",
