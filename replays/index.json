@@ -6804,13 +6804,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "2f7494d2_1922-10_20261218_221046_battle.jsonl",
-        "who":  "Eze Lorne(Kitsuthunder)",
-        "title":  "1922 Japan vs China - 5 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "e2cface3_1890-07_20261219_015943_battle.jsonl",
         "who":  "Anonymous tester e2cfac",
         "title":  "1890 China vs Japan - 5 sunk",
@@ -6835,27 +6828,6 @@
         "file":  "8cff4fec_1891-04_20261218_224030_battle.jsonl",
         "who":  "Anonymous tester 8cff4f",
         "title":  "1891 Britain vs Germany - 3 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "8cff4fec_1891-03_20261218_222415_battle.jsonl",
-        "who":  "Anonymous tester 8cff4f",
-        "title":  "1891 Britain vs Germany - 2 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "eeb68db2_1914-01_20261218_222200_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1914 China vs Russia - 12 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1020 (Design check tool)"
-    },
-    {
-        "file":  "8cff4fec_1891-03_20261218_221945_battle.jsonl",
-        "who":  "Anonymous tester 8cff4f",
-        "title":  "1891 Britain vs Germany - 2 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
     },
