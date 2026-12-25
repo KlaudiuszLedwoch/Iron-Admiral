@@ -6559,13 +6559,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "102120f7_1913-08_20261218_132402_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1913 China vs Britain - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "537afd9f_1919-01_20261218_181355_battle.jsonl",
         "who":  "VonTrinkzuviel",
         "title":  "1919 Germany vs USA - 1 sunk",
@@ -6881,13 +6874,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "1a7cc34d_1901-04_20261218_131511_battle.jsonl",
-        "who":  "Anonymous tester 1a7cc3",
-        "title":  "1901 Japan vs France - 22 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "4087818f_1912-04_20261218_205219_battle.jsonl",
         "who":  "Anonymous tester 408781",
         "title":  "1912 Germany vs Netherlands - 1 sunk",
@@ -6942,13 +6928,6 @@
         "title":  "1912 France vs Germany - 2 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "7ca66714_1909-04_20261218_131806_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
     },
     {
         "file":  "55c63557_1912-12_20261218_144046_battle.jsonl",
@@ -7038,13 +7017,6 @@
         "file":  "55c63557_1912-05_20261218_133222_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1912 Germany vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "55c63557_1912-05_20261218_132434_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1912 Britain vs Germany - 1 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
     },
