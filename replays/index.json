@@ -6769,13 +6769,6 @@
         "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
     },
     {
-        "file":  "b37536ad_1949-04_20261218_163052_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1949 Netherlands vs Germany - 22 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "5b32118e_1943-02_20261218_170533_battle.jsonl",
         "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
         "title":  "1943 Germany vs China - 1 sunk",
@@ -6804,27 +6797,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "e2cface3_1891-01_20261218_164308_battle.jsonl",
-        "who":  "Anonymous tester e2cfac",
-        "title":  "1891 China vs Japan - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "48538a19_1915-05_20261218_163029_battle.jsonl",
-        "who":  "Anonymous tester 48538a",
-        "title":  "1915 Germany vs Denmark - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "48538a19_1915-05_20261218_162902_battle.jsonl",
-        "who":  "Anonymous tester 48538a",
-        "title":  "1915 Denmark vs Germany - 2 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "55c63557_1914-05_20261218_180703_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1914 Britain vs Germany - 2 sunk",
@@ -6844,13 +6816,6 @@
         "title":  "1891 Britain vs Germany - 3 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "55c63557_1913-07_20261218_164317_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1913 Britain vs Germany - 27 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
     },
     {
         "file":  "8cff4fec_1891-03_20261218_222415_battle.jsonl",
@@ -7019,12 +6984,5 @@
         "title":  "1925 Austria vs Germany - 16 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "fae0617a_1902-09_20261218_162605_battle.jsonl",
-        "who":  "Anonymous tester fae061",
-        "title":  "1902 Japan vs France - 13 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
     }
 ]
