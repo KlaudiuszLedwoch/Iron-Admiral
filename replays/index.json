@@ -7035,13 +7035,6 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "102120f7_1912-07_20261218_052320_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1912 Britain vs China - 5 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "55c63557_1912-05_20261218_133222_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1912 Germany vs Ottoman Empire - 3 sunk",
@@ -7066,13 +7059,6 @@
         "file":  "fae0617a_1904-01_20261218_203523_battle.jsonl",
         "who":  "Anonymous tester fae061",
         "title":  "1904 USA vs Netherlands - 7 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "102120f7_1912-07_20261218_052007_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1912 USA vs China - 1 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
     },
