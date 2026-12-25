@@ -1,5 +1,12 @@
 [
     {
+        "file":  "370d70ce_1928-05_20261224_181755_battle.jsonl",
+        "who":  "Aidan",
+        "title":  "1928 USA vs Austria - 2 sunk",
+        "date":  "2026-12-25",
+        "ver":  "1.2.78-beta.1020"
+    },
+    {
         "file":  "0b3f22ae_1895-06_20261224_211950_battle.jsonl",
         "who":  "Anonymous tester 0b3f22",
         "title":  "1895 Russia vs USA - 1 sunk",
