@@ -1,0 +1,254 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"BC BC-2760 (Shengbo) [china]","type":"bc","nation":"china","player":true,"tons":15975},{"id":1,"name":"CL Anshan (Zhucheng) [china]","type":"cl","nation":"china","player":true,"tons":7209},{"id":2,"name":"BC Columbia (Virgin Islands) [usa]","type":"bc","nation":"usa","player":false,"tons":18000}]}
+{"t":0.0,"s":[[0,19623,-1914,259,0.0,0,"a"],[1,21084,-1624,264,0.0,0,"a"],[2,-15685,15036,154,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"target","msg":"BC Columbia (Virgin Islands) [usa]: no visible capital target"}
+{"t":5.1,"s":[[0,-6374,11632,260,21.9,0,"a"],[1,-8167,12575,262,14.8,0,"a"],[2,-15615,14887,155,21.9,0,"a"]]}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC BC-2760 (Shengbo) [china] enemies (279 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC BC-2760 (Shengbo) [china] enemies (178 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC BC-2760 (Shengbo) [china] enemies (279 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC BC-2760 (Shengbo) [china] enemies (51 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 4 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC BC-2760 (Shengbo) [china] enemies (76 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 5 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC BC-2760 (Shengbo) [china] enemies (102 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 6 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC BC-2760 (Shengbo) [china] enemies (76 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 7 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Anshan (Zhucheng) [china] enemies (127 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 8 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Anshan (Zhucheng) [china] enemies (102 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 9 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Anshan (Zhucheng) [china] enemies (51 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 10 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Anshan (Zhucheng) [china] enemies (76 mm): the game's own target BC Columbia (Virgin Islands) [usa] is on her starboard - matches (so far 11 match, 0 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC Columbia (Virgin Islands) [usa] enemies (152 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 1 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC Columbia (Virgin Islands) [usa] enemies (76 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 2 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC Columbia (Virgin Islands) [usa] enemies (76 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 3 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] BC Columbia (Virgin Islands) [usa] enemies (356 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 4 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Luce (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 5 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"TR Luce (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [1 changes]"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Luce (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 6 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"TR Luce (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [2 changes]"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR John Hancock (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 7 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR John Hancock (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 8 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Quick (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 9 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Quick (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 10 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Hart (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 11 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Hart (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 12 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Hatfield (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 13 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Hatfield (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 14 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Tulsa (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 15 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Tulsa (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 16 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Fern (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 17 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Fern (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 18 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Hammann (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 19 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Hammann (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 20 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Gilmer (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 21 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Gilmer (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 22 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Southerland (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 23 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Southerland (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 24 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Roosevelt (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 25 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Roosevelt (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 26 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Sellers (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 27 opposite)"}
+{"t":16.3,"ev":"ai","k":"target","msg":"[SideCheck] TR Sellers (Luce) [usa] enemies (51 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 28 opposite)"}
+{"t":16.3,"s":[[0,-6768,11565,261,0.4,0,"a"],[1,-8435,12568,272,0.3,0,"a"],[2,-15487,14512,165,0.4,0,"a"]]}
+{"t":29.0,"s":[[0,-7206,11637,279,11.8,0,"a"],[1,-8693,12680,294,7.9,0,"a"],[2,-15551,14081,188,11.7,0,"a"]]}
+{"t":38.4,"ev":"ai","k":"target","msg":"[SideCheck] TR Heliotrope (Luce) [usa] enemies (102 mm): the game's own target CL Anshan (Zhucheng) [china] is on her port - OPPOSITE (so far 11 match, 29 opposite)"}
+{"t":38.4,"s":[[0,-7492,11799,300,28.7,0,"a"],[1,-8852,12811,310,18.2,0,"a"],[2,-15696,13793,207,28.2,0,"a"]]}
+{"t":44.6,"s":[[0,-7652,11940,311,32.6,0,"a"],[1,-8940,12905,317,20.5,0,"a"],[2,-15819,13626,216,31.9,0,"a"]]}
+{"t":47.5,"ev":"ai","k":"target","msg":"TR John Hancock (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [3 changes]"}
+{"t":50.0,"s":[[0,-7775,12077,320,24.1,0,"a"],[1,-9009,12990,322,14.4,0,"a"],[2,-15941,13495,225,23.4,0,"a"]]}
+{"t":57.3,"s":[[0,-7891,12300,332,7.1,0,"a"],[1,-9096,13110,324,4.2,0,"a"],[2,-16146,13365,238,6.9,0,"a"]]}
+{"t":69.4,"s":[[0,-7987,12699,350,7.0,0,"a"],[1,-9258,13295,317,4.1,0,"a"],[2,-16517,13220,251,6.8,0,"a"]]}
+{"t":76.5,"s":[[0,-7993,12939,359,26.6,0,"a"],[1,-9371,13386,309,15.9,0,"a"],[2,-16740,13158,254,25.7,0,"a"]]}
+{"t":79.4,"ev":"ai","k":"target","msg":"TR Fern (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [4 changes]"}
+{"t":83.7,"s":[[0,-7981,13182,5,14.5,0,"a"],[1,-9494,13460,297,8.6,0,"a"],[2,-16971,13098,256,14.3,0,"a"]]}
+{"t":90.4,"s":[[0,-7958,13407,6,22.5,0,"a"],[1,-9615,13503,286,12.7,0,"a"],[2,-17194,13037,254,23.0,0,"a"]]}
+{"t":95.6,"s":[[0,-7943,13588,4,30.7,0,"a"],[1,-9713,13519,277,17.0,0,"a"],[2,-17369,12984,253,31.2,0,"a"]]}
+{"t":101.6,"s":[[0,-7939,13797,359,24.8,0,"a"],[1,-9821,13519,267,12.8,0,"a"],[2,-17570,12919,252,25.2,0,"a"]]}
+{"t":106.7,"s":[[0,-7948,13972,356,30.6,0,"a"],[1,-9907,13505,258,15.3,0,"a"],[2,-17741,12860,251,31.7,0,"a"]]}
+{"t":109.6,"ev":"ai","k":"target","msg":"BC Columbia (Virgin Islands) [usa] main guns (356 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [5 changes]"}
+{"t":112.2,"s":[[0,-7964,14164,355,23.3,0,"a"],[1,-9996,13474,249,11.5,0,"a"],[2,-17926,12790,249,24.0,0,"a"]]}
+{"t":117.3,"s":[[0,-7976,14341,357,21.5,0,"a"],[1,-10070,13436,240,10.3,0,"a"],[2,-18091,12724,248,21.8,0,"a"]]}
+{"t":124.8,"s":[[0,-7977,14606,0,17.2,0,"a"],[1,-10172,13358,231,8.0,0,"a"],[2,-18335,12617,246,17.3,0,"a"]]}
+{"t":129.8,"s":[[0,-7974,14782,1,21.3,0,"a"],[1,-10246,13293,226,12.5,0,"a"],[2,-18496,12543,245,21.3,0,"a"]]}
+{"t":135.0,"s":[[0,-7973,14964,359,21.3,0,"a"],[1,-10321,13216,223,12.6,0,"a"],[2,-18661,12463,244,21.4,0,"a"]]}
+{"t":136.4,"ev":"ai","k":"target","msg":"TR Hatfield (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [6 changes]"}
+{"t":140.1,"s":[[0,-7978,15141,358,20.9,0,"a"],[1,-10388,13137,217,12.1,0,"a"],[2,-18823,12382,244,21.4,0,"a"]]}
+{"t":145.1,"ev":"ai","k":"target","msg":"TR Luce (Luce) [usa] main guns (102 mm): target CL Anshan (Zhucheng) [china] (cl, dmg 0,00) instead of BC BC-2760 (Shengbo) [china] [7 changes]"}
+{"t":145.1,"s":[[0,-7983,15320,359,21.1,0,"a"],[1,-10444,13054,210,11.8,0,"a"],[2,-18986,12300,243,21.5,0,"a"]]}
+{"t":150.1,"s":[[0,-7987,15499,359,21.8,0,"a"],[1,-10486,12966,202,12.0,0,"a"],[2,-19144,12215,240,22.0,0,"a"]]}
+{"t":155.2,"s":[[0,-7992,15679,359,21.8,0,"a"],[1,-10515,12872,193,11.7,0,"a"],[2,-19299,12121,236,21.8,0,"a"]]}
+{"t":160.2,"s":[[0,-7996,15860,359,25.9,0,"a"],[1,-10530,12778,184,13.5,0,"a"],[2,-19443,12015,231,25.5,0,"a"]]}
+{"t":165.3,"s":[[0,-8001,16042,358,21.8,0,"a"],[1,-10530,12686,176,11.0,0,"a"],[2,-19574,11894,224,21.4,0,"a"]]}
+{"t":170.3,"s":[[0,-8012,16222,355,22.5,0,"a"],[1,-10516,12596,167,11.3,0,"a"],[2,-19686,11757,215,22.0,0,"a"]]}
+{"t":175.4,"s":[[0,-8036,16401,350,21.6,0,"a"],[1,-10490,12510,159,10.7,0,"a"],[2,-19773,11604,205,21.1,0,"a"]]}
+{"t":180.4,"s":[[0,-8080,16574,342,20.8,0,"a"],[1,-10453,12432,150,9.9,0,"a"],[2,-19832,11442,195,20.2,0,"a"]]}
+{"t":185.4,"s":[[0,-8148,16739,332,21.7,0,"a"],[1,-10405,12362,142,10.2,0,"a"],[2,-19862,11271,185,21.0,0,"a"]]}
+{"t":190.5,"s":[[0,-8246,16886,321,22.1,0,"a"],[1,-10349,12301,133,10.4,0,"a"],[2,-19864,11100,176,21.4,0,"a"]]}
+{"t":195.5,"s":[[0,-8370,17012,310,21.9,0,"a"],[1,-10285,12249,125,10.1,0,"a"],[2,-19839,10931,167,21.1,0,"a"]]}
+{"t":197.8,"ev":"ai","k":"target","msg":"player order: CL Anshan (Zhucheng) [china] all guns fire at TR Luce (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":198.3,"ev":"ai","k":"target","msg":"player order: CL Anshan (Zhucheng) [china] - TR Luce (Luce) [usa] is out of the fight, the mod picks targets again"}
+{"t":198.3,"ev":"ai","k":"target","msg":"TR Luce (Luce) [usa] secondary guns (51 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [8 changes]"}
+{"t":200.6,"s":[[0,-8516,17112,299,21.5,0,"a"],[1,-10217,12209,117,9.5,0,"a"],[2,-19790,10768,159,20.7,0,"a"]]}
+{"t":205.6,"s":[[0,-8676,17185,290,22.1,0,"a"],[1,-10146,12178,111,9.7,0,"a"],[2,-19718,10615,151,21.2,0,"a"]]}
+{"t":208.9,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at TR Luce (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":209.4,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] - TR Luce (Luce) [usa] is out of the fight, the mod picks targets again"}
+{"t":210.3,"ev":"ai","k":"target","msg":"TR Heliotrope (Luce) [usa] secondary guns (51 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [9 changes]"}
+{"t":210.7,"s":[[0,-8845,17230,281,21.6,0,"a"],[1,-10073,12152,108,9.5,0,"a"],[2,-19627,10475,143,20.7,0,"a"]]}
+{"t":213.7,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at TR Hammann (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":215.7,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] - TR Hammann (Luce) [usa] is out of the fight, the mod picks targets again"}
+{"t":215.7,"s":[[0,-9017,17249,272,21.6,0,"a"],[1,-9996,12129,106,10.1,0,"a"],[2,-19520,10348,136,20.6,0,"a"]]}
+{"t":220.8,"s":[[0,-9190,17240,262,20.9,0,"a"],[1,-9917,12106,107,9.9,0,"a"],[2,-19399,10237,129,19.8,0,"a"]]}
+{"t":222.6,"ev":"ai","k":"target","msg":"TR Hatfield (Luce) [usa] secondary guns (51 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [10 changes]"}
+{"t":225.8,"s":[[0,-9358,17203,253,20.3,0,"a"],[1,-9839,12081,109,9.7,0,"a"],[2,-19267,10141,123,19.3,0,"a"]]}
+{"t":226.4,"ev":"ai","k":"target","msg":"TR Southerland (Luce) [usa] secondary guns (51 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [11 changes]"}
+{"t":230.9,"s":[[0,-9519,17141,245,17.4,0,"a"],[1,-9763,12051,114,8.1,0,"a"],[2,-19125,10060,117,16.5,0,"a"]]}
+{"t":235.9,"s":[[0,-9667,17057,237,20.5,0,"a"],[1,-9694,12017,120,9.2,0,"a"],[2,-18978,9997,111,19.3,0,"a"]]}
+{"t":241.0,"s":[[0,-9802,16954,229,20.0,0,"a"],[1,-9632,11974,128,8.8,0,"a"],[2,-18826,9948,105,18.7,0,"a"]]}
+{"t":246.0,"s":[[0,-9923,16835,222,19.3,0,"a"],[1,-9577,11924,137,8.5,0,"a"],[2,-18671,9915,100,18.1,0,"a"]]}
+{"t":251.1,"s":[[0,-10028,16702,215,19.7,0,"a"],[1,-9532,11868,145,8.3,0,"a"],[2,-18514,9896,94,18.3,0,"a"]]}
+{"t":256.1,"s":[[0,-10117,16561,209,23.2,0,"a"],[1,-9498,11809,154,9.4,0,"a"],[2,-18359,9890,90,21.7,0,"a"]]}
+{"t":261.2,"s":[[0,-10189,16412,204,20.2,0,"a"],[1,-9473,11747,163,8.1,0,"a"],[2,-18195,9892,88,20.4,0,"a"]]}
+{"t":261.2,"ev":"ai","k":"scatter","msg":"TR Luce (Luce) [usa] (tr) cannot outrun BC BC-2760 (Shengbo) [china] (13,0 vs own 3,7 speed units, 7324 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":261.2,"ev":"ai","k":"charge","msg":"TR Luce (Luce) [usa]: damaged beyond the charge limit - escapes on its own bearing (-20 deg off straight away) under smoke"}
+{"t":261.2,"ev":"ai","k":"scatter","msg":"TR Luce (Luce) [usa]: transport - runs, scattering"}
+{"t":266.2,"s":[[0,-10251,16257,200,19.3,0,"a"],[1,-9458,11683,171,7.5,0,"a"],[2,-18021,9900,87,20.1,0,"a"]]}
+{"t":267.6,"ev":"ai","k":"target","msg":"TR Gilmer (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [12 changes]"}
+{"t":271.2,"s":[[0,-10308,16095,199,20.5,0,"a"],[1,-9453,11620,179,7.3,0,"a"],[2,-17843,9906,88,21.0,0,"a"]]}
+{"t":271.8,"ev":"ai","k":"target","msg":"TR Hammann (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [13 changes]"}
+{"t":276.3,"ev":"ai","k":"scatter","msg":"TR Hammann (Luce) [usa] (tr) cannot outrun BC BC-2760 (Shengbo) [china] (13,0 vs own 3,3 speed units, 5012 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":276.3,"ev":"ai","k":"charge","msg":"TR Hammann (Luce) [usa]: damaged beyond the charge limit - escapes on its own bearing (-40 deg off straight away) under smoke"}
+{"t":276.3,"ev":"ai","k":"scatter","msg":"TR Hammann (Luce) [usa]: transport - runs, scattering"}
+{"t":276.3,"s":[[0,-10366,15932,200,21.2,0,"a"],[1,-9455,11560,186,7.3,0,"a"],[2,-17667,9907,91,21.5,0,"a"]]}
+{"t":281.3,"s":[[0,-10432,15769,204,20.6,0,"a"],[1,-9464,11500,192,7.2,0,"a"],[2,-17490,9900,93,20.9,0,"a"]]}
+{"t":286.3,"s":[[0,-10505,15613,206,18.6,0,"a"],[1,-9480,11441,198,6.7,0,"a"],[2,-17315,9888,94,19.0,0,"a"]]}
+{"t":289.9,"ev":"ai","k":"target","msg":"player order: CL Anshan (Zhucheng) [china] all guns fire at TR John Hancock (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":291.3,"ev":"ai","k":"target","msg":"player order: CL Anshan (Zhucheng) [china] - TR John Hancock (Luce) [usa] is out of the fight, the mod picks targets again"}
+{"t":291.4,"s":[[0,-10584,15455,207,18.0,0,"a"],[1,-9502,11386,205,5.9,0,"a"],[2,-17137,9875,93,18.1,0,"a"]]}
+{"t":296.4,"s":[[0,-10661,15295,205,25.5,0,"a"],[1,-9531,11333,212,8.8,0,"a"],[2,-16961,9868,91,25.3,0,"a"]]}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] main guns (279 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [14 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (178 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [15 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] main guns (279 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [16 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (51 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [17 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (76 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [18 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (102 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [19 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (76 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [20 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (178 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [21 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] main guns (279 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [22 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (76 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [23 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (102 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [24 changes]"}
+{"t":297.5,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (76 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,00) instead of none [25 changes]"}
+{"t":301.4,"s":[[0,-10735,15133,204,21.4,0,"a"],[1,-9567,11282,218,7.6,0,"a"],[2,-16783,9867,90,21.3,0,"a"]]}
+{"t":303.4,"ev":"ai","k":"target","msg":"TR Hart (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [26 changes]"}
+{"t":303.6,"ev":"ai","k":"target","msg":"TR Quick (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [27 changes]"}
+{"t":306.4,"s":[[0,-10809,14970,205,21.8,0,"a"],[1,-9610,11233,224,7.9,0,"a"],[2,-16601,9867,90,22.0,0,"a"]]}
+{"t":306.5,"ev":"ai","k":"scatter","msg":"TR John Hancock (Luce) [usa] (tr) cannot outrun BC BC-2760 (Shengbo) [china] (13,0 vs own 3,7 speed units, 5453 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":306.5,"ev":"ai","k":"charge","msg":"TR John Hancock (Luce) [usa]: damaged beyond the charge limit - escapes on its own bearing (-60 deg off straight away) under smoke"}
+{"t":306.5,"ev":"ai","k":"scatter","msg":"TR John Hancock (Luce) [usa]: transport - runs, scattering"}
+{"t":311.5,"s":[[0,-10884,14805,205,22.2,0,"a"],[1,-9658,11187,229,8.3,0,"a"],[2,-16419,9865,90,22.3,0,"a"]]}
+{"t":311.6,"ev":"ai","k":"withdraw","msg":"TR Luce (Luce) [usa] (tr): every ship badly damaged (TR Luce (Luce) [usa] 31%) - the division withdraws"}
+{"t":311.6,"ev":"ai","k":"withdraw","msg":"TR Luce (Luce) [usa]: withdrawing - badly damaged"}
+{"t":316.5,"s":[[0,-10959,14641,205,22.5,0,"a"],[1,-9712,11144,233,8.6,0,"a"],[2,-16237,9864,91,22.6,0,"a"]]}
+{"t":316.6,"ev":"ai","k":"scatter","msg":"TR Luce (Luce) [usa]: transport - runs, scattering"}
+{"t":321.5,"s":[[0,-11035,14475,205,22.4,0,"a"],[1,-9770,11104,238,8.7,0,"a"],[2,-16055,9859,93,22.4,0,"a"]]}
+{"t":326.5,"s":[[0,-11111,14308,205,22.2,0,"a"],[1,-9832,11068,242,8.8,0,"a"],[2,-15873,9847,95,21.9,0,"a"]]}
+{"t":331.6,"s":[[0,-11187,14142,205,22.2,0,"a"],[1,-9898,11035,245,9.0,0,"a"],[2,-15695,9826,98,21.8,0,"a"]]}
+{"t":332.9,"ev":"ai","k":"target","msg":"TR Heliotrope (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of CL Anshan (Zhucheng) [china] [28 changes]"}
+{"t":336.6,"s":[[0,-11262,13977,205,22.7,0,"a"],[1,-9966,11006,248,9.2,0,"a"],[2,-15520,9796,101,22.1,0,"a"]]}
+{"t":341.6,"s":[[0,-11338,13810,205,22.6,0,"a"],[1,-10037,10980,251,9.3,0,"a"],[2,-15346,9756,104,21.9,0,"a"]]}
+{"t":346.7,"s":[[0,-11414,13644,205,21.8,0,"a"],[1,-10110,10957,254,9.2,0,"a"],[2,-15177,9709,107,20.9,0,"a"]]}
+{"t":351.7,"s":[[0,-11489,13479,205,20.4,0,"a"],[1,-10185,10938,257,8.6,0,"a"],[2,-15012,9657,108,19.5,0,"a"]]}
+{"t":356.7,"s":[[0,-11565,13313,205,22.2,0,"a"],[1,-10260,10923,260,9.4,0,"a"],[2,-14842,9601,108,22.1,0,"a"]]}
+{"t":361.7,"s":[[0,-11641,13147,205,26.2,0,"a"],[1,-10336,10911,263,11.2,0,"a"],[2,-14669,9546,108,25.9,0,"a"]]}
+{"t":366.7,"s":[[0,-11716,12981,205,19.9,0,"a"],[1,-10414,10903,265,8.6,0,"a"],[2,-14499,9488,109,19.5,0,"a"]]}
+{"t":371.8,"s":[[0,-11792,12815,205,23.1,0,"a"],[1,-10494,10897,267,10.1,0,"a"],[2,-14331,9426,112,22.6,0,"a"]]}
+{"t":376.8,"s":[[0,-11868,12648,205,22.9,0,"a"],[1,-10574,10894,269,10.1,0,"a"],[2,-14167,9356,114,22.3,0,"a"]]}
+{"t":381.9,"s":[[0,-11944,12482,205,22.4,0,"a"],[1,-10654,10894,271,9.8,0,"a"],[2,-14009,9279,117,21.5,0,"a"]]}
+{"t":386.9,"s":[[0,-12020,12316,205,22.4,0,"a"],[1,-10733,10896,272,9.6,0,"a"],[2,-13857,9194,120,21.4,0,"a"]]}
+{"t":391.9,"s":[[0,-12096,12150,205,22.5,0,"a"],[1,-10811,10901,274,9.6,0,"a"],[2,-13707,9102,123,21.5,0,"a"]]}
+{"t":396.9,"s":[[0,-12171,11984,205,22.4,0,"a"],[1,-10887,10907,275,9.5,0,"a"],[2,-13564,9007,124,21.2,0,"a"]]}
+{"t":402.0,"s":[[0,-12248,11817,205,23.1,0,"a"],[1,-10966,10915,277,9.9,0,"a"],[2,-13419,8907,125,22.1,0,"a"]]}
+{"t":407.1,"s":[[0,-12325,11650,206,21.9,0,"a"],[1,-11043,10925,278,9.3,0,"a"],[2,-13274,8807,125,21.0,0,"a"]]}
+{"t":412.1,"s":[[0,-12408,11489,209,18.5,0,"a"],[1,-11119,10936,279,7.8,0,"a"],[2,-13133,8706,126,17.8,0,"a"]]}
+{"t":417.1,"s":[[0,-12503,11335,215,22.3,0,"a"],[1,-11193,10949,280,9.1,0,"a"],[2,-12995,8600,129,21.3,0,"a"]]}
+{"t":422.2,"s":[[0,-12614,11189,220,20.0,0,"a"],[1,-11263,10962,281,7.7,0,"a"],[2,-12862,8486,132,19.1,0,"a"]]}
+{"t":422.7,"ev":"ai","k":"target","msg":"TR Sellers (Luce) [usa] secondary guns (51 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of none [29 changes]"}
+{"t":422.7,"ev":"ai","k":"target","msg":"TR Sellers (Luce) [usa] main guns (102 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of none [30 changes]"}
+{"t":422.7,"ev":"ai","k":"target","msg":"TR Sellers (Luce) [usa] secondary guns (51 mm): target BC BC-2760 (Shengbo) [china] (bc, dmg 0,00) instead of none [31 changes]"}
+{"t":427.3,"ev":"sunk","id":1}
+{"t":427.3,"s":[[0,-12734,11055,223,21.6,0,"a"],[1,-11307,10970,281,3.9,0,"x"],[2,-12738,8368,135,20.6,0,"a"]]}
+{"t":432.3,"s":[[0,-12859,10926,224,21.8,0,"a"],[1,-11319,10972,281,0.9,0,"x"],[2,-12620,8243,138,20.7,0,"a"]]}
+{"t":437.4,"s":[[0,-12984,10796,223,21.9,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-12510,8114,141,20.7,0,"a"]]}
+{"t":442.4,"s":[[0,-13101,10663,220,21.7,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-12404,7983,141,20.5,0,"a"]]}
+{"t":447.4,"s":[[0,-13211,10524,217,24.3,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-12299,7853,140,23.0,0,"a"]]}
+{"t":452.4,"s":[[0,-13316,10382,217,24.7,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-12191,7725,139,23.4,0,"a"]]}
+{"t":457.5,"s":[[0,-13424,10241,218,21.7,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-12079,7601,137,20.4,0,"a"]]}
+{"t":462.5,"s":[[0,-13536,10103,219,21.0,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-11964,7481,135,19.7,0,"a"]]}
+{"t":467.6,"s":[[0,-13648,9964,219,21.8,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-11844,7366,133,20.3,0,"a"]]}
+{"t":472.6,"s":[[0,-13760,9825,219,20.1,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-11720,7256,131,18.4,0,"a"]]}
+{"t":477.7,"s":[[0,-13875,9682,219,19.7,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-11594,7148,130,17.9,0,"a"]]}
+{"t":477.9,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at TR Luce (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":477.9,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] - TR Luce (Luce) [usa] is out of the fight, the mod picks targets again"}
+{"t":482.7,"s":[[0,-13990,9543,221,22.1,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-11467,7044,129,20.0,0,"a"]],"tp":[[-11558,7107,0]]}
+{"t":487.8,"s":[[0,-14111,9409,224,23.6,0,"a"],[1,-11321,10973,281,0.0,0,"x"],[2,-11338,6943,127,21.4,0,"a"]],"tp":[[-11738,7028,0]]}
+{"t":492.8,"s":[[0,-14242,9288,230,22.1,0,"a"],[1,-11321,10973,282,0.0,0,"x"],[2,-11207,6848,125,20.0,0,"a"]],"tp":[[-11916,6949,0]]}
+{"t":493.6,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (178 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,05) instead of TR Quick (Luce) [usa] [32 changes]"}
+{"t":493.6,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] main guns (279 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,05) instead of TR Quick (Luce) [usa] [33 changes]"}
+{"t":493.6,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (76 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,05) instead of TR Quick (Luce) [usa] [34 changes]"}
+{"t":493.6,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (102 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,05) instead of TR Quick (Luce) [usa] [35 changes]"}
+{"t":493.6,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (76 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,05) instead of TR Quick (Luce) [usa] [36 changes]"}
+{"t":497.8,"s":[[0,-14388,9185,239,21.6,0,"a"],[1,-11321,10973,282,0.0,0,"x"],[2,-11072,6757,122,19.6,0,"a"]],"tp":[[-12095,6869,0]]}
+{"t":500.2,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at BC Columbia (Virgin Islands) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":502.8,"s":[[0,-14547,9106,248,21.8,0,"a"],[1,-11321,10973,282,0.0,0,"x"],[2,-10933,6676,119,19.8,0,"a"]],"tp":[[-12273,6790,0]]}
+{"t":507.9,"s":[[0,-14717,9052,256,23.6,0,"a"],[1,-11321,10973,282,0.0,0,"x"],[2,-10789,6601,116,21.4,0,"a"]],"tp":[[-12454,6709,0]]}
+{"t":512.9,"s":[[0,-14889,9017,261,21.2,0,"a"],[1,-11321,10973,282,0.0,0,"x"],[2,-10643,6535,113,19.3,0,"a"]],"tp":[[-12632,6630,0]]}
+{"t":517.9,"s":[[0,-15062,8995,264,21.6,0,"a"],[1,-11321,10973,283,0.0,0,"x"],[2,-10495,6478,110,19.6,0,"a"]],"tp":[[-12810,6551,0]]}
+{"t":523.0,"s":[[0,-15237,8978,265,21.0,0,"a"],[1,-11321,10973,283,0.0,0,"x"],[2,-10343,6429,106,19.0,0,"a"]],"tp":[[-12992,6471,0]]}
+{"t":528.1,"s":[[0,-15413,8960,263,23.2,0,"a"],[1,-11321,10973,284,0.0,0,"x"],[2,-10189,6390,103,20.9,0,"a"]],"tp":[[-13171,6391,0]]}
+{"t":528.7,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at TR Quick (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":530.1,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] - TR Quick (Luce) [usa] is out of the fight, the mod picks targets again"}
+{"t":533.2,"s":[[0,-15589,8934,259,22.1,0,"a"],[1,-11321,10973,284,0.0,0,"x"],[2,-10031,6360,99,19.9,0,"a"]],"tp":[[-13354,6310,0]]}
+{"t":538.3,"s":[[0,-15759,8893,254,20.5,0,"a"],[1,-11321,10973,284,0.0,0,"x"],[2,-9875,6340,95,18.5,0,"a"]],"tp":[[-13534,6230,0]]}
+{"t":543.3,"s":[[0,-15922,8838,249,20.3,0,"a"],[1,-11321,10973,285,0.0,0,"x"],[2,-9719,6332,91,18.3,0,"a"]],"tp":[[-13714,6150,0]]}
+{"t":548.4,"s":[[0,-16082,8775,248,21.0,0,"a"],[1,-11321,10973,286,0.0,0,"x"],[2,-9564,6334,88,18.9,0,"a"]],"tp":[[-13893,6070,0]]}
+{"t":553.4,"s":[[0,-16241,8709,248,20.3,0,"a"],[1,-11321,10973,286,0.0,0,"x"],[2,-9410,6346,84,18.2,0,"a"]],"tp":[[-14071,5991,0]]}
+{"t":558.4,"s":[[0,-16400,8648,250,21.0,0,"a"],[1,-11321,10973,287,0.0,0,"x"],[2,-9259,6366,81,18.8,0,"a"]],"tp":[[-14249,5912,0]]}
+{"t":563.5,"s":[[0,-16563,8597,255,20.7,0,"a"],[1,-11321,10973,288,0.0,0,"x"],[2,-9108,6396,77,18.6,0,"a"]],"tp":[[-14430,5832,0]]}
+{"t":568.5,"s":[[0,-16730,8563,262,20.6,0,"a"],[1,-11321,10973,288,0.0,0,"x"],[2,-8961,6435,74,18.4,0,"a"]],"tp":[[-14610,5752,0]]}
+{"t":573.5,"s":[[0,-16897,8554,271,20.5,0,"a"],[1,-11321,10973,289,0.0,0,"x"],[2,-8818,6482,70,18.4,0,"a"]],"tp":[[-14788,5673,0]]}
+{"t":578.5,"s":[[0,-17064,8571,280,20.6,0,"a"],[1,-11321,10973,290,0.0,0,"x"],[2,-8679,6537,67,18.5,0,"a"]],"tp":[[-14965,5594,0]]}
+{"t":583.5,"s":[[0,-17225,8611,288,20.3,0,"a"],[1,-11321,10973,291,0.0,0,"x"],[2,-8545,6602,62,18.2,0,"a"]],"tp":[[-15143,5515,0]]}
+{"t":588.6,"s":[[0,-17380,8673,296,20.3,0,"a"],[1,-11321,10973,292,0.0,0,"x"],[2,-8416,6677,58,18.1,0,"a"]],"tp":[[-15323,5435,0]]}
+{"t":593.6,"s":[[0,-17525,8754,303,19.8,0,"a"],[1,-11321,10973,293,0.0,0,"x"],[2,-8292,6759,55,17.7,0,"a"]],"tp":[[-15503,5355,0]]}
+{"t":598.6,"s":[[0,-17657,8851,309,19.9,0,"a"],[1,-11321,10973,295,0.0,0,"x"],[2,-8176,6849,51,17.8,0,"a"]],"tp":[[-15680,5276,0]]}
+{"t":603.6,"s":[[0,-17778,8962,316,19.5,0,"a"],[1,-11321,10973,296,0.0,0,"x"],[2,-8066,6946,47,17.4,0,"a"]],"tp":[[-15858,5197,0]]}
+{"t":608.7,"s":[[0,-17886,9085,322,19.7,0,"a"],[1,-11321,10973,297,0.0,0,"x"],[2,-7963,7049,44,17.6,0,"a"]],"tp":[[-16038,5117,0]]}
+{"t":613.9,"s":[[0,-17984,9220,326,19.9,0,"a"],[1,-11321,10973,299,0.0,0,"x"],[2,-7864,7160,40,17.7,0,"a"]],"tp":[[-16223,5035,0]]}
+{"t":618.9,"s":[[0,-18074,9355,327,19.7,0,"a"],[1,-11321,10973,301,0.0,0,"x"],[2,-7777,7274,36,17.5,0,"a"]],"tp":[[-16401,4956,0]]}
+{"t":623.9,"s":[[0,-18162,9491,326,18.1,0,"a"],[1,-11321,10973,303,0.0,0,"x"],[2,-7697,7392,32,15.9,0,"a"]],"tp":[[-16578,4877,0]]}
+{"t":628.9,"s":[[0,-18255,9624,323,19.6,0,"a"],[1,-11321,10973,305,0.0,0,"x"],[2,-7628,7516,28,17.1,0,"a"]],"tp":[[-16758,4797,0]]}
+{"t":633.9,"ev":"ai","k":"scatter","msg":"TR Quick (Luce) [usa] (tr) cannot outrun BC BC-2760 (Shengbo) [china] (12,5 vs own 0,4 speed units, 2922 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":633.9,"ev":"ai","k":"charge","msg":"TR Quick (Luce) [usa]: damaged beyond the charge limit - escapes on its own bearing (-40 deg off straight away) under smoke"}
+{"t":633.9,"ev":"ai","k":"scatter","msg":"TR Quick (Luce) [usa]: transport - runs, scattering"}
+{"t":633.9,"s":[[0,-18356,9750,320,19.5,0,"a"],[1,-11321,10973,307,0.0,0,"x"],[2,-7567,7643,23,17.0,0,"a"]],"tp":[[-16936,4718,0]]}
+{"t":639.0,"s":[[0,-18462,9875,319,19.9,0,"a"],[1,-11321,10973,309,0.0,0,"x"],[2,-7517,7775,19,17.2,0,"a"]],"tp":[[-17115,4639,0]]}
+{"t":639.2,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] main guns (279 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,09) instead of TR Hart (Luce) [usa] [37 changes]"}
+{"t":639.2,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (178 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,09) instead of TR Hart (Luce) [usa] [38 changes]"}
+{"t":639.2,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] main guns (279 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,09) instead of TR Hart (Luce) [usa] [39 changes]"}
+{"t":639.2,"ev":"ai","k":"target","msg":"BC BC-2760 (Shengbo) [china] secondary guns (51 mm): target BC Columbia (Virgin Islands) [usa] (bc, dmg 0,09) instead of TR Hart (Luce) [usa] [40 changes]"}
+{"t":644.0,"s":[[0,-18567,10000,321,19.9,0,"a"],[1,-11321,10973,312,0.0,0,"x"],[2,-7476,7908,15,16.9,0,"a"]],"tp":[[-17295,4559,0]]}
+{"t":649.1,"s":[[0,-18669,10129,322,23.4,0,"a"],[1,-11321,10973,315,0.0,0,"x"],[2,-7445,8044,11,19.7,0,"a"]],"tp":[[-17474,4479,0]]}
+{"t":654.1,"s":[[0,-18771,10258,322,20.1,0,"a"],[1,-11321,10973,318,0.0,0,"x"],[2,-7423,8181,8,16.9,0,"a"]],"tp":[[-17654,4399,0]]}
+{"t":654.4,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at TR Tulsa (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":655.2,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] - TR Tulsa (Luce) [usa] is out of the fight, the mod picks targets again"}
+{"t":655.4,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at TR Tulsa (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":655.8,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at TR Tulsa (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":656.9,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at TR Hatfield (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":657.1,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at TR Hatfield (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":657.2,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] - TR Hatfield (Luce) [usa] is out of the fight, the mod picks targets again"}
+{"t":659.2,"s":[[0,-18874,10389,323,20.1,0,"a"],[1,-11321,10973,321,0.0,0,"x"],[2,-7410,8319,4,16.7,0,"a"]],"tp":[[-17833,4319,0]]}
+{"t":664.2,"s":[[0,-18971,10520,324,19.6,0,"a"],[1,-11321,10973,325,0.0,0,"x"],[2,-7407,8454,359,16.2,0,"a"]],"tp":[[-18011,4240,0]]}
+{"t":666.5,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] all guns fire at TR Sellers (Luce) [usa] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":667.8,"ev":"ai","k":"target","msg":"player order: BC BC-2760 (Shengbo) [china] - TR Sellers (Luce) [usa] is out of the fight, the mod picks targets again"}
+{"t":669.2,"s":[[0,-19065,10654,326,19.5,0,"a"],[1,-11321,10973,329,0.0,0,"x"],[2,-7414,8588,355,16.1,0,"a"]]}
+{"t":674.3,"s":[[0,-19157,10790,327,20.3,0,"a"],[1,-11321,10973,333,0.0,0,"x"],[2,-7431,8723,351,16.7,0,"a"]]}
+{"t":679.3,"s":[[0,-19244,10926,328,20.4,0,"a"],[1,-11321,10973,338,0.0,0,"x"],[2,-7456,8853,348,16.7,0,"a"]]}
+{"t":684.4,"s":[[0,-19329,11064,329,19.8,0,"a"],[1,-11321,10973,343,0.0,0,"x"],[2,-7489,8981,344,16.0,0,"a"]]}
+{"t":689.4,"s":[[0,-19411,11203,330,20.0,0,"a"],[1,-11321,10973,348,0.0,0,"x"],[2,-7529,9105,341,16.2,0,"a"]]}
+{"t":694.4,"s":[[0,-19493,11342,330,20.6,0,"a"],[1,-11321,10973,348,0.0,0,"x"],[2,-7574,9227,339,16.5,0,"a"]]}
+{"t":699.4,"s":[[0,-19573,11484,330,20.9,0,"a"],[1,-11321,10973,348,0.0,0,"x"],[2,-7623,9345,337,16.4,0,"a"]]}
+{"t":704.4,"s":[[0,-19652,11624,331,18.9,0,"a"],[1,-11321,10973,348,0.0,0,"x"],[2,-7676,9460,335,14.8,0,"a"]]}
+{"t":706.1,"ev":"end"}
