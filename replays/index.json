@@ -6720,13 +6720,6 @@
         "ver":  "1.2.78-beta.1012"
     },
     {
-        "file":  "f7a1ea63_1895-08_20261218_213133_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1895 USA vs Spain - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "adf46113_1960-01_20261219_042557_battle.jsonl",
         "who":  "Anonymous tester adf461",
         "title":  "1960 USA vs Germany - 1 sunk",
@@ -6737,13 +6730,6 @@
         "file":  "55c63557_1896-06_20261219_041543_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1896 Austria vs Spain - 18 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e313b546_1931-03_20261218_212529_battle.jsonl",
-        "who":  "Anonymous tester e313b5",
-        "title":  "1931 Japan vs USA - 1 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     },
@@ -6780,13 +6766,6 @@
         "who":  "Anonymous tester e2cfac",
         "title":  "1890 China vs Japan - 5 sunk",
         "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "a3387041_1933-07_20261218_213332_battle.jsonl",
-        "who":  "Anonymous tester a33870",
-        "title":  "1933 Ottoman Empire vs France - 1 sunk",
-        "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
     },
     {
@@ -6851,13 +6830,6 @@
         "title":  "1891 Britain vs Germany - 3 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "eeb68db2_1908-01_20261218_213033_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1908 Britain vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1020 (Design check tool)"
     },
     {
         "file":  "e0389529_1894-09_20261218_225343_battle.jsonl",
