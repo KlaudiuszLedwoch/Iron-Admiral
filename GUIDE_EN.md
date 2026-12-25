@@ -575,9 +575,9 @@ A nation with coal and the oil-firing technology for ships can build plants that
 
 ## 26. Changes of 25 December 2026 (1.2.79 betas 9-14)
 
-**The tonnage of an invasion has two parts.** The window before a conquest names the tonnage for the landing. The map names that tonnage plus the tonnage needed because of enemy task forces near the target. The second part is counted again all the time, so it rises when an enemy fleet comes near and falls when it leaves. Warships of the enemy's allies do not count. Since beta.11 the map shows both parts, for example "Needed: 27,572 t for the landing + 624,226 t to match the enemy warships near the target". If the second part is large, draw the enemy fleet away or beat it first.
+**The tonnage of an invasion has two parts.** The window before a conquest names the tonnage for the landing. The map names that tonnage plus the tonnage needed because of enemy task forces near the target. The second part is counted again every turn, so it rises when an enemy fleet comes near and falls when it leaves. Warships of the enemy's allies do not count. Since beta.11 the map shows both parts, for example "Needed: 27,572 t for the landing + 624,226 t to match the enemy warships near the target". If the second part is large, draw the enemy fleet away or beat it first.
 
-**The end of a war.** Since beta.12 a notice names the victory points of both sides, the winner, whether the peace was agreed, and how long the peace treaty binds you. An invasion in progress ends together with the war. A peace offer that waits while a campaign is loading is shown once the map is ready.
+**The end of a war.** Since beta.12 a notice names the victory points of both sides, the winner, whether the peace was agreed, and how long the peace treaty binds you. A peace treaty calls off an invasion in progress. A peace offer that waits while a campaign is loading is shown once the map is ready.
 
 **Lost transports and the economy.** Since beta.9 lost transports lower the GDP of a great power by at most 10 % in one month. Several months of heavy losses still add up, so protect your convoys.
 
