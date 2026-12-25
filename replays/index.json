@@ -6552,13 +6552,6 @@
         "ver":  "1.2.78-beta.1003"
     },
     {
-        "file":  "102120f7_1913-05_20261218_125015_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1913 China vs Britain - 6 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "55c63557_1915-06_20261218_201312_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1915 Germany vs Spain - 34 sunk",
@@ -7101,13 +7094,6 @@
         "file":  "ffa8dba8_1923-04_20261218_133152_battle.jsonl",
         "who":  "Anonymous tester ffa8db",
         "title":  "1923 Germany vs Denmark - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "ffa8dba8_1922-08_20261218_124729_battle.jsonl",
-        "who":  "Anonymous tester ffa8db",
-        "title":  "1922 Germany vs Denmark - 1 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
     }
