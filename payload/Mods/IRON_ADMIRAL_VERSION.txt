@@ -1,4 +1,4 @@
-1.2.79-beta.7
-DIP_GG_Fixes 1.11.2315
-2026-12-25 03:12
-New hulls for all carriers and submarines, submarine battles in the campaign
+1.2.79-beta.8
+DIP_GG_Fixes 1.11.2316
+2026-12-25 06:08
+Battles of your own submarines in the campaign, new rules for escorts
