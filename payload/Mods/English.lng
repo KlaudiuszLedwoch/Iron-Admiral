@@ -882,3 +882,9 @@ $IA_SubOrder_Mothballed;Mothballed
 $IA_SubOrder_LowCrew;Low crew
 $IA_SubOrder_InService;In service
 $IA_Invasion_Parts;Needed: {0} t for the landing + {1} t to match the enemy warships near the target
+$IA_WarEnd_Title;The war is over
+$IA_WarEnd_None;none
+$IA_WarEnd_Text;The war between {0} and {1} is over. Victory points: {0} {2}, {1} {3}. Winner: {4}.
+$IA_WarEnd_Agreed;The peace was agreed.
+$IA_WarEnd_NoOffer;It ended without a peace offer.
+$IA_WarEnd_Treaty;The peace treaty binds both sides until {0}.

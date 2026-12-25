@@ -1,4 +1,4 @@
-1.2.79-beta.11
-DIP_GG_Fixes 1.11.2319
-2026-12-25 11:36
-Result window of submarine battles, tonnage of an invasion shown in two parts
+1.2.79-beta.12
+DIP_GG_Fixes 1.11.2320
+2026-12-25 12:02
+Notice at the end of a war, peace offers after loading are kept
