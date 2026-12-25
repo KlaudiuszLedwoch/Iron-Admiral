@@ -573,3 +573,18 @@ A nation with coal and the oil-firing technology for ships can build plants that
 
 **Ships in port can still burn oil.** A ship counts as at sea by its role: Sea Control, Protect and Invade count even while the ship is in port, and In Being does not. Set ships you keep in harbour to In Being to cut the need. The same rule applies to the AI.
 
+## 26. Changes of 25 December 2026 (1.2.79 betas 9-14)
+
+**The tonnage of an invasion has two parts.** The window before a conquest names the tonnage for the landing. The map names that tonnage plus the tonnage needed because of enemy task forces near the target. The second part is counted again all the time, so it rises when an enemy fleet comes near and falls when it leaves. Warships of the enemy's allies do not count. Since beta.11 the map shows both parts, for example "Needed: 27,572 t for the landing + 624,226 t to match the enemy warships near the target". If the second part is large, draw the enemy fleet away or beat it first.
+
+**The end of a war.** Since beta.12 a notice names the victory points of both sides, the winner, whether the peace was agreed, and how long the peace treaty binds you. An invasion in progress ends together with the war. A peace offer that waits while a campaign is loading is shown once the map is ready.
+
+**Lost transports and the economy.** Since beta.9 lost transports lower the GDP of a great power by at most 10 % in one month. Several months of heavy losses still add up, so protect your convoys.
+
+**Mines in battle.** Since beta.10 a mine damages and floods the ship in one place on her side, and she lists to that side. The switch is BattleMines in F10.
+
+**Building a carrier.** A carrier has no funnels of her own in the parts list. Open Main Towers and place the **Carrier Island**: the funnel is built into it, and no technology is needed for it. The carrier hulls with models of their own also need at least one gun. The first carrier hulls come with the carrier technologies, in a campaign from 1920 every great power has them.
+
+**Escorts and your orders.** When a division loses its leader while it turns away from torpedoes, the next ship takes over your last order. An order you give during the turn always goes first.
+
+**Designs of the computer.** A computer nation draws its new ships on hulls it can build itself. If its newest hull of a type is old, the new design uses that old hull. Before beta.14 it could get no design at all in such years.
