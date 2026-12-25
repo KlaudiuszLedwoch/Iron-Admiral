@@ -6790,13 +6790,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "48538a19_1916-03_20261218_170123_battle.jsonl",
-        "who":  "Anonymous tester 48538a",
-        "title":  "1916 Belgium vs Germany vs Denmark - 2 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "9f023193_1900-07_20261218_224258_battle.jsonl",
         "who":  "Anonymous tester 9f0231",
         "title":  "1900 China vs France - 2 sunk",
@@ -6809,13 +6802,6 @@
         "title":  "1914 Britain vs Germany - 2 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "fd0b6872_1914-11_20261218_165202_battle.jsonl",
-        "who":  "Bariett",
-        "title":  "1914 Netherlands vs China - 52 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
     },
     {
         "file":  "8cff4fec_1891-04_20261218_224030_battle.jsonl",
@@ -6975,13 +6961,6 @@
         "file":  "fae0617a_1904-01_20261218_203523_battle.jsonl",
         "who":  "Anonymous tester fae061",
         "title":  "1904 USA vs Netherlands - 7 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "44ac4b9e_1902-05_20261218_165943_battle.jsonl",
-        "who":  "Anonymous tester 44ac4b",
-        "title":  "1902 Ottoman Empire vs Germany - 9 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
     },
