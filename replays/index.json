@@ -7077,25 +7077,11 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "102120f7_1912-05_20261218_024755_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1912 Britain vs China - 6 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "55c63557_1909-12_20261218_110545_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1909 Germany vs Netherlands - 1 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "29df5be8_1932-08_20261218_020950_battle.jsonl",
-        "who":  "Anonymous tester 29df5b",
-        "title":  "1932 Denmark vs Italy - 4 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
     },
     {
         "file":  "d7d2d21c_1921-05_20261218_100929_battle.jsonl",
@@ -7284,27 +7270,6 @@
         "who":  "Anonymous tester ffa8db",
         "title":  "1920 China vs Germany - 2 sunk",
         "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "e0389529_1894-06_20261218_022450_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1894 Russia vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "e0389529_1894-06_20261218_021615_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1894 Ottoman Empire vs Russia - 2 sunk",
-        "date":  "2026-12-17",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "e0389529_1894-06_20261218_020601_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1894 Russia vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-17",
         "ver":  "1.2.78-beta.1021"
     }
 ]
