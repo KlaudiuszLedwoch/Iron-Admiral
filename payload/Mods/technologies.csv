@@ -256,7 +256,7 @@ gun_layout_23,gun_layout,,$technology_name_gun_layout_23,1925,1,156,"detonation(
 gun_layout_24,gun_layout,,$technology_name_gun_layout_12_extra,1930,1,156,main_center(8),,,$technology_desc_gun_layout_12_extra,Allows up to 7x large centreline guns (9 inch or higher).,Allows up to 7x large centreline guns (9 inch or higher).,
 gun_layout_end,gun_layout,,$technology_name_gun_layout_end,1940,1,440,"end, detonation(1), flash(1.5), flash_explosion(1), flash_spread(1), weight(gun;-0.5), weight(barbette;-1)",,,$technology_desc_gun_layout_end,,,
 # $techType_name_gun_mech,gun_mech,,,,,,,,,,,,
-gun_mech_1,gun_mech,,$technology_name_gun_mech_1,1890,,108,"start, turret_b_reload(2;-50), turret_b_rotation(2;-10), turret_b_accuracy(2;-10), turret_b_reload(3;-70), turret_b_rotation(3;-25), turret_b_accuracy(3;-20), turret_b_reload(4;-85), turret_b_rotation(4;-35), turret_b_accuracy(4;-30), sec_barrels(1;bb;bc;ca;cv;cl;dd;tb), tech_gun_length_limit(2.5), tech_gun_length_limit_small(2), tech_gun_length_limit_casemates(2)",,,$technology_desc_gun_mech_1,Improves Turret Rotation Speed +10%,,
+gun_mech_1,gun_mech,,$technology_name_gun_mech_1,1890,,108,"start, turret_b_reload(2;-50), turret_b_rotation(2;-10), turret_b_accuracy(2;-10), turret_b_reload(3;-70), turret_b_rotation(3;-25), turret_b_accuracy(3;-20), turret_b_reload(4;-85), turret_b_rotation(4;-35), turret_b_accuracy(4;-30), sec_barrels(1;bb;bc;ca;cv;cl;dd;tb;ssd), tech_gun_length_limit(2.5), tech_gun_length_limit_small(2), tech_gun_length_limit_casemates(2)",,,$technology_desc_gun_mech_1,Improves Turret Rotation Speed +10%,,
 gun_mech_2,gun_mech,,$technology_name_gun_mech_2,1890,,108,start,turret_traverse_0,,$technology_desc_gun_mech_2,,,
 gun_mech_3,gun_mech,,$technology_name_gun_mech_3,1891,1,108,gun_rotation(5),,,$technology_desc_gun_mech_3,Improves Turret Rotation Speed +10%,,
 gun_mech_4,gun_mech,,$technology_name_gun_mech_4,1893,1,108,gun_rotation(5),,,$technology_desc_gun_mech_4,Improves Turret Rotation Speed +10%,,
@@ -285,9 +285,9 @@ gun_mech_26,gun_mech,,$technology_name_gun_mech_26,1894,1,108,sec_barrels(2;bb;b
 gun_mech_27,gun_mech,,$technology_name_gun_mech_27,1914,1,108,sec_barrels(3;bb;bc;ca;cv),,,$technology_desc_gun_mech_27,"Enables secondary triple turrets for Battleships, Battlecruisers, Heavy Cruisers.",,
 gun_mech_28,gun_mech,,$technology_name_gun_mech_28,1925,1,108,sec_barrels(4;bb;bc;ca;cv),,,$technology_desc_gun_mech_28,"Enables secondary quadruple turrets for Battleships, Battlecruisers, Heavy Cruisers",,
 gun_mech_29,gun_mech,,$technology_name_gun_mech_29,1916,1,108,"main_barrels(2;cl), sec_barrels(2;cl)",,,$technology_desc_gun_mech_29,Enables double turrets for Light Cruisers.,,
-gun_mech_30,gun_mech,,$technology_name_gun_mech_30,1919,1,108,"main_barrels(2;dd), sec_barrels(2;dd)",,,$technology_desc_gun_mech_30,Enables double turrets for Destroyers.,,
+gun_mech_30,gun_mech,,$technology_name_gun_mech_30,1919,1,108,"main_barrels(2;dd;ssd), sec_barrels(2;dd;ssd)",,,$technology_desc_gun_mech_30,Enables double turrets for Destroyers.,,
 gun_mech_31,gun_mech,,$technology_name_gun_mech_31,1925,1,108,"main_barrels(3;cl), sec_barrels(3;cl)",,,$technology_desc_gun_mech_31,Enables triple turrets for Light Cruisers.,,
-gun_mech_32,gun_mech,,$technology_name_gun_mech_32,1927,1,108,"main_barrels(3;dd), sec_barrels(3;dd)",,,$technology_desc_gun_mech_32,"Enables secondary single turrets for Battleships, Battlecruisers, Heavy Cruisers.",,
+gun_mech_32,gun_mech,,$technology_name_gun_mech_32,1927,1,108,"main_barrels(3;dd;ssd), sec_barrels(3;dd;ssd)",,,$technology_desc_gun_mech_32,"Enables secondary single turrets for Battleships, Battlecruisers, Heavy Cruisers.",,
 gun_mech_33,gun_mech,,$technology_name_gun_mech_54,1935,1,108,"main_barrels(4;cl), sec_barrels(4;cl)",,,$technology_desc_gun_mech_54,Enables triple turrets for Light Cruisers.,,
 gun_mech_34,gun_mech,,$technology_name_gun_mech_33,1895,1,108,tech_gun_length_limit(5),,,$technology_desc_gun_mech_33,"Enables secondary single turrets for Battleships, Battlecruisers, Heavy Cruisers.",,
 gun_mech_35,gun_mech,,$technology_name_gun_mech_34,1899,1,108,tech_gun_length_limit(7.5),,,$technology_desc_gun_mech_33,"Enables secondary single turrets for Battleships, Battlecruisers, Heavy Cruisers.",,
@@ -313,7 +313,7 @@ gun_mech_54,gun_mech,,$technology_name_gun_mech_53,1917,1,108,tech_gun_length_li
 gun_mech_end,gun_mech,,$technology_name_gun_mech_end,1950,3,480,"end, reload(1), weight(gun;-0.5), cost(gun;-2.5), aim(1), gun_rotation(1)",,,$technology_desc_gun_mech_end,"Enables secondary single turrets for Battleships, Battlecruisers, Heavy Cruisers.",,
 # $techType_name_hull_destroyer,hull_destroyer,,,,,,,,,,,,
 hull_destroyer_1,hull_destroyer,,$technology_name_hull_destroyer_1,1892,,144,tonnage(tb;300),,,$technology_desc_hull_destroyer_1,Allows the construction of TB up to 300 tons displacement.,,
-hull_destroyer_2,hull_destroyer,,$technology_name_hull_destroyer_2,1894,,144,"tonnage(tb;500), unlock(tb_gunboat;ss_1_coastal)",,,$technology_desc_hull_destroyer_1,Allows the construction of TB up to 400 tons displacement.,,
+hull_destroyer_2,hull_destroyer,,$technology_name_hull_destroyer_2,1894,,144,"tonnage(tb;500), unlock(tb_gunboat)",,,$technology_desc_hull_destroyer_1,Allows the construction of TB up to 400 tons displacement.,,
 hull_destroyer_3,hull_destroyer,,$technology_name_hull_destroyer_3,1896,,144,tonnage(tb;700),,,$technology_desc_hull_destroyer_1,Allows the construction of TB up to 500 tons displacement.,,
 hull_destroyer_4,hull_destroyer,,$technology_name_hull_destroyer_4,1898,,144,"tonnage(tb;800), tonnage(dd;600), unlock(tb_highbow_large_1;tb_highbow_large_2;tb_highbow_large_3;dd_1_german;dd_1_austria)",,,$technology_desc_hull_destroyer_4,,,
 hull_destroyer_5,hull_destroyer,,$technology_name_hull_destroyer_5,1899,,144,"tonnage(dd;850), unlock(dd_1_japan;dd_1;dd_1_france;dd_1_russia;dd_1_german_large)",,,$technology_desc_hull_destroyer_5,"Allows the construction of ""Destroyer"" class ship (DD).",,
@@ -321,7 +321,7 @@ hull_destroyer_6,hull_destroyer,,$technology_name_hull_destroyer_6,1901,,144,ton
 hull_destroyer_7,hull_destroyer,,$technology_name_hull_destroyer_7,1902,,144,"tonnage(dd;950), unlock(dd_1_austria_large)",,,$technology_desc_hull_destroyer_6,Allows the construction of DD up to 800 tons displacement.,,
 hull_destroyer_8,hull_destroyer,,$technology_name_hull_destroyer_8,1903,,144,"tonnage(dd;1000), unlock(dd_2_german)",,,$technology_desc_hull_destroyer_6,Allows the construction of DD up to 800 tons displacement.,,
 hull_destroyer_9,hull_destroyer,,$technology_name_hull_destroyer_9,1905,,144,"tonnage(dd;1050), unlock(dd_2_japan)",,,$technology_desc_hull_destroyer_6,Allows the construction of DD up to 900 tons displacement.,,
-hull_destroyer_10,hull_destroyer,,$technology_name_hull_destroyer_10,1908,,144,"tonnage(dd;1100), unlock(dd_2;ss_2_ocean), obsolete(tb_highbow_large_3;tb_highbow_large_2;tb_highbow_large_1;tb_lowbow;tb_highbow;tb_standard;tb_gunboat)",,,$technology_desc_hull_destroyer_6,"Allows the construction of DD up to 1,100 tons displacement.",,
+hull_destroyer_10,hull_destroyer,,$technology_name_hull_destroyer_10,1908,,144,"tonnage(dd;1100), unlock(dd_2), obsolete(tb_highbow_large_3;tb_highbow_large_2;tb_highbow_large_1;tb_lowbow;tb_highbow;tb_standard;tb_gunboat)",,,$technology_desc_hull_destroyer_6,"Allows the construction of DD up to 1,100 tons displacement.",,
 hull_destroyer_11,hull_destroyer,,$technology_name_hull_destroyer_11,1910,,144,"tonnage(dd;1200), unlock(dd_2_russia) obsolete(dd_1_german;dd_1_austria)",,,$technology_desc_hull_destroyer_6,"Allows the construction of DD up to 1,200 tons displacement.",,
 hull_destroyer_12,hull_destroyer,,$technology_name_hull_destroyer_12,1911,,144,"tonnage(dd;1300), unlock(dd_2_france), obsolete(dd_1_japan;dd_1;dd_1_france;dd_1_russia;dd_1_german_large)",,,$technology_desc_hull_destroyer_6,"Allows the construction of DD up to 1,300 tons displacement.",,
 hull_destroyer_13,hull_destroyer,,$technology_name_hull_destroyer_13,1912,,144,"tonnage(dd;1400), unlock(dd_3_japan;dd_us_flush)",,,$technology_desc_hull_destroyer_6,"Allows the construction of DD up to 1,400 tons displacement.",,
@@ -332,13 +332,13 @@ hull_destroyer_17,hull_destroyer,,$technology_name_hull_destroyer_17,1916,,144,"
 hull_destroyer_18,hull_destroyer,,$technology_name_hull_destroyer_18,1918,,144,"tonnage(dd;1900), unlock(dd_5_nose_small_france), obsolete(dd_2;dd_2_russia;dd_2_france;dd_2_german)",,,$technology_desc_hull_destroyer_6,"Allows the construction of DD up to 1,900 tons displacement.",,
 hull_destroyer_19,hull_destroyer,,$technology_name_hull_destroyer_19,1920,,144,"tonnage(dd;2200), unlock(dd_5_stern_large_italian;dd_5_akizuki_nose_long;dd_5_akizuki_nose_cave_middle), obsolete(dd_4_japan;dd_3;dd_3_france;dd_3_russia;dd_3_japan;dd_3_german)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 2,000 tons displacement (DL Class).",,
 hull_destroyer_20,hull_destroyer,,$technology_name_hull_destroyer_20,1921,,144,"tonnage(dd;2400), unlock(dd_7_fletcher_style_small;tb_sloop;tb_sloop_jap;tb_sloop_france;tb_modern_german;tb_sloop_rus)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 2,500 tons displacement (DL Class).",,
-hull_destroyer_21,hull_destroyer,,$technology_name_hull_destroyer_21,1922,,144,"tonnage(dd;2600), unlock(tb_sloop_large;dd_7_daring_style_small;dd_5_nose_large_usa;dd_5_nose_large_britain;ss_4_cruiser), obsolete(dd_us_flush;dd_4;dd_4_russia;dd_4_france)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 2,500 tons displacement (DL Class).",,
+hull_destroyer_21,hull_destroyer,,$technology_name_hull_destroyer_21,1922,,144,"tonnage(dd;2600), unlock(tb_sloop_large;dd_7_daring_style_small;dd_5_nose_large_usa;dd_5_nose_large_britain), obsolete(dd_us_flush;dd_4;dd_4_russia;dd_4_france)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 2,500 tons displacement (DL Class).",,
 hull_destroyer_22,hull_destroyer,,$technology_name_hull_destroyer_22,1923,,144,"tonnage(dd;2800), unlock(dd_7_flushdeck_dd_small;dd_5_nose_large_generic;dd_5_stern_large_russia)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 2,500 tons displacement (DL Class).",,
 hull_destroyer_23,hull_destroyer,,$technology_name_hull_destroyer_23,1924,,144,"tonnage(dd;3000), unlock(dd_5_nose_large_france;dd_5_nose_large_german;dd_5_shimakaze)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 3,000 tons displacement (DL Class).",,
 hull_destroyer_24,hull_destroyer,,$technology_name_hull_destroyer_24,1925,,144,"tonnage(dd;3300), unlock(dd_7_fletcher_style_big)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 3,000 tons displacement (DL Class).",,
 hull_destroyer_25,hull_destroyer,,$technology_name_hull_destroyer_25,1926,,144,"tonnage(dd;3500), unlock(dd_6_nose_large_italian;dd_7_daring_style_big;dd_7_france_dd)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 3,500 tons displacement (DL Class)",,
 hull_destroyer_26,hull_destroyer,,$technology_name_hull_destroyer_26,1930,,144,"tonnage(dd;4000), unlock(dd_7_flushdeck_dd_large;dd_7_russia_dd)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 3,500 tons displacement (DL Class)",,
-hull_destroyer_27,hull_destroyer,,$technology_name_hull_destroyer_27,1935,,144,"tonnage(dd;4200), unlock(dd_8_russia_dd;dd_8_france_dd;dd_8_hybrid_cruiser_italy;dd_8_hybrid_cruiser_gen;dd_7_german_hybrid_dd;ss_3_fleet)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 3,500 tons displacement (DL Class)",,
+hull_destroyer_27,hull_destroyer,,$technology_name_hull_destroyer_27,1935,,144,"tonnage(dd;4200), unlock(dd_8_russia_dd;dd_8_france_dd;dd_8_hybrid_cruiser_italy;dd_8_hybrid_cruiser_gen;dd_7_german_hybrid_dd)",,,$technology_desc_hull_destroyer_6,"Allows the construction of Destroyer up to 3,500 tons displacement (DL Class)",,
 # $techType_name_hull_cruiser,hull_cruiser,,,,,,,,,,,,
 hull_cruiser_1,hull_cruiser,,$technology_name_hull_cruiser_1,1891,,92,"tonnage(cl;3500), unlock(cl_1_medium_germany;cl_1_medium_russia;cl_1_medium;cl_1_medium_strbow;cl_1_rambow_france;cl_2_rambow;cl_2_straightbow;cl_1_ersatz)",,,$technology_desc_hull_cruiser_1,"Allows the construction of CL class Cruiser up to 2,500 tons displacement",,
 hull_cruiser_2,hull_cruiser,,$technology_name_hull_cruiser_2,1893,,92,tonnage(cl;4000),,,$technology_desc_hull_cruiser_2,"Allows the construction of CL class Cruiser up to 3,000 tons displacement",,
@@ -397,11 +397,11 @@ hull_cruiser_52,hull_cruiser,,$technology_name_hull_cruiser_52,1935,,92,"unlock(
 hull_cruiser_52_2,hull_cruiser,,$technology_name_hull_cruiser_52_2,1938,,92,"unlock(bc_7_britain;bb_usa_north_carolina;bc_6_generic;bc_6_germany;bc_6_japan;bc_6_italy;bc_5_assault_russia;hull_bc_super_7_commonwealth;hull_bc_modern_6_korea), obsolete(bc_5_britain;bc_5_china;bc_4_japan;bc_5_aushun;bc_5_usn;bc_4_generic_small;bc_4_italy;bc_5_ireland_exp)",,,$technology_desc_hull_cruiser_46,,,
 # $techEffect_desc_torp_mark,torpedo_tubes,,,,,,,,,,,,
 torpedo_tubes_1,torpedo_tubes,,$technology_name_torpedo_tubes_1,1890,,292,"start, torpedo_tubes(0)",,,$technology_desc_torpedo_tubes_1,Submerged Torpedo Tubes can be fitted to capital ships.,,
-torpedo_tubes_2,torpedo_tubes,,$technology_name_torpedo_tubes_2,1890,,292,"start, torpedo_tubes(1;tb;dd)",,,$technology_desc_torpedo_tubes_2,"Single Deck Torpedo Tubes can be fitted to Torpedo Boats and Destroyers but not to larger ships as the launch strength is not enough to overcome the height of the hull, plus they are vulnerable to explode from enemy shells.",,
-torpedo_tubes_3,torpedo_tubes,,$technology_name_torpedo_tubes_3,1899,1,292,torpedo_tubes(2;tb;dd;cl),,,$technology_desc_torpedo_tubes_3,2x Deck Torpedo Tubes become available for Torpedo Boats and Destroyers.,,
-torpedo_tubes_4,torpedo_tubes,,$technology_name_torpedo_tubes_4,1912,1,292,torpedo_tubes(3;tb;dd;cl;ca;cv),,,$technology_desc_torpedo_tubes_4,"3x Deck Torpedo Tubes become available for Torpedo Boats, Destroyers and Light Cruisers.",,
-torpedo_tubes_5,torpedo_tubes,,$technology_name_torpedo_tubes_5,1918,1,292,torpedo_tubes(4;dd;cl;ca;cv;bb;bc),,,$technology_desc_torpedo_tubes_5,4x Deck Torpedo Tubes become available for Destroyers and Light Cruisers.,,
-torpedo_tubes_6,torpedo_tubes,,$technology_name_torpedo_tubes_6,1925,1,292,torpedo_tubes(5;dd;cl;ca;cv;bb;bc),,,$technology_desc_torpedo_tubes_6,5x Deck Torpedo Tubes become available for Light and Heavy Cruisers as well as Battleships and Battlecruisers.,,
+torpedo_tubes_2,torpedo_tubes,,$technology_name_torpedo_tubes_2,1890,,292,"start, torpedo_tubes(1;tb;dd;ssd)",,,$technology_desc_torpedo_tubes_2,"Single Deck Torpedo Tubes can be fitted to Torpedo Boats and Destroyers but not to larger ships as the launch strength is not enough to overcome the height of the hull, plus they are vulnerable to explode from enemy shells.",,
+torpedo_tubes_3,torpedo_tubes,,$technology_name_torpedo_tubes_3,1899,1,292,torpedo_tubes(2;tb;dd;cl;ssd),,,$technology_desc_torpedo_tubes_3,2x Deck Torpedo Tubes become available for Torpedo Boats and Destroyers.,,
+torpedo_tubes_4,torpedo_tubes,,$technology_name_torpedo_tubes_4,1912,1,292,torpedo_tubes(3;tb;dd;cl;ca;cv;ssd),,,$technology_desc_torpedo_tubes_4,"3x Deck Torpedo Tubes become available for Torpedo Boats, Destroyers and Light Cruisers.",,
+torpedo_tubes_5,torpedo_tubes,,$technology_name_torpedo_tubes_5,1918,1,292,torpedo_tubes(4;dd;cl;ca;cv;bb;bc;ssd),,,$technology_desc_torpedo_tubes_5,4x Deck Torpedo Tubes become available for Destroyers and Light Cruisers.,,
+torpedo_tubes_6,torpedo_tubes,,$technology_name_torpedo_tubes_6,1925,1,292,torpedo_tubes(5;dd;cl;ca;cv;bb;bc;ssd),,,$technology_desc_torpedo_tubes_6,5x Deck Torpedo Tubes become available for Light and Heavy Cruisers as well as Battleships and Battlecruisers.,,
 torpedo_tubes_7,torpedo_tubes,,$technology_name_torpedo_tubes_7,1890,,292,"start, torp_mark(1)",,,$technology_desc_torpedo_tubes_7,,,
 torpedo_tubes_8,torpedo_tubes,,$technology_name_torpedo_tubes_8,1900,1,292,torp_mark(2),,,$technology_desc_torpedo_tubes_8,,,
 torpedo_tubes_9,torpedo_tubes,,$technology_name_torpedo_tubes_9,1915,1,292,torp_mark(3),,,$technology_desc_torpedo_tubes_9,,,
@@ -778,15 +778,15 @@ gun_main_60,gun_xlarge,,$technology_name_gun_main_60,1950,,140,gun(20;5),,,$tech
 av_recon_1,naval_aviation,,$technology_name_av_recon_1,1912,1,180,"recon(5)",,,$technology_desc_av_recon_1,,,#85 naval aviation
 av_ship_1,naval_aviation,,$technology_name_av_ship_1,1914,1,200,"recon(1)",,,$technology_desc_av_ship_1,,,#85 naval aviation
 at_1,naval_aviation,,$technology_name_at_1,1914,1,200,"recon(1)",,,$technology_desc_at_1,,,#85 naval aviation
-av_carrier_1,naval_aviation,,$technology_name_av_carrier_1,1914,1,220,"recon(1), unlock(cv_1_langley_ca)",cv_hangar_open,,$technology_desc_av_carrier_1,,,#85 naval aviation
+av_carrier_1,naval_aviation,,$technology_name_av_carrier_1,1914,1,220,"recon(1), unlock(cv_1_langley_ca;cv_1_uss_langley;cv_1_hosho)",cv_hangar_open,,$technology_desc_av_carrier_1,,,#85 naval aviation
 av_recon_2,naval_aviation,,$technology_name_av_recon_2,1915,1,220,"recon(5)",,,$technology_desc_av_recon_2,,,#85 naval aviation
 aa_1,naval_aviation,,$technology_name_aa_1,1915,1,200,"recon(1)",,,$technology_desc_aa_1,,,#85 naval aviation
-av_carrier_2,naval_aviation,,$technology_name_av_carrier_2,1917,1,260,"recon(1), unlock(cv_2_yorktown_ca)",cv_avgas_1,,$technology_desc_av_carrier_2,,,#85 naval aviation
+av_carrier_2,naval_aviation,,$technology_name_av_carrier_2,1917,1,260,"recon(1), unlock(cv_2_yorktown_ca;cv_2_soryu)",cv_avgas_1,,$technology_desc_av_carrier_2,,,#85 naval aviation
 av_recon_3,naval_aviation,,$technology_name_av_recon_3,1918,1,260,"recon(5)",,,$technology_desc_av_recon_3,,,#85 naval aviation
 at_2,naval_aviation,,$technology_name_at_2,1918,1,240,"recon(1)",,,$technology_desc_at_2,,,#85 naval aviation
 aa_2,naval_aviation,,$technology_name_aa_2,1920,1,240,"recon(1)",,,$technology_desc_aa_2,,,#85 naval aviation
 av_ship_2,naval_aviation,,$technology_name_av_ship_2,1922,1,280,"recon(1)",,,$technology_desc_av_ship_2,,,#85 naval aviation
-av_cv_conversion,naval_aviation,,$technology_name_av_cv_conversion,1922,1,300,"recon(1)",cv_hangar_closed,,$technology_desc_av_cv_conversion,,,#104 CV design (Washington Treaty conversions: Lexington; Akagi; Courageous)
+av_cv_conversion,naval_aviation,,$technology_name_av_cv_conversion,1922,1,300,"recon(1), unlock(cv_2_lexington)",cv_hangar_closed,,$technology_desc_av_cv_conversion,,,#104 CV design (Washington Treaty conversions: Lexington; Akagi; Courageous)
 av_ship_3,naval_aviation,,$technology_name_av_ship_3,1925,1,300,"recon(1)",,,$technology_desc_av_ship_3,,,#85 naval aviation
 av_recon_4,naval_aviation,,$technology_name_av_recon_4,1930,1,340,"recon(5)",,,$technology_desc_av_recon_4,,,#85 naval aviation
 aa_3,naval_aviation,,$technology_name_aa_3,1930,1,320,"recon(1)",,,$technology_desc_aa_3,,,#85 naval aviation
@@ -797,8 +797,8 @@ av_tactics_1,naval_aviation,,$technology_name_av_tactics_1,1935,1,340,"recon(1)"
 av_strike_shore,naval_aviation,,$technology_name_av_strike_shore,1935,1,380,"recon(1)",,,$technology_desc_av_strike_shore,,,#85 naval aviation
 av_cv_foldwing,naval_aviation,,$technology_name_av_cv_foldwing,1936,1,340,"recon(1)",,,$technology_desc_av_cv_foldwing,,,#hangar air group (Swordfish 1936; TBD 1937; B5N 1938)
 at_4,naval_aviation,,$technology_name_at_4,1937,1,380,"recon(1)",,,$technology_desc_at_4,,,#85 naval aviation
-av_carrier_3,naval_aviation,,$technology_name_av_carrier_3,1937,1,360,"recon(1), unlock(cv_2_yorktown_ca)",,,$technology_desc_av_carrier_3,,,#85 naval aviation
-av_cv_armdeck,naval_aviation,,$technology_name_av_cv_armdeck,1937,1,400,"recon(1)",cv_hangar_armoured,,$technology_desc_av_cv_armdeck,,,#104 CV design (armoured flight deck and closed hangar; Illustrious 1937)
+av_carrier_3,naval_aviation,,$technology_name_av_carrier_3,1937,1,360,"recon(1), unlock(cv_2_yorktown_ca;cv_2_graf_zeppelin)",,,$technology_desc_av_carrier_3,,,#85 naval aviation
+av_cv_armdeck,naval_aviation,,$technology_name_av_cv_armdeck,1937,1,400,"recon(1), unlock(cv_2_illustrious)",cv_hangar_armoured,,$technology_desc_av_cv_armdeck,,,#104 CV design (armoured flight deck and closed hangar; Illustrious 1937)
 av_dive_1,naval_aviation,,$technology_name_av_dive_1,1938,1,400,"recon(1)",,,$technology_desc_av_dive_1,,,#85 naval aviation
 av_types_2,naval_aviation,,$technology_name_av_types_2,1940,1,420,"recon(1)",,,$technology_desc_av_types_2,,,#85 naval aviation
 aa_4,naval_aviation,,$technology_name_aa_4,1940,1,420,"recon(1)",,,$technology_desc_aa_4,,,#85 naval aviation
@@ -807,7 +807,7 @@ av_recon_5,naval_aviation,,$technology_name_av_recon_5,1941,1,480,"recon(5)",,,$
 at_5,naval_aviation,,$technology_name_at_5,1941,1,440,"recon(1)",,,$technology_desc_at_5,,,#85 naval aviation
 av_cv_stowing,naval_aviation,,$technology_name_av_cv_stowing,1941,1,420,"recon(1)",,,$technology_desc_av_cv_stowing,,,#hangar air group (Grumman Sto-Wing: Martlet II 1940; F4F-4 1941; +50% per ASME)
 aa_5,naval_aviation,,$technology_name_aa_5,1941,1,440,"recon(1)",,,$technology_desc_aa_5,,,#85 naval aviation
-av_carrier_4,naval_aviation,,$technology_name_av_carrier_4,1942,1,440,"recon(1), unlock(cv_3_essex_ca)",,,$technology_desc_av_carrier_4,,,#85 naval aviation
+av_carrier_4,naval_aviation,,$technology_name_av_carrier_4,1942,1,440,"recon(1), unlock(cv_3_essex_ca;cv_3_uss_essex;cv_3_shinano)",,,$technology_desc_av_carrier_4,,,#85 naval aviation
 av_cv_edgelift,naval_aviation,,$technology_name_av_cv_edgelift,1942,1,440,"recon(1)",,,$technology_desc_av_cv_edgelift,,,#104 CV design (deck-edge elevator; Wasp 1940 / Essex 1942)
 av_cv_cic,naval_aviation,,$technology_name_av_cv_cic,1942,1,460,"recon(1)",,,$technology_desc_av_cv_cic,,,#104 CV design (air search radar and Combat Information Center)
 av_types_3,naval_aviation,,$technology_name_av_types_3,1942,1,460,"recon(1)",,,$technology_desc_av_types_3,,,#85 naval aviation
@@ -817,19 +817,19 @@ aa_6,naval_aviation,,$technology_name_aa_6,1943,1,480,"recon(1)",,,$technology_d
 at_7,naval_aviation,,$technology_name_at_7,1944,1,520,"recon(1)",,,$technology_desc_at_7,,,#85 naval aviation
 ss_tech_petrol,ss_tech,,$technology_name_ss_tech_petrol,1900,1,300,"recon(1)",ss_prop_petrol,,$technology_desc_ss_tech_petrol,,,#SS design
 ss_tech_batt_1,ss_tech,,$technology_name_ss_tech_batt_1,1900,1,300,"recon(1)",ss_batt_1,,$technology_desc_ss_tech_batt_1,,,#SS design
-ss_tech_phull_1,ss_tech,,$technology_name_ss_tech_phull_1,1900,1,300,"recon(1)",ss_phull_1,,$technology_desc_ss_tech_phull_1,,,#SS design
+ss_tech_phull_1,ss_tech,,$technology_name_ss_tech_phull_1,1900,1,300,"recon(1), unlock(ss_1_ia_ub2)",ss_phull_1,,$technology_desc_ss_tech_phull_1,,,#SS design
 ss_tech_sens_1,ss_tech,,$technology_name_ss_tech_sens_1,1902,1,300,"recon(1)",ss_sens_1,,$technology_desc_ss_tech_sens_1,,,#SS design
 ss_tech_kerosene,ss_tech,,$technology_name_ss_tech_kerosene,1905,1,300,"recon(1)",ss_prop_kerosene,,$technology_desc_ss_tech_kerosene,,,#SS design
-ss_tech_diesel,ss_tech,,$technology_name_ss_tech_diesel,1908,1,300,"recon(1)",ss_prop_diesel,,$technology_desc_ss_tech_diesel,,,#SS design
+ss_tech_diesel,ss_tech,,$technology_name_ss_tech_diesel,1908,1,300,"recon(1), unlock(ss_2_ia_u63)",ss_prop_diesel,,$technology_desc_ss_tech_diesel,,,#SS design
 ss_tech_batt_2,ss_tech,,$technology_name_ss_tech_batt_2,1912,1,300,"recon(1)",ss_batt_2,,$technology_desc_ss_tech_batt_2,,,#SS design
 ss_tech_phull_2,ss_tech,,$technology_name_ss_tech_phull_2,1912,1,300,"recon(1)",ss_phull_2,,$technology_desc_ss_tech_phull_2,,,#SS design
 ss_tech_sens_2,ss_tech,,$technology_name_ss_tech_sens_2,1915,1,300,"recon(1)",ss_sens_2,,$technology_desc_ss_tech_sens_2,,,#SS design
-ss_tech_diesel_sc,ss_tech,,$technology_name_ss_tech_diesel_sc,1925,1,300,"recon(1)",ss_prop_diesel_sc,,$technology_desc_ss_tech_diesel_sc,,,#SS design
-ss_tech_phull_3,ss_tech,,$technology_name_ss_tech_phull_3,1925,1,300,"recon(1)",ss_phull_3,,$technology_desc_ss_tech_phull_3,,,#SS design
+ss_tech_diesel_sc,ss_tech,,$technology_name_ss_tech_diesel_sc,1925,1,300,"recon(1), unlock(ss_3_ia_fleet)",ss_prop_diesel_sc,,$technology_desc_ss_tech_diesel_sc,,,#SS design
+ss_tech_phull_3,ss_tech,,$technology_name_ss_tech_phull_3,1925,1,300,"recon(1), unlock(ss_4_ia_surcouf)",ss_phull_3,,$technology_desc_ss_tech_phull_3,,,#SS design
 ss_tech_batt_3,ss_tech,,$technology_name_ss_tech_batt_3,1928,1,300,"recon(1)",ss_batt_3,,$technology_desc_ss_tech_batt_3,,,#SS design
-ss_tech_phull_4,ss_tech,,$technology_name_ss_tech_phull_4,1935,1,300,"recon(1)",ss_phull_4,,$technology_desc_ss_tech_phull_4,,,#SS design
+ss_tech_phull_4,ss_tech,,$technology_name_ss_tech_phull_4,1935,1,300,"recon(1), unlock(ss_2_ia_vii)",ss_phull_4,,$technology_desc_ss_tech_phull_4,,,#SS design
 ss_tech_sens_3,ss_tech,,$technology_name_ss_tech_sens_3,1935,1,300,"recon(1)",ss_sens_3,,$technology_desc_ss_tech_sens_3,,,#SS design
-ss_tech_batt_4,ss_tech,,$technology_name_ss_tech_batt_4,1943,1,300,"recon(1)",ss_batt_4,,$technology_desc_ss_tech_batt_4,,,#SS design
+ss_tech_batt_4,ss_tech,,$technology_name_ss_tech_batt_4,1943,1,300,"recon(1), unlock(ss_3_ia_xxi)",ss_batt_4,,$technology_desc_ss_tech_batt_4,,,#SS design
 ss_tech_phull_5,ss_tech,,$technology_name_ss_tech_phull_5,1943,1,300,"recon(1)",ss_phull_5,,$technology_desc_ss_tech_phull_5,,,#SS design
 ss_tech_sens_4,ss_tech,,$technology_name_ss_tech_sens_4,1943,1,300,"recon(1)",ss_sens_4,,$technology_desc_ss_tech_sens_4,,,#SS design
 ss_tech_snorkel,ss_tech,,$technology_name_ss_tech_snorkel,1943,1,300,"recon(1)",ss_snorkel_1,,$technology_desc_ss_tech_snorkel,,,#SS design

@@ -1,4 +1,4 @@
-1.2.79-beta.6
-DIP_GG_Fixes 1.11.2314
-2026-12-24 19:54
-Submarines in campaigns (experimental, off at first), own values for 8 carriers
+1.2.79-beta.7
+DIP_GG_Fixes 1.11.2315
+2026-12-25 03:12
+New hulls for all carriers and submarines, submarine battles in the campaign
