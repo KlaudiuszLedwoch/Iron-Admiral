@@ -6524,13 +6524,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "102120f7_1913-11_20261218_135050_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1913 Britain vs China - 6 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "0e114b1d_1913-02_20261218_194813_battle.jsonl",
         "who":  "Anonymous tester 0e114b",
         "title":  "1913 Germany vs Netherlands - 4 sunk",
@@ -6825,13 +6818,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "537afd9f_1918-03_20261218_133804_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1918 Germany vs Portugal - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "9f023193_1900-04_20261218_204649_battle.jsonl",
         "who":  "Anonymous tester 9f0231",
         "title":  "1900 China vs France - 1 sunk",
@@ -6888,13 +6874,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "7ca66714_1909-06_20261218_135003_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs Italy - 2 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "55c63557_1913-03_20261218_154335_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1913 Britain vs Germany - 1 sunk",
@@ -6907,20 +6886,6 @@
         "title":  "1908 Netherlands vs Denmark - 11 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1020 (Design check tool)"
-    },
-    {
-        "file":  "7ca66714_1909-06_20261218_134203_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs Italy - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "7ca66714_1909-05_20261218_133637_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs France - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
     },
     {
         "file":  "eeb68db2_1908-01_20261218_202400_battle.jsonl",
@@ -7012,13 +6977,6 @@
         "title":  "1904 USA vs Netherlands - 6 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "55c63557_1912-07_20261218_134558_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1912 Britain vs Germany - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1021"
     },
     {
         "file":  "fae0617a_1904-01_20261218_203523_battle.jsonl",
