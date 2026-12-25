@@ -888,3 +888,4 @@ $IA_WarEnd_Text;The war between {0} and {1} is over. Victory points: {0} {2}, {1
 $IA_WarEnd_Agreed;The peace was agreed.
 $IA_WarEnd_NoOffer;It ended without a peace offer.
 $IA_WarEnd_Treaty;The peace treaty binds both sides until {0}.
+$IA_CarrierIsland_Need;Carrier Island is needed (in Main Towers, the funnel is built into it)

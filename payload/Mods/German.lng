@@ -710,3 +710,4 @@ $IA_WarEnd_Text;Der Krieg zwischen {0} und {1} ist vorbei. Siegpunkte: {0} {2}, 
 $IA_WarEnd_Agreed;Der Frieden wurde vereinbart.
 $IA_WarEnd_NoOffer;Er endete ohne Friedensangebot.
 $IA_WarEnd_Treaty;Der Friedensvertrag bindet beide Seiten bis {0}.
+$IA_CarrierIsland_Need;Trägerinsel wird benötigt (bei den Haupttürmen, der Schornstein ist eingebaut)
