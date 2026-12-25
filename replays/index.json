@@ -6755,13 +6755,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "7ca66714_1909-11_20261218_174322_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1909 Germany vs France - 1 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "e0389529_1900-09_20261219_022805_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1900 Ottoman Empire vs Portugal - 34 sunk",
@@ -6940,13 +6933,6 @@
         "file":  "fae0617a_1904-01_20261218_203523_battle.jsonl",
         "who":  "Anonymous tester fae061",
         "title":  "1904 USA vs Netherlands - 7 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "ffa8dba8_1925-02_20261218_173827_battle.jsonl",
-        "who":  "Anonymous tester ffa8db",
-        "title":  "1925 Austria vs Germany - 16 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
     }
