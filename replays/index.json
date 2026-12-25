@@ -6741,13 +6741,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "f7a1ea63_1895-08_20261218_213934_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1895 USA vs Spain - 11 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1012"
-    },
-    {
         "file":  "adf46113_1960-01_20261219_042557_battle.jsonl",
         "who":  "Anonymous tester adf461",
         "title":  "1960 USA vs Germany - 1 sunk",
@@ -6835,27 +6828,6 @@
         "file":  "8cff4fec_1891-03_20261218_221945_battle.jsonl",
         "who":  "Anonymous tester 8cff4f",
         "title":  "1891 Britain vs Germany - 2 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "eeb68db2_1908-01_20261218_214611_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1908 Britain vs Ottoman Empire - 8 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1020 (Design check tool)"
-    },
-    {
-        "file":  "8cff4fec_1891-01_20261218_215205_battle.jsonl",
-        "who":  "Anonymous tester 8cff4f",
-        "title":  "1891 Britain vs Germany - 5 sunk",
-        "date":  "2026-12-18",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "8cff4fec_1891-01_20261218_213855_battle.jsonl",
-        "who":  "Anonymous tester 8cff4f",
-        "title":  "1891 Britain vs Germany - 3 sunk",
         "date":  "2026-12-18",
         "ver":  "1.2.78-beta.1022"
     },
