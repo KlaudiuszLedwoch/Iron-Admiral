@@ -6174,20 +6174,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "e3af4faf_1924-08_20261219_221535_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1924 Japan vs Britain - 8 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e3af4faf_1924-07_20261219_214922_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1924 Japan vs Britain - 21 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "e313b546_1931-12_20261219_234712_battle.jsonl",
         "who":  "Anonymous tester e313b5",
         "title":  "1931 Russia vs USA - 2 sunk",
@@ -6198,20 +6184,6 @@
         "file":  "e313b546_1931-11_20261219_233926_battle.jsonl",
         "who":  "Anonymous tester e313b5",
         "title":  "1931 Russia vs USA - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "709a5d71_1905-02_20261219_202837_battle.jsonl",
-        "who":  "Anonymous tester 709a5d",
-        "title":  "1905 China vs France - 27 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1002"
-    },
-    {
-        "file":  "7a3d6cbf_1905-08_20261219_202327_battle.jsonl",
-        "who":  "Anonymous tester 7a3d6c",
-        "title":  "1905 Britain vs Japan - 1 sunk",
         "date":  "2026-12-20",
         "ver":  "1.2.78-beta.1022"
     },
@@ -6237,13 +6209,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "e3af4faf_1924-04_20261219_211517_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1924 Japan vs Britain - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "e313b546_1931-08_20261219_231822_battle.jsonl",
         "who":  "Anonymous tester e313b5",
         "title":  "1931 Russia vs USA - 1 sunk",
@@ -6265,13 +6230,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "e3af4faf_1924-02_20261219_205728_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1924 Japan vs Britain - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "e313b546_1931-04_20261219_225144_battle.jsonl",
         "who":  "Anonymous tester e313b5",
         "title":  "1931 Russia vs USA - 3 sunk",
@@ -6279,107 +6237,9 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "e3af4faf_1924-01_20261219_205001_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1924 Japan vs Britain - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "e313b546_1931-04_20261219_223744_battle.jsonl",
         "who":  "Anonymous tester e313b5",
         "title":  "1931 Japan vs USA - 10 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e3af4faf_1923-12_20261219_204619_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1923 Japan vs Britain - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e3af4faf_1923-12_20261219_202423_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1923 Japan vs Britain - 26 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "f7a1ea63_1899-08_20261219_212755_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1899 USA vs Spain - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1019"
-    },
-    {
-        "file":  "e313b546_1931-04_20261219_220434_battle.jsonl",
-        "who":  "Anonymous tester e313b5",
-        "title":  "1931 Japan vs USA - 12 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "f7a1ea63_1899-04_20261219_210829_battle.jsonl",
-        "who":  "Anonymous tester f7a1ea",
-        "title":  "1899 USA vs Spain - 3 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1019"
-    },
-    {
-        "file":  "e3af4faf_1923-10_20261219_200946_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1923 Britain vs Japan - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e3af4faf_1923-10_20261219_200507_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1923 Japan vs China - 2 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e3af4faf_1923-10_20261219_200323_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1923 Britain vs Japan - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e313b546_1931-04_20261219_220106_battle.jsonl",
-        "who":  "Anonymous tester e313b5",
-        "title":  "1931 Japan vs USA - 3 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e3af4faf_1923-10_20261219_195406_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1923 Japan vs China - 2 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e3af4faf_1923-09_20261219_190351_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1923 Japan vs Russia - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e3af4faf_1923-09_20261219_184604_battle.jsonl",
-        "who":  "Anonymous tester e3af4f",
-        "title":  "1923 Japan vs Russia - 48 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2fd97fe9_1925-04_20261219_191424_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1925 France vs USA - 2 sunk",
         "date":  "2026-12-20",
         "ver":  "1.2.78-beta.1022"
     },
@@ -6405,34 +6265,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "6c80bc81_1904-06_20261219_184319_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1904 Austria vs France - 2 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "6c80bc81_1904-06_20261219_183559_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1904 Austria vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "582d894c_1892-05_20261219_181040_battle.jsonl",
-        "who":  "Anonymous tester 582d89",
-        "title":  "1892 USA vs France - 6 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "6c80bc81_1904-06_20261219_180638_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1904 Austria vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "2f75ffdc_1933-09_20261220_000934_battle.jsonl",
         "who":  "Anonymous tester 2f75ff",
         "title":  "1933 Russia vs Germany - 1 sunk",
@@ -6447,66 +6279,10 @@
         "ver":  "1.2.78-beta.1021"
     },
     {
-        "file":  "6c80bc81_1904-06_20261219_172232_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1904 Austria vs China - 27 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "48538a19_1916-07_20261219_233907_battle.jsonl",
         "who":  "Anonymous tester 48538a",
         "title":  "1916 Germany vs Austria - 25 sunk",
         "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "5689f325_1890-10_20261219_175354_battle.jsonl",
-        "who":  "Anonymous tester 5689f3",
-        "title":  "1890 China vs Japan - 2 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "43659720_1916-08_20261219_173326_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1916 USA vs Britain - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "5689f325_1890-09_20261219_174828_battle.jsonl",
-        "who":  "Anonymous tester 5689f3",
-        "title":  "1890 China vs Japan - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "5689f325_1890-09_20261219_163510_battle.jsonl",
-        "who":  "Anonymous tester 5689f3",
-        "title":  "1890 China vs Japan - 7 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "a6001aac_1902-05_20261219_170351_battle.jsonl",
-        "who":  "Anonymous tester a6001a",
-        "title":  "1902 Germany vs Austria - 12 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2fd97fe9_1924-11_20261219_160133_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1924 USA vs France - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "a6001aac_1902-04_20261219_161244_battle.jsonl",
-        "who":  "Anonymous tester a6001a",
-        "title":  "1902 Germany vs Austria - 31 sunk",
-        "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     },
     {
@@ -6517,86 +6293,9 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "969801a7_1922-03_20261219_162402_battle.jsonl",
-        "who":  "Anonymous tester 969801",
-        "title":  "1922 Russia vs Italy - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "1a7cc34d_1906-06_20261219_193101_battle.jsonl",
-        "who":  "Anonymous tester 1a7cc3",
-        "title":  "1906 Japan vs Netherlands - 54 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2f75ffdc_1933-04_20261219_211748_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1933 France vs Germany - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1933-03_20261219_211343_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1933 Russia vs Germany - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1933-01_20261219_205554_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1933 Britain vs Germany - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "752d8c1b_1896-01_20261219_220255_battle.jsonl",
-        "who":  "Anonymous tester 752d8c",
-        "title":  "1896 France vs USA - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "a6001aac_1902-02_20261219_155207_battle.jsonl",
-        "who":  "Anonymous tester a6001a",
-        "title":  "1902 Germany vs Austria - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "752d8c1b_1896-01_20261219_215128_battle.jsonl",
-        "who":  "Anonymous tester 752d8c",
-        "title":  "1896 France vs USA - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1932-12_20261219_204148_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1932 France vs Germany - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "752d8c1b_1896-01_20261219_214021_battle.jsonl",
-        "who":  "Anonymous tester 752d8c",
-        "title":  "1896 France vs USA - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "55c63557_1906-11_20261219_233223_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1906 Spain vs Austria - 9 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "6c80bc81_1904-05_20261219_135544_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1904 Austria vs France - 5 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     },
@@ -6606,13 +6305,6 @@
         "title":  "1900 Russia vs Japan - 1 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "752d8c1b_1895-12_20261219_194257_battle.jsonl",
-        "who":  "Anonymous tester 752d8c",
-        "title":  "1895 USA vs Portugal - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
     },
     {
         "file":  "9f023193_1906-02_20261220_030016_battle.jsonl",
@@ -6629,100 +6321,9 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "2f75ffdc_1941-02_20261219_192630_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1941 Britain vs Ottoman Empire - 13 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1941-02_20261219_191919_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1941 Britain vs USA - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1941-02_20261219_190636_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1941 Britain vs USA - 6 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1940-11_20261219_185140_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1940 Britain vs Italy - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "7fde1307_1895-04_20261219_194150_battle.jsonl",
-        "who":  "Anonymous tester 7fde13",
-        "title":  "1895 Japan vs Russia - 23 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "7fde1307_1895-04_20261219_190729_battle.jsonl",
-        "who":  "Anonymous tester 7fde13",
-        "title":  "1895 Japan vs Russia - 29 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "1a7cc34d_1906-06_20261219_183433_battle.jsonl",
-        "who":  "Anonymous tester 1a7cc3",
-        "title":  "1906 Japan vs Netherlands - 16 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "7f800f80_1932-10_20261219_210351_battle.jsonl",
-        "who":  "Anonymous tester 7f800f",
-        "title":  "1932 Russia vs Britain - 12 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "8f40754a_1892-02_20261219_225241_battle.jsonl",
         "who":  "Anonymous tester 8f4075",
         "title":  "1892 Russia vs Japan - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "f19767fd_1899-01_20261219_172715_battle.jsonl",
-        "who":  "Anonymous tester f19767",
-        "title":  "1899 USA vs China - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "55c63557_1905-11_20261219_204602_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1905 Austria vs Spain - 17 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "7f800f80_1932-09_20261219_203542_battle.jsonl",
-        "who":  "Anonymous tester 7f800f",
-        "title":  "1932 Russia vs Britain - 27 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "7fde1307_1894-06_20261219_184859_battle.jsonl",
-        "who":  "Anonymous tester 7fde13",
-        "title":  "1894 Japan vs Russia - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "55c63557_1905-10_20261219_202932_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1905 Austria vs Spain - 8 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     },
@@ -6734,436 +6335,9 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "55c63557_1905-08_20261219_200413_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1905 Austria vs Spain - 13 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "b37536ad_1949-05_20261219_181326_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1949 Germany vs Romania vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "b37536ad_1949-05_20261219_170734_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1949 Germany vs Ottoman Empire - 21 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "1a7cc34d_1906-05_20261219_173058_battle.jsonl",
-        "who":  "Anonymous tester 1a7cc3",
-        "title":  "1906 Japan vs Netherlands - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "b37536ad_1949-04_20261219_165254_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1949 Germany vs Romania vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "55c63557_1905-05_20261219_184624_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1905 Austria vs Spain - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2f75ffdc_1912-04_20261219_152940_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1912 Britain vs USA - 19 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "b37536ad_1949-04_20261219_161555_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1949 Romania vs Germany vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "9f023193_1905-09_20261219_222913_battle.jsonl",
         "who":  "Anonymous tester 9f0231",
         "title":  "1905 China vs Japan - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "4aa1d9bb_1895-01_20261219_152714_battle.jsonl",
-        "who":  "Anonymous tester 4aa1d9",
-        "title":  "1895 Britain vs Japan - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
-    },
-    {
-        "file":  "7ca66714_1895-07_20261219_162824_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1895 USA vs Spain - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2f75ffdc_1912-03_20261219_152559_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1912 Britain vs Denmark - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "4aa1d9bb_1895-01_20261219_151918_battle.jsonl",
-        "who":  "Anonymous tester 4aa1d9",
-        "title":  "1895 Britain vs Japan - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
-    },
-    {
-        "file":  "7ca66714_1895-06_20261219_162312_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1895 USA vs Spain - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "7ca66714_1895-05_20261219_161315_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1895 USA vs Spain - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2f75ffdc_1912-01_20261219_151519_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1912 Britain vs Ottoman Empire - 6 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1912-01_20261219_151246_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1912 Britain vs Spain - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "7ca66714_1895-05_20261219_160728_battle.jsonl",
-        "who":  "Gronus",
-        "title":  "1895 USA vs Spain - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2f75ffdc_1911-11_20261219_150707_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1911 Britain vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1911-10_20261219_145912_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1911 Britain vs Ottoman Empire - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "55c63557_1904-02_20261219_174837_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1904 Austria vs Italy - 29 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2f75ffdc_1911-09_20261219_145331_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1911 Britain vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1911-08_20261219_144954_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1911 Britain vs USA - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "9f023193_1905-02_20261219_214112_battle.jsonl",
-        "who":  "Anonymous tester 9f0231",
-        "title":  "1905 China vs Japan - 6 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2f75ffdc_1911-06_20261219_144415_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1911 Britain vs Austria - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1911-06_20261219_144256_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1911 Britain vs USA - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1911-06_20261219_144131_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1911 Britain vs USA - 5 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1911-04_20261219_143702_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1911 Britain vs USA - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "55c63557_1903-09_20261219_165523_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1903 Italy vs Austria - 6 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "f19767fd_1899-01_20261219_150500_battle.jsonl",
-        "who":  "Anonymous tester f19767",
-        "title":  "1899 USA vs Austria - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "0223e177_1940-01_20261219_141614_battle.jsonl",
-        "who":  "Anonymous tester 0223e1",
-        "title":  "1940 Japan vs USA - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "eeb68db2_1912-01_20261219_212813_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1912 Netherlands vs USA - 11 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "c6434fd5_1892-07_20261219_133452_battle.jsonl",
-        "who":  "Anonymous tester c6434f",
-        "title":  "1892 USA vs Spain - 35 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "eeb68db2_1902-01_20261219_204722_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1902 Germany vs Britain - 16 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "7f800f80_1932-09_20261219_154420_battle.jsonl",
-        "who":  "Anonymous tester 7f800f",
-        "title":  "1932 Britain vs Russia - 9 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "eeb68db2_1902-01_20261219_201807_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1902 Germany vs Britain - 15 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "55c63557_1902-10_20261219_150121_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1902 Austria vs USA - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "eeb68db2_1903-01_20261219_194407_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1903 France vs Spain - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "55c63557_1902-08_20261219_145007_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1902 Austria vs Japan - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "55c63557_1902-05_20261219_135100_battle.jsonl",
-        "who":  "Anonymous tester 55c635",
-        "title":  "1902 USA vs Austria - 30 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "eeb68db2_1890-01_20261219_184122_battle.jsonl",
-        "who":  "Anonymous tester eeb68d",
-        "title":  "1890 Italy vs Japan - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "9f023193_1904-12_20261219_170814_battle.jsonl",
-        "who":  "Anonymous tester 9f0231",
-        "title":  "1904 China vs Japan - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "9f023193_1904-11_20261219_164126_battle.jsonl",
-        "who":  "Anonymous tester 9f0231",
-        "title":  "1904 China vs Japan - 53 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "8f40754a_1891-12_20261219_144314_battle.jsonl",
-        "who":  "Anonymous tester 8f4075",
-        "title":  "1891 Russia vs Japan - 7 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1902-10_20261219_200818_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1902 Austria vs Ottoman Empire - 33 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "9f023193_1904-07_20261219_160147_battle.jsonl",
-        "who":  "Anonymous tester 9f0231",
-        "title":  "1904 China vs Britain - 27 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1902-09_20261219_200255_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1902 Ottoman Empire vs Austria - 5 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1902-08_20261219_195152_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1902 Ottoman Empire vs Austria - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1902-07_20261219_191130_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1902 Ottoman Empire vs Austria - 4 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1902-06_20261219_190418_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1902 Ottoman Empire vs Austria - 5 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1902-05_20261219_185514_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1902 Ottoman Empire vs Austria - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1902-04_20261219_182614_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1902 Ottoman Empire vs Austria - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "9f023193_1904-07_20261219_143119_battle.jsonl",
-        "who":  "Anonymous tester 9f0231",
-        "title":  "1904 China vs Britain - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "9f023193_1904-06_20261219_141441_battle.jsonl",
-        "who":  "Anonymous tester 9f0231",
-        "title":  "1904 China vs Britain - 19 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1902-04_20261219_181514_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1902 Ottoman Empire vs Austria - 5 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1902-03_20261219_172254_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1902 Ottoman Empire vs Austria - 10 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1902-01_20261219_170136_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1902 Ottoman Empire vs Austria - 5 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1901-12_20261219_165104_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1901 Austria vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1901-12_20261219_164517_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1901 Ottoman Empire vs Austria - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1901-11_20261219_163744_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1901 Ottoman Empire vs Austria - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1901-11_20261219_163137_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1901 Austria vs Ottoman Empire - 5 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "e0389529_1901-11_20261219_162636_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1901 Ottoman Empire vs Austria - 1 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     }
