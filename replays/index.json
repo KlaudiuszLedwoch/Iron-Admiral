@@ -6510,13 +6510,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "2fd97fe9_1923-06_20261219_111701_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1923 Germany vs USA - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "55c63557_1905-08_20261219_200413_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1905 Austria vs Spain - 13 sunk",
@@ -6912,13 +6905,6 @@
         "file":  "e0389529_1902-10_20261219_200818_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1902 Austria vs Ottoman Empire - 33 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "d7d2d21c_1923-01_20261219_112044_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1923 USA vs France - 1 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     },
