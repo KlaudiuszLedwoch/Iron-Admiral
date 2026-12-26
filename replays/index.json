@@ -6209,13 +6209,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "e313b546_1931-12_20261219_234712_battle.jsonl",
-        "who":  "Anonymous tester e313b5",
-        "title":  "1931 Russia vs USA - 2 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "74eca2bd_1904-05_20261220_011606_battle.jsonl",
         "who":  "Anonymous tester 74eca2",
         "title":  "1904 Britain vs Denmark - 2 sunk",
@@ -6240,13 +6233,6 @@
         "file":  "2f75ffdc_1933-09_20261220_000934_battle.jsonl",
         "who":  "Anonymous tester 2f75ff",
         "title":  "1933 Russia vs Germany - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
-        "file":  "2f75ffdc_1933-09_20261219_235414_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1933 Germany vs Finland - 10 sunk",
         "date":  "2026-12-20",
         "ver":  "1.2.78-beta.1021"
     },
