@@ -1,5 +1,12 @@
 [
     {
+        "file":  "5b32118e_1949-11_20261226_212531_battle.jsonl",
+        "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
+        "title":  "1949 Germany vs France - 2 sunk",
+        "date":  "2026-12-26",
+        "ver":  "1.2.79-beta.16 (Campaign messages in full, fleets change relations, submarine range, repairs ...)"
+    },
+    {
         "file":  "2c76859a_1902-08_20261226_201254_battle.jsonl",
         "who":  "Anonymous tester 2c7685",
         "title":  "1902 USA vs Spain - 3 sunk",
