@@ -6468,13 +6468,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "88df318b_1898-05_20261219_100014_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1898 USA vs Britain - 20 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "8f40754a_1892-02_20261219_223849_battle.jsonl",
         "who":  "Anonymous tester 8f4075",
         "title":  "1892 Russia vs Japan - 2 sunk",
@@ -6524,23 +6517,9 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "2fd97fe9_1923-04_20261219_101710_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1923 USA vs Germany - 24 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "b37536ad_1949-04_20261219_165254_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1949 Germany vs Romania vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2fd97fe9_1923-03_20261219_093830_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1923 USA vs Russia - 6 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     },
@@ -6580,13 +6559,6 @@
         "ver":  "1.2.78-beta.1021 (Naval treaty totals and clear messages)"
     },
     {
-        "file":  "43659720_1916-07_20261219_102428_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1916 USA vs Russia - 13 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "7ca66714_1895-07_20261219_162824_battle.jsonl",
         "who":  "Gronus",
         "title":  "1895 USA vs Spain - 1 sunk",
@@ -6611,13 +6583,6 @@
         "file":  "7ca66714_1895-06_20261219_162312_battle.jsonl",
         "who":  "Gronus",
         "title":  "1895 USA vs Spain - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "43659720_1916-07_20261219_094549_battle.jsonl",
-        "who":  "Anonymous tester 436597",
-        "title":  "1916 Russia vs USA - 46 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     },
@@ -6923,13 +6888,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "537afd9f_1919-05_20261219_094341_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1919 Germany vs USA - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "e0389529_1902-10_20261219_200818_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1902 Austria vs Ottoman Empire - 33 sunk",
@@ -6954,13 +6912,6 @@
         "file":  "d7d2d21c_1922-11_20261219_111444_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1922 USA vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "0e114b1d_1914-07_20261219_095951_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1914 Germany vs Britain - 3 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     },
@@ -6993,13 +6944,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "d7d2d21c_1922-02_20261219_101855_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1922 USA vs Ottoman Empire - 10 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "55c63557_1901-02_20261219_105510_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1901 Austria vs Spain - 12 sunk",
@@ -7014,23 +6958,9 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "d7d2d21c_1922-01_20261219_101257_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1922 USA vs Ottoman Empire - 1 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "e0389529_1902-06_20261219_190418_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1902 Ottoman Empire vs Austria - 5 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "d7d2d21c_1921-12_20261219_095850_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1921 USA vs Ottoman Empire - 1 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     },
