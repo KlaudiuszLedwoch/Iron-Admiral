@@ -123,6 +123,10 @@ Broke AI powers stop ordering battleships and build cruisers, destroyers and tor
 
 ## 6. Diplomacy, expansion and minor nations
 
+**Fleets and relations.** Warships in the same waters as those of another nation change relations between the two every month. Mostly they get worse, sometimes better, and allies count too. The game reports it for each sea. It is the same for you and for the computer (switch FleetTension, F10, 646).
+
+**Messages.** Click a message on the campaign map to read all messages the game still keeps, in full and newest first (switch NewsReader, F10, 645).
+
 **Coalitions.** Being the strongest navy has a price. Nations that hate you sit at the brink of war, but none of them alone dares to attack a much stronger fleet. Once together they are clearly stronger than you at sea, one of them strikes and the others follow over the next turns. The same happens to an AI empire that grows too strong. In the author's 1914 test every great power except France stood at the brink with Germany; one at a time each had at most half the German fleet, together about 1.5 times – and the coalition was declared ready.
 
 **What to do:** watch how many powers are hostile and how strong they are together, not just the strongest rival. Keeping one or two of them friendly, or busy elsewhere, breaks the coalition.

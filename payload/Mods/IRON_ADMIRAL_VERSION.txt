@@ -1,4 +1,4 @@
-1.2.79-beta.15
-DIP_GG_Fixes 1.11.2323
-2026-12-26 10:39
-Repairs: destroyers with hydrophones, task forces bound for a lost port
+1.2.79-beta.16
+DIP_GG_Fixes 1.11.2324
+2026-12-26 11:33
+Campaign messages in full, fleets change relations, submarine range, repairs ...
