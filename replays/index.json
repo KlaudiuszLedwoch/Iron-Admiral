@@ -6776,13 +6776,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "2f75ffdc_1913-12_20261219_124150_battle.jsonl",
-        "who":  "Anonymous tester 2f75ff",
-        "title":  "1913 Portugal vs USA - 23 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1021"
-    },
-    {
         "file":  "eeb68db2_1902-01_20261219_201807_battle.jsonl",
         "who":  "Anonymous tester eeb68d",
         "title":  "1902 Germany vs Britain - 15 sunk",
@@ -6802,13 +6795,6 @@
         "title":  "1903 France vs Spain - 1 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "0223e177_1926-05_20261219_124642_battle.jsonl",
-        "who":  "Anonymous tester 0223e1",
-        "title":  "1926 France vs Germany - 17 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
     },
     {
         "file":  "55c63557_1902-08_20261219_145007_battle.jsonl",
@@ -6968,13 +6954,6 @@
         "file":  "e0389529_1901-11_20261219_163137_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1901 Austria vs Ottoman Empire - 5 sunk",
-        "date":  "2026-12-19",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "ffa8dba8_1919-11_20261219_123358_battle.jsonl",
-        "who":  "Anonymous tester ffa8db",
-        "title":  "1919 Germany vs Sweden - 30 sunk",
         "date":  "2026-12-19",
         "ver":  "1.2.78-beta.1022"
     },
