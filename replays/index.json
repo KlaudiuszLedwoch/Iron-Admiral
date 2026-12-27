@@ -6328,13 +6328,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "2fd97fe9_1925-05_20261220_063712_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1925 USA vs France - 19 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "7ca66714_1900-07_20261220_124825_battle.jsonl",
         "who":  "Gronus",
         "title":  "1900 USA vs Portugal - 1 sunk",
@@ -6534,13 +6527,6 @@
         "file":  "7ca66714_1896-05_20261220_072433_battle.jsonl",
         "who":  "Gronus",
         "title":  "1896 USA vs Spain - 3 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "f19767fd_1899-02_20261220_065016_battle.jsonl",
-        "who":  "Anonymous tester f19767",
-        "title":  "1899 USA vs Austria - 1 sunk",
         "date":  "2026-12-20",
         "ver":  "1.2.78-beta.1022"
     }
