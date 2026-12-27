@@ -1,0 +1,226 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"DD Navia (Lista) [spain]","type":"dd","nation":"spain","player":true,"tons":2446},{"id":1,"name":"CA San Salvador (Isla de Cuba (Apr. 1901)) [spain]","type":"ca","nation":"spain","player":true,"tons":14006},{"id":2,"name":"CA Göta Lejon (1900) [scandinavia]","type":"ca","nation":"scandinavia","player":false,"tons":9450},{"id":3,"name":"CL Ulven (Rauma) [scandinavia]","type":"cl","nation":"scandinavia","player":false,"tons":3374}]}
+{"t":0.0,"s":[[0,-11289,819,122,0.0,0,"a"],[1,-8567,2821,122,0.0,0,"a"],[2,10654,3120,248,0.0,0,"a"],[3,9981,4424,248,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for scandinavia: enemy combat tonnage 16452 t vs own 12824 t, 1 torpedo craft vs 1 targets (needed 4 per target by day) - short of the full strength: delaying attack with at least one craft per t"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CA Göta Lejon (1900) [scandinavia]: no visible capital target"}
+{"t":5.0,"s":[[0,-9996,-20,122,16.7,0,"a"],[1,-9866,1782,122,10.0,0,"a"],[2,11221,4506,249,13.9,0,"a"],[3,9976,3637,249,9.9,0,"a"]]}
+{"t":10.0,"s":[[0,-9878,-94,122,16.9,0,"a"],[1,-9792,1736,122,10.8,0,"a"],[2,11113,4465,249,13.9,0,"a"],[3,9898,3608,250,10.1,0,"a"]]}
+{"t":15.0,"s":[[0,-9755,-170,122,17.7,0,"a"],[1,-9711,1686,122,11.7,0,"a"],[2,11004,4425,250,14.2,0,"a"],[3,9816,3578,250,10.7,0,"a"]]}
+{"t":20.0,"s":[[0,-9629,-248,122,18.1,0,"a"],[1,-9629,1634,122,11.8,0,"a"],[2,10895,4385,250,14.1,0,"a"],[3,9732,3548,251,10.9,0,"a"]]}
+{"t":23.6,"ev":"ai","k":"target","msg":"[SideCheck] CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] enemies (178 mm): the game's own target CL Ulven (Rauma) [scandinavia] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":25.0,"s":[[0,-9500,-328,122,18.7,0,"a"],[1,-9546,1583,122,12.0,0,"a"],[2,10785,4346,250,14.2,0,"a"],[3,9646,3519,251,11.1,0,"a"]]}
+{"t":28.1,"ev":"ai","k":"massattack","msg":"CL Ulven (Rauma) [scandinavia] (cl): massed torpedo attack - charges CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] from 19187 m (torpedoes 670 m, by day - the target is closing on the flotillas); alone it would not "}
+{"t":28.1,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia]: speed check at the charge - SpeedMax(fff) 9.5, (ttt) 19.8, (tff) 19.8, (ftf) 9.5, (fft) 9.5, moving 18.3; target 13.1"}
+{"t":28.1,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia] (cl) charges CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] (ca) at 19187 m, torpedo range 670 m, massed attack"}
+{"t":28.1,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: sector port bow of CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] (division 1 on this target)"}
+{"t":30.0,"s":[[0,-9369,-410,122,22.3,0,"a"],[1,-9461,1531,122,14.2,0,"a"],[2,10675,4307,251,16.8,0,"a"],[3,9560,3489,251,13.2,0,"a"]]}
+{"t":32.1,"ev":"ai","k":"smoke","msg":"CL Ulven (Rauma) [scandinavia]: 1 ship(s) lay a smoke screen"}
+{"t":32.1,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: torpedo run-in to the nearest launch point (0.5 km from CA San Salvador (Isla de Cuba (Apr. 1901)) [spain]), own speed 14.3 vs target 19.8, 784 s to the launch point"}
+{"t":35.1,"s":[[0,-9235,-493,122,19.5,0,"a"],[1,-9376,1478,122,12.4,0,"a"],[2,10564,4268,251,14.6,0,"a"],[3,9472,3459,251,11.5,0,"a"]]}
+{"t":40.1,"s":[[0,-9102,-575,122,19.5,0,"a"],[1,-9292,1426,122,12.4,0,"a"],[2,10453,4233,253,14.4,0,"a"],[3,9386,3430,252,11.3,0,"a"]]}
+{"t":40.1,"ev":"ai","k":"target","msg":"CA Göta Lejon (1900) [scandinavia]: no visible capital target"}
+{"t":40.1,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: no visible capital target"}
+{"t":45.1,"s":[[0,-8967,-658,122,17.7,0,"a"],[1,-9207,1373,122,11.2,0,"a"],[2,10341,4202,256,13.0,0,"a"],[3,9299,3403,253,10.2,0,"a"]]}
+{"t":50.0,"ev":"ai","k":"target","msg":"[SideCheck] DD Navia (Lista) [spain] enemies (127 mm): the game's own target CL Ulven (Rauma) [scandinavia] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":50.2,"s":[[0,-8832,-742,122,18.5,0,"a"],[1,-9121,1320,122,11.7,0,"a"],[2,10228,4174,256,13.5,0,"a"],[3,9211,3377,254,10.6,0,"a"]]}
+{"t":55.3,"s":[[0,-8695,-827,122,17.4,0,"a"],[1,-9035,1266,122,11.0,0,"a"],[2,10114,4147,256,12.6,0,"a"],[3,9122,3351,254,10.0,0,"a"]]}
+{"t":60.3,"s":[[0,-8559,-912,122,20.8,0,"a"],[1,-8950,1213,122,13.0,0,"a"],[2,10002,4118,255,15.0,0,"a"],[3,9034,3326,254,11.9,0,"a"]]}
+{"t":65.3,"s":[[0,-8419,-998,122,21.3,0,"a"],[1,-8863,1159,122,13.2,0,"a"],[2,9889,4088,255,15.0,0,"a"],[3,8945,3301,254,12.0,0,"a"]]}
+{"t":70.4,"s":[[0,-8277,-1087,122,21.1,0,"a"],[1,-8776,1105,122,12.8,0,"a"],[2,9777,4057,254,14.5,0,"a"],[3,8855,3274,253,11.6,0,"a"]]}
+{"t":75.4,"s":[[0,-8128,-1179,122,23.9,0,"a"],[1,-8686,1050,122,14.3,0,"a"],[2,9664,4024,253,16.0,0,"a"],[3,8765,3246,252,12.8,0,"a"]]}
+{"t":76.4,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia]: speed check at the charge - SpeedMax(fff) 9.5, (ttt) 19.8, (tff) 19.8, (ftf) 9.5, (fft) 9.5, moving 18.7; target 13.1"}
+{"t":76.4,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia] (cl) charges CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] (ca) at 17557 m, torpedo range 670 m, massed attack"}
+{"t":80.5,"s":[[0,-7977,-1273,122,21.3,0,"a"],[1,-8596,994,122,12.6,0,"a"],[2,9552,3988,252,14.0,0,"a"],[3,8676,3217,252,11.2,0,"a"]]}
+{"t":85.5,"s":[[0,-7823,-1368,122,21.6,0,"a"],[1,-8505,937,122,12.7,0,"a"],[2,9441,3949,249,13.8,0,"a"],[3,8587,3186,251,11.1,0,"a"]]}
+{"t":90.5,"s":[[0,-7669,-1464,122,22.2,0,"a"],[1,-8414,881,122,13.0,0,"a"],[2,9335,3907,247,13.9,0,"a"],[3,8500,3156,250,11.2,0,"a"]]}
+{"t":92.5,"ev":"ai","k":"target","msg":"CA Göta Lejon (1900) [scandinavia]: no visible capital target"}
+{"t":92.5,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: no visible capital target"}
+{"t":95.8,"s":[[0,-7506,-1565,122,6.5,0,"a"],[1,-8318,822,122,3.8,0,"a"],[2,9227,3859,246,4.0,0,"a"],[3,8409,3122,249,3.3,0,"a"]]}
+{"t":96.5,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia]: speed check at the charge - SpeedMax(fff) 9.5, (ttt) 19.8, (tff) 19.8, (ftf) 9.5, (fft) 9.5, moving 18.3; target 13.1"}
+{"t":96.5,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia] (cl) charges CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] (ca) at 16864 m, torpedo range 670 m, massed attack"}
+{"t":96.5,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: torpedo run-in to the nearest launch point (0.5 km from CA San Salvador (Isla de Cuba (Apr. 1901)) [spain]), own speed 15.4 vs target 21.3, 679 s to the launch point"}
+{"t":99.1,"ev":"ai","k":"target","msg":"CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] main guns (178 mm): target CA Göta Lejon (1900) [scandinavia] (ca, dmg 0.00) instead of CL Ulven (Rauma) [scandinavia] [1 changes]"}
+{"t":100.9,"s":[[0,-7349,-1662,122,26.1,0,"a"],[1,-8227,765,122,15.3,0,"a"],[2,9124,3812,245,16.0,0,"a"],[3,8322,3089,249,13.1,0,"a"]]}
+{"t":105.9,"s":[[0,-7192,-1760,122,21.7,0,"a"],[1,-8135,708,122,12.6,0,"a"],[2,9022,3762,243,13.2,0,"a"],[3,8236,3057,250,10.8,0,"a"]]}
+{"t":110.9,"s":[[0,-7032,-1859,122,23.6,0,"a"],[1,-8042,651,122,13.6,0,"a"],[2,8922,3710,242,14.1,0,"a"],[3,8149,3027,251,11.4,0,"a"]]}
+{"t":112.7,"ev":"ai","k":"target","msg":"CA Göta Lejon (1900) [scandinavia]: no visible capital target"}
+{"t":112.7,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: no visible capital target"}
+{"t":114.2,"ev":"ai","k":"target","msg":"DD Navia (Lista) [spain] main guns (127 mm): target CA Göta Lejon (1900) [scandinavia] (ca, dmg 0.00) instead of CL Ulven (Rauma) [scandinavia] [2 changes]"}
+{"t":115.9,"s":[[0,-6868,-1960,122,24.6,0,"a"],[1,-7949,593,122,14.0,0,"a"],[2,8825,3655,239,14.1,0,"a"],[3,8062,2996,251,11.7,0,"a"]]}
+{"t":120.9,"s":[[0,-6700,-2065,122,23.7,0,"a"],[1,-7854,534,122,13.4,0,"a"],[2,8731,3597,237,13.0,0,"a"],[3,7977,2965,248,10.6,0,"a"]]}
+{"t":126.0,"s":[[0,-6526,-2172,122,25.2,0,"a"],[1,-7756,473,122,14.1,0,"a"],[2,8640,3535,235,13.4,0,"a"],[3,7895,2930,245,10.8,0,"a"]]}
+{"t":131.0,"s":[[0,-6352,-2280,122,26.1,0,"a"],[1,-7660,414,122,14.4,0,"a"],[2,8553,3470,233,13.7,0,"a"],[3,7818,2892,243,10.9,0,"a"]]}
+{"t":136.1,"s":[[0,-6174,-2387,119,23.7,0,"a"],[1,-7562,353,122,13.1,0,"a"],[2,8467,3404,232,12.4,0,"a"],[3,7741,2852,242,9.9,0,"a"]]}
+{"t":141.4,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia]: speed check at the charge - SpeedMax(fff) 9.5, (ttt) 19.8, (tff) 19.8, (ftf) 9.5, (fft) 9.5, moving 17.2; target 13.1"}
+{"t":141.4,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia] (cl) charges CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] (ca) at 15337 m, torpedo range 670 m, massed attack"}
+{"t":141.4,"s":[[0,-5976,-2481,110,13.2,0,"a"],[1,-7459,289,122,7.3,0,"a"],[2,8376,3333,232,6.9,0,"a"],[3,7660,2808,241,5.5,0,"a"]]}
+{"t":146.4,"s":[[0,-5775,-2533,99,25.8,0,"a"],[1,-7362,229,122,14.3,0,"a"],[2,8291,3265,231,13.5,0,"a"],[3,7586,2765,239,10.7,0,"a"]]}
+{"t":151.5,"s":[[0,-5568,-2543,88,24.6,0,"a"],[1,-7263,167,122,13.7,0,"a"],[2,8206,3195,230,13.0,0,"a"],[3,7511,2721,240,10.3,0,"a"]]}
+{"t":156.5,"s":[[0,-5362,-2518,80,23.7,0,"a"],[1,-7165,107,122,13.2,0,"a"],[2,8123,3125,229,12.4,0,"a"],[3,7436,2677,239,9.9,0,"a"]]}
+{"t":157.5,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: no visible capital target"}
+{"t":161.5,"s":[[0,-5157,-2476,78,27.1,0,"a"],[1,-7067,46,122,15.0,0,"a"],[2,8043,3052,226,13.9,0,"a"],[3,7363,2631,237,11.1,0,"a"]]}
+{"t":166.6,"s":[[0,-4945,-2435,81,25.5,0,"a"],[1,-6966,-17,122,14.0,0,"a"],[2,7966,2974,224,12.9,0,"a"],[3,7288,2582,237,10.6,0,"a"]]}
+{"t":168.7,"ev":"ai","k":"target","msg":"[SideCheck] DD Navia (Lista) [spain] enemies (76 mm): the game's own target CL Ulven (Rauma) [scandinavia] is on her port - OPPOSITE (so far 0 match, 3 opposite)"}
+{"t":171.6,"s":[[0,-4730,-2407,83,26.6,0,"a"],[1,-6866,-79,122,14.4,0,"a"],[2,7891,2895,222,13.2,0,"a"],[3,7212,2533,237,11.0,0,"a"]]}
+{"t":176.6,"s":[[0,-4511,-2379,83,28.1,0,"a"],[1,-6765,-142,122,15.1,0,"a"],[2,7821,2814,219,13.6,0,"a"],[3,7136,2483,236,11.6,0,"a"]]}
+{"t":181.7,"s":[[0,-4289,-2350,82,30.3,0,"a"],[1,-6663,-205,122,16.2,0,"a"],[2,7756,2730,216,14.3,0,"a"],[3,7062,2431,234,12.1,0,"a"]]}
+{"t":182.0,"ev":"ai","k":"target","msg":"[SideCheck] CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] enemies (127 mm): the game's own target CL Ulven (Rauma) [scandinavia] is on her port - OPPOSITE (so far 0 match, 4 opposite)"}
+{"t":186.7,"s":[[0,-4061,-2319,82,27.8,0,"a"],[1,-6559,-269,122,14.8,0,"a"],[2,7696,2641,212,12.9,0,"a"],[3,6991,2376,231,10.8,0,"a"]]}
+{"t":191.2,"ev":"ai","k":"target","msg":"DD Navia (Lista) [spain]: torpedoes held - CL Ulven (Rauma) [scandinavia] is a small target at 11737 m, not closing (launch from 2500 m)"}
+{"t":191.7,"s":[[0,-3832,-2289,82,28.6,0,"a"],[1,-6455,-334,122,15.1,0,"a"],[2,7645,2550,206,12.8,0,"a"],[3,6924,2320,229,10.5,0,"a"]]}
+{"t":196.8,"s":[[0,-3604,-2259,82,29.3,0,"a"],[1,-6351,-398,122,15.5,0,"a"],[2,7605,2456,201,12.9,0,"a"],[3,6861,2265,228,10.7,0,"a"]]}
+{"t":197.9,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia]: speed check at the charge - SpeedMax(fff) 9.5, (ttt) 19.8, (tff) 19.8, (ftf) 9.5, (fft) 9.5, moving 16.8; target 13.1"}
+{"t":197.9,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia] (cl) charges CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] (ca) at 13445 m, torpedo range 670 m, massed attack"}
+{"t":201.8,"s":[[0,-3373,-2229,82,27.0,0,"a"],[1,-6247,-463,122,14.3,0,"a"],[2,7572,2359,196,11.8,0,"a"],[3,6798,2207,227,9.9,0,"a"]]}
+{"t":201.9,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: torpedo run-in to the nearest launch point (0.5 km from CA San Salvador (Isla de Cuba (Apr. 1901)) [spain]), own speed 17.6 vs target 24.3, 544 s to the launch point"}
+{"t":202.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Göta Lejon (1900) [scandinavia] enemies (229 mm): the game's own target DD Navia (Lista) [spain] is on her starboard - matches (so far 1 match, 4 opposite)"}
+{"t":206.8,"s":[[0,-3144,-2199,82,27.6,0,"a"],[1,-6143,-527,122,14.6,0,"a"],[2,7548,2262,192,11.9,0,"a"],[3,6736,2150,227,10.1,0,"a"]]}
+{"t":211.9,"s":[[0,-2912,-2168,82,29.9,0,"a"],[1,-6038,-593,122,15.8,0,"a"],[2,7531,2164,187,12.6,0,"a"],[3,6674,2090,226,11.0,0,"a"]]}
+{"t":216.9,"s":[[0,-2681,-2138,82,30.3,0,"a"],[1,-5934,-657,122,15.9,0,"a"],[2,7524,2069,182,12.4,0,"a"],[3,6612,2030,226,11.2,0,"a"]]}
+{"t":222.0,"s":[[0,-2443,-2106,82,28.9,0,"a"],[1,-5827,-723,122,15.1,0,"a"],[2,7526,1972,175,11.6,0,"a"],[3,6547,1969,228,10.7,0,"a"]]}
+{"t":227.1,"s":[[0,-2204,-2075,82,30.1,0,"a"],[1,-5720,-789,122,15.6,0,"a"],[2,7540,1878,169,11.7,0,"a"],[3,6481,1910,229,10.9,0,"a"]]}
+{"t":227.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Göta Lejon (1900) [scandinavia] enemies (229 mm): the game's own target DD Navia (Lista) [spain] is on her starboard - matches (so far 2 match, 4 opposite)"}
+{"t":228.2,"ev":"ai","k":"target","msg":"[SideCheck] DD Navia (Lista) [spain] enemies (51 mm): the game's own target CL Ulven (Rauma) [scandinavia] is on her port - OPPOSITE (so far 2 match, 5 opposite)"}
+{"t":230.0,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: no visible capital target"}
+{"t":232.1,"s":[[0,-1961,-2043,82,29.4,0,"a"],[1,-5613,-856,122,15.1,0,"a"],[2,7561,1788,164,10.9,0,"a"],[3,6414,1852,229,10.8,0,"a"]]}
+{"t":237.1,"s":[[0,-1710,-2010,82,27.8,0,"a"],[1,-5503,-924,122,14.2,0,"a"],[2,7591,1701,159,10.1,0,"a"],[3,6345,1791,227,10.1,0,"a"]]}
+{"t":242.2,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia]: speed check at the charge - SpeedMax(fff) 9.5, (ttt) 19.8, (tff) 19.8, (ftf) 9.5, (fft) 9.5, moving 17.8; target 13.1"}
+{"t":242.2,"ev":"ai","k":"charge","msg":"CL Ulven (Rauma) [scandinavia] (cl) charges CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] (ca) at 11988 m, torpedo range 670 m, massed attack"}
+{"t":242.2,"s":[[0,-1457,-1976,82,32.8,0,"a"],[1,-5393,-993,122,16.7,0,"a"],[2,7628,1617,154,11.8,0,"a"],[3,6280,1728,225,11.6,0,"a"]]}
+{"t":247.2,"s":[[0,-1204,-1943,82,29.8,0,"a"],[1,-5283,-1061,122,15.2,0,"a"],[2,7671,1538,149,10.5,0,"a"],[3,6217,1665,224,10.3,0,"a"]]}
+{"t":252.3,"s":[[0,-950,-1909,82,31.6,0,"a"],[1,-5172,-1130,122,16.1,0,"a"],[2,7720,1465,143,10.8,0,"a"],[3,6157,1601,223,10.9,0,"a"]]}
+{"t":254.5,"ev":"ai","k":"target","msg":"DD Navia (Lista) [spain]: torpedo shot possible again (was: CL Ulven (Rauma) [scandinavia] is a small target at 7873 m (launch from 7861 m))"}
+{"t":257.3,"s":[[0,-697,-1876,82,31.6,0,"a"],[1,-5061,-1198,122,16.1,0,"a"],[2,7775,1399,138,10.7,0,"a"],[3,6097,1537,223,10.9,0,"a"]]}
+{"t":262.4,"s":[[0,-442,-1842,82,28.5,0,"a"],[1,-4949,-1268,122,14.6,0,"a"],[2,7837,1337,133,9.6,0,"a"],[3,6035,1473,224,9.8,0,"a"]]}
+{"t":262.5,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: torpedo run-in to the nearest launch point (0.5 km from CA San Salvador (Isla de Cuba (Apr. 1901)) [spain]), own speed 18.7 vs target 25.9, 502 s to the launch point"}
+{"t":267.5,"s":[[0,-188,-1809,82,31.0,0,"a"],[1,-4838,-1337,122,15.9,0,"a"],[2,7903,1281,129,10.5,0,"a"],[3,5973,1410,224,10.7,0,"a"]]}
+{"t":272.5,"s":[[0,67,-1775,82,29.7,0,"a"],[1,-4726,-1406,122,15.3,0,"a"],[2,7973,1228,125,10.2,0,"a"],[3,5912,1345,223,10.3,0,"a"]]}
+{"t":275.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (152 mm): the game's own target DD Navia (Lista) [spain] is on her starboard - matches (so far 3 match, 5 opposite)"}
+{"t":277.6,"s":[[0,322,-1742,82,31.0,0,"a"],[1,-4613,-1476,122,16.0,0,"a"],[2,8048,1177,122,10.9,0,"a"],[3,5852,1278,221,10.7,0,"a"]]}
+{"t":280.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her starboard - matches (so far 4 match, 5 opposite)"}
+{"t":282.7,"s":[[0,579,-1708,82,31.6,0,"a"],[1,-4499,-1547,122,16.5,0,"a"],[2,8128,1130,119,11.4,0,"a"],[3,5794,1210,220,11.0,0,"a"]]}
+{"t":287.8,"s":[[0,835,-1674,82,29.8,0,"a"],[1,-4383,-1619,122,15.7,0,"a"],[2,8212,1087,115,11.0,0,"a"],[3,5735,1140,219,10.6,0,"a"]]}
+{"t":289.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (102 mm): the game's own target DD Navia (Lista) [spain] is on her starboard - matches (so far 5 match, 5 opposite)"}
+{"t":289.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her starboard - matches (so far 6 match, 5 opposite)"}
+{"t":290.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Göta Lejon (1900) [scandinavia] enemies (127 mm): the game's own target DD Navia (Lista) [spain] is on her starboard - matches (so far 7 match, 5 opposite)"}
+{"t":292.9,"s":[[0,1090,-1640,82,31.6,0,"a"],[1,-4267,-1691,122,16.8,0,"a"],[2,8300,1049,112,11.7,0,"a"],[3,5677,1069,220,11.4,0,"a"]]}
+{"t":297.9,"s":[[0,1343,-1607,82,31.6,0,"a"],[1,-4151,-1762,122,16.9,0,"a"],[2,8389,1016,109,11.8,0,"a"],[3,5617,999,221,11.2,0,"a"]]}
+{"t":302.9,"s":[[0,1595,-1574,82,31.0,0,"a"],[1,-4035,-1835,122,16.6,0,"a"],[2,8480,988,106,11.6,0,"a"],[3,5558,934,223,10.6,0,"a"]]}
+{"t":308.0,"s":[[0,1850,-1540,82,32.8,0,"a"],[1,-3918,-1907,122,17.6,0,"a"],[2,8572,962,105,12.3,0,"a"],[3,5499,872,225,10.9,0,"a"]]}
+{"t":313.0,"s":[[0,2101,-1507,82,28.6,0,"a"],[1,-3802,-1979,122,15.4,0,"a"],[2,8664,939,104,10.7,0,"a"],[3,5439,814,227,9.4,0,"a"]]}
+{"t":318.0,"s":[[0,2354,-1474,82,31.0,0,"a"],[1,-3686,-2051,122,16.7,0,"a"],[2,8757,918,102,11.6,0,"a"],[3,5379,759,229,9.7,0,"a"]]}
+{"t":323.0,"s":[[0,2605,-1440,82,28.6,0,"a"],[1,-3569,-2124,122,15.5,0,"a"],[2,8851,899,100,10.7,0,"a"],[3,5320,709,230,8.7,0,"a"]]}
+{"t":323.2,"ev":"ai","k":"target","msg":"CL Ulven (Rauma) [scandinavia]: torpedo run-in to the nearest launch point (0.5 km from CA San Salvador (Isla de Cuba (Apr. 1901)) [spain]), own speed 18.4 vs target 27.3, 854 s to the launch point"}
+{"t":328.1,"s":[[0,2859,-1407,82,31.0,0,"a"],[1,-3451,-2197,122,16.9,0,"a"],[2,8946,884,98,11.6,0,"a"],[3,5260,661,232,9.3,0,"a"]]}
+{"t":329.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (102 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 6 opposite)"}
+{"t":329.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 7 opposite)"}
+{"t":329.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 8 opposite)"}
+{"t":333.1,"s":[[0,3110,-1374,82,29.7,0,"a"],[1,-3333,-2270,122,16.3,0,"a"],[2,9041,873,96,11.2,0,"a"],[3,5202,616,233,8.5,0,"a"]]}
+{"t":334.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (102 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 9 opposite)"}
+{"t":334.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 10 opposite)"}
+{"t":334.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 11 opposite)"}
+{"t":338.1,"s":[[0,3364,-1340,82,30.4,0,"a"],[1,-3212,-2345,122,16.9,0,"a"],[2,9137,865,94,11.5,0,"a"],[3,5144,574,236,8.3,0,"a"]]}
+{"t":340.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (102 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 12 opposite)"}
+{"t":340.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 13 opposite)"}
+{"t":340.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 14 opposite)"}
+{"t":343.1,"s":[[0,3616,-1307,82,33.6,0,"a"],[1,-3092,-2419,122,18.8,0,"a"],[2,9233,859,93,12.8,0,"a"],[3,5087,537,239,9.1,0,"a"]],"tp":[[3637,-1131,1],[3619,-1122,1],[3640,-1148,1]]}
+{"t":345.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (102 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 15 opposite)"}
+{"t":345.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 16 opposite)"}
+{"t":345.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (51 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 17 opposite)"}
+{"t":345.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 7 match, 18 opposite)"}
+{"t":345.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemiesLeftSide (51 mm): the game's own target DD Navia (Lista) [spain] is on her port - matches (so far 8 match, 18 opposite)"}
+{"t":348.3,"s":[[0,3872,-1273,82,29.8,0,"a"],[1,-2968,-2496,122,16.7,0,"a"],[2,9332,854,92,11.4,0,"a"],[3,5027,503,243,7.8,0,"a"]],"tp":[[3921,-767,1],[3873,-744,1],[3927,-812,1]]}
+{"t":350.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (102 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 19 opposite)"}
+{"t":350.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 20 opposite)"}
+{"t":350.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 21 opposite)"}
+{"t":353.3,"s":[[0,4124,-1240,82,27.2,0,"a"],[1,-2847,-2571,122,15.3,0,"a"],[2,9429,852,91,10.4,0,"a"],[3,4967,475,246,7.0,0,"a"]],"tp":[[4205,-403,1],[4126,-365,1],[4214,-477,1]]}
+{"t":355.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (102 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 22 opposite)"}
+{"t":355.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 23 opposite)"}
+{"t":355.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (51 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 24 opposite)"}
+{"t":355.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 25 opposite)"}
+{"t":358.3,"s":[[0,4376,-1207,82,29.3,0,"a"],[1,-2725,-2647,122,16.5,0,"a"],[2,9526,851,89,11.2,0,"a"],[3,4908,450,249,7.4,0,"a"]],"tp":[[4489,-39,1],[4380,13,1],[4500,-142,1]]}
+{"t":360.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (102 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 26 opposite)"}
+{"t":360.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 27 opposite)"}
+{"t":360.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (51 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 28 opposite)"}
+{"t":360.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Ulven (Rauma) [scandinavia] enemies (76 mm): the game's own target DD Navia (Lista) [spain] is on her port - OPPOSITE (so far 8 match, 29 opposite)"}
+{"t":363.3,"s":[[0,4628,-1174,82,31.0,0,"a"],[1,-2603,-2723,122,17.5,0,"a"],[2,9623,854,88,11.8,0,"a"],[3,4848,429,251,7.6,0,"a"]],"tp":[[4773,325,1],[4633,391,1],[4787,193,1]]}
+{"t":363.8,"ev":"ai","k":"smoke","msg":"CL Ulven (Rauma) [scandinavia]: hit during the approach to CA San Salvador (Isla de Cuba (Apr. 1901)) [spain] at 8078 m (division damage 0.00 -> 0.31) - smoke"}
+{"t":368.4,"ev":"sunk","id":3}
+{"t":368.4,"s":[[0,4885,-1140,82,31.0,0,"a"],[1,-2479,-2800,122,17.5,0,"a"],[2,9719,859,86,11.5,0,"a"],[3,4813,417,251,3.4,0,"x"]],"tp":[[4900,789,1],[5088,545,1]]}
+{"t":372.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for scandinavia: enemy combat tonnage 16452 t vs own 9450 t, 0 torpedo craft vs 0 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":372.0,"ev":"ai","k":"withdraw","msg":"CA Göta Lejon (1900) [scandinavia] (ca): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":372.0,"ev":"ai","k":"withdraw","msg":"CA Göta Lejon (1900) [scandinavia]: withdrawing under cover"}
+{"t":373.5,"ev":"withdraw","id":2}
+{"t":373.5,"s":[[0,5139,-1106,82,32.3,0,"a"],[1,-2355,-2877,122,18.4,0,"a"],[2,9813,867,84,11.8,0,"r"],[3,4802,413,251,1.5,0,"x"]],"tp":[[5153,1167,1],[5375,880,1]]}
+{"t":378.5,"s":[[0,5392,-1073,82,31.6,0,"a"],[1,-2231,-2954,122,18.1,0,"a"],[2,9905,877,83,11.4,0,"r"],[3,4800,413,251,0.2,0,"x"]],"tp":[[5407,1545,1],[5662,1215,1]]}
+{"t":383.5,"s":[[0,5645,-1040,82,32.2,0,"a"],[1,-2105,-3031,122,18.6,0,"a"],[2,9995,890,81,11.4,0,"r"],[3,4800,413,251,0.0,0,"x"]],"tp":[[5660,1924,1],[5948,1550,1]]}
+{"t":388.6,"s":[[0,5900,-1006,82,31.0,0,"a"],[1,-1978,-3110,122,18.1,0,"a"],[2,10082,904,80,10.5,0,"r"],[3,4800,413,251,0.0,0,"x"]],"tp":[[5926,2321,1],[6250,1902,1]]}
+{"t":393.7,"s":[[0,6158,-972,82,31.0,0,"a"],[1,-1848,-3191,122,18.2,0,"a"],[2,10167,920,79,10.2,0,"r"],[3,4800,413,251,0.0,0,"x"]],"tp":[[6180,2699,1],[6536,2237,1]]}
+{"t":398.8,"s":[[0,6412,-939,82,31.6,0,"a"],[1,-1720,-3270,122,18.7,0,"a"],[2,10249,937,77,10.3,0,"r"],[3,4800,413,251,0.0,0,"x"]],"tp":[[6433,3078,1],[6823,2573,1]]}
+{"t":403.9,"s":[[0,6666,-905,82,29.7,0,"a"],[1,-1590,-3351,122,17.7,0,"a"],[2,10329,956,76,9.5,0,"r"],[3,4800,413,251,0.0,0,"x"]],"tp":[[6700,3475,1],[7129,2920,1]]}
+{"t":408.9,"s":[[0,6919,-872,82,31.6,0,"a"],[1,-1461,-3431,122,18.8,0,"a"],[2,10405,976,75,9.7,0,"r"],[3,4800,413,251,0.0,0,"x"]],"tp":[[6953,3853,1],[7434,3239,1]]}
+{"t":413.9,"s":[[0,7170,-838,82,26.6,0,"a"],[1,-1333,-3511,122,15.8,0,"a"],[2,10478,997,74,7.9,0,"r"],[3,4800,413,251,0.0,0,"x"]],"tp":[[7207,4232,1],[7742,3554,1]]}
+{"t":418.9,"s":[[0,7422,-805,82,31.0,0,"a"],[1,-1204,-3590,122,18.5,0,"a"],[2,10550,1019,72,9.2,0,"r"],[3,4800,413,251,0.0,0,"x"]],"tp":[[7460,4610,1],[8051,3869,1]]}
+{"t":423.9,"s":[[0,7674,-772,82,32.9,0,"a"],[1,-1075,-3670,122,19.6,0,"a"],[2,10619,1042,71,9.2,0,"r"],[3,4800,413,251,0.0,0,"x"]],"tp":[[7714,4988,1],[8360,4184,1]]}
+{"t":428.9,"s":[[0,7927,-739,82,31.0,0,"a"],[1,-946,-3751,122,18.5,0,"a"],[2,10683,1064,70,8.0,0,"r"],[3,4800,413,251,0.0,0,"x"]],"tp":[[7967,5367,1],[8669,4499,1]]}
+{"t":433.9,"s":[[0,8178,-706,82,30.3,0,"a"],[1,-816,-3831,122,18.3,0,"a"],[2,10743,1087,69,7.6,0,"r"],[3,4800,413,250,0.0,0,"x"]],"tp":[[8221,5745,1],[8978,4813,1]]}
+{"t":439.0,"s":[[0,8432,-672,82,29.7,0,"a"],[1,-685,-3912,122,18.0,0,"a"],[2,10802,1111,67,7.3,0,"r"],[3,4800,413,250,0.0,0,"x"]],"tp":[[8474,6123,1],[9287,5128,1]]}
+{"t":444.1,"s":[[0,8689,-638,82,31.0,0,"a"],[1,-551,-3996,122,18.9,0,"a"],[2,10858,1134,66,7.0,0,"r"],[3,4800,413,250,0.0,0,"x"]],"tp":[[8741,6521,1],[9611,5459,1]]}
+{"t":449.1,"s":[[0,8941,-605,82,31.6,0,"a"],[1,-417,-4078,122,19.5,0,"a"],[2,10906,1156,65,6.3,0,"r"],[3,4800,413,250,0.0,0,"x"]],"tp":[[8994,6899,1],[9920,5774,1]]}
+{"t":454.2,"s":[[0,9195,-571,82,30.4,0,"a"],[1,-283,-4162,122,18.8,0,"a"],[2,10950,1178,63,5.8,0,"r"],[3,4800,413,249,0.0,0,"x"]],"tp":[[9248,7277,1],[10229,6088,1]]}
+{"t":455.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Göta Lejon (1900) [scandinavia] enemiesLeftSide (127 mm): the game's own target DD Navia (Lista) [spain] is on her starboard - OPPOSITE (so far 8 match, 30 opposite)"}
+{"t":459.2,"s":[[0,9449,-538,82,32.7,0,"a"],[1,-147,-4246,122,20.4,0,"a"],[2,10992,1200,62,6.0,0,"r"],[3,4800,413,249,0.0,0,"x"]],"tp":[[9501,7656,1],[10538,6403,1]]}
+{"t":459.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Göta Lejon (1900) [scandinavia] enemiesLeftSide (127 mm): the game's own target DD Navia (Lista) [spain] is on her starboard - OPPOSITE (so far 8 match, 31 opposite)"}
+{"t":464.2,"s":[[0,9700,-505,82,27.2,0,"a"],[1,-12,-4329,122,17.0,0,"a"],[2,11029,1220,60,4.3,0,"r"],[3,4800,413,248,0.0,0,"x"]],"tp":[[9755,8034,1],[10847,6718,1]]}
+{"t":464.8,"ev":"ai","k":"target","msg":"[SideCheck] CA Göta Lejon (1900) [scandinavia] enemiesLeftSide (127 mm): the game's own target DD Navia (Lista) [spain] is on her starboard - OPPOSITE (so far 8 match, 32 opposite)"}
+{"t":469.3,"s":[[0,9953,-472,82,31.0,0,"a"],[1,123,-4414,122,19.4,0,"a"],[2,11063,1241,58,4.8,0,"r"],[3,4800,413,248,0.0,0,"x"]],"tp":[[10008,8412,1],[11156,7033,1]]}
+{"t":474.3,"s":[[0,10204,-438,82,31.0,0,"a"],[1,259,-4497,122,19.4,0,"a"],[2,11096,1262,56,4.8,0,"r"],[3,4800,413,247,0.0,0,"x"]],"tp":[[10262,8791,1],[11465,7348,1]]}
+{"t":479.3,"s":[[0,10457,-404,81,31.6,0,"a"],[1,395,-4582,122,19.8,0,"a"],[2,11127,1284,54,4.6,0,"r"],[3,4800,413,247,0.0,0,"x"]],"tp":[[10528,9188,1],[11789,7678,1]]}
+{"t":484.3,"s":[[0,10704,-353,75,27.9,0,"a"],[1,532,-4667,122,17.8,0,"a"],[2,11155,1306,51,3.9,0,"r"],[3,4800,413,246,0.0,0,"x"]],"tp":[[10782,9566,1],[12098,7993,1]]}
+{"t":489.4,"s":[[0,10937,-265,64,28.8,0,"a"],[1,669,-4752,122,18.8,0,"a"],[2,11182,1328,49,4.0,0,"r"],[3,4800,413,245,0.0,0,"x"]],"tp":[[11035,9945,1],[12407,8308,1]]}
+{"t":494.5,"s":[[0,11147,-134,53,27.0,0,"a"],[1,807,-4838,122,17.8,0,"a"],[2,11207,1351,46,3.6,0,"r"],[3,4800,413,244,0.0,0,"x"]],"tp":[[11289,10323,1],[12716,8623,1]]}
+{"t":499.5,"s":[[0,11331,26,46,31.3,0,"a"],[1,946,-4924,122,21.0,0,"a"],[2,11229,1374,42,4.2,0,"r"],[3,4800,413,244,0.0,0,"x"]],"tp":[[13025,8937,1]]}
+{"t":504.6,"s":[[0,11505,197,45,30.8,0,"a"],[1,1086,-5011,122,20.7,0,"a"],[2,11250,1398,39,3.9,0,"r"],[3,4800,413,242,0.0,0,"x"]],"tp":[[13349,9268,1]]}
+{"t":509.6,"s":[[0,11683,362,50,30.3,0,"a"],[1,1226,-5097,122,20.5,0,"a"],[2,11268,1422,35,3.7,0,"r"],[3,4800,413,241,0.0,0,"x"]],"tp":[[11465,1405,0]]}
+{"t":514.7,"s":[[0,11877,522,51,29.8,0,"a"],[1,1370,-5187,122,20.2,0,"a"],[2,11282,1445,32,2.9,0,"r"],[3,4800,413,240,0.0,0,"x"]],"tp":[[11676,1427,0]]}
+{"t":519.9,"s":[[0,12071,683,50,32.2,0,"a"],[1,1515,-5277,122,21.8,0,"a"],[2,11294,1465,28,2.9,0,"r"],[3,4800,413,238,0.0,0,"x"]],"tp":[[11898,1449,0]]}
+{"t":524.9,"s":[[0,12259,840,50,28.4,0,"a"],[1,1656,-5364,122,19.2,0,"a"],[2,11303,1484,25,2.4,0,"r"],[3,4800,413,237,0.0,0,"x"]],"tp":[[12109,1470,0]]}
+{"t":530.0,"s":[[0,12452,1001,50,30.0,0,"a"],[1,1800,-5454,122,20.3,0,"a"],[2,11311,1501,22,2.0,0,"r"],[3,4800,413,235,0.0,0,"x"]],"tp":[[12320,1492,0]]}
+{"t":535.1,"s":[[0,12647,1160,53,35.0,0,"a"],[1,1945,-5544,122,23.8,0,"a"],[2,11315,1513,19,1.6,0,"r"],[3,4800,413,233,0.0,0,"x"]],"tp":[[12542,1514,0]]}
+{"t":540.2,"s":[[0,12852,1296,61,31.5,0,"a"],[1,2089,-5633,122,21.6,0,"a"],[2,11319,1523,17,1.4,0,"r"],[3,4800,413,230,0.0,0,"x"]],"tp":[[12753,1535,0]]}
+{"t":542.5,"ev":"ai","k":"withdraw","msg":"CA Göta Lejon (1900) [scandinavia] (ca): every ship badly damaged (CA Göta Lejon (1900) [scandinavia] 53%) - the division withdraws"}
+{"t":542.5,"ev":"ai","k":"withdraw","msg":"CA Göta Lejon (1900) [scandinavia]: withdrawing - badly damaged"}
+{"t":545.2,"s":[[0,13074,1389,73,27.4,0,"a"],[1,2232,-5721,122,19.3,0,"a"],[2,11321,1531,16,0.6,0,"r"],[3,4800,413,228,0.0,0,"x"]],"tp":[[12965,1557,0]]}
+{"t":546.5,"ev":"ai","k":"withdraw","msg":"CA Göta Lejon (1900) [scandinavia]: withdrawing under cover"}
+{"t":550.3,"s":[[0,13308,1435,84,33.3,0,"a"],[1,2378,-5812,122,24.1,0,"a"],[2,11323,1539,14,1.5,0,"r"],[3,4800,413,225,0.0,0,"x"]],"tp":[[13176,1578,0]]}
+{"t":555.3,"s":[[0,13544,1438,94,29.2,0,"a"],[1,2524,-5903,122,21.3,0,"a"],[2,11325,1549,12,1.2,0,"r"],[3,4800,413,224,0.0,0,"x"]],"tp":[[13398,1600,0]]}
+{"t":560.4,"s":[[0,13780,1411,98,29.7,0,"a"],[1,2672,-5995,122,21.8,0,"a"],[2,11327,1558,10,1.2,0,"r"],[3,4800,413,224,0.0,0,"x"]],"tp":[[13609,1622,0]]}
+{"t":565.4,"s":[[0,14010,1378,97,29.3,0,"a"],[1,2819,-6086,122,21.8,0,"a"],[2,11329,1567,8,1.1,0,"r"],[3,4800,413,224,0.0,0,"x"]],"tp":[[13820,1643,0]]}
+{"t":570.5,"s":[[0,14242,1361,92,28.5,0,"a"],[1,2968,-6178,122,21.4,0,"a"],[2,11330,1576,6,1.1,0,"r"],[3,4800,413,224,0.0,0,"x"]],"tp":[[14030,1675,0]]}
+{"t":575.5,"s":[[0,14469,1353,92,27.8,0,"a"],[1,3114,-6268,122,21.1,0,"a"],[2,11330,1584,4,1.0,0,"r"],[3,4800,413,224,0.0,0,"x"]],"tp":[[14239,1714,0]]}
+{"t":580.6,"s":[[0,14699,1347,90,26.0,0,"a"],[1,3263,-6361,122,19.9,0,"a"],[2,11331,1593,2,0.9,0,"r"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":585.7,"s":[[0,14928,1360,83,28.2,0,"a"],[1,3412,-6453,122,21.6,0,"a"],[2,11331,1601,0,1.0,0,"r"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":590.7,"ev":"sunk","id":2}
+{"t":590.7,"s":[[0,15147,1413,71,26.4,0,"a"],[1,3561,-6545,122,20.5,0,"a"],[2,11331,1603,0,0.2,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":595.7,"s":[[0,15349,1508,59,30.4,0,"a"],[1,3710,-6638,122,24.0,0,"a"],[2,11331,1603,0,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":600.7,"s":[[0,15527,1636,50,27.1,0,"a"],[1,3860,-6731,122,22.0,0,"a"],[2,11331,1603,0,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":605.7,"s":[[0,15689,1786,45,27.0,0,"a"],[1,4011,-6824,122,21.6,0,"a"],[2,11331,1603,0,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":610.7,"s":[[0,15850,1943,47,26.9,0,"a"],[1,4162,-6918,122,21.2,0,"a"],[2,11331,1603,0,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":615.8,"s":[[0,16022,2092,51,30.5,0,"a"],[1,4314,-7013,122,23.9,0,"a"],[2,11331,1603,0,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":620.9,"s":[[0,16199,2239,50,28.3,0,"a"],[1,4467,-7107,122,22.1,0,"a"],[2,11331,1603,0,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":625.9,"s":[[0,16374,2385,50,27.2,0,"a"],[1,4618,-7201,122,21.2,0,"a"],[2,11331,1604,360,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":630.9,"s":[[0,16549,2531,50,29.6,0,"a"],[1,4769,-7295,122,23.0,0,"a"],[2,11331,1604,360,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":635.9,"s":[[0,16725,2678,50,28.0,0,"a"],[1,4920,-7389,122,21.7,0,"a"],[2,11331,1605,360,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":640.9,"s":[[0,16903,2827,50,27.8,0,"a"],[1,5072,-7483,122,21.3,0,"a"],[2,11331,1605,360,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":646.0,"s":[[0,17085,2979,50,28.8,0,"a"],[1,5225,-7577,122,21.8,0,"a"],[2,11331,1605,359,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":651.0,"s":[[0,17268,3132,50,29.2,0,"a"],[1,5377,-7672,122,21.8,0,"a"],[2,11331,1605,359,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":656.0,"s":[[0,17456,3289,50,29.8,0,"a"],[1,5529,-7766,122,21.8,0,"a"],[2,11331,1605,359,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":661.1,"s":[[0,17647,3449,50,29.7,0,"a"],[1,5682,-7861,122,21.4,0,"a"],[2,11331,1605,358,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":666.1,"s":[[0,17839,3609,50,30.7,0,"a"],[1,5835,-7956,122,21.9,0,"a"],[2,11331,1605,358,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":671.1,"s":[[0,18034,3772,50,28.5,0,"a"],[1,5988,-8050,122,20.1,0,"a"],[2,11331,1605,358,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":676.2,"s":[[0,18231,3937,50,31.6,0,"a"],[1,6142,-8146,122,22.4,0,"a"],[2,11331,1605,357,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":681.2,"s":[[0,18427,4101,50,31.0,0,"a"],[1,6295,-8241,122,21.9,0,"a"],[2,11331,1605,357,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":686.2,"s":[[0,18622,4263,50,28.6,0,"a"],[1,6447,-8336,122,20.3,0,"a"],[2,11331,1605,356,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":691.2,"s":[[0,18816,4426,50,31.0,0,"a"],[1,6600,-8430,122,21.9,0,"a"],[2,11331,1605,355,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":696.2,"s":[[0,19011,4589,50,32.3,0,"a"],[1,6753,-8525,122,22.8,0,"a"],[2,11331,1605,355,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":701.2,"s":[[0,19206,4752,50,31.0,0,"a"],[1,6906,-8620,122,21.9,0,"a"],[2,11331,1605,354,0.0,0,"x"],[3,4800,413,224,0.0,0,"x"]]}
+{"t":703.5,"ev":"end"}
