@@ -1,0 +1,239 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Stuttgart (Stuttgart) [germany]","type":"cl","nation":"germany","player":true,"tons":10000},{"id":1,"name":"CL Mersin (Girit) [greece]","type":"cl","nation":"greece","player":false,"tons":6094}]}
+{"t":0.0,"s":[[0,-7689,-5763,354,0.0,0,"a"],[1,14590,-6132,324,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"scatter","msg":"greece: own salvo 14.0 range 16287 m torpedoes 0 m speed 13.5 (1 ships, 6094 t) vs enemy salvo 45.1 range 32122 m torpedoes 15964 m speed 15.9 (1 ships, 10000 t) - enemy better in guns True, torpedoes True, speed True ->"}
+{"t":0.0,"ev":"ai","k":"scatter","msg":"greece: lost 0% of its force without an answer - 1 division(s) scatter on separate bearings"}
+{"t":0.0,"ev":"ai","k":"scatter","msg":"CL Mersin (Girit) [greece]: scattering - no chance against this enemy"}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for greece: enemy combat tonnage 10000 t vs own 6094 t, 0 torpedo craft vs 0 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":0.0,"ev":"ai","k":"withdraw","msg":"TR Marmara (Marmara) [greece]: withdrawing with loaded tubes - 3 ship(s) fire torpedoes at the pursuer at the edge of range (torpedoes 6.9 km)"}
+{"t":0.0,"ev":"ai","k":"scatter","msg":"TR Marmara (Marmara) [greece]: scattering - no chance against this enemy"}
+{"t":0.0,"ev":"ai","k":"withdraw","msg":"TR Kemal Reis (Marmara) [greece]: withdrawing with loaded tubes - 3 ship(s) fire torpedoes at the pursuer at the edge of range (torpedoes 6.9 km)"}
+{"t":0.0,"ev":"ai","k":"scatter","msg":"TR Kemal Reis (Marmara) [greece]: scattering - no chance against this enemy"}
+{"t":0.0,"ev":"ai","k":"withdraw","msg":"TR Canakkale (Marmara) [greece]: withdrawing with loaded tubes - 1 ship(s) fire torpedoes at the pursuer at the edge of range (torpedoes 6.9 km)"}
+{"t":0.0,"ev":"ai","k":"scatter","msg":"TR Canakkale (Marmara) [greece]: scattering - no chance against this enemy"}
+{"t":5.0,"s":[[0,-7704,-5619,354,22.7,0,"a"],[1,14504,-6018,322,18.0,0,"a"]]}
+{"t":10.3,"s":[[0,-7718,-5419,358,8.9,0,"a"],[1,14401,-5902,316,6.8,0,"a"]]}
+{"t":15.4,"s":[[0,-7714,-5226,5,34.5,0,"a"],[1,14292,-5802,310,26.5,0,"a"]]}
+{"t":20.4,"s":[[0,-7680,-5043,15,24.5,0,"a"],[1,14178,-5716,305,18.8,0,"a"]]}
+{"t":25.6,"s":[[0,-7608,-4869,28,24.6,0,"a"],[1,14057,-5637,301,18.8,0,"a"]]}
+{"t":30.8,"s":[[0,-7496,-4713,41,17.9,0,"a"],[1,13929,-5565,298,13.7,0,"a"]]}
+{"t":36.9,"s":[[0,-7329,-4565,54,15.9,0,"a"],[1,13776,-5490,295,12.1,0,"a"]]}
+{"t":41.9,"s":[[0,-7174,-4476,64,13.2,0,"a"],[1,13649,-5436,292,10.1,0,"a"]]}
+{"t":47.3,"s":[[0,-6995,-4409,74,26.5,0,"a"],[1,13509,-5382,290,20.8,0,"a"]]}
+{"t":52.8,"s":[[0,-6805,-4372,83,23.6,0,"a"],[1,13363,-5331,289,18.9,0,"a"]]}
+{"t":58.8,"s":[[0,-6595,-4361,89,10.7,0,"a"],[1,13200,-5280,287,8.7,0,"a"]]}
+{"t":64.1,"s":[[0,-6408,-4362,90,17.7,0,"a"],[1,13056,-5238,286,14.2,0,"a"]]}
+{"t":69.6,"s":[[0,-6209,-4359,88,24.4,0,"a"],[1,12903,-5196,285,19.4,0,"a"]]}
+{"t":74.9,"s":[[0,-6014,-4342,84,22.2,0,"a"],[1,12752,-5156,285,17.8,0,"a"]]}
+{"t":79.9,"s":[[0,-5831,-4324,85,25.0,0,"a"],[1,12611,-5120,284,19.9,0,"a"]]}
+{"t":85.6,"s":[[0,-5622,-4306,85,16.5,0,"a"],[1,12451,-5080,284,12.9,0,"a"]]}
+{"t":91.9,"s":[[0,-5380,-4287,85,21.4,0,"a"],[1,12269,-5034,284,16.4,0,"a"]]}
+{"t":97.2,"s":[[0,-5178,-4271,85,61.8,0,"a"],[1,12120,-4998,284,47.1,0,"a"]]}
+{"t":102.2,"s":[[0,-4984,-4256,85,16.5,0,"a"],[1,11977,-4963,284,12.4,0,"a"]]}
+{"t":107.2,"s":[[0,-4790,-4241,85,26.2,0,"a"],[1,11835,-4927,285,19.6,0,"a"]]}
+{"t":112.2,"s":[[0,-4596,-4226,85,11.4,0,"a"],[1,11699,-4882,290,8.5,0,"a"]]}
+{"t":117.8,"s":[[0,-4378,-4208,85,23.8,0,"a"],[1,11551,-4820,295,17.4,0,"a"]]}
+{"t":123.3,"s":[[0,-4164,-4192,85,18.2,0,"a"],[1,11413,-4750,298,13.1,0,"a"]]}
+{"t":128.4,"s":[[0,-3965,-4176,85,23.8,0,"a"],[1,11289,-4678,302,17.1,0,"a"]]}
+{"t":128.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Mersin (Girit) [greece] enemies (152 mm): the game's own target CL Stuttgart (Stuttgart) [germany] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":130.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Marmara (Marmara) [greece] is on her starboard - matches (so far 1 match, 1 opposite)"}
+{"t":130.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Marmara (Marmara) [greece] is on her starboard - matches (so far 2 match, 1 opposite)"}
+{"t":130.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (178 mm): the game's own target TR Marmara (Marmara) [greece] is on her starboard - matches (so far 3 match, 1 opposite)"}
+{"t":133.8,"s":[[0,-3756,-4159,85,28.8,0,"a"],[1,11165,-4596,304,20.4,0,"a"]]}
+{"t":138.8,"s":[[0,-3562,-4144,85,19.5,0,"a"],[1,11052,-4516,306,14.0,0,"a"]]}
+{"t":144.2,"s":[[0,-3354,-4128,85,23.8,0,"a"],[1,10932,-4424,308,17.2,0,"a"]]}
+{"t":149.9,"s":[[0,-3130,-4110,85,29.1,0,"a"],[1,10806,-4321,310,21.1,0,"a"]]}
+{"t":155.1,"s":[[0,-2931,-4094,85,22.1,0,"a"],[1,10694,-4226,311,16.2,0,"a"]]}
+{"t":160.1,"s":[[0,-2771,-4082,85,23.2,0,"a"],[1,10605,-4149,311,17.1,0,"a"]]}
+{"t":160.6,"ev":"ai","k":"target","msg":"player order: CL Stuttgart (Stuttgart) [germany] all guns fire at CL Mersin (Girit) [greece] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":165.1,"s":[[0,-2577,-4066,85,23.8,0,"a"],[1,10496,-4053,311,17.7,0,"a"]]}
+{"t":170.1,"s":[[0,-2383,-4051,85,23.8,0,"a"],[1,10387,-3956,312,17.9,0,"a"]]}
+{"t":175.1,"s":[[0,-2189,-4034,84,23.6,0,"a"],[1,10277,-3859,312,17.9,0,"a"]]}
+{"t":180.1,"s":[[0,-1998,-4006,79,23.4,0,"a"],[1,10167,-3761,311,17.9,0,"a"]]}
+{"t":185.1,"s":[[0,-1814,-3956,70,23.2,0,"a"],[1,10056,-3665,311,17.9,0,"a"]]}
+{"t":190.1,"s":[[0,-1642,-3875,60,23.1,0,"a"],[1,9946,-3568,311,17.9,0,"a"]]}
+{"t":195.1,"s":[[0,-1490,-3766,50,22.9,0,"a"],[1,9835,-3472,311,17.9,0,"a"]]}
+{"t":200.1,"s":[[0,-1358,-3634,40,22.7,0,"a"],[1,9723,-3376,311,17.9,0,"a"]]}
+{"t":205.1,"s":[[0,-1250,-3484,31,22.5,0,"a"],[1,9611,-3280,311,17.9,0,"a"]],"tp":[[-953,-3525,1],[-957,-3501,1],[-943,-3451,1],[-933,-3482,1]]}
+{"t":210.1,"s":[[0,-1167,-3322,23,22.4,0,"a"],[1,9500,-3185,311,18.1,0,"a"]],"tp":[[-556,-3445,1],[-566,-3393,1],[-538,-3293,1],[-516,-3354,1]]}
+{"t":215.1,"s":[[0,-1109,-3150,15,22.0,0,"a"],[1,9389,-3089,311,17.9,0,"a"]],"tp":[[-160,-3367,1],[-175,-3285,1],[-132,-3135,1],[-99,-3226,1]]}
+{"t":220.2,"s":[[0,-1073,-2974,9,22.7,0,"a"],[1,9277,-2993,311,18.6,0,"a"]],"tp":[[222,-3292,1],[201,-3181,1],[258,-2983,1],[301,-3103,1]]}
+{"t":225.3,"s":[[0,-1050,-2793,6,23.6,0,"a"],[1,9165,-2894,311,19.3,0,"a"]],"tp":[[638,-3211,1],[611,-3068,1],[684,-2817,1],[739,-2968,1]]}
+{"t":230.3,"s":[[0,-1032,-2610,6,24.1,0,"a"],[1,9054,-2797,312,19.3,0,"a"]],"tp":[[1035,-3133,1],[1002,-2959,1],[1089,-2659,1],[1156,-2839,1]]}
+{"t":235.4,"s":[[0,-1010,-2424,7,23.9,0,"a"],[1,8943,-2697,312,18.9,0,"a"]],"tp":[[1452,-3052,1],[1413,-2846,1],[1515,-2492,1],[1598,-2718,1]]}
+{"t":240.5,"s":[[0,-993,-2238,3,22.5,0,"a"],[1,8834,-2598,312,17.8,0,"a"]],"tp":[[1849,-2974,1],[1804,-2738,1],[1921,-2334,1],[2021,-2613,1]]}
+{"t":245.5,"s":[[0,-989,-2054,359,22.4,0,"a"],[1,8727,-2500,313,17.8,0,"a"]],"tp":[[2250,-2896,1],[2199,-2628,1],[2331,-2174,1],[2449,-2509,1]]}
+{"t":250.5,"s":[[0,-994,-1869,357,22.6,0,"a"],[1,8620,-2399,313,17.8,0,"a"]],"tp":[[2647,-2818,1],[2590,-2520,1],[2736,-2016,1],[2873,-2406,1]]}
+{"t":255.5,"s":[[0,-1005,-1682,356,19.7,0,"a"],[1,8514,-2299,314,15.3,0,"a"]],"tp":[[3044,-2740,1],[2981,-2412,1],[3142,-1858,1],[3297,-2303,1]]}
+{"t":260.5,"s":[[0,-1018,-1493,356,22.7,0,"a"],[1,8410,-2197,314,17.4,0,"a"]],"tp":[[3445,-2662,1],[3376,-2303,1],[3552,-1698,1],[3725,-2199,1]]}
+{"t":265.6,"s":[[0,-1032,-1302,355,23.3,0,"a"],[1,8306,-2095,315,17.7,0,"a"]],"tp":[[3842,-2584,1],[3767,-2194,1],[3958,-1540,1],[4149,-2097,1]]}
+{"t":270.6,"s":[[0,-1053,-1111,354,23.1,0,"a"],[1,8204,-1991,316,17.6,0,"a"]],"tp":[[4239,-2507,1],[4158,-2086,1],[4363,-1381,1],[4573,-1994,1]]}
+{"t":275.6,"s":[[0,-1074,-919,354,23.7,0,"a"],[1,8103,-1887,316,17.7,0,"a"]],"tp":[[4636,-2429,1],[4549,-1978,1],[4769,-1223,1],[4997,-1891,1]]}
+{"t":280.6,"s":[[0,-1089,-727,357,23.5,0,"a"],[1,8004,-1783,317,17.5,0,"a"]],"tp":[[5037,-2350,1],[4944,-1869,1],[5179,-1063,1],[5425,-1788,1]]}
+{"t":285.6,"s":[[0,-1088,-536,4,23.2,0,"a"],[1,7908,-1679,317,17.2,0,"a"]],"tp":[[5434,-2273,1],[5336,-1760,1],[5585,-905,1],[5849,-1685,1]]}
+{"t":290.6,"s":[[0,-1058,-350,14,23.1,0,"a"],[1,7816,-1574,318,17.1,0,"a"]],"tp":[[5835,-2194,1],[5731,-1651,1],[5994,-745,1],[6278,-1581,1]]}
+{"t":295.7,"s":[[0,-1001,-172,22,23.0,0,"a"],[1,7725,-1471,318,16.8,0,"a"]],"tp":[[6232,-2117,1],[6122,-1543,1],[6376,-537,1],[6690,-1441,1]]}
+{"t":300.7,"s":[[0,-921,-5,29,23.7,0,"a"],[1,7637,-1367,319,17.4,0,"a"]],"tp":[[6629,-2039,1],[6513,-1435,1],[6735,-291,1],[7093,-1272,1]]}
+{"t":305.7,"s":[[0,-827,154,32,22.5,0,"a"],[1,7550,-1265,319,16.4,0,"a"]],"tp":[[7026,-1961,1],[6904,-1327,1],[7090,-39,1],[7493,-1098,1]]}
+{"t":306.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Mersin (Girit) [greece] enemies (76 mm): the game's own target CL Stuttgart (Stuttgart) [germany] is on her port - OPPOSITE (so far 3 match, 2 opposite)"}
+{"t":310.7,"ev":"sunk","id":1}
+{"t":310.7,"s":[[0,-728,312,31,23.5,0,"a"],[1,7464,-1162,319,16.9,0,"x"]],"tp":[[7423,-1884,1],[7295,-1218,1],[7445,214,1],[7892,-923,1]]}
+{"t":311.5,"ev":"ai","k":"target","msg":"player order: CL Stuttgart (Stuttgart) [germany] - CL Mersin (Girit) [greece] is out of the fight, the mod picks targets again"}
+{"t":311.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Berk Efsan (Marmara) [greece] is on her starboard - matches (so far 4 match, 2 opposite)"}
+{"t":311.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Berk Efsan (Marmara) [greece] is on her starboard - matches (so far 5 match, 2 opposite)"}
+{"t":311.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (178 mm): the game's own target TR Berk Efsan (Marmara) [greece] is on her starboard - matches (so far 6 match, 2 opposite)"}
+{"t":315.7,"s":[[0,-636,474,28,22.3,0,"a"],[1,7381,-1065,319,15.6,0,"x"]],"tp":[[7820,-1806,1],[7799,468,1],[8292,-748,1]]}
+{"t":320.7,"s":[[0,-552,640,27,22.8,0,"a"],[1,7302,-973,319,14.8,0,"x"]],"tp":[[8217,-1728,1],[8153,722,1],[8691,-573,1]]}
+{"t":325.7,"s":[[0,-464,806,29,22.6,0,"a"],[1,7228,-888,319,13.8,0,"x"]],"tp":[[8618,-1650,1],[8510,978,1],[9095,-396,1]]}
+{"t":330.7,"s":[[0,-365,964,35,22.7,0,"a"],[1,7163,-812,319,12.2,0,"x"]],"tp":[[9015,-1572,1],[8864,1232,1],[9494,-220,1]]}
+{"t":335.7,"s":[[0,-245,1106,45,20.8,0,"a"],[1,7134,-778,319,5.4,0,"x"]],"tp":[[9412,-1495,1],[9218,1486,1],[9894,-45,1]]}
+{"t":340.7,"s":[[0,-102,1219,58,20.6,0,"a"],[1,7123,-765,319,2.1,0,"x"]],"tp":[[9809,-1417,1],[9572,1739,1],[10293,130,1]]}
+{"t":345.8,"s":[[0,62,1297,71,21.6,0,"a"],[1,7116,-757,319,1.2,0,"x"]],"tp":[[10206,-1339,1],[9926,1993,1],[10693,305,1]]}
+{"t":350.8,"s":[[0,237,1339,82,23.7,0,"a"],[1,7113,-753,319,0.6,0,"x"]],"tp":[[10603,-1262,1],[10280,2247,1],[11092,481,1]]}
+{"t":355.9,"s":[[0,420,1347,93,21.8,0,"a"],[1,7111,-751,319,0.3,0,"x"]],"tp":[[11000,-1184,1],[10634,2500,1],[11492,656,1]]}
+{"t":361.0,"s":[[0,597,1324,102,19.5,0,"a"],[1,7111,-751,319,0.1,0,"x"]],"tp":[[11416,-1102,1],[11005,2767,1],[11911,840,1]]}
+{"t":366.0,"s":[[0,765,1273,111,20.9,0,"a"],[1,7110,-750,319,0.1,0,"x"]],"tp":[[11813,-1025,1],[11359,3021,1],[12310,1015,1]]}
+{"t":370.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (76 mm): the game's own target TR Berk Efsan (Marmara) [greece] is on her starboard - OPPOSITE (so far 6 match, 3 opposite)"}
+{"t":370.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (76 mm): the game's own target TR Berk Efsan (Marmara) [greece] is on her starboard - OPPOSITE (so far 6 match, 4 opposite)"}
+{"t":371.0,"s":[[0,921,1199,119,6.9,0,"a"],[1,7110,-750,318,0.0,0,"x"]],"tp":[[12210,-947,1],[11713,3274,1],[12710,1190,1]]}
+{"t":375.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (76 mm): the game's own target TR Berk Efsan (Marmara) [greece] is on her port - matches (so far 7 match, 4 opposite)"}
+{"t":375.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (76 mm): the game's own target TR Berk Efsan (Marmara) [greece] is on her port - matches (so far 8 match, 4 opposite)"}
+{"t":376.0,"s":[[0,1068,1107,125,20.2,0,"a"],[1,7110,-750,318,0.0,0,"x"]],"tp":[[12607,-869,1],[12067,3528,1],[13109,1366,1]]}
+{"t":380.5,"ev":"ai","k":"target","msg":"CL Stuttgart (Stuttgart) [germany] secondary guns (76 mm): target TR Kemal Reis (Marmara) [greece] (tr, dmg 0.00) instead of TR Berk Efsan (Marmara) [greece] [1 changes]"}
+{"t":380.5,"ev":"ai","k":"target","msg":"CL Stuttgart (Stuttgart) [germany] secondary guns (76 mm): target TR Kemal Reis (Marmara) [greece] (tr, dmg 0.00) instead of TR Berk Efsan (Marmara) [greece] [2 changes]"}
+{"t":381.1,"s":[[0,1212,1003,126,20.5,0,"a"],[1,7110,-750,318,0.0,0,"x"]],"tp":[[13004,-792,1],[12421,3782,1],[13509,1541,1]]}
+{"t":386.2,"s":[[0,1357,900,124,21.7,0,"a"],[1,7110,-750,317,0.0,0,"x"]],"tp":[[13421,-710,1],[12792,4048,1],[13928,1725,1]]}
+{"t":391.2,"s":[[0,1509,806,120,21.2,0,"a"],[1,7110,-750,317,0.0,0,"x"]],"tp":[[13818,-632,1],[13146,4302,1],[14328,1900,1]]}
+{"t":396.3,"s":[[0,1667,720,118,19.7,0,"a"],[1,7110,-750,317,0.0,0,"x"]],"tp":[[14215,-555,1],[13500,4556,1],[14727,2075,1]]}
+{"t":401.3,"s":[[0,1826,633,120,22.7,0,"a"],[1,7110,-750,316,0.0,0,"x"]],"tp":[[14612,-477,1],[13854,4809,1],[15127,2251,1]]}
+{"t":406.6,"s":[[0,1998,535,120,18.7,0,"a"],[1,7110,-750,315,0.0,0,"x"]],"tp":[[14226,5076,1],[15546,2435,1]]}
+{"t":411.6,"s":[[0,2159,443,120,23.3,0,"a"],[1,7110,-750,315,0.0,0,"x"]],"tp":[[14580,5330,1],[15946,2610,1]]}
+{"t":416.6,"s":[[0,2324,350,119,24.0,0,"a"],[1,7110,-750,314,0.0,0,"x"]],"tp":[[14934,5583,1]]}
+{"t":421.9,"s":[[0,2500,250,119,24.5,0,"a"],[1,7110,-750,313,0.0,0,"x"]]}
+{"t":427.0,"s":[[0,2672,154,119,22.4,0,"a"],[1,7110,-750,312,0.0,0,"x"]]}
+{"t":432.4,"s":[[0,2856,52,119,17.9,0,"a"],[1,7110,-750,311,0.0,0,"x"]]}
+{"t":437.4,"s":[[0,3027,-43,119,24.3,0,"a"],[1,7110,-750,310,0.0,0,"x"]]}
+{"t":437.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (51 mm): the game's own target TR Berk Efsan (Marmara) [greece] is on her port - OPPOSITE (so far 8 match, 5 opposite)"}
+{"t":437.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (51 mm): the game's own target TR Berk Efsan (Marmara) [greece] is on her port - matches (so far 9 match, 5 opposite)"}
+{"t":442.5,"s":[[0,3199,-138,119,22.8,0,"a"],[1,7110,-750,309,0.0,0,"x"]]}
+{"t":447.5,"s":[[0,3370,-232,119,24.2,0,"a"],[1,7110,-750,308,0.0,0,"x"]]}
+{"t":447.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (51 mm): the game's own target TR Berk Efsan (Marmara) [greece] is on her port - OPPOSITE (so far 9 match, 6 opposite)"}
+{"t":447.9,"ev":"ai","k":"target","msg":"CL Stuttgart (Stuttgart) [germany] secondary guns (51 mm): target TR Lutf-u Humayun (Marmara) [greece] (tr, dmg 0.00) instead of TR Berk Efsan (Marmara) [greece] [3 changes]"}
+{"t":452.5,"s":[[0,3542,-325,119,30.3,0,"a"],[1,7110,-750,306,0.0,0,"x"]]}
+{"t":457.5,"s":[[0,3714,-419,118,22.4,0,"a"],[1,7110,-750,304,0.0,0,"x"]]}
+{"t":462.6,"s":[[0,3888,-512,118,24.7,0,"a"],[1,7110,-750,303,0.0,0,"x"]]}
+{"t":467.7,"s":[[0,4061,-604,118,22.9,0,"a"],[1,7110,-750,301,0.0,0,"x"]]}
+{"t":472.7,"s":[[0,4233,-696,118,23.8,0,"a"],[1,7110,-750,298,0.0,0,"x"]]}
+{"t":477.7,"s":[[0,4405,-787,118,22.8,0,"a"],[1,7110,-750,296,0.0,0,"x"]]}
+{"t":482.7,"s":[[0,4578,-878,118,22.9,0,"a"],[1,7110,-750,293,0.0,0,"x"]]}
+{"t":487.8,"s":[[0,4756,-971,117,23.3,0,"a"],[1,7110,-750,290,0.0,0,"x"]]}
+{"t":493.1,"s":[[0,4937,-1064,117,23.8,0,"a"],[1,7110,-750,286,0.0,0,"x"]]}
+{"t":498.1,"s":[[0,5111,-1154,117,23.3,0,"a"],[1,7110,-750,282,0.0,0,"x"]]}
+{"t":499.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (76 mm): the game's own target TR Lutf-u Humayun (Marmara) [greece] is on her starboard - OPPOSITE (so far 9 match, 7 opposite)"}
+{"t":499.0,"ev":"ai","k":"target","msg":"CL Stuttgart (Stuttgart) [germany] secondary guns (76 mm): target TR Marmara (Marmara) [greece] (tr, dmg 0.00) instead of TR Lutf-u Humayun (Marmara) [greece] [4 changes]"}
+{"t":499.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (76 mm): the game's own target TR Lutf-u Humayun (Marmara) [greece] is on her starboard - OPPOSITE (so far 9 match, 8 opposite)"}
+{"t":499.0,"ev":"ai","k":"target","msg":"CL Stuttgart (Stuttgart) [germany] secondary guns (76 mm): target TR Marmara (Marmara) [greece] (tr, dmg 0.00) instead of TR Lutf-u Humayun (Marmara) [greece] [5 changes]"}
+{"t":499.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (51 mm): the game's own target TR Lutf-u Humayun (Marmara) [greece] is on her starboard - OPPOSITE (so far 9 match, 9 opposite)"}
+{"t":499.0,"ev":"ai","k":"target","msg":"CL Stuttgart (Stuttgart) [germany] secondary guns (51 mm): target TR Marmara (Marmara) [greece] (tr, dmg 0.00) instead of TR Lutf-u Humayun (Marmara) [greece] [6 changes]"}
+{"t":503.1,"s":[[0,5281,-1245,119,23.1,0,"a"],[1,7110,-750,277,0.0,0,"x"]]}
+{"t":508.1,"s":[[0,5444,-1346,124,23.3,0,"a"],[1,7110,-750,272,0.0,0,"x"]]}
+{"t":513.1,"s":[[0,5600,-1458,126,23.3,0,"a"],[1,7110,-750,266,0.0,0,"x"]]}
+{"t":518.1,"s":[[0,5754,-1569,125,22.8,0,"a"],[1,7110,-750,258,0.0,0,"x"]]}
+{"t":523.2,"s":[[0,5914,-1673,122,24.0,0,"a"],[1,7110,-750,250,0.0,0,"x"]]}
+{"t":528.2,"s":[[0,6076,-1776,122,24.9,0,"a"],[1,7110,-750,241,0.0,0,"x"]]}
+{"t":533.2,"s":[[0,6240,-1879,122,23.2,0,"a"],[1,7110,-750,231,0.0,0,"x"]]}
+{"t":538.3,"s":[[0,6410,-1984,122,22.9,0,"a"],[1,7110,-750,220,0.0,0,"x"]]}
+{"t":543.4,"s":[[0,6578,-2086,121,21.3,0,"a"],[1,7110,-750,210,0.0,0,"x"]]}
+{"t":548.4,"s":[[0,6746,-2187,121,23.3,0,"a"],[1,7110,-750,200,0.0,0,"x"]]}
+{"t":553.5,"s":[[0,6914,-2285,120,21.7,0,"a"],[1,7110,-750,192,0.0,0,"x"]]}
+{"t":558.5,"s":[[0,7082,-2383,120,22.9,0,"a"],[1,7110,-750,184,0.0,0,"x"]]}
+{"t":559.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (51 mm): the game's own target TR Kemal Reis (Marmara) [greece] is on her starboard - matches (so far 10 match, 9 opposite)"}
+{"t":563.5,"s":[[0,7251,-2478,120,23.5,0,"a"],[1,7110,-750,177,0.0,0,"x"]]}
+{"t":568.5,"s":[[0,7418,-2577,122,23.6,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":573.5,"s":[[0,7576,-2687,128,23.1,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":578.5,"s":[[0,7718,-2813,134,23.2,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":583.5,"s":[[0,7849,-2949,137,22.9,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":588.5,"s":[[0,7978,-3088,136,23.2,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":593.5,"s":[[0,8113,-3219,132,23.1,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":595.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Hancer (Marmara) [greece] is on her starboard - matches (so far 11 match, 9 opposite)"}
+{"t":595.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Hancer (Marmara) [greece] is on her starboard - matches (so far 12 match, 9 opposite)"}
+{"t":595.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (51 mm): the game's own target TR Hancer (Marmara) [greece] is on her starboard - matches (so far 13 match, 9 opposite)"}
+{"t":598.5,"s":[[0,8260,-3336,125,22.8,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":603.5,"s":[[0,8417,-3433,119,22.7,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":608.5,"s":[[0,8581,-3517,116,22.5,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":613.6,"s":[[0,8748,-3600,117,22.7,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":618.6,"s":[[0,8910,-3691,122,22.7,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":620.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Canakkale (Marmara) [greece] is on her port - OPPOSITE (so far 13 match, 10 opposite)"}
+{"t":620.5,"ev":"ai","k":"target","msg":"CL Stuttgart (Stuttgart) [germany] secondary guns (76 mm): target TR Sultanhisar (Marmara) [greece] (tr, dmg 0.00) instead of TR Canakkale (Marmara) [greece] [7 changes]"}
+{"t":620.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Canakkale (Marmara) [greece] is on her port - OPPOSITE (so far 13 match, 11 opposite)"}
+{"t":620.5,"ev":"ai","k":"target","msg":"CL Stuttgart (Stuttgart) [germany] secondary guns (76 mm): target TR Sultanhisar (Marmara) [greece] (tr, dmg 0.00) instead of TR Canakkale (Marmara) [greece] [8 changes]"}
+{"t":620.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (51 mm): the game's own target TR Canakkale (Marmara) [greece] is on her port - OPPOSITE (so far 13 match, 12 opposite)"}
+{"t":620.5,"ev":"ai","k":"target","msg":"CL Stuttgart (Stuttgart) [germany] secondary guns (51 mm): target TR Sultanhisar (Marmara) [greece] (tr, dmg 0.00) instead of TR Canakkale (Marmara) [greece] [9 changes]"}
+{"t":623.6,"s":[[0,9059,-3800,130,22.4,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":628.6,"s":[[0,9191,-3926,137,22.2,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":633.6,"s":[[0,9311,-4062,140,22.1,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":638.7,"s":[[0,9428,-4200,139,21.5,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":643.7,"s":[[0,9550,-4332,135,22.1,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":646.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (76 mm): the game's own target TR Canakkale (Marmara) [greece] is on her port - matches (so far 14 match, 12 opposite)"}
+{"t":646.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (76 mm): the game's own target TR Canakkale (Marmara) [greece] is on her port - matches (so far 15 match, 12 opposite)"}
+{"t":646.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (51 mm): the game's own target TR Canakkale (Marmara) [greece] is on her port - matches (so far 16 match, 12 opposite)"}
+{"t":648.7,"s":[[0,9685,-4450,127,22.1,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":653.7,"s":[[0,9838,-4542,115,21.8,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":658.7,"s":[[0,10008,-4596,100,21.8,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":663.7,"s":[[0,10185,-4603,85,21.4,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":668.7,"s":[[0,10358,-4564,70,21.6,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":673.7,"s":[[0,10514,-4481,54,21.6,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":678.7,"s":[[0,10642,-4361,39,22.9,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":683.7,"s":[[0,10734,-4211,24,21.6,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":688.7,"s":[[0,10785,-4043,10,21.4,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":693.7,"s":[[0,10793,-3869,356,21.2,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":698.8,"s":[[0,10760,-3698,343,21.3,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":703.8,"s":[[0,10690,-3539,329,21.3,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":708.8,"s":[[0,10584,-3401,316,21.0,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":713.8,"s":[[0,10450,-3291,303,21.2,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":718.8,"s":[[0,10297,-3212,292,20.8,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":722.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (76 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - matches (so far 17 match, 12 opposite)"}
+{"t":722.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (76 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - matches (so far 18 match, 12 opposite)"}
+{"t":722.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemiesLeftSide (51 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - matches (so far 19 match, 12 opposite)"}
+{"t":723.8,"s":[[0,10131,-3163,281,22.3,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":728.9,"s":[[0,9958,-3149,268,22.1,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":733.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - OPPOSITE (so far 19 match, 13 opposite)"}
+{"t":733.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - OPPOSITE (so far 19 match, 14 opposite)"}
+{"t":733.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (51 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - OPPOSITE (so far 19 match, 15 opposite)"}
+{"t":733.9,"s":[[0,9790,-3178,253,19.9,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":738.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - OPPOSITE (so far 19 match, 16 opposite)"}
+{"t":738.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - OPPOSITE (so far 19 match, 17 opposite)"}
+{"t":738.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (51 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - OPPOSITE (so far 19 match, 18 opposite)"}
+{"t":738.9,"s":[[0,9639,-3249,237,19.6,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":743.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - OPPOSITE (so far 19 match, 19 opposite)"}
+{"t":743.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (76 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - OPPOSITE (so far 19 match, 20 opposite)"}
+{"t":743.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Stuttgart (Stuttgart) [germany] enemies (51 mm): the game's own target TR Sultanhisar (Marmara) [greece] is on her port - OPPOSITE (so far 19 match, 21 opposite)"}
+{"t":744.0,"s":[[0,9510,-3359,222,20.3,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":749.0,"s":[[0,9416,-3494,208,19.7,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":754.0,"s":[[0,9355,-3646,195,15.4,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":759.1,"s":[[0,9330,-3808,183,20.5,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":764.2,"s":[[0,9340,-3970,169,19.2,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":769.3,"s":[[0,9392,-4122,154,19.0,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":774.3,"s":[[0,9481,-4254,139,18.9,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":779.5,"s":[[0,9602,-4362,125,22.0,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":784.6,"s":[[0,9741,-4439,114,19.2,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":789.6,"s":[[0,9890,-4489,104,18.7,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":794.7,"s":[[0,10046,-4514,95,19.4,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":799.8,"s":[[0,10204,-4516,87,22.4,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":804.9,"s":[[0,10363,-4499,81,19.7,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":810.0,"s":[[0,10516,-4467,75,18.9,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":816.7,"s":[[0,10713,-4403,70,1.9,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":821.7,"s":[[0,10859,-4349,70,18.4,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":826.8,"s":[[0,11005,-4298,73,18.7,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":831.9,"s":[[0,11155,-4261,80,18.3,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":836.9,"s":[[0,11309,-4248,90,19.0,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":842.0,"s":[[0,11463,-4263,101,17.8,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":847.1,"s":[[0,11610,-4303,110,18.8,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":852.7,"s":[[0,11761,-4379,119,4.6,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":860.0,"s":[[0,11935,-4513,129,0.2,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":867.2,"s":[[0,12086,-4668,137,3.4,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":876.4,"s":[[0,12248,-4890,146,2.4,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":884.8,"s":[[0,12369,-5107,152,0.3,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":889.8,"s":[[0,12435,-5241,155,18.4,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":894.8,"s":[[0,12491,-5377,160,18.0,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":899.9,"s":[[0,12504,-5510,178,18.3,0,"a"],[1,7110,-750,176,0.0,0,"x"]]}
+{"t":903.5,"ev":"end"}
