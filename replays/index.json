@@ -6335,13 +6335,6 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "102120f7_1914-10_20261220_150448_battle.jsonl",
-        "who":  "Maelstrom Vortex",
-        "title":  "1914 Britain vs China - 2 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "1a7cc34d_1910-03_20261220_211022_battle.jsonl",
         "who":  "Anonymous tester 1a7cc3",
         "title":  "1910 Germany vs Japan - 1 sunk",
@@ -6536,13 +6529,6 @@
         "title":  "1910 Japan vs China - 8 sunk",
         "date":  "2026-12-20",
         "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "5b32118e_1945-05_20261220_150229_battle.jsonl",
-        "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
-        "title":  "1945 Germany vs Japan - 29 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
     },
     {
         "file":  "a889328d_1911-01_20261220_164519_battle.jsonl",
