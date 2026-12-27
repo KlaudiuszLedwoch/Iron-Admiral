@@ -532,6 +532,8 @@ A tougher submarine design makes the radii smaller. The panel shows how many cha
 
 **Why relations change.** Events between other nations spread: the enemy of your enemy likes you more, the friend of your enemy less. Since 1.2.79-beta.19 distance and size of the fleets reduce gains and losses alike (switch BalanceWaveSymmetric).
 
+**Naval aviation in a campaign.** A new campaign asks on its first turn. Since 1.2.79-beta.20 you can change the answer at any time in F10, tab Campaign AI, at the top: AviationMode (511). Full means carriers and air strikes. Scouting leaves only spotting aircraft and air reconnaissance. Off means no aircraft, and no carriers can be built. Each campaign keeps its own choice. Carriers also need their technology. The last year of the campaign (CampaignEndYear, 512) stands below it.
+
 **What the AI buys abroad.** When its own shipyards are full, an AI nation orders abroad the kind of ship its fleet needs most. It no longer orders aircraft carriers again and again.
 
 **Refused peace.** A peace proposal that is refused changes nothing: the war goes on and no peace term starts.
