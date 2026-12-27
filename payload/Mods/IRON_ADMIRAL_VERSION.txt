@@ -1,4 +1,4 @@
-1.2.79-beta.20
-DIP_GG_Fixes 1.11.2328
-2026-12-27 08:21
-Naval aviation can be set in F10, designs of the computer
+1.2.79-beta.21
+DIP_GG_Fixes 1.11.2329
+2026-12-27 08:52
+Designs of the computer in another campaign, dates of ships, F10
