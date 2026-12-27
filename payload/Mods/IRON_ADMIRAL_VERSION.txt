@@ -1,4 +1,4 @@
-1.2.79-beta.21
-DIP_GG_Fixes 1.11.2329
-2026-12-27 08:52
-Designs of the computer in another campaign, dates of ships, F10
+1.2.79-beta.22
+DIP_GG_Fixes 1.11.2330
+2026-12-27 09:19
+Carrier strikes in the campaign with switch 175, wakes and hits of torpedoes
