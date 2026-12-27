@@ -1,4 +1,4 @@
-1.2.79-beta.28
-DIP_GG_Fixes 1.11.2336
-2026-12-27 13:30
-Wreckage and oil of sunk submarines, model of the Type XXI
+1.2.79-beta.29
+DIP_GG_Fixes 1.11.2337
+2026-12-27 18:04
+Torpedo attacks of early boats, smaller texts in battle
