@@ -526,6 +526,12 @@ A tougher submarine design makes the radii smaller. The panel shows how many cha
 
 **The bar of flotation.** Since 1.2.79-beta.18 the bar shows how much of her own reserve of buoyancy a ship has left. The limit depends on her freeboard and draught: she sinks when the water inside reaches between 45% and 94% of her displacement. Counterflooded water counts too. A ship with a wrecked structure can still have flotation left, because the closed citadel keeps her afloat. Her crew gives her up after 10 minutes at the latest. A destroyer or torpedo boat crippled by a single shell can stay afloat with an empty bar for up to 5 minutes.
 
+**Leaving the naval treaty.** A refusal or a withdrawal stays in force until you sign yourself: in the yearly offer of January or with the switch NavalTreatySign. The switch goes off by itself when it has no use.
+
+**Ships built for other nations.** Such a ship counts against the treaty total of the buyer, not against yours. The treaty limits of size and calibre hold for your yards as well while you are bound. When an order you accepted cannot be laid down, a notice gives the reason. Nothing is paid then, relations do not change, and the request stays in the trade window until it runs out.
+
+**Why relations change.** Events between other nations spread: the enemy of your enemy likes you more, the friend of your enemy less. Since 1.2.79-beta.19 distance and size of the fleets reduce gains and losses alike (switch BalanceWaveSymmetric).
+
 **What the AI buys abroad.** When its own shipyards are full, an AI nation orders abroad the kind of ship its fleet needs most. It no longer orders aircraft carriers again and again.
 
 **Refused peace.** A peace proposal that is refused changes nothing: the war goes on and no peace term starts.
