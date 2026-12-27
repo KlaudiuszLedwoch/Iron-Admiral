@@ -6447,13 +6447,6 @@
         "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
     },
     {
-        "file":  "d69bf0b1_1905-12_20261220_202057_battle.jsonl",
-        "who":  "Anonymous tester d69bf0",
-        "title":  "1905 Russia vs Japan - 1 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
         "file":  "e313b546_1932-04_20261220_204438_battle.jsonl",
         "who":  "Anonymous tester e313b5",
         "title":  "1932 Russia vs USA - 2 sunk",
@@ -6597,13 +6590,6 @@
         "file":  "55c63557_1911-06_20261220_214253_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1911 France vs Germany - 1 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "7f800f80_1934-06_20261220_202342_battle.jsonl",
-        "who":  "Anonymous tester 7f800f",
-        "title":  "1934 Russia vs Germany - 2 sunk",
         "date":  "2026-12-20",
         "ver":  "1.2.78-beta.1022"
     },
