@@ -6573,13 +6573,6 @@
         "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
     },
     {
-        "file":  "5b32118e_1948-01_20261220_200848_battle.jsonl",
-        "who":  "klod76_szpieg_Z_krainy_deszczowcĂ“w",
-        "title":  "1948 Germany vs Italy - 6 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
         "file":  "2a61d676_1902-01_20261220_211220_battle.jsonl",
         "who":  "Anonymous tester 2a61d6",
         "title":  "1902 Spain vs USA - 6 sunk",
@@ -6594,25 +6587,11 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "0223e177_1920-03_20261220_200924_battle.jsonl",
-        "who":  "Anonymous tester 0223e1",
-        "title":  "1920 China vs Japan - 3 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
         "file":  "55c63557_1911-06_20261220_214253_battle.jsonl",
         "who":  "Anonymous tester 55c635",
         "title":  "1911 France vs Germany - 1 sunk",
         "date":  "2026-12-20",
         "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "2a61d676_1901-04_20261220_201146_battle.jsonl",
-        "who":  "Anonymous tester 2a61d6",
-        "title":  "1901 Spain vs Colombia - 24 sunk",
-        "date":  "2026-12-20",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
     },
     {
         "file":  "7f800f80_1934-06_20261220_202342_battle.jsonl",
