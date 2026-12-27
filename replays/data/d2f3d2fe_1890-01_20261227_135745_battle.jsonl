@@ -1,0 +1,30 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"IC Cataluña (Cataluña) [spain]","type":"ic","nation":"spain","player":true,"tons":4701},{"id":1,"name":"IC Frederick (Frederick) [usa]","type":"ic","nation":"usa","player":false,"tons":1663}]}
+{"t":0.0,"s":[[0,0,0,300,0.0,0,"a"],[1,-0,750,270,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for usa: enemy combat tonnage 4701 t vs own 1663 t, 0 torpedo craft vs 0 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":1.9,"ev":"ai","k":"target","msg":"[SideCheck] IC Cataluña (Cataluña) [spain] enemies (229 mm): the game's own target IC Frederick (Frederick) [usa] is on her starboard - matches (so far 11 match, 12 opposite)"}
+{"t":1.9,"ev":"ai","k":"target","msg":"[SideCheck] IC Cataluña (Cataluña) [spain] enemies (203 mm): the game's own target IC Frederick (Frederick) [usa] is on her starboard - matches (so far 12 match, 12 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] IC Frederick (Frederick) [usa] enemies (279 mm): the game's own target IC Cataluña (Cataluña) [spain] is on her port - OPPOSITE (so far 12 match, 13 opposite)"}
+{"t":5.0,"s":[[0,-12,7,300,2.0,0,"a"],[1,-16,750,269,1.9,0,"a"]]}
+{"t":10.0,"s":[[0,-26,14,299,1.8,0,"a"],[1,-30,750,268,1.6,0,"a"]]}
+{"t":15.0,"s":[[0,-37,21,297,1.6,0,"a"],[1,-43,749,265,1.5,0,"a"]]}
+{"t":20.0,"s":[[0,-49,26,296,1.5,0,"a"],[1,-54,748,263,1.3,0,"a"]]}
+{"t":25.0,"s":[[0,-60,32,295,1.5,0,"a"],[1,-64,746,260,1.3,0,"a"]]}
+{"t":30.0,"s":[[0,-72,37,293,1.6,0,"a"],[1,-75,744,257,1.4,0,"a"]]}
+{"t":35.0,"s":[[0,-84,42,292,1.5,0,"a"],[1,-84,740,255,1.1,0,"a"]]}
+{"t":40.1,"s":[[0,-96,47,291,1.6,0,"a"],[1,-92,735,253,1.2,0,"a"]]}
+{"t":45.1,"s":[[0,-108,51,289,1.6,0,"a"],[1,-101,731,251,1.2,0,"a"]]}
+{"t":50.1,"s":[[0,-121,55,288,1.6,0,"a"],[1,-109,727,249,1.1,0,"a"]]}
+{"t":55.1,"s":[[0,-133,59,287,1.4,0,"a"],[1,-117,722,248,0.9,0,"a"]]}
+{"t":60.2,"s":[[0,-146,63,286,1.6,0,"a"],[1,-124,717,246,1.0,0,"a"]]}
+{"t":65.3,"ev":"sunk","id":1}
+{"t":65.3,"s":[[0,-160,67,284,1.7,0,"a"],[1,-130,714,245,0.6,0,"x"]]}
+{"t":70.3,"s":[[0,-175,70,284,2.0,0,"a"],[1,-132,713,245,0.2,0,"x"]]}
+{"t":75.3,"s":[[0,-191,75,284,2.3,0,"a"],[1,-132,713,245,0.0,0,"x"]]}
+{"t":80.3,"s":[[0,-208,79,284,2.1,0,"a"],[1,-132,713,245,0.0,0,"x"]]}
+{"t":85.3,"s":[[0,-223,83,285,1.8,0,"a"],[1,-132,713,245,0.0,0,"x"]]}
+{"t":90.3,"s":[[0,-237,87,287,1.6,0,"a"],[1,-132,713,244,0.0,0,"x"]]}
+{"t":95.3,"s":[[0,-248,90,289,1.4,0,"a"],[1,-132,713,244,0.0,0,"x"]]}
+{"t":100.3,"s":[[0,-258,94,291,1.2,0,"a"],[1,-132,713,243,0.0,0,"x"]]}
+{"t":105.3,"s":[[0,-267,98,293,1.1,0,"a"],[1,-132,713,243,0.0,0,"x"]]}
+{"t":110.3,"s":[[0,-276,101,294,1.2,0,"a"],[1,-132,713,242,0.0,0,"x"]]}
+{"t":110.9,"ev":"end"}
