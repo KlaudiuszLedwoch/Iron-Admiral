@@ -524,6 +524,8 @@ Every battle you fight is recorded on your PC in UserData\IronAdmiral\Replays: s
 
 A tougher submarine design makes the radii smaller. The panel shows how many charges are left. A ship that has none left keeps the contact but no longer attacks, and hands the hunt to a ship that still has some. Every battle starts with a full stock. All this is the same for you and for the computer. With the switch off, an attack is a roll of the dice from up to 1500 m away, without a limit of charges and without anything to see.
 
+**The bar of flotation.** Since 1.2.79-beta.18 the bar shows how much of her own reserve of buoyancy a ship has left. The limit depends on her freeboard and draught: she sinks when the water inside reaches between 45% and 94% of her displacement. Counterflooded water counts too. A ship with a wrecked structure can still have flotation left, because the closed citadel keeps her afloat. Her crew gives her up after 10 minutes at the latest. A destroyer or torpedo boat crippled by a single shell can stay afloat with an empty bar for up to 5 minutes.
+
 **What the AI buys abroad.** When its own shipyards are full, an AI nation orders abroad the kind of ship its fleet needs most. It no longer orders aircraft carriers again and again.
 
 **Refused peace.** A peace proposal that is refused changes nothing: the war goes on and no peace term starts.
