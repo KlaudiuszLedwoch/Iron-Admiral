@@ -1,4 +1,4 @@
-1.2.79-beta.27
-DIP_GG_Fixes 1.11.2335
-2026-12-27 12:55
-New look of explosions under water
+1.2.79-beta.28
+DIP_GG_Fixes 1.11.2336
+2026-12-27 13:30
+Wreckage and oil of sunk submarines, model of the Type XXI
