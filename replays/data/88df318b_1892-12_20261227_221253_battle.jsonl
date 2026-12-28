@@ -1,0 +1,112 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"TB Thornycroft (Carabine) [britain]","type":"tb","nation":"britain","player":false,"tons":212},{"id":1,"name":"CA Lougen (Yggdrasil) [scandinavia]","type":"ca","nation":"scandinavia","player":true,"tons":6000},{"id":2,"name":"CA Steil (Yggdrasil) [scandinavia]","type":"ca","nation":"scandinavia","player":true,"tons":6000},{"id":3,"name":"CL Gjallarhorn (Bragi) [scandinavia]","type":"cl","nation":"scandinavia","player":true,"tons":3000},{"id":4,"name":"TB Valkyrian (Vegeir) [scandinavia]","type":"tb","nation":"scandinavia","player":true,"tons":275}]}
+{"t":0.0,"s":[[0,2089,7367,207,0.0,0,"a"],[1,2423,-2840,267,0.0,0,"a"],[2,1995,-2842,270,0.0,0,"a"],[3,3783,-5412,270,0.0,0,"a"],[4,2083,-2933,270,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for britain: enemy combat tonnage 15275 t vs own 212 t, 1 torpedo craft vs 3 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":0.0,"ev":"ai","k":"target","msg":"TB Thornycroft (Carabine) [britain]: no visible capital target"}
+{"t":5.0,"s":[[0,2246,2023,208,20.6,0,"a"],[1,2359,-2843,268,8.7,0,"a"],[2,1914,-2842,270,10.9,0,"a"],[3,3717,-5412,270,9.0,0,"a"],[4,1926,-2934,270,20.8,0,"a"]]}
+{"t":10.0,"s":[[0,2166,1875,209,20.5,0,"a"],[1,2288,-2843,270,8.6,0,"a"],[2,1826,-2842,271,10.8,0,"a"],[3,3632,-5412,270,10.5,0,"a"],[4,1756,-2934,270,20.8,0,"a"]]}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Lougen (Yggdrasil) [scandinavia] enemies (229 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":14.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Steil (Yggdrasil) [scandinavia] enemies (229 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":15.0,"s":[[0,2087,1726,207,20.4,0,"a"],[1,2217,-2842,271,8.6,0,"a"],[2,1737,-2839,273,10.7,0,"a"],[3,3545,-5412,271,10.6,0,"a"],[4,1584,-2935,270,20.7,0,"a"]]}
+{"t":16.1,"ev":"ai","k":"withdraw","msg":"TB Thornycroft (Carabine) [britain] (tb): enemy force too strong and too few torpedo craft for a massed attack - withdraws (can get away: faster than every visible enemy (11.3 vs 8.1))"}
+{"t":16.1,"ev":"ai","k":"withdraw","msg":"TB Thornycroft (Carabine) [britain]: withdrawing - outmatched"}
+{"t":20.1,"ev":"withdraw","id":0}
+{"t":20.1,"s":[[0,2014,1578,206,20.0,0,"r"],[1,2148,-2841,271,8.4,0,"a"],[2,1652,-2831,278,10.4,0,"a"],[3,3459,-5409,274,10.6,0,"a"],[4,1417,-2935,271,20.4,0,"a"]]}
+{"t":24.1,"ev":"ai","k":"smoke","msg":"TB Thornycroft (Carabine) [britain]: 1 ship(s) lay a smoke screen"}
+{"t":24.2,"ev":"ai","k":"target","msg":"[SideCheck] TB Valkyrian (Vegeir) [scandinavia] enemies (102 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":24.7,"ev":"ai","k":"target","msg":"[SideCheck] CA Lougen (Yggdrasil) [scandinavia] enemies (102 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 4 match, 0 opposite)"}
+{"t":25.1,"s":[[0,1939,1434,209,19.8,0,"r"],[1,2081,-2840,272,8.2,0,"a"],[2,1569,-2815,284,10.3,0,"a"],[3,3372,-5399,279,10.6,0,"a"],[4,1252,-2927,275,20.2,0,"a"]]}
+{"t":30.1,"s":[[0,1854,1296,215,19.7,0,"r"],[1,2013,-2836,274,8.2,0,"a"],[2,1489,-2790,290,10.2,0,"a"],[3,3287,-5382,284,10.6,0,"a"],[4,1088,-2903,282,20.1,0,"a"]]}
+{"t":35.1,"s":[[0,1753,1170,223,19.5,0,"r"],[1,1947,-2830,276,8.0,0,"a"],[2,1412,-2758,295,10.0,0,"a"],[3,3203,-5358,289,10.6,0,"a"],[4,931,-2858,290,19.9,0,"a"]]}
+{"t":38.7,"ev":"ai","k":"target","msg":"[SideCheck] TB Thornycroft (Carabine) [britain] enemies (102 mm): the game's own target CA Steil (Yggdrasil) [scandinavia] is on her port - OPPOSITE (so far 4 match, 1 opposite)"}
+{"t":40.2,"s":[[0,1634,1067,235,19.1,0,"r"],[1,1883,-2822,279,7.8,0,"a"],[2,1340,-2722,298,9.7,0,"a"],[3,3122,-5326,293,10.6,0,"a"],[4,784,-2792,298,19.4,0,"a"]]}
+{"t":45.2,"s":[[0,1500,990,246,18.8,0,"r"],[1,1821,-2810,282,7.6,0,"a"],[2,1271,-2684,300,9.5,0,"a"],[3,3042,-5289,297,10.7,0,"a"],[4,650,-2708,305,19.2,0,"a"]]}
+{"t":50.2,"s":[[0,1354,940,257,18.7,0,"r"],[1,1760,-2797,284,7.6,0,"a"],[2,1203,-2644,302,9.5,0,"a"],[3,2966,-5246,301,10.7,0,"a"],[4,527,-2610,312,19.1,0,"a"]]}
+{"t":52.3,"ev":"ai","k":"target","msg":"[SideCheck] TB Valkyrian (Vegeir) [scandinavia] enemies (102 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 5 match, 1 opposite)"}
+{"t":52.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Lougen (Yggdrasil) [scandinavia] enemies (229 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 6 match, 1 opposite)"}
+{"t":52.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Lougen (Yggdrasil) [scandinavia] enemies (102 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 7 match, 1 opposite)"}
+{"t":52.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Steil (Yggdrasil) [scandinavia] enemies (229 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 8 match, 1 opposite)"}
+{"t":52.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Steil (Yggdrasil) [scandinavia] enemies (102 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 9 match, 1 opposite)"}
+{"t":55.2,"s":[[0,1203,920,268,18.7,0,"r"],[1,1701,-2780,286,7.5,0,"a"],[2,1139,-2603,303,9.4,0,"a"],[3,2891,-5198,305,11.0,0,"a"],[4,416,-2501,317,19.1,0,"a"]]}
+{"t":60.2,"s":[[0,1054,930,279,17.8,0,"r"],[1,1644,-2763,288,7.1,0,"a"],[2,1078,-2561,305,8.8,0,"a"],[3,2820,-5146,308,10.7,0,"a"],[4,318,-2385,321,18.2,0,"a"]]}
+{"t":65.2,"s":[[0,911,965,288,19.7,0,"r"],[1,1589,-2743,290,7.8,0,"a"],[2,1018,-2518,306,9.8,0,"a"],[3,2751,-5089,311,11.9,0,"a"],[4,225,-2266,322,20.2,0,"a"]]}
+{"t":70.2,"s":[[0,775,1022,297,18.0,0,"r"],[1,1535,-2722,292,7.1,0,"a"],[2,961,-2475,308,8.8,0,"a"],[3,2684,-5030,313,11.0,0,"a"],[4,134,-2147,323,18.3,0,"a"]]}
+{"t":72.2,"ev":"ai","k":"target","msg":"TB Thornycroft (Carabine) [britain]: group plan short of hits - shadowing ahead of the target"}
+{"t":72.2,"ev":"ai","k":"target","msg":"TB Thornycroft (Carabine) [britain]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; TB Valkyrian (Vegeir) [scandinavia] at 3.2 km, guns 4.5 km, cannot get out) - attack on CA "}
+{"t":75.3,"s":[[0,651,1094,304,17.4,0,"a"],[1,1484,-2700,294,6.8,0,"a"],[2,905,-2431,309,8.5,0,"a"],[3,2620,-4967,316,10.9,0,"a"],[4,46,-2029,323,17.8,0,"a"]]}
+{"t":75.5,"ev":"ai","k":"target","msg":"TB Thornycroft (Carabine) [britain] main guns (102 mm): target TB Valkyrian (Vegeir) [scandinavia] (tb, dmg 0.00) instead of CA Steil (Yggdrasil) [scandinavia] [1 changes]"}
+{"t":80.2,"ev":"ai","k":"charge","msg":"TB Thornycroft (Carabine) [britain]: speed check at the charge - SpeedMax(fff) 11.1, (ttt) 27.3, (tff) 27.3, (ftf) 11.1, (fft) 11.1, moving 28.1; target 8.0"}
+{"t":80.2,"ev":"ai","k":"charge","msg":"TB Thornycroft (Carabine) [britain] (tb) charges CA Steil (Yggdrasil) [scandinavia] (ca) at 3578 m, torpedo range 670 m, start distance 3714 m"}
+{"t":80.2,"ev":"ai","k":"target","msg":"TB Thornycroft (Carabine) [britain]: sector starboard bow of CA Steil (Yggdrasil) [scandinavia] (division 1 on this target)"}
+{"t":80.3,"s":[[0,536,1177,308,17.0,0,"a"],[1,1434,-2677,295,6.5,0,"a"],[2,852,-2388,309,8.2,0,"a"],[3,2558,-4901,318,10.8,0,"a"],[4,-40,-1912,324,17.4,0,"a"]]}
+{"t":85.3,"s":[[0,425,1265,309,17.2,0,"a"],[1,1385,-2653,297,6.6,0,"a"],[2,800,-2345,309,8.3,0,"a"],[3,2499,-4832,320,11.1,0,"a"],[4,-125,-1796,324,17.6,0,"a"]]}
+{"t":88.2,"ev":"ai","k":"target","msg":"TB Thornycroft (Carabine) [britain]: torpedo run-in to a bow launch station (0.5 km from CA Steil (Yggdrasil) [scandinavia]), own speed 18.7 vs target 13.4, 125 s to the launch point"}
+{"t":90.3,"s":[[0,316,1349,306,16.8,0,"a"],[1,1338,-2629,298,6.4,0,"a"],[2,749,-2303,310,8.0,0,"a"],[3,2442,-4762,322,11.1,0,"a"],[4,-209,-1681,324,17.2,0,"a"]]}
+{"t":95.3,"s":[[0,204,1425,301,16.4,0,"a"],[1,1292,-2604,299,6.5,0,"a"],[2,698,-2261,310,8.1,0,"a"],[3,2387,-4689,324,11.1,0,"a"],[4,-289,-1569,325,16.9,0,"a"]]}
+{"t":100.3,"s":[[0,85,1487,293,16.3,0,"a"],[1,1246,-2577,300,6.4,0,"a"],[2,648,-2219,310,8.1,0,"a"],[3,2335,-4615,325,11.1,0,"a"],[4,-364,-1454,329,16.7,0,"a"]]}
+{"t":105.3,"s":[[0,-41,1529,284,16.2,0,"a"],[1,1201,-2550,301,6.5,0,"a"],[2,597,-2176,310,8.1,0,"a"],[3,2284,-4539,327,11.2,0,"a"],[4,-428,-1333,335,16.6,0,"a"]]}
+{"t":110.4,"s":[[0,-169,1550,275,15.7,0,"a"],[1,1155,-2522,302,6.5,0,"a"],[2,546,-2133,310,8.1,0,"a"],[3,2234,-4462,328,11.2,0,"a"],[4,-480,-1210,339,16.2,0,"a"]]}
+{"t":115.4,"s":[[0,-296,1552,267,15.5,0,"a"],[1,1111,-2494,303,6.5,0,"a"],[2,496,-2090,310,8.1,0,"a"],[3,2187,-4384,329,11.2,0,"a"],[4,-523,-1087,343,15.9,0,"a"]]}
+{"t":120.4,"s":[[0,-422,1537,260,15.3,0,"a"],[1,1066,-2465,303,6.4,0,"a"],[2,445,-2047,310,8.0,0,"a"],[3,2140,-4304,330,11.2,0,"a"],[4,-557,-961,346,15.7,0,"a"]]}
+{"t":125.4,"ev":"ai","k":"target","msg":"TB Thornycroft (Carabine) [britain] main guns (102 mm): target TB Valkyrian (Vegeir) [scandinavia] (tb, dmg 0.00) instead of CA Steil (Yggdrasil) [scandinavia] [2 changes]"}
+{"t":125.4,"s":[[0,-543,1507,253,15.1,0,"a"],[1,1022,-2435,304,6.5,0,"a"],[2,394,-2004,310,8.1,0,"a"],[3,2096,-4223,331,11.3,0,"a"],[4,-586,-835,347,15.8,0,"a"]]}
+{"t":130.4,"s":[[0,-657,1465,247,14.6,0,"a"],[1,978,-2405,305,6.4,0,"a"],[2,344,-1961,310,8.0,0,"a"],[3,2052,-4141,332,11.2,0,"a"],[4,-617,-708,346,15.8,0,"a"]]}
+{"t":135.5,"s":[[0,-764,1412,241,14.6,0,"a"],[1,934,-2375,305,6.5,0,"a"],[2,293,-1918,310,8.1,0,"a"],[3,2010,-4058,333,11.3,0,"a"],[4,-651,-581,344,16.0,0,"a"]]}
+{"t":138.5,"ev":"ai","k":"target","msg":"[SideCheck] TB Valkyrian (Vegeir) [scandinavia] enemies (102 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 10 match, 1 opposite)"}
+{"t":138.5,"ev":"ai","k":"target","msg":"[SideCheck] TB Valkyrian (Vegeir) [scandinavia] enemies (51 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 11 match, 1 opposite)"}
+{"t":138.5,"ev":"ai","k":"target","msg":"[SideCheck] TB Valkyrian (Vegeir) [scandinavia] enemies (76 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 12 match, 1 opposite)"}
+{"t":140.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Lougen (Yggdrasil) [scandinavia] enemies (229 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 13 match, 1 opposite)"}
+{"t":140.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Lougen (Yggdrasil) [scandinavia] enemies (102 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 14 match, 1 opposite)"}
+{"t":140.5,"s":[[0,-867,1351,238,15.0,0,"a"],[1,891,-2344,306,6.7,0,"a"],[2,242,-1875,310,8.3,0,"a"],[3,1968,-3975,334,11.6,0,"a"],[4,-688,-455,343,16.5,0,"a"]]}
+{"t":140.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Steil (Yggdrasil) [scandinavia] enemies (229 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 15 match, 1 opposite)"}
+{"t":140.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Steil (Yggdrasil) [scandinavia] enemies (102 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 16 match, 1 opposite)"}
+{"t":143.1,"ev":"ai","k":"target","msg":"[SideCheck] TB Thornycroft (Carabine) [britain] enemies (51 mm): the game's own target TB Valkyrian (Vegeir) [scandinavia] is on her port - OPPOSITE (so far 16 match, 2 opposite)"}
+{"t":145.5,"s":[[0,-967,1285,235,14.8,0,"a"],[1,848,-2313,306,6.5,0,"a"],[2,192,-1832,310,8.1,0,"a"],[3,1928,-3891,335,11.4,0,"a"],[4,-728,-330,341,16.1,0,"a"]]}
+{"t":150.5,"s":[[0,-1065,1214,233,14.6,0,"a"],[1,805,-2282,306,6.4,0,"a"],[2,142,-1789,310,8.0,0,"a"],[3,1889,-3807,335,11.3,0,"a"],[4,-774,-208,336,15.7,0,"a"]]}
+{"t":152.3,"ev":"ai","k":"target","msg":"TB Thornycroft (Carabine) [britain]: torpedo run-in to a bow launch station (0.2 km from CA Steil (Yggdrasil) [scandinavia]), own speed 18.4 vs target 13.2, 99 s to the launch point"}
+{"t":155.5,"s":[[0,-1160,1139,230,14.7,0,"a"],[1,762,-2251,307,6.4,0,"a"],[2,91,-1747,308,8.0,0,"a"],[3,1851,-3722,336,11.4,0,"a"],[4,-834,-95,327,15.7,0,"a"]]}
+{"t":160.5,"s":[[0,-1251,1063,231,14.3,0,"a"],[1,721,-2220,307,6.2,0,"a"],[2,39,-1708,305,7.7,0,"a"],[3,1813,-3637,336,11.4,0,"a"],[4,-914,4,315,15.4,0,"a"]]}
+{"t":165.5,"s":[[0,-1342,990,232,14.2,0,"a"],[1,682,-2191,307,6.0,0,"a"],[2,-13,-1675,301,7.5,0,"a"],[3,1774,-3551,335,11.4,0,"a"],[4,-1010,81,302,15.0,0,"a"]]}
+{"t":170.5,"s":[[0,-1435,921,235,14.2,0,"a"],[1,643,-2162,307,5.9,0,"a"],[2,-66,-1646,298,7.4,0,"a"],[3,1732,-3468,332,11.5,0,"a"],[4,-1120,134,289,15.0,0,"a"]]}
+{"t":175.6,"s":[[0,-1530,856,238,14.5,0,"a"],[1,604,-2133,306,6.0,0,"a"],[2,-119,-1619,295,7.5,0,"a"],[3,1686,-3386,329,11.9,0,"a"],[4,-1238,161,277,15.3,0,"a"]]}
+{"t":180.6,"s":[[0,-1628,799,241,13.8,0,"a"],[1,566,-2106,306,5.8,0,"a"],[2,-172,-1597,292,6.9,0,"a"],[3,1636,-3306,327,11.4,0,"a"],[4,-1356,162,264,14.3,0,"a"]]}
+{"t":184.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Gjallarhorn (Bragi) [scandinavia] enemies (178 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her port - OPPOSITE (so far 16 match, 3 opposite)"}
+{"t":185.6,"s":[[0,-1729,747,245,13.7,0,"a"],[1,528,-2079,305,5.6,0,"a"],[2,-226,-1577,289,7.0,0,"a"],[3,1584,-3229,325,11.4,0,"a"],[4,-1469,136,251,14.0,0,"a"]]}
+{"t":190.6,"s":[[0,-1832,704,250,13.9,0,"a"],[1,490,-2053,304,5.8,0,"a"],[2,-282,-1559,287,7.2,0,"a"],[3,1528,-3153,323,11.6,0,"a"],[4,-1572,87,239,14.2,0,"a"]]}
+{"t":195.6,"s":[[0,-1939,674,258,13.5,0,"a"],[1,443,-2022,303,7.2,0,"a"],[2,-339,-1542,285,7.3,0,"a"],[3,1470,-3078,321,11.5,0,"a"],[4,-1664,21,230,13.8,0,"a"]]}
+{"t":200.6,"s":[[0,-2046,660,266,13.0,0,"a"],[1,394,-1991,302,7.0,0,"a"],[2,-397,-1528,283,7.3,0,"a"],[3,1409,-3006,319,11.5,0,"a"],[4,-1747,-54,226,13.7,0,"a"]]}
+{"t":205.6,"s":[[0,-2152,660,273,12.8,0,"a"],[1,345,-1961,301,7.0,0,"a"],[2,-456,-1515,281,7.4,0,"a"],[3,1347,-2935,318,11.5,0,"a"],[4,-1827,-134,225,13.8,0,"a"]]}
+{"t":210.6,"s":[[0,-2256,672,280,12.9,0,"a"],[1,294,-1930,300,7.6,0,"a"],[2,-517,-1504,280,8.0,0,"a"],[3,1282,-2866,316,11.6,0,"a"],[4,-1909,-213,228,14.0,0,"a"]]}
+{"t":215.6,"s":[[0,-2357,694,284,12.7,0,"a"],[1,241,-1901,299,7.3,0,"a"],[2,-582,-1493,280,8.1,0,"a"],[3,1217,-2798,315,11.7,0,"a"],[4,-1997,-285,234,13.9,0,"a"]]}
+{"t":216.4,"ev":"ai","k":"target","msg":"TB Thornycroft (Carabine) [britain]: torpedo run-in to a bow launch station (0.2 km from CA Steil (Yggdrasil) [scandinavia]), own speed 13.3 vs target 12.5, 125 s to the launch point"}
+{"t":220.6,"s":[[0,-2455,720,285,12.3,0,"a"],[1,186,-1872,298,8.1,0,"a"],[2,-647,-1481,281,8.1,0,"a"],[3,1149,-2732,315,11.6,0,"a"],[4,-2092,-341,245,13.5,0,"a"]]}
+{"t":225.7,"s":[[0,-2552,745,283,12.2,0,"a"],[1,128,-1842,296,8.0,0,"a"],[2,-712,-1469,281,8.0,0,"a"],[3,1082,-2665,314,11.5,0,"a"],[4,-2195,-376,258,13.3,0,"a"]]}
+{"t":230.7,"s":[[0,-2649,763,278,12.1,0,"a"],[1,69,-1813,295,8.1,0,"a"],[2,-777,-1456,281,8.1,0,"a"],[3,1014,-2599,314,11.6,0,"a"],[4,-2302,-386,271,13.2,0,"a"]]}
+{"t":235.7,"s":[[0,-2746,770,269,11.7,0,"a"],[1,9,-1785,294,7.9,0,"a"],[2,-842,-1444,281,8.1,0,"a"],[3,946,-2533,314,11.6,0,"a"],[4,-2406,-374,283,12.7,0,"a"]]}
+{"t":240.7,"s":[[0,-2840,761,260,11.5,0,"a"],[1,-49,-1760,293,7.7,0,"a"],[2,-907,-1431,281,8.1,0,"a"],[3,878,-2466,314,11.6,0,"a"],[4,-2502,-339,296,12.4,0,"a"]]}
+{"t":245.7,"s":[[0,-2930,737,250,11.4,0,"a"],[1,-107,-1736,292,7.6,0,"a"],[2,-972,-1418,281,8.1,0,"a"],[3,810,-2400,314,11.6,0,"a"],[4,-2588,-285,307,12.4,0,"a"]]}
+{"t":250.7,"s":[[0,-3014,699,241,11.2,0,"a"],[1,-164,-1713,291,7.4,0,"a"],[2,-1037,-1405,281,8.1,0,"a"],[3,742,-2333,314,11.6,0,"a"],[4,-2665,-219,314,12.4,0,"a"]]}
+{"t":255.7,"s":[[0,-3089,649,231,11.0,0,"a"],[1,-219,-1693,290,7.1,0,"a"],[2,-1102,-1392,281,8.2,0,"a"],[3,674,-2267,314,11.7,0,"a"],[4,-2736,-145,317,12.6,0,"a"]]}
+{"t":260.7,"s":[[0,-3153,589,224,10.8,0,"a"],[1,-273,-1673,289,7.0,0,"a"],[2,-1167,-1380,281,8.1,0,"a"],[3,606,-2200,314,11.6,0,"a"],[4,-2806,-70,317,12.6,0,"a"]]}
+{"t":265.7,"s":[[0,-3210,522,218,10.6,0,"a"],[1,-326,-1655,289,6.9,0,"a"],[2,-1232,-1367,281,8.1,0,"a"],[3,538,-2134,314,11.6,0,"a"],[4,-2876,7,318,12.7,0,"a"]]}
+{"t":270.7,"s":[[0,-3261,454,216,10.2,0,"a"],[1,-377,-1638,288,6.5,0,"a"],[2,-1297,-1354,281,8.1,0,"a"],[3,470,-2068,314,11.6,0,"a"],[4,-2943,86,322,12.7,0,"a"]],"tp":[[-3037,135,1]]}
+{"t":275.8,"s":[[0,-3309,386,215,9.9,0,"a"],[1,-428,-1621,288,6.4,0,"a"],[2,-1362,-1341,281,8.0,0,"a"],[3,401,-2001,314,11.5,0,"a"],[4,-3002,172,330,12.5,0,"a"]],"tp":[[-3221,232,1]]}
+{"t":276.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Steil (Yggdrasil) [scandinavia] enemies (76 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 17 match, 3 opposite)"}
+{"t":280.5,"ev":"ai","k":"target","msg":"TB Thornycroft (Carabine) [britain]: torpedo run-in to a bow launch station (0.5 km from CA Steil (Yggdrasil) [scandinavia]), own speed 8.0 vs target 13.2, 124 s to the launch point"}
+{"t":280.8,"s":[[0,-3355,318,212,9.8,0,"a"],[1,-480,-1605,287,6.6,0,"a"],[2,-1428,-1328,281,8.0,0,"a"],[3,332,-1934,314,11.5,0,"a"],[4,-3045,266,341,12.4,0,"a"]]}
+{"t":285.8,"s":[[0,-3381,240,208,10.8,0,"a"],[1,-531,-1589,287,6.5,0,"a"],[2,-1493,-1315,281,8.1,0,"a"],[3,263,-1867,314,11.6,0,"a"],[4,-3067,365,354,12.1,0,"a"]]}
+{"t":290.9,"ev":"withdraw","id":0}
+{"t":290.9,"s":[[0,-3384,155,205,9.8,0,"r"],[1,-583,-1573,287,7.0,0,"a"],[2,-1558,-1302,281,8.2,0,"a"],[3,195,-1800,314,11.8,0,"a"],[4,-3066,462,7,12.0,0,"a"]]}
+{"t":295.9,"s":[[0,-3394,75,206,9.8,0,"r"],[1,-642,-1556,286,7.5,0,"a"],[2,-1623,-1289,281,8.0,0,"a"],[3,126,-1734,314,11.5,0,"a"],[4,-3044,556,20,11.7,0,"a"]]}
+{"t":300.9,"s":[[0,-3425,10,208,8.7,0,"r"],[1,-700,-1539,286,7.4,0,"a"],[2,-1688,-1276,281,8.1,0,"a"],[3,58,-1667,314,11.9,0,"a"],[4,-3002,641,33,11.7,0,"a"]]}
+{"t":304.5,"ev":"ai","k":"withdraw","msg":"TB Thornycroft (Carabine) [britain] (tb): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":304.5,"ev":"ai","k":"withdraw","msg":"TB Thornycroft (Carabine) [britain]: withdrawing under cover"}
+{"t":305.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Lougen (Yggdrasil) [scandinavia] enemies (76 mm): the game's own target TB Thornycroft (Carabine) [britain] is on her starboard - matches (so far 18 match, 3 opposite)"}
+{"t":305.9,"s":[[0,-3448,-51,209,7.6,0,"r"],[1,-760,-1522,286,7.8,0,"a"],[2,-1751,-1265,278,7.7,0,"a"],[3,-11,-1600,314,11.8,0,"a"],[4,-2944,713,45,11.1,0,"a"]]}
+{"t":311.0,"s":[[0,-3481,-102,210,7.5,0,"r"],[1,-821,-1505,285,8.0,0,"a"],[2,-1813,-1258,274,7.8,0,"a"],[3,-80,-1533,314,12.0,0,"a"],[4,-2873,768,58,11.3,0,"a"]]}
+{"t":316.0,"s":[[0,-3508,-153,211,6.9,0,"r"],[1,-884,-1488,285,8.0,0,"a"],[2,-1875,-1255,270,7.4,0,"a"],[3,-149,-1466,314,11.7,0,"a"],[4,-2792,806,71,10.8,0,"a"]]}
+{"t":321.0,"s":[[0,-3534,-192,212,6.1,0,"r"],[1,-949,-1471,284,8.4,0,"a"],[2,-1934,-1257,267,7.3,0,"a"],[3,-218,-1399,313,12.0,0,"a"],[4,-2706,825,84,11.2,0,"a"]]}
+{"t":326.0,"s":[[0,-3562,-221,214,4.9,0,"r"],[1,-1013,-1455,284,7.9,0,"a"],[2,-1990,-1262,264,6.9,0,"a"],[3,-289,-1335,311,11.7,0,"a"],[4,-2617,825,97,10.8,0,"a"]]}
+{"t":331.0,"ev":"sunk","id":0}
+{"t":331.0,"s":[[0,-3578,-254,215,4.0,0,"x"],[1,-1077,-1440,283,8.1,0,"a"],[2,-2046,-1269,261,6.9,0,"a"],[3,-363,-1274,309,11.7,0,"a"],[4,-2530,804,110,10.9,0,"a"]]}
+{"t":336.0,"s":[[0,-3585,-265,215,1.6,0,"x"],[1,-1141,-1426,282,7.7,0,"a"],[2,-2102,-1280,258,6.9,0,"a"],[3,-438,-1215,307,11.5,0,"a"],[4,-2450,765,122,10.7,0,"a"]]}
+{"t":340.1,"ev":"end"}
