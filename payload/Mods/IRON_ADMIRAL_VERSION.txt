@@ -1,4 +1,4 @@
-1.2.79-beta.31
-DIP_GG_Fixes 1.11.2339
-2026-12-27 20:39
-Starting fleets keep their class designs in the save
+1.2.79
+DIP_GG_Fixes 1.11.2341
+2026-12-28 13:42
+Repairs since beta.31: ships that convert into a carrier, a message when a sh...

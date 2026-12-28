@@ -1,6 +1,6 @@
 # Iron Admiral – Campaign Guide
 
-_Guide as of 3 December 2026. Latest stable version: Iron Admiral 1.2.78.2; latest beta: 1.2.78-beta.827. Updated with every release._
+_Guide as of 3 December 2026. Latest stable version: Iron Admiral 1.2.79; latest beta: 1.2.78-beta.827. Updated with every release._
 
 > **Iron Admiral** is a free mod for Ultimate Admiral: Dreadnoughts, built on DIP The Great Game: a battle and campaign AI that fights back, a deeper economy and historical data. Download, source code and full changelog: **https://github.com/KlaudiuszLedwoch/Iron-Admiral** (latest packages in [releases](https://github.com/KlaudiuszLedwoch/Iron-Admiral/tree/main/releases)).
 
@@ -663,7 +663,7 @@ A nation with coal and the oil-firing technology for ships can build plants that
 
 **What a hit does.** An explosion, damage and flooding in one place on the side of the ship, and she lists to that side.
 
-**No message yet.** Up to 1.2.79-beta.31 nothing on the screen names the mine, you see only the explosion. The file MelonLoader\Latest.log then has a line with "struck a mine". Up to the same version some campaign fields do not know their nation, and ships can strike mines of their own side. Both are being repaired.
+**The message.** The battle names each of your ships that has struck a mine, above the ship and in the dispatch log.
 
 **How often it happens.** In 385 battles that players fought on 27 and 28 December 2026, ships struck 33 mines.
 
