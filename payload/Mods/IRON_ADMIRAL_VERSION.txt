@@ -1,4 +1,4 @@
-1.2.80-beta.1
-DIP_GG_Fixes 1.11.2343
-2026-12-28 15:35
-Relations change less by events of others, large ships stand more, building t...
+1.2.80-beta.2
+DIP_GG_Fixes 1.11.2348
+2026-12-28 18:21
+Diagnostic log of water and list, nothing changes in the game
