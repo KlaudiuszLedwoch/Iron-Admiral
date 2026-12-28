@@ -6160,13 +6160,6 @@
         "ver":  "1.2.78-beta.1026"
     },
     {
-        "file":  "88df318b_1925-01_20261221_160049_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1925 Ottoman Empire vs France - 4 sunk",
-        "date":  "2026-12-22",
-        "ver":  "1.2.78-beta.1026"
-    },
-    {
         "file":  "3d8a70d6_1945-01_20261221_234305_battle.jsonl",
         "who":  "Anonymous tester 3d8a70",
         "title":  "1945 Japan vs Ottoman Empire - 3 sunk",
@@ -6433,23 +6426,9 @@
         "ver":  "1.2.78-beta.1025"
     },
     {
-        "file":  "537afd9f_1922-11_20261221_153018_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1922 Germany vs USA - 7 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "8cff4fec_1892-05_20261221_231443_battle.jsonl",
         "who":  "Anonymous tester 8cff4f",
         "title":  "1892 Germany vs Sweden - 8 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1025"
-    },
-    {
-        "file":  "0223e177_1922-07_20261221_160115_battle.jsonl",
-        "who":  "Anonymous tester 0223e1",
-        "title":  "1922 Japan vs France - 4 sunk",
         "date":  "2026-12-21",
         "ver":  "1.2.78-beta.1025"
     },
@@ -6461,37 +6440,9 @@
         "ver":  "1.2.78-beta.1025"
     },
     {
-        "file":  "fd0b6872_1891-10_20261221_155218_battle.jsonl",
-        "who":  "Bariett",
-        "title":  "1891 China vs Japan - 5 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1025"
-    },
-    {
         "file":  "fae0617a_1906-12_20261222_001059_battle.jsonl",
         "who":  "Anonymous tester fae061",
         "title":  "1906 Denmark vs USA - 6 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1025"
-    },
-    {
-        "file":  "fd0b6872_1891-06_20261221_153937_battle.jsonl",
-        "who":  "Bariett",
-        "title":  "1891 Japan vs China - 2 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1025"
-    },
-    {
-        "file":  "fd0b6872_1891-06_20261221_153647_battle.jsonl",
-        "who":  "Bariett",
-        "title":  "1891 China vs Japan - 3 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1025"
-    },
-    {
-        "file":  "fd0b6872_1891-05_20261221_152911_battle.jsonl",
-        "who":  "Bariett",
-        "title":  "1891 China vs Japan - 5 sunk",
         "date":  "2026-12-21",
         "ver":  "1.2.78-beta.1025"
     },
