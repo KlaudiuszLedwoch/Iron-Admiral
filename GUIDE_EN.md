@@ -350,6 +350,8 @@ What the later 1.2.77 betas add (each with its switch in the F10 panel).
 All of this can be switched or tuned in the F10 panel (Battle AI tab: carrier dive bombers, carrier fighters, and the time between take-offs).
 **Strike size.** A carrier sends the strike its air group and flight deck allow. A large carrier launches a large strike; there is no fixed cap per wave. A carrier you have given an order keeps it, and a carrier never closes on a distant enemy on its own.
 
+**Video:** a carrier duel by thunderspirit2014, two American carriers against one French (1.2.78 beta): [air strikes, from 3:27](https://www.youtube.com/watch?v=bxTubo7_aOY&t=207s).
+
 ### Spotting aircraft and catapults on battleships and cruisers
 
 There is no catapult part to place in the designer. A ship carries a spotting aircraft by itself when all of these hold:
@@ -422,6 +424,7 @@ F10 switch: *BattleClimateWeather* (on by default) - off gives the game's own we
 **Scatter.** A beaten side that has lost a large part of its strength and cannot answer the enemy scatters: every ship runs away on its own course. The AI does this by itself; you have the same order as the Scatter button in the ship orders.
 
 ### Guide history
+- **28 December 2026:** section 21 - how to get submarines, step by step, with the technology of every class. Videos by thunderspirit2014 next to submarines, carriers and music.
 - **3 December 2026, Iron Admiral 1.2.78-beta.827:** section 22 - technology rating explained, aircraft and weather by technology, air hits on the hull, quadruple turrets, submarine designs in custom battles, AI orders abroad, refused peace, AI bonuses by difficulty, texts in other languages.
 - **20 November 2026, Iron Admiral 1.2.78-beta.438:** section 19 - ranging procedure in the dispatch log, AIM / FULL salvoes, scatter; section 17 - strike size by air group and deck, carriers keep the player's orders.
 - **4 November 2026, Iron Admiral 1.2.77-beta.78:** section 16 - Denmark, the Ottoman Empire, starting fleets, oil, armies by economy and supply, army budget and garrisons, industrial fund, why relations change, historical build times, building ports and port fit on the map, command limit, control zone by speed and range, prizes.
@@ -494,6 +497,38 @@ Every battle you fight is recorded on your PC in UserData\IronAdmiral\Replays: s
 - **New hulls for carriers and submarines (1.2.79-beta.7).** All aircraft carriers and submarines have hulls with models of their own; the old hulls, borrowed from cruisers, destroyers and torpedo boats, are gone. A hull comes with its technology, never with the year: USS Langley (Seaplane Carrier), Hosho (Seaplane Carrier), Soryu (Flying-Off Deck), USS Lexington (Capital Ship Conversion), Graf Zeppelin (Carrier Task Group), HMS Illustrious (Armoured Hangar), USS Essex (Fast Carrier Task Force), Shinano (Fast Carrier Task Force), Type UB II (Pressure Hull), Type U 63 (Submarine Diesel), the fleet submarine (Supercharged Diesel), Surcouf (Improved Pressure Hull), Type VII D (Welded Pressure Hull), Type XXI (High-Capacity Battery). Hosho and Shinano are for Japan only, and a carrier hull of another nation is offered until your nation has researched one of its own of the same or a later technology. When you open an older campaign, every ship and design on an old hull gets a ready new design on the nearest new hull; name, crew, place, state and dates stay. There is no way back, and an older version of the mod cannot open the campaign once it is saved, so copy the save first if you may want to go back. Carriers can be chosen for a custom battle.
 - **Battleships alone are prey at night.** Battleships are slow and see little in the dark. A faster enemy with cruisers and destroyers finds them first and picks the range, and a night battle can then open at a few kilometres - an ambush, not a bug. Give every battle group a screen of light cruisers and destroyers: they scout ahead, see the enemy earlier and meet his torpedo craft before they reach your battleships.
 
+### How to get submarines, step by step
+
+Submarines have to be researched. Designing a boat and ordering a boat are two separate steps, and each needs its own technology. That is why you can have a submarine in the ship designer and still nothing to order in the Submarines tab.
+
+1. **Check that submarines are on.** F10, tab "Ministry of Grand Schemes", 343 Submarines and 374 SubmarineDesignNumbers. Both are on by default. A change of 343 needs a restart.
+2. **Research the branch "Submarines"** in the research window. "Pressure Hull" (about 1900) gives you the first hull in the ship designer, Type UB II. "Kerosene Engine" (about 1905) gives you the first class you can order, Coastal submarine I.
+3. **Design your boat** in the ship designer, ship type SS, and save the design. This step is optional: a boat ordered without a design has the values of her class.
+4. **Order the boats in the Submarines tab, not in the shipyard.** Press Build and choose a class. A window then asks which of your designs the boats get. A design can only be ordered for the classes that fit its hull.
+
+| Class | Technology | About | Hull of your own design |
+|---|---|---|---|
+| Coastal submarine I | Kerosene Engine | 1905 | Type UB II |
+| Coastal submarine II | Submarine Diesel | 1908 | Type UB II |
+| Coastal submarine III | Submarine Diesel | 1908 | Type UB II |
+| Coastal submarine IV | Improved Battery | 1912 | Type UB II |
+| Coastal submarine V | Hydrophone | 1915 | Type UB II |
+| Super coastal submarine | Battery III | 1928 | Type UB II |
+| Ocean-going submarine I | Double Hull | 1912 | Type U 63 or Type VII D |
+| Ocean-going submarine II | Double Hull | 1912 | Type U 63 or Type VII D |
+| Ocean-going submarine III | Hydrophone | 1915 | Type U 63 or Type VII D |
+| Ocean-going submarine IV | Hydrophone | 1915 | Type U 63 or Type VII D |
+| Cruiser submarine I | Sonar Submarine Communications (outside the Submarines branch) | 1920 | Surcouf |
+| Cruiser submarine II | Improved Pressure Hull | 1925 | Surcouf |
+| Fleet submarine | Welded Pressure Hull | 1935 | fleet submarine or Type XXI |
+| Super Fleet submarine | High-Capacity Battery | 1943 | fleet submarine or Type XXI |
+
+The years are only a guide. What counts is what your nation has researched: if your research runs late, the boats come late. A campaign that starts later already has the older technologies, so its first boats are there from the start. The minelaying classes stay locked.
+
+**The tab is empty although the technology is there?** Then it is a bug. Please send the log and the save, see [Reporting problems](Reporting-problems).
+
+**Video:** thunderspirit2014 designs a submarine and orders six of them in his Russia 1930 campaign (1.2.79 beta): [design, from 1:29:54](https://www.youtube.com/watch?v=jhTHzev6sjM&t=5394s), [order, from 1:34:08](https://www.youtube.com/watch?v=jhTHzev6sjM&t=5648s).
+
 **Submarines.** Iron Admiral is built on DIP, and DIP switched submarines off. Since 1.2.79-beta.7 they are on by default. To switch them off: F10, tab "Ministry of Grand Schemes" (campaign AI), switch #343 Submarines; this needs a restart. The switches in each tab are sorted by their number and spread over several pages - use the < and > buttons at the bottom of the window; the line above them shows which numbers the page holds. Custom battles have their own switch, #518 CustomBattleSubs, on one of the last pages of the tab "Ministry of Cunning Tactics" (battle AI). They are still experimental, and the work to bring them back goes on beta by beta. The updates to 1.2.79-beta.7 and 1.2.79-beta.8 each switch #343 and #374 on once, afterwards an update leaves them as you have set them. Leave them on as long as a campaign has submarines.
 
 **Port growth.** The mod has no rule of its own for natural port growth. A finished paid expansion, however, is a percentage of the capacity the game computes for the port, so an expanded port also gains more from the game's own growth.
@@ -557,6 +592,7 @@ You can play your own music instead of the game's - for example public domain re
 
 Switching the option off brings the game's music back at once. The game's own music files and settings are not changed.
 
+**Video:** thunderspirit2014 shows how to add music files and switch them on: [custom music](https://www.youtube.com/watch?v=P6L98Q07qWU). Remember to turn the music of the game off in its settings.
 
 ## 24. Ship register, designs for sale and war on a nation that gives way (1.2.78-beta.953)
 
