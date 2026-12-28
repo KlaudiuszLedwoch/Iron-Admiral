@@ -6279,13 +6279,6 @@
         "ver":  "1.2.78-beta.1026"
     },
     {
-        "file":  "17227a3a_1897-08_20261221_232553_battle.jsonl",
-        "who":  "Anonymous tester 17227a",
-        "title":  "1897 France vs Germany - 36 sunk",
-        "date":  "2026-12-22",
-        "ver":  "1.2.78-beta.1026"
-    },
-    {
         "file":  "b37536ad_1950-04_20261222_081650_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1950 Austria vs Germany - 5 sunk",
@@ -6312,20 +6305,6 @@
         "title":  "1890 China vs Japan - 2 sunk",
         "date":  "2026-12-22",
         "ver":  "1.2.78-beta.1026"
-    },
-    {
-        "file":  "3d8a70d6_1945-01_20261221_234305_battle.jsonl",
-        "who":  "Anonymous tester 3d8a70",
-        "title":  "1945 Japan vs Ottoman Empire - 3 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1026"
-    },
-    {
-        "file":  "8cff4fec_1892-06_20261221_233314_battle.jsonl",
-        "who":  "Anonymous tester 8cff4f",
-        "title":  "1892 Germany vs Sweden - 13 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1025"
     },
     {
         "file":  "fae0617a_1906-12_20261222_001059_battle.jsonl",
