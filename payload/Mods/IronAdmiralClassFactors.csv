@@ -1,0 +1,45 @@
+@class,key,value,#comment
+#Numbers of the classes the game does not know in its own formulas. class = ssd (all submarines) or ssd_1 coastal / ssd_2 ocean / ssd_3 fleet / ssd_4 cruiser; the kind comes before the class,,,
+#--- submarines. First values: a boat of beta.5 keeps her weight,,,
+ssd,armour_weight_belt,1,#weight and cost of the belt (1 = the general rule of the game)
+ssd_3,armour_weight_belt,2,#weight and cost of the belt: fleet
+ssd_4,armour_weight_belt,2,#weight and cost of the belt: cruiser
+ssd,armour_weight_belt_ends,1,#weight and cost of the belt at bow and stern (1 = the general rule of the game)
+ssd_3,armour_weight_belt_ends,2,#weight and cost of the belt at bow and stern: fleet
+ssd_4,armour_weight_belt_ends,2,#weight and cost of the belt at bow and stern: cruiser
+ssd,armour_weight_deck,1,#weight and cost of the deck armour (1 = the general rule of the game)
+ssd_3,armour_weight_deck,2,#weight and cost of the deck armour: fleet
+ssd_4,armour_weight_deck,2,#weight and cost of the deck armour: cruiser
+ssd,armour_weight_deck_ends,1,#weight and cost of the deck armour at bow and stern (1 = the general rule of the game)
+ssd_3,armour_weight_deck_ends,2,#weight and cost of the deck armour at bow and stern: fleet
+ssd_4,armour_weight_deck_ends,2,#weight and cost of the deck armour at bow and stern: cruiser
+ssd,armour_max_share,1,#thickest armour as a share of armorMax in shipTypes.csv
+ssd_1,armour_max_share,0.5,#coastal
+ssd_2,armour_max_share,0.5,#ocean
+ssd,armour_start_share,1,#armour a new design starts with as a share of the general rule
+ssd,inner_armour_follows,0,#1 = inner belts and decks get a least thickness
+ssd_1,component_armor,0,#coastal: no such component
+ssd_2,component_armor,0,#ocean: no such component
+ssd_1,component_multi_bottom,0,#coastal: no such component
+ssd_2,component_multi_bottom,0,#ocean: no such component
+ssd_1,component_bulkheads,0,#coastal: no such component
+ssd_2,component_bulkheads,0,#ocean: no such component
+ssd,upper_works_mm,15,#armour of the upper works when the design has none (damage model)
+ssd_1,upper_works_mm,10,#coastal
+ssd_2,upper_works_mm,10,#ocean
+ssd,damage_resistance,1,#resistance per ton (F10 damage by tonnage)
+ssd_1,damage_resistance,0.8,#coastal
+ssd_2,damage_resistance,0.8,#ocean
+ssd,tubes_max,10,#torpedo tubes: fleet
+ssd_1,tubes_max,2,#coastal
+ssd_2,tubes_max,6,#ocean
+ssd_4,tubes_max,12,#cruiser
+ssd,guns_max,2,#deck guns
+ssd,gun_max_mm,152.5,#largest calibre of a deck gun
+ssd_4,gun_max_mm,203.3,#cruiser
+ssd,gun_barrels_max,3,#barrels of one deck gun
+ssd,inner_armour_max_mm,20,#thickest inner belt and deck (F10 inner armour limit)
+#--- both classes: highest number of funnels the design generator places,,,
+ssd,max_funnels,1,#a submarine has none; the generator only needs an answer
+#--- carriers,,,
+cv,max_funnels,1,#the island has the funnel in it

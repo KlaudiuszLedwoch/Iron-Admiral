@@ -123,6 +123,10 @@ Broke AI powers stop ordering battleships and build cruisers, destroyers and tor
 
 ## 6. Diplomacy, expansion and minor nations
 
+**Fleets and relations.** Warships in the same waters as those of another nation change relations between the two every month. Mostly they get worse, sometimes better, and allies count too. The game reports it for each sea. It is the same for you and for the computer (switch FleetTension, F10, 646).
+
+**Messages.** Click a message on the campaign map to read all messages the game still keeps, in full and newest first (switch NewsReader, F10, 645).
+
 **Coalitions.** Being the strongest navy has a price. Nations that hate you sit at the brink of war, but none of them alone dares to attack a much stronger fleet. Once together they are clearly stronger than you at sea, one of them strikes and the others follow over the next turns. The same happens to an AI empire that grows too strong. In the author's 1914 test every great power except France stood at the brink with Germany; one at a time each had at most half the German fleet, together about 1.5 times – and the coalition was declared ready.
 
 **What to do:** watch how many powers are hostile and how strong they are together, not just the strongest rival. Keeping one or two of them friendly, or busy elsewhere, breaks the coalition.
@@ -346,6 +350,8 @@ What the later 1.2.77 betas add (each with its switch in the F10 panel).
 All of this can be switched or tuned in the F10 panel (Battle AI tab: carrier dive bombers, carrier fighters, and the time between take-offs).
 **Strike size.** A carrier sends the strike its air group and flight deck allow. A large carrier launches a large strike; there is no fixed cap per wave. A carrier you have given an order keeps it, and a carrier never closes on a distant enemy on its own.
 
+**Video:** a carrier duel by thunderspirit2014, two American carriers against one French (1.2.78 beta): [air strikes, from 3:27](https://www.youtube.com/watch?v=bxTubo7_aOY&t=207s).
+
 ### Spotting aircraft and catapults on battleships and cruisers
 
 There is no catapult part to place in the designer. A ship carries a spotting aircraft by itself when all of these hold:
@@ -418,6 +424,7 @@ F10 switch: *BattleClimateWeather* (on by default) - off gives the game's own we
 **Scatter.** A beaten side that has lost a large part of its strength and cannot answer the enemy scatters: every ship runs away on its own course. The AI does this by itself; you have the same order as the Scatter button in the ship orders.
 
 ### Guide history
+- **28 December 2026:** section 21 - how to get submarines, step by step, with the technology of every class. Videos by thunderspirit2014 next to submarines, carriers and music.
 - **3 December 2026, Iron Admiral 1.2.78-beta.827:** section 22 - technology rating explained, aircraft and weather by technology, air hits on the hull, quadruple turrets, submarine designs in custom battles, AI orders abroad, refused peace, AI bonuses by difficulty, texts in other languages.
 - **20 November 2026, Iron Admiral 1.2.78-beta.438:** section 19 - ranging procedure in the dispatch log, AIM / FULL salvoes, scatter; section 17 - strike size by air group and deck, carriers keep the player's orders.
 - **4 November 2026, Iron Admiral 1.2.77-beta.78:** section 16 - Denmark, the Ottoman Empire, starting fleets, oil, armies by economy and supply, army budget and garrisons, industrial fund, why relations change, historical build times, building ports and port fit on the map, command limit, control zone by speed and range, prizes.
@@ -486,10 +493,43 @@ Every battle you fight is recorded on your PC in UserData\IronAdmiral\Replays: s
 ## 21. Ports, submarines and battle groups (1.2.78 betas)
 
 - **Expanding a port** (beta 654, switch PortExpansion). Open the port window of a port you control: the bar above the role buttons offers +5, 10, 20, 30 or 50 % of that port's capacity. Each added ton costs what a ton of shipyard expansion costs, and the work takes as long as a shipyard expansion of the same tons (6 to 24 months). It is paid month by month; with no money in the treasury the work waits. One expansion per port at a time, several ports can build at once, and finished expansions add up. A larger port also raises your nation's shipbuilding capacity.
-- **Submarines.** A submarine design is not built as a ship. With switch #343 Submarines on (F10, tab "Ministry of Grand Schemes"; restart needed) the game builds its own submarines in its Submarines window; F10 374 SubmarineDesignNumbers lets them take your design's numbers. With Submarines off (the default) there is no way to get a submarine; the designer says so on the submarine hull. Mines come with the later submarine work.
+- **Submarines.** A submarine design is not built as a ship. You order submarines in the game's Submarines tab: press Build and choose a class. Since 1.2.79-beta.6 14 classes come with the technologies, for you and for the computer nations; the list is in the in-game help, chapter "Submarines in the campaign". A window then asks which of your submarine designs the boats get: they have the displacement, attack, speed, range, stealth and cost of that design and keep it, also if you change or delete the design later. Boats without a design have the values of their class. The hull of the design decides for which classes it can be ordered: Type UB II for the coastal classes, Type U 63 and Type VII D for the ocean-going ones, Surcouf for the cruiser submarines, the fleet submarine and Type XXI for the fleet classes. The minelaying classes stay locked. Submarines are on by default since 1.2.79-beta.7, still experimental. To play without them, switch off #343 Submarines (F10, tab "Ministry of Grand Schemes"; restart needed); #374 SubmarineDesignNumbers in the same tab, on by default as well, is the window for your own designs.
+- **New hulls for carriers and submarines (1.2.79-beta.7).** All aircraft carriers and submarines have hulls with models of their own; the old hulls, borrowed from cruisers, destroyers and torpedo boats, are gone. A hull comes with its technology, never with the year: USS Langley (Seaplane Carrier), Hosho (Seaplane Carrier), Soryu (Flying-Off Deck), USS Lexington (Capital Ship Conversion), Graf Zeppelin (Carrier Task Group), HMS Illustrious (Armoured Hangar), USS Essex (Fast Carrier Task Force), Shinano (Fast Carrier Task Force), Type UB II (Pressure Hull), Type U 63 (Submarine Diesel), the fleet submarine (Supercharged Diesel), Surcouf (Improved Pressure Hull), Type VII D (Welded Pressure Hull), Type XXI (High-Capacity Battery). Hosho and Shinano are for Japan only, and a carrier hull of another nation is offered until your nation has researched one of its own of the same or a later technology. When you open an older campaign, every ship and design on an old hull gets a ready new design on the nearest new hull; name, crew, place, state and dates stay. There is no way back, and an older version of the mod cannot open the campaign once it is saved, so copy the save first if you may want to go back. Carriers can be chosen for a custom battle.
 - **Battleships alone are prey at night.** Battleships are slow and see little in the dark. A faster enemy with cruisers and destroyers finds them first and picks the range, and a night battle can then open at a few kilometres - an ambush, not a bug. Give every battle group a screen of light cruisers and destroyers: they scout ahead, see the enemy earlier and meet his torpedo craft before they reach your battleships.
 
-**Submarines.** Iron Admiral is built on DIP, and DIP switched submarines off. You can switch them back on in F10: tab "Ministry of Grand Schemes" (campaign AI), switch #343 Submarines; this needs a restart. The switches in each tab are sorted by their number and spread over several pages - use the < and > buttons at the bottom of the window; the line above them shows which numbers the page holds. Custom battles have their own switch, #518 CustomBattleSubs, on one of the last pages of the tab "Ministry of Cunning Tactics" (battle AI). They are still experimental, and the work to bring them back goes on beta by beta.
+### How to get submarines, step by step
+
+Submarines have to be researched. Designing a boat and ordering a boat are two separate steps, and each needs its own technology. That is why you can have a submarine in the ship designer and still nothing to order in the Submarines tab.
+
+1. **Check that submarines are on.** F10, tab "Ministry of Grand Schemes", 343 Submarines and 374 SubmarineDesignNumbers. Both are on by default. A change of 343 needs a restart.
+2. **Research the branch "Submarines"** in the research window. "Pressure Hull" (about 1900) gives you the first hull in the ship designer, Type UB II. "Kerosene Engine" (about 1905) gives you the first class you can order, Coastal submarine I.
+3. **Design your boat** in the ship designer, ship type SS, and save the design. This step is optional: a boat ordered without a design has the values of her class.
+4. **Order the boats in the Submarines tab, not in the shipyard.** Press Build and choose a class. A window then asks which of your designs the boats get. A design can only be ordered for the classes that fit its hull.
+
+| Class | Technology | About | Hull of your own design |
+|---|---|---|---|
+| Coastal submarine I | Kerosene Engine | 1905 | Type UB II |
+| Coastal submarine II | Submarine Diesel | 1908 | Type UB II |
+| Coastal submarine III | Submarine Diesel | 1908 | Type UB II |
+| Coastal submarine IV | Improved Battery | 1912 | Type UB II |
+| Coastal submarine V | Hydrophone | 1915 | Type UB II |
+| Super coastal submarine | Battery III | 1928 | Type UB II |
+| Ocean-going submarine I | Double Hull | 1912 | Type U 63 or Type VII D |
+| Ocean-going submarine II | Double Hull | 1912 | Type U 63 or Type VII D |
+| Ocean-going submarine III | Hydrophone | 1915 | Type U 63 or Type VII D |
+| Ocean-going submarine IV | Hydrophone | 1915 | Type U 63 or Type VII D |
+| Cruiser submarine I | Sonar Submarine Communications (outside the Submarines branch) | 1920 | Surcouf |
+| Cruiser submarine II | Improved Pressure Hull | 1925 | Surcouf |
+| Fleet submarine | Welded Pressure Hull | 1935 | fleet submarine or Type XXI |
+| Super Fleet submarine | High-Capacity Battery | 1943 | fleet submarine or Type XXI |
+
+The years are only a guide. What counts is what your nation has researched: if your research runs late, the boats come late. A campaign that starts later already has the older technologies, so its first boats are there from the start. The minelaying classes stay locked.
+
+**The tab is empty although the technology is there?** Then it is a bug. Please send the log and the save, see [Reporting problems](Reporting-problems).
+
+**Video:** thunderspirit2014 designs a submarine and orders six of them in his Russia 1930 campaign (1.2.79 beta): [design, from 1:29:54](https://www.youtube.com/watch?v=jhTHzev6sjM&t=5394s), [order, from 1:34:08](https://www.youtube.com/watch?v=jhTHzev6sjM&t=5648s).
+
+**Submarines.** Iron Admiral is built on DIP, and DIP switched submarines off. Since 1.2.79-beta.7 they are on by default. To switch them off: F10, tab "Ministry of Grand Schemes" (campaign AI), switch #343 Submarines; this needs a restart. The switches in each tab are sorted by their number and spread over several pages - use the < and > buttons at the bottom of the window; the line above them shows which numbers the page holds. Custom battles have their own switch, #518 CustomBattleSubs, on one of the last pages of the tab "Ministry of Cunning Tactics" (battle AI). They are still experimental, and the work to bring them back goes on beta by beta. The updates to 1.2.79-beta.7 and 1.2.79-beta.8 each switch #343 and #374 on once, afterwards an update leaves them as you have set them. Leave them on as long as a campaign has submarines.
 
 **Port growth.** The mod has no rule of its own for natural port growth. A finished paid expansion, however, is a percentage of the capacity the game computes for the port, so an expanded port also gains more from the game's own growth.
 
@@ -503,7 +543,33 @@ Every battle you fight is recorded on your PC in UserData\IronAdmiral\Replays: s
 
 **Quadruple turrets.** A mount of four guns reloads at most 15 % slower than the historical rate of its gun. Before, the penalty reached 50 %.
 
-**Submarine designs in custom battles.** Submarine hulls use the destroyer and torpedo boat ship types. A submarine design you saved is no longer picked for a destroyer or torpedo boat slot of a surface force - neither in custom battles nor by the AI in the campaign.
+**Submarine designs and battles.** Submarines are a ship class of their own (SS) since 1.2.79-beta.7. In a custom battle each side has a submarine with the newest submarine design of your own that her nation has the technology for, otherwise with a ready design (F10 518 CustomBattleSubs). The design gives her model and length, the bow tubes of a salvo, speed and range under the water, and how hard she is to find and to sink. She also fires when no ship in the battle has a torpedo tube. You give your submarine her orders from her marker: free attack (the nearest enemy ship, warship or transport), attack target, hold fire, withdraw. "Withdraw" takes her out of the battle when nobody hunts her and she is at least 5 km from the enemy. The mod sets her depth: periscope depth while she closes and fires, deep after a salvo or while she is hunted. Lookouts of destroyers, torpedo boats, escort ships and light cruisers may see her up to 3 km away, but seldom. A sonar finds her up to 1.2, 1.5 or 2.3 km away, depending on its level, on larger warships too. Hydrophones hear her up to 1.8, 2.5 or 3 km away, depending on their level. Ships with depth charges then run in and attack her, light cruisers too (see "Depth charges" below). A ship without depth charges does not attack submarines at all. In the campaign the depth charges must be built in, and older ships get them only by a refit. In a custom battle destroyers and torpedo boats carry the depth charges their nation has researched. A submarine spreads the torpedoes of a salvo over about 500 m at the target, less at very close range or when she fires few torpedoes. She has to guess the target's speed and course, so she misses more often at long range, against short ships such as destroyers, and when her nation has little fire control technology. Half of all salvos or more miss the ship they were aimed at, and better fire control technology helps a little. A salvo that misses can still hit another ship of the formation. Soon after the first salvo the other side is alarmed, and later salvos miss more often. History is the reason: in the Second World War more than half of the torpedo attacks of British and American submarines missed. These rules are the same for your boats and the enemy's, in the campaign and in custom battles. In the campaign, enemy boats share out their targets: for three minutes after a salvo the next boat takes the largest other ship within her reach, if there is one. After every salvo up to two destroyers, torpedo boats, escort ships or light cruisers with a hydrophone or sonar within 5 km go to the place it came from and search there for 60 seconds of battle. Divisions that also have depth charges go first. A ship with neither keeps her order. The nearer they are to her and the better their hydrophone or sonar, the better their chance. Your own escorts get this order once for each salvo, and you can give them another one at any time. After a search or a hunt they go back to their earlier order by themselves. If you give them a new order meanwhile, they keep it. A division with larger ships keeps its course. Torpedoes that leave no track do not betray the place, the search then begins with the first hit. When one of your ships sees the tracks of enemy torpedoes, a warning in the dispatch log and above that ship gives their number, bearing and distance, so that you can turn away. The warning above the ship needs the switch BattleDispatchBubbles, which is on by default. Once a track has been seen, ships also try to turn away from submarine torpedoes by themselves: ships of the computer, except the leading ship of a retreating division, and yours when their division has the order to avoid torpedoes or when they sail alone (switch PlayerAvoidTorpedoes, on by default). Each looks for the course on which the fewest torpedoes would hit her, and keeps her course when no turn is better. She can still be hit. Afterwards ships go back to their course, their point or their order, such as follow, screen or scout. A new order from you always goes first. The dispatch log says when one of your ships turns away. Shells do not hit a submarine. She stays under the water for the whole battle and does not use her deck gun, and the design cannot be chosen on the set-up screen. When enemy submarines attack your ships in a campaign, you can fight that battle in the same way. Since 1.2.79-beta.8 this also holds when your own submarines attack ships: you command only the submarines there, without a ship, and you may decline with the button "Do Not Attack", then there is no battle. In these battles the side that sank more tonnage wins. A submarine design is not picked for a destroyer or torpedo boat slot of a surface force.
+
+**The place of a salvo.** Since 1.2.79-beta.23 a ship with depth charges attacks the place from which a submarine has fired torpedoes that leave tracks, also when she has not found the boat (switch SubmarineSalvoAttack, F10, 648). Ships without other orders go there by themselves. A ship that keeps a course you gave her drops when she passes near enough. There are at most three such attacks after a salvo, within 60 seconds of battle. They are aimed at the place of the salvo, not at the boat, so many of them miss. The computer does the same to your submarines, so leave the place after firing.
+
+**Depth charges.** You can see them since 1.2.79-beta.17 (switch DepthChargeEffects, F10, 647). The escort has to pass over the contact. Charges then roll off her stern and are thrown to both sides, sink, and throw up high columns of water. Hedgehog and Squid fire ahead of her, about 180 m and 250 m. Hedgehog bombs only go off when they hit. Every charge has a radius in which it sinks a submarine and a larger one in which it damages her, and its depth counts as well. What a ship drops depends on the technology built into her:
+
+| Weapon | An attack | Stock in a battle | Radius that sinks | Radius that damages |
+|---|---|---|---|---|
+| Depth charges 1 | 2 | 4 | 2.8 m | 7 m |
+| Depth charges 2 | 3 | 6 | 4.3 m | 10 m |
+| Depth charges 3 | 4, two of them thrown | 32 | 4.3 m | 10 m |
+| Depth charges 4 | 5, two of them thrown | 20 | 6.1 m | 12.2 m |
+| Depth charges 5 | 10, four of them thrown | 70 | 7.9 m | 15.8 m |
+| Hedgehog | 24 bombs | 144 | a hit | none |
+| Squid | 3 bombs | 60 | 6.5 m | 13 m |
+
+A tougher submarine design makes the radii smaller. The panel shows how many charges are left. A ship that has none left keeps the contact but no longer attacks, and hands the hunt to a ship that still has some. Every battle starts with a full stock. All this is the same for you and for the computer. With the switch off, an attack is a roll of the dice from up to 1500 m away, without a limit of charges and without anything to see.
+
+**The bar of flotation.** Since 1.2.79-beta.18 the bar shows how much of her own reserve of buoyancy a ship has left. The limit depends on her freeboard and draught: she sinks when the water inside reaches between 45% and 94% of her displacement. Counterflooded water counts too. A ship with a wrecked structure can still have flotation left, because the closed citadel keeps her afloat. Her crew gives her up after 10 minutes at the latest. A destroyer or torpedo boat crippled by a single shell can stay afloat with an empty bar for up to 5 minutes.
+
+**Leaving the naval treaty.** A refusal or a withdrawal stays in force until you sign yourself: in the yearly offer of January or with the switch NavalTreatySign. The switch goes off by itself when it has no use.
+
+**Ships built for other nations.** Such a ship counts against the treaty total of the buyer, not against yours. The treaty limits of size and calibre hold for your yards as well while you are bound. When an order you accepted cannot be laid down, a notice gives the reason. Nothing is paid then, relations do not change, and the request stays in the trade window until it runs out.
+
+**Why relations change.** Events between other nations spread: the enemy of your enemy likes you more, the friend of your enemy less. Since 1.2.79-beta.19 distance and size of the fleets reduce gains and losses alike (switch BalanceWaveSymmetric).
+
+**Naval aviation in a campaign.** A new campaign asks on its first turn. Since 1.2.79-beta.20 you can change the answer at any time in F10, tab Campaign AI, at the top: AviationMode (511). Full means carriers and air strikes. Scouting leaves only spotting aircraft and air reconnaissance. Off means no aircraft, and no carriers can be built. Each campaign keeps its own choice. Carriers also need their technology. The last year of the campaign (CampaignEndYear, 512) stands below it.
 
 **What the AI buys abroad.** When its own shipyards are full, an AI nation orders abroad the kind of ship its fleet needs most. It no longer orders aircraft carriers again and again.
 
@@ -526,6 +592,7 @@ You can play your own music instead of the game's - for example public domain re
 
 Switching the option off brings the game's music back at once. The game's own music files and settings are not changed.
 
+**Video:** thunderspirit2014 shows how to add music files and switch them on: [custom music](https://www.youtube.com/watch?v=P6L98Q07qWU). Remember to turn the music of the game off in its settings.
 
 ## 24. Ship register, designs for sale and war on a nation that gives way (1.2.78-beta.953)
 
@@ -572,3 +639,34 @@ A nation with coal and the oil-firing technology for ships can build plants that
 
 **Ships in port can still burn oil.** A ship counts as at sea by its role: Sea Control, Protect and Invade count even while the ship is in port, and In Being does not. Set ships you keep in harbour to In Being to cut the need. The same rule applies to the AI.
 
+## 26. Changes of 25 December 2026 (1.2.79 betas 9-14)
+
+**The tonnage of an invasion has two parts.** The window before a conquest names the tonnage for the landing. The map names that tonnage plus the tonnage needed because of enemy task forces near the target. The second part is counted again every turn, so it rises when an enemy fleet comes near and falls when it leaves. Warships of the enemy's allies do not count. Since beta.11 the map shows both parts, for example "Needed: 27,572 t for the landing + 624,226 t to match the enemy warships near the target". If the second part is large, draw the enemy fleet away or beat it first.
+
+**The end of a war.** Since beta.12 a notice names the victory points of both sides, the winner, whether the peace was agreed, and how long the peace treaty binds you. A peace treaty calls off an invasion in progress. A peace offer that waits while a campaign is loading is shown once the map is ready.
+
+**Lost transports and the economy.** Since beta.9 lost transports lower the GDP of a great power by at most 10 % in one month. Several months of heavy losses still add up, so protect your convoys.
+
+**Mines in battle.** Since beta.10 a mine damages and floods the ship in one place on her side, and she lists to that side. More in "Mines in battle, in detail" at the end of this section.
+
+**Building a carrier.** A carrier has no funnels of her own in the parts list. Open Main Towers and place the **Carrier Island**: the funnel is built into it, and no technology is needed for it. The carrier hulls with models of their own also need at least one gun. The first carrier hulls come with the carrier technologies, in a campaign from 1920 every great power has them.
+
+**Escorts and your orders.** When a division loses its leader while it turns away from torpedoes, the next ship takes over your last order. An order you give during the turn always goes first.
+
+**Designs of the computer.** A computer nation draws its new ships on hulls it can build itself. If its newest hull of a type is old, the new design uses that old hull. Before beta.14 it could get no design at all in such years.
+
+### Mines in battle, in detail
+
+**Where the mines come from.** Minefields of the campaign that lie within 150 km of a battle are on the battle map too. Ships that carry mines also lay small fields astern while they fight, up to three fields each.
+
+**Whose mines hurt whom.** Your own fields do no harm to your ships. You do not see the fields of other nations.
+
+**What a hit does.** An explosion, damage and flooding in one place on the side of the ship, and she lists to that side.
+
+**No message yet.** Up to 1.2.79-beta.31 nothing on the screen names the mine, you see only the explosion. The file MelonLoader\Latest.log then has a line with "struck a mine". Up to the same version some campaign fields do not know their nation, and ships can strike mines of their own side. Both are being repaired.
+
+**How often it happens.** In 385 battles that players fought on 27 and 28 December 2026, ships struck 33 mines.
+
+**Sweeping.** Escorts with minesweeping gear clear a field when they pass through it at 10 knots or less. A sweeping ship can strike a mine too, but the risk is about a tenth of the usual one.
+
+**Switches.** BattleMines and BattleMinesLaying in F10. The mod adds no damage from weather, so an explosion without an enemy near is a mine or a torpedo from a submarine.
