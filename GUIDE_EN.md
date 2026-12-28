@@ -647,10 +647,26 @@ A nation with coal and the oil-firing technology for ships can build plants that
 
 **Lost transports and the economy.** Since beta.9 lost transports lower the GDP of a great power by at most 10 % in one month. Several months of heavy losses still add up, so protect your convoys.
 
-**Mines in battle.** Since beta.10 a mine damages and floods the ship in one place on her side, and she lists to that side. The switch is BattleMines in F10.
+**Mines in battle.** Since beta.10 a mine damages and floods the ship in one place on her side, and she lists to that side. More in "Mines in battle, in detail" at the end of this section.
 
 **Building a carrier.** A carrier has no funnels of her own in the parts list. Open Main Towers and place the **Carrier Island**: the funnel is built into it, and no technology is needed for it. The carrier hulls with models of their own also need at least one gun. The first carrier hulls come with the carrier technologies, in a campaign from 1920 every great power has them.
 
 **Escorts and your orders.** When a division loses its leader while it turns away from torpedoes, the next ship takes over your last order. An order you give during the turn always goes first.
 
 **Designs of the computer.** A computer nation draws its new ships on hulls it can build itself. If its newest hull of a type is old, the new design uses that old hull. Before beta.14 it could get no design at all in such years.
+
+### Mines in battle, in detail
+
+**Where the mines come from.** Minefields of the campaign that lie within 150 km of a battle are on the battle map too. Ships that carry mines also lay small fields astern while they fight, up to three fields each.
+
+**Whose mines hurt whom.** Your own fields do no harm to your ships. You do not see the fields of other nations.
+
+**What a hit does.** An explosion, damage and flooding in one place on the side of the ship, and she lists to that side.
+
+**No message yet.** Up to 1.2.79-beta.31 nothing on the screen names the mine, you see only the explosion. The file MelonLoader\Latest.log then has a line with "struck a mine". Up to the same version some campaign fields do not know their nation, and ships can strike mines of their own side. Both are being repaired.
+
+**How often it happens.** In 385 battles that players fought on 27 and 28 December 2026, ships struck 33 mines.
+
+**Sweeping.** Escorts with minesweeping gear clear a field when they pass through it at 10 knots or less. A sweeping ship can strike a mine too, but the risk is about a tenth of the usual one.
+
+**Switches.** BattleMines and BattleMinesLaying in F10. The mod adds no damage from weather, so an explosion without an enemy near is a mine or a torpedo from a submarine.
