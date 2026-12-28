@@ -6223,13 +6223,6 @@
         "ver":  "1.2.78-beta.1026"
     },
     {
-        "file":  "17227a3a_1896-11_20261221_121552_battle.jsonl",
-        "who":  "Anonymous tester 17227a",
-        "title":  "1896 France vs China - 32 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1026"
-    },
-    {
         "file":  "102120f7_1915-05_20261221_144951_battle.jsonl",
         "who":  "Maelstrom Vortex",
         "title":  "1915 Britain vs China - 6 sunk",
@@ -6545,13 +6538,6 @@
         "ver":  "1.2.78-beta.1003"
     },
     {
-        "file":  "6c82ca30_1890-11_20261221_115753_battle.jsonl",
-        "who":  "Anonymous tester 6c82ca",
-        "title":  "1890 Japan vs China - 4 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1025"
-    },
-    {
         "file":  "8cff4fec_1891-12_20261221_222047_battle.jsonl",
         "who":  "Anonymous tester 8cff4f",
         "title":  "1891 Britain vs Germany - 5 sunk",
@@ -6713,30 +6699,9 @@
         "ver":  "1.2.78-beta.1022"
     },
     {
-        "file":  "b37536ad_1949-12_20261221_115803_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1949 Austria vs Germany - 10 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1025"
-    },
-    {
         "file":  "0e114b1d_1917-05_20261221_122545_battle.jsonl",
         "who":  "Anonymous tester 0e114b",
         "title":  "1917 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "0e114b1d_1917-05_20261221_122143_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1917 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-21",
-        "ver":  "1.2.78-beta.1022"
-    },
-    {
-        "file":  "60b12dd7_1914-10_20261221_115724_battle.jsonl",
-        "who":  "Anonymous tester 60b12d",
-        "title":  "1914 Britain vs China - 4 sunk",
         "date":  "2026-12-21",
         "ver":  "1.2.78-beta.1022"
     },
