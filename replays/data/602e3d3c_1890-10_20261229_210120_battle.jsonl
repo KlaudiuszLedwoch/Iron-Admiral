@@ -1,0 +1,377 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Lübeck (Lübeck) [germany]","type":"cl","nation":"germany","player":false,"tons":2454},{"id":1,"name":"BB Nevada (Nevada) [usa]","type":"bb","nation":"usa","player":true,"tons":7114},{"id":2,"name":"CA Saratoga (Saratoga) [usa]","type":"ca","nation":"usa","player":true,"tons":6000},{"id":3,"name":"CL Boise (Boise) [usa]","type":"cl","nation":"usa","player":true,"tons":3000}]}
+{"t":0.0,"s":[[0,-1919,3302,110,0.0,0,"a"],[1,3792,-1430,290,0.0,0,"a"],[2,3309,-2740,290,0.0,0,"a"],[3,3404,-2474,290,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for germany: enemy combat tonnage 16114 t vs own 2454 t, 1 torpedo craft vs 2 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany]: no visible capital target"}
+{"t":5.0,"s":[[0,-1881,3288,111,5.1,0,"a"],[1,3464,-2201,290,5.0,0,"a"],[2,4187,-3787,289,2.9,0,"a"],[3,2639,-3605,291,5.5,0,"a"]]}
+{"t":10.0,"s":[[0,-1830,3268,113,7.7,0,"a"],[1,3420,-2186,290,6.1,0,"a"],[2,4164,-3780,287,3.0,0,"a"],[3,2585,-3583,294,8.2,0,"a"]]}
+{"t":10.1,"ev":"ai","k":"target","msg":"player order: BB Nevada (Nevada) [usa] all guns fire at CL Lübeck (Lübeck) [germany] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":10.1,"ev":"ai","k":"target","msg":"player order: CA Saratoga (Saratoga) [usa] all guns fire at CL Lübeck (Lübeck) [germany] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":10.1,"ev":"ai","k":"target","msg":"player order: CL Boise (Boise) [usa] all guns fire at CL Lübeck (Lübeck) [germany] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":15.0,"s":[[0,-1752,3233,115,10.6,0,"a"],[1,3355,-2161,291,9.2,0,"a"],[2,4140,-3773,287,3.1,0,"a"],[3,2499,-3545,294,11.9,0,"a"]]}
+{"t":20.0,"s":[[0,-1672,3195,116,10.9,0,"a"],[1,3282,-2131,293,9.7,0,"a"],[2,4115,-3765,288,3.2,0,"a"],[3,2408,-3505,292,12.2,0,"a"]]}
+{"t":25.0,"s":[[0,-1591,3154,118,11.3,0,"a"],[1,3208,-2098,296,10.1,0,"a"],[2,4090,-3756,291,3.4,0,"a"],[3,2314,-3468,291,12.4,0,"a"]]}
+{"t":30.0,"s":[[0,-1509,3110,119,11.3,0,"a"],[1,3137,-2059,300,9.8,0,"a"],[2,4063,-3745,293,3.4,0,"a"],[3,2219,-3432,291,12.3,0,"a"]]}
+{"t":35.1,"s":[[0,-1428,3063,121,11.4,0,"a"],[1,3069,-2017,304,9.8,0,"a"],[2,4037,-3734,293,3.6,0,"a"],[3,2125,-3396,291,12.4,0,"a"]]}
+{"t":40.1,"s":[[0,-1348,3014,122,11.5,0,"a"],[1,3004,-1972,307,9.6,0,"a"],[2,4010,-3722,293,3.6,0,"a"],[3,2030,-3360,291,12.4,0,"a"]]}
+{"t":45.1,"s":[[0,-1269,2964,123,11.5,0,"a"],[1,2943,-1922,310,9.7,0,"a"],[2,3983,-3710,294,3.6,0,"a"],[3,1935,-3324,291,12.4,0,"a"]]}
+{"t":50.1,"s":[[0,-1190,2912,124,11.6,0,"a"],[1,2883,-1869,313,9.8,0,"a"],[2,3955,-3698,294,3.7,0,"a"],[3,1840,-3288,291,12.5,0,"a"]]}
+{"t":51.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemies (178 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":52.1,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.8; target 10.1"}
+{"t":52.1,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 6214 m, torpedo range 670 m, goes in at once"}
+{"t":52.1,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany]: sector starboard bow of BB Nevada (Nevada) [usa] (division 1 on this target)"}
+{"t":55.1,"s":[[0,-1112,2859,125,11.4,0,"a"],[1,2827,-1813,316,9.6,0,"a"],[2,3928,-3686,294,3.6,0,"a"],[3,1745,-3252,291,12.3,0,"a"]]}
+{"t":60.1,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.8; target 10.1"}
+{"t":60.1,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 5941 m, torpedo range 670 m, goes in at once"}
+{"t":60.1,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany]: torpedo run-in to a bow launch station (0.2 km from BB Nevada (Nevada) [usa]), own speed 16.2 vs target 16.0, 29 s to the launch point"}
+{"t":60.1,"s":[[0,-1034,2806,123,11.4,0,"a"],[1,2773,-1754,319,9.7,0,"a"],[2,3901,-3674,294,3.6,0,"a"],[3,1650,-3216,291,12.3,0,"a"]]}
+{"t":64.1,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany]: no visible capital target"}
+{"t":65.1,"s":[[0,-954,2757,121,11.7,0,"a"],[1,2721,-1693,321,10.0,0,"a"],[2,3873,-3662,294,3.7,0,"a"],[3,1555,-3180,291,12.6,0,"a"]]}
+{"t":70.1,"s":[[0,-872,2709,121,11.4,0,"a"],[1,2672,-1628,324,9.9,0,"a"],[2,3845,-3649,294,3.7,0,"a"],[3,1459,-3143,291,12.3,0,"a"]]}
+{"t":75.1,"s":[[0,-791,2659,122,11.4,0,"a"],[1,2624,-1560,326,10.0,0,"a"],[2,3816,-3636,295,3.8,0,"a"],[3,1365,-3104,294,12.3,0,"a"]]}
+{"t":80.1,"s":[[0,-711,2606,124,11.9,0,"a"],[1,2578,-1489,328,10.6,0,"a"],[2,3787,-3622,296,4.1,0,"a"],[3,1272,-3061,296,12.8,0,"a"]]}
+{"t":85.1,"s":[[0,-633,2552,125,11.5,0,"a"],[1,2534,-1416,331,10.2,0,"a"],[2,3758,-3607,298,4.0,0,"a"],[3,1181,-3014,298,12.3,0,"a"]]}
+{"t":88.1,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 19.2; target 10.1"}
+{"t":88.1,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 4973 m, torpedo range 670 m, goes in at once"}
+{"t":90.1,"s":[[0,-554,2496,126,11.8,0,"a"],[1,2496,-1341,335,10.1,0,"a"],[2,3727,-3591,299,4.2,0,"a"],[3,1090,-2964,300,12.6,0,"a"]]}
+{"t":90.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemies (178 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":95.1,"s":[[0,-477,2438,127,11.8,0,"a"],[1,2463,-1266,338,10.1,0,"a"],[2,3697,-3574,300,4.3,0,"a"],[3,1001,-2911,302,12.7,0,"a"]]}
+{"t":96.1,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 19.3; target 10.1"}
+{"t":96.1,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 4696 m, torpedo range 670 m, goes in at once"}
+{"t":100.1,"s":[[0,-400,2380,127,12.1,0,"a"],[1,2435,-1189,341,10.1,0,"a"],[2,3666,-3555,301,4.5,0,"a"],[3,914,-2855,303,12.9,0,"a"]]}
+{"t":104.1,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany]: no visible capital target"}
+{"t":105.1,"s":[[0,-322,2323,126,12.1,0,"a"],[1,2411,-1111,345,10.1,0,"a"],[2,3635,-3536,302,4.5,0,"a"],[3,827,-2797,305,12.9,0,"a"]]}
+{"t":110.1,"s":[[0,-241,2269,122,12.1,0,"a"],[1,2391,-1032,348,10.2,0,"a"],[2,3605,-3517,303,4.5,0,"a"],[3,742,-2737,306,13.0,0,"a"]]}
+{"t":110.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemies (178 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":110.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemies (102 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - matches (so far 4 match, 0 opposite)"}
+{"t":112.2,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 19.4; target 10.1"}
+{"t":112.2,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 4157 m, torpedo range 670 m, goes in at once"}
+{"t":115.2,"s":[[0,-158,2218,120,11.6,0,"a"],[1,2376,-952,350,9.8,0,"a"],[2,3574,-3496,304,4.3,0,"a"],[3,658,-2676,307,12.4,0,"a"]]}
+{"t":120.2,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 19.4; target 10.1"}
+{"t":120.2,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 3899 m, torpedo range 670 m, goes in at once"}
+{"t":120.2,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany]: torpedo run-in to a bow launch station (0.2 km from BB Nevada (Nevada) [usa]), own speed 16.3 vs target 16.1, 125 s to the launch point"}
+{"t":120.2,"s":[[0,-74,2171,117,12.3,0,"a"],[1,2364,-871,353,10.4,0,"a"],[2,3545,-3476,305,4.6,0,"a"],[3,576,-2613,308,13.2,0,"a"]]}
+{"t":124.2,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany]: no visible capital target"}
+{"t":125.2,"s":[[0,14,2129,115,11.6,0,"a"],[1,2355,-789,355,9.8,0,"a"],[2,3515,-3455,306,4.4,0,"a"],[3,494,-2548,309,12.4,0,"a"]]}
+{"t":128.2,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 19.4; target 10.1"}
+{"t":128.2,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 3650 m, torpedo range 670 m, goes in at once"}
+{"t":130.2,"s":[[0,103,2090,112,11.9,0,"a"],[1,2350,-707,358,10.1,0,"a"],[2,3485,-3433,306,4.5,0,"a"],[3,414,-2482,310,12.7,0,"a"]]}
+{"t":135.2,"s":[[0,194,2056,109,12.1,0,"a"],[1,2348,-623,360,10.5,0,"a"],[2,3455,-3411,307,4.7,0,"a"],[3,334,-2415,310,13.0,0,"a"]]}
+{"t":136.2,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 19.4; target 10.1"}
+{"t":136.2,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 3409 m, torpedo range 670 m, goes in at once"}
+{"t":140.3,"s":[[0,289,2028,104,11.8,0,"a"],[1,2350,-536,2,10.5,0,"a"],[2,3424,-3388,307,4.7,0,"a"],[3,253,-2345,311,12.8,0,"a"]]}
+{"t":144.3,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.3; target 10.1"}
+{"t":144.3,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 3181 m, torpedo range 670 m, goes in at once"}
+{"t":145.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemies (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - matches (so far 5 match, 0 opposite)"}
+{"t":145.3,"s":[[0,380,2011,98,11.2,0,"a"],[1,2353,-449,3,10.7,0,"a"],[2,3393,-3364,308,4.8,0,"a"],[3,174,-2276,312,12.8,0,"a"]]}
+{"t":150.3,"s":[[0,469,2003,92,10.9,0,"a"],[1,2359,-361,4,10.8,0,"a"],[2,3361,-3340,308,4.9,0,"a"],[3,97,-2204,315,12.9,0,"a"]]}
+{"t":152.3,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.1; target 10.1"}
+{"t":152.3,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 2978 m, torpedo range 670 m, start distance 3005 m"}
+{"t":155.3,"s":[[0,560,2003,89,10.9,0,"a"],[1,2366,-271,5,10.7,0,"a"],[2,3331,-3315,310,4.7,0,"a"],[3,25,-2126,320,12.6,0,"a"]]}
+{"t":160.3,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.5; target 10.1"}
+{"t":160.3,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 2787 m, torpedo range 670 m, start distance 3005 m"}
+{"t":160.3,"s":[[0,652,2007,87,11.3,0,"a"],[1,2376,-182,7,11.0,0,"a"],[2,3301,-3289,311,4.8,0,"a"],[3,-39,-2042,325,12.9,0,"a"]]}
+{"t":165.4,"s":[[0,745,2011,88,11.6,0,"a"],[1,2389,-91,9,11.3,0,"a"],[2,3271,-3263,313,4.9,0,"a"],[3,-97,-1953,329,13.2,0,"a"]]}
+{"t":168.4,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.6; target 10.1"}
+{"t":168.4,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 2600 m, torpedo range 670 m, start distance 3005 m"}
+{"t":170.4,"s":[[0,839,2015,88,12.9,0,"a"],[1,2405,-2,11,12.6,0,"a"],[2,3242,-3236,314,5.5,0,"a"],[3,-149,-1859,333,14.7,0,"a"]]}
+{"t":175.4,"s":[[0,932,2019,87,15.1,0,"a"],[1,2423,88,12,14.7,0,"a"],[2,3214,-3208,315,6.4,0,"a"],[3,-194,-1764,336,17.1,0,"a"]]}
+{"t":176.4,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.7; target 10.1"}
+{"t":176.4,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 2418 m, torpedo range 670 m, start distance 3007 m"}
+{"t":180.4,"s":[[0,1026,2025,84,11.4,0,"a"],[1,2444,177,14,11.1,0,"a"],[2,3186,-3179,316,4.9,0,"a"],[3,-234,-1664,340,13.0,0,"a"]]}
+{"t":184.4,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.2; target 10.1"}
+{"t":184.4,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 2248 m, torpedo range 670 m, start distance 3007 m"}
+{"t":184.4,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany]: torpedo run-in to a bow launch station (0.5 km from BB Nevada (Nevada) [usa]), own speed 18.4 vs target 18.1, 123 s to the launch point"}
+{"t":185.4,"s":[[0,1117,2038,79,11.2,0,"a"],[1,2467,265,15,11.1,0,"a"],[2,3158,-3150,317,4.9,0,"a"],[3,-269,-1564,342,13.0,0,"a"]]}
+{"t":190.4,"s":[[0,1205,2058,75,11.0,0,"a"],[1,2493,353,17,11.2,0,"a"],[2,3131,-3121,318,4.9,0,"a"],[3,-299,-1462,345,13.0,0,"a"]]}
+{"t":192.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.2; target 10.1"}
+{"t":192.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 2102 m, torpedo range 670 m, start distance 3007 m"}
+{"t":195.5,"s":[[0,1293,2084,72,11.2,0,"a"],[1,2520,440,19,11.2,0,"a"],[2,3104,-3090,319,5.0,0,"a"],[3,-324,-1358,347,13.0,0,"a"]]}
+{"t":200.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.5; target 10.1"}
+{"t":200.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1974 m, torpedo range 670 m, start distance 3007 m"}
+{"t":200.5,"s":[[0,1380,2115,69,11.9,0,"a"],[1,2552,527,21,11.8,0,"a"],[2,3077,-3059,319,5.3,0,"a"],[3,-345,-1254,350,13.7,0,"a"]]}
+{"t":205.5,"s":[[0,1467,2149,68,11.3,0,"a"],[1,2586,613,23,11.2,0,"a"],[2,3052,-3028,321,4.8,0,"a"],[3,-360,-1148,353,12.9,0,"a"]]}
+{"t":208.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.9; target 10.1"}
+{"t":208.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1859 m, torpedo range 670 m, start distance 3007 m"}
+{"t":210.5,"s":[[0,1554,2184,68,11.7,0,"a"],[1,2623,698,25,11.5,0,"a"],[2,3028,-2998,323,4.7,0,"a"],[3,-371,-1041,356,13.3,0,"a"]]}
+{"t":215.5,"s":[[0,1642,2220,68,11.6,0,"a"],[1,2663,783,26,11.4,0,"a"],[2,3005,-2967,325,4.7,0,"a"],[3,-377,-933,358,13.2,0,"a"]]}
+{"t":216.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 19.0; target 10.1"}
+{"t":216.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1750 m, torpedo range 670 m, start distance 3007 m"}
+{"t":220.5,"s":[[0,1730,2257,67,11.8,0,"a"],[1,2706,866,28,11.6,0,"a"],[2,2983,-2935,326,4.8,0,"a"],[3,-379,-826,360,13.4,0,"a"]]}
+{"t":224.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 19.1; target 10.1"}
+{"t":224.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1649 m, torpedo range 670 m, start distance 3007 m"}
+{"t":225.5,"s":[[0,1818,2294,67,11.8,0,"a"],[1,2751,949,29,11.7,0,"a"],[2,2962,-2902,328,4.9,0,"a"],[3,-377,-717,2,13.4,0,"a"]]}
+{"t":230.5,"s":[[0,1905,2334,63,11.8,0,"a"],[1,2799,1030,31,11.7,0,"a"],[2,2941,-2869,329,4.9,0,"a"],[3,-372,-609,4,13.4,0,"a"]]}
+{"t":232.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.5; target 10.1"}
+{"t":232.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1561 m, torpedo range 670 m, start distance 3007 m"}
+{"t":235.5,"s":[[0,1985,2379,58,11.2,0,"a"],[1,2848,1111,32,11.5,0,"a"],[2,2921,-2834,330,4.9,0,"a"],[3,-364,-501,5,13.3,0,"a"]]}
+{"t":240.5,"s":[[0,2060,2431,53,10.9,0,"a"],[1,2899,1190,33,11.4,0,"a"],[2,2902,-2800,332,4.8,0,"a"],[3,-353,-393,6,13.1,0,"a"]]}
+{"t":240.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.1; target 10.1"}
+{"t":240.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1498 m, torpedo range 670 m, start distance 3007 m"}
+{"t":245.5,"s":[[0,2130,2489,49,11.1,0,"a"],[1,2952,1269,35,11.5,0,"a"],[2,2884,-2764,333,4.9,0,"a"],[3,-339,-285,8,13.3,0,"a"]]}
+{"t":248.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.2; target 10.1"}
+{"t":248.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1458 m, torpedo range 670 m, start distance 3007 m"}
+{"t":248.5,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany]: torpedo run-in to a bow launch station (0.5 km from BB Nevada (Nevada) [usa]), own speed 19.1 vs target 18.8, 162 s to the launch point"}
+{"t":250.5,"s":[[0,2197,2551,45,11.2,0,"a"],[1,3006,1346,36,11.7,0,"a"],[2,2865,-2729,334,4.9,0,"a"],[3,-324,-177,9,13.4,0,"a"]]}
+{"t":255.5,"s":[[0,2260,2616,43,11.2,0,"a"],[1,3062,1423,37,11.5,0,"a"],[2,2848,-2693,335,4.8,0,"a"],[3,-306,-70,10,13.3,0,"a"]]}
+{"t":256.0,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany] secondary guns (102 mm): target CL Boise (Boise) [usa] (cl, dmg 0.00) instead of BB Nevada (Nevada) [usa] [1 changes]"}
+{"t":256.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.3; target 10.1"}
+{"t":256.5,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1436 m, torpedo range 670 m, start distance 3007 m"}
+{"t":258.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 1 opposite)"}
+{"t":260.5,"s":[[0,2321,2685,39,11.3,0,"a"],[1,3119,1498,38,11.6,0,"a"],[2,2832,-2658,337,4.6,0,"a"],[3,-287,37,11,13.3,0,"a"]]}
+{"t":261.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 2 opposite)"}
+{"t":264.6,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.4; target 10.1"}
+{"t":264.6,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1431 m, torpedo range 670 m, start distance 3007 m"}
+{"t":265.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 3 opposite)"}
+{"t":265.5,"s":[[0,2377,2759,34,11.4,0,"a"],[1,3178,1573,39,11.7,0,"a"],[2,2819,-2623,340,4.6,0,"a"],[3,-265,144,12,13.5,0,"a"]]}
+{"t":268.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 4 opposite)"}
+{"t":270.5,"s":[[0,2425,2838,29,11.4,0,"a"],[1,3238,1646,39,11.6,0,"a"],[2,2807,-2589,343,4.3,0,"a"],[3,-243,251,12,13.4,0,"a"]]}
+{"t":270.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 5 opposite)"}
+{"t":272.6,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.7; target 10.1"}
+{"t":272.6,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1448 m, torpedo range 670 m, start distance 3007 m"}
+{"t":274.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 6 opposite)"}
+{"t":275.5,"s":[[0,2468,2921,25,11.5,0,"a"],[1,3299,1719,40,11.6,0,"a"],[2,2798,-2554,346,4.4,0,"a"],[3,-219,358,13,13.4,0,"a"]]}
+{"t":277.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 7 opposite)"}
+{"t":280.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 8 opposite)"}
+{"t":280.6,"s":[[0,2506,3007,22,11.6,0,"a"],[1,3361,1792,41,11.7,0,"a"],[2,2790,-2519,349,4.5,0,"a"],[3,-193,465,14,13.5,0,"a"]]}
+{"t":280.6,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 10.2, (ttt) 23.3, (tff) 23.3, (ftf) 10.2, (fft) 10.2, moving 18.9; target 10.1"}
+{"t":280.6,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1486 m, torpedo range 670 m, start distance 3007 m"}
+{"t":283.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 9 opposite)"}
+{"t":285.6,"s":[[0,2540,3096,20,11.4,0,"a"],[1,3424,1863,42,11.5,0,"a"],[2,2784,-2482,351,4.5,0,"a"],[3,-164,572,17,13.3,0,"a"]]}
+{"t":286.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 10 opposite)"}
+{"t":288.6,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 6.9, (ttt) 23.3, (tff) 10.2, (ftf) 6.9, (fft) 10.2, moving 18.7; target 10.1"}
+{"t":288.6,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1537 m, torpedo range 670 m, start distance 2969 m"}
+{"t":289.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 11 opposite)"}
+{"t":290.6,"ev":"withdraw","id":0}
+{"t":290.6,"s":[[0,2570,3185,19,11.4,0,"r"],[1,3488,1935,42,11.7,0,"a"],[2,2779,-2445,353,4.6,0,"a"],[3,-129,676,20,13.5,0,"a"]]}
+{"t":292.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 12 opposite)"}
+{"t":295.6,"s":[[0,2597,3271,17,11.0,0,"a"],[1,3551,2006,41,11.8,0,"a"],[2,2775,-2407,355,4.7,0,"a"],[3,-89,780,23,13.7,0,"a"]]}
+{"t":295.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 13 opposite)"}
+{"t":296.6,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 23.3, (tff) 9.3, (ftf) 6.4, (fft) 10.2, moving 17.3; target 10.1"}
+{"t":296.6,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1591 m, torpedo range 670 m, start distance 2969 m"}
+{"t":298.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 14 opposite)"}
+{"t":300.7,"s":[[0,2619,3355,13,10.5,0,"a"],[1,3614,2081,40,11.8,0,"a"],[2,2772,-2369,357,4.7,0,"a"],[3,-43,883,25,13.7,0,"a"]]}
+{"t":301.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 15 opposite)"}
+{"t":304.7,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 6.2, (ttt) 23.3, (tff) 8.9, (ftf) 6.2, (fft) 10.2, moving 16.7; target 10.1"}
+{"t":304.7,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1644 m, torpedo range 670 m, start distance 2969 m"}
+{"t":304.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 16 opposite)"}
+{"t":305.7,"ev":"withdraw","id":0}
+{"t":305.7,"s":[[0,2635,3437,10,10.2,0,"r"],[1,3675,2155,39,11.7,0,"a"],[2,2771,-2331,359,4.7,0,"a"],[3,7,982,28,13.5,0,"a"]]}
+{"t":307.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 17 opposite)"}
+{"t":310.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 18 opposite)"}
+{"t":310.7,"s":[[0,2646,3519,8,10.3,0,"a"],[1,3734,2230,38,12.0,0,"a"],[2,2770,-2292,0,4.8,0,"a"],[3,60,1079,30,13.9,0,"a"]]}
+{"t":312.7,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 6.1, (ttt) 23.3, (tff) 8.7, (ftf) 6.1, (fft) 10.2, moving 15.8; target 10.1"}
+{"t":312.7,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 1700 m, torpedo range 670 m, start distance 2969 m"}
+{"t":313.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 19 opposite)"}
+{"t":315.7,"ev":"withdraw","id":0}
+{"t":315.7,"s":[[0,2655,3597,6,9.4,0,"r"],[1,3791,2307,36,11.5,0,"a"],[2,2771,-2254,1,4.7,0,"a"],[3,117,1175,32,13.5,0,"a"]]}
+{"t":316.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 20 opposite)"}
+{"t":319.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 21 opposite)"}
+{"t":320.7,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: charge on BB Nevada (Nevada) [usa] not started - 1748 m beyond start distance 2969 m at 4.9 vs 10.1 (under half its speed) - fighting with guns"}
+{"t":320.7,"s":[[0,2659,3669,5,8.6,0,"a"],[1,3844,2383,34,11.4,0,"a"],[2,2772,-2216,3,4.7,0,"a"],[3,177,1268,33,13.6,0,"a"]]}
+{"t":323.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 22 opposite)"}
+{"t":325.7,"s":[[0,2663,3738,5,8.3,0,"a"],[1,3894,2461,32,11.4,0,"a"],[2,2774,-2177,4,4.8,0,"a"],[3,240,1360,35,13.6,0,"a"]]}
+{"t":326.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 23 opposite)"}
+{"t":329.2,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 24 opposite)"}
+{"t":330.7,"s":[[0,2666,3805,4,8.2,0,"a"],[1,3942,2542,30,11.4,0,"a"],[2,2777,-2137,5,4.9,0,"a"],[3,305,1450,36,13.6,0,"a"]]}
+{"t":331.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 25 opposite)"}
+{"t":334.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 26 opposite)"}
+{"t":334.9,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany] secondary guns (76 mm): target CL Boise (Boise) [usa] (cl, dmg 0.00) instead of BB Nevada (Nevada) [usa] [2 changes]"}
+{"t":335.7,"s":[[0,2667,3867,2,7.4,0,"a"],[1,3989,2624,28,11.5,0,"a"],[2,2781,-2097,6,5.0,0,"a"],[3,372,1540,38,13.7,0,"a"]]}
+{"t":340.7,"s":[[0,2666,3921,360,6.2,0,"a"],[1,4032,2707,27,11.4,0,"a"],[2,2786,-2056,7,4.9,0,"a"],[3,442,1628,39,13.5,0,"a"]]}
+{"t":345.8,"s":[[0,2662,3968,357,5.6,0,"a"],[1,4074,2792,25,11.6,0,"a"],[2,2791,-2015,8,5.0,0,"a"],[3,513,1715,40,13.7,0,"a"]]}
+{"t":350.8,"s":[[0,2657,4012,354,5.3,0,"a"],[1,4114,2878,24,11.3,0,"a"],[2,2796,-1975,8,4.9,0,"a"],[3,586,1801,41,13.4,0,"a"]]}
+{"t":355.8,"s":[[0,2649,4053,351,4.7,0,"a"],[1,4152,2966,23,11.6,0,"a"],[2,2803,-1934,9,5.1,0,"a"],[3,661,1886,42,13.8,0,"a"]]}
+{"t":360.8,"s":[[0,2642,4081,349,3.0,0,"a"],[1,4188,3053,22,11.6,0,"a"],[2,2809,-1893,10,5.1,0,"a"],[3,736,1970,42,13.8,0,"a"]]}
+{"t":365.8,"s":[[0,2635,4103,346,2.8,0,"a"],[1,4222,3142,21,11.5,0,"a"],[2,2816,-1852,10,5.0,0,"a"],[3,813,2053,43,13.7,0,"a"]]}
+{"t":370.8,"s":[[0,2628,4125,343,2.7,0,"a"],[1,4255,3231,20,11.5,0,"a"],[2,2824,-1811,11,5.0,0,"a"],[3,891,2135,44,13.6,0,"a"]]}
+{"t":375.8,"s":[[0,2619,4145,341,2.7,0,"a"],[1,4287,3321,19,11.6,0,"a"],[2,2832,-1770,11,5.0,0,"a"],[3,970,2218,44,13.8,0,"a"]]}
+{"t":376.0,"ev":"ai","k":"target","msg":"player order: CA Saratoga (Saratoga) [usa] all guns fire at CL Lübeck (Lübeck) [germany] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":380.8,"s":[[0,2609,4165,338,2.7,0,"a"],[1,4318,3411,19,11.5,0,"a"],[2,2840,-1730,12,5.0,0,"a"],[3,1048,2299,44,13.7,0,"a"]]}
+{"t":380.9,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: charge on BB Nevada (Nevada) [usa] not started - 1869 m beyond start distance 2969 m at 3.6 vs 10.1 (under half its speed) - fighting with guns"}
+{"t":385.8,"s":[[0,2598,4184,336,2.6,0,"a"],[1,4348,3501,18,11.6,0,"a"],[2,2849,-1689,12,5.1,0,"a"],[3,1127,2380,44,13.8,0,"a"]]}
+{"t":390.9,"s":[[0,2587,4202,333,2.6,0,"a"],[1,4377,3592,17,11.6,0,"a"],[2,2858,-1648,13,5.2,0,"a"],[3,1207,2462,44,13.9,0,"a"]]}
+{"t":395.9,"s":[[0,2576,4220,331,2.6,0,"a"],[1,4405,3684,17,11.7,0,"a"],[2,2868,-1606,13,5.2,0,"a"],[3,1287,2543,45,13.9,0,"a"]]}
+{"t":400.9,"s":[[0,2564,4237,328,3.0,0,"a"],[1,4432,3774,16,13.7,0,"a"],[2,2878,-1565,13,6.1,0,"a"],[3,1366,2623,45,16.4,0,"a"]]}
+{"t":405.9,"s":[[0,2551,4253,326,2.5,0,"a"],[1,4457,3866,15,11.8,0,"a"],[2,2887,-1524,13,5.3,0,"a"],[3,1446,2705,45,14.2,0,"a"]]}
+{"t":410.9,"s":[[0,2538,4268,323,2.4,0,"a"],[1,4482,3959,14,11.6,0,"a"],[2,2897,-1482,13,5.2,0,"a"],[3,1527,2786,45,13.9,0,"a"]]}
+{"t":415.9,"s":[[0,2524,4283,321,2.5,0,"a"],[1,4504,4052,13,11.9,0,"a"],[2,2907,-1440,13,5.3,0,"a"],[3,1608,2868,45,14.2,0,"a"]]}
+{"t":420.9,"s":[[0,2510,4297,319,2.5,0,"a"],[1,4524,4145,11,11.4,0,"a"],[2,2917,-1399,14,5.2,0,"a"],[3,1688,2951,43,14.1,0,"a"]]}
+{"t":421.0,"ev":"ai","k":"withdraw","msg":"CL Lübeck (Lübeck) [germany] (cl): every ship badly damaged (CL Lübeck (Lübeck) [germany] 56%) - the division withdraws"}
+{"t":421.0,"ev":"ai","k":"withdraw","msg":"CL Lübeck (Lübeck) [germany]: withdrawing - badly damaged"}
+{"t":425.0,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: group losses 100% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":425.9,"s":[[0,2506,4301,318,0.1,0,"a"],[1,4540,4237,9,11.3,0,"a"],[2,2927,-1357,14,5.2,0,"a"],[3,1763,3038,39,13.8,0,"a"]]}
+{"t":430.9,"s":[[0,2504,4300,318,0.3,0,"a"],[1,4553,4328,7,11.9,0,"a"],[2,2937,-1316,13,5.4,0,"a"],[3,1828,3128,32,14.2,0,"a"]]}
+{"t":435.9,"s":[[0,2502,4300,318,0.2,0,"a"],[1,4563,4420,5,11.0,0,"a"],[2,2946,-1275,12,5.0,0,"a"],[3,1881,3225,25,13.1,0,"a"]]}
+{"t":441.0,"s":[[0,2499,4303,318,0.7,0,"a"],[1,4570,4513,4,11.3,0,"a"],[2,2954,-1235,11,4.9,0,"a"],[3,1921,3325,19,13.2,0,"a"]]}
+{"t":441.0,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: charge on BB Nevada (Nevada) [usa] not started - 2081 m beyond start distance 2969 m at 3.3 vs 10.1 (under half its speed) - fighting with guns"}
+{"t":446.0,"s":[[0,2491,4310,319,1.5,0,"a"],[1,4574,4606,2,11.3,0,"a"],[2,2961,-1195,10,4.9,0,"a"],[3,1950,3426,13,12.7,0,"a"]]}
+{"t":451.2,"s":[[0,2477,4325,320,2.3,0,"a"],[1,4576,4703,0,10.2,0,"a"],[2,2968,-1154,9,4.4,0,"a"],[3,1969,3534,7,11.4,0,"a"]]}
+{"t":457.2,"s":[[0,2456,4351,323,1.7,0,"a"],[1,4575,4816,359,5.7,0,"a"],[2,2975,-1105,7,2.5,0,"a"],[3,1979,3658,2,6.4,0,"a"]]}
+{"t":462.3,"s":[[0,2439,4375,325,3.9,0,"a"],[1,4572,4912,357,12.6,0,"a"],[2,2980,-1064,7,5.5,0,"a"],[3,1978,3766,358,14.1,0,"a"]]}
+{"t":467.5,"s":[[0,2423,4400,329,3.2,0,"a"],[1,4567,5008,356,10.3,0,"a"],[2,2984,-1022,6,4.5,0,"a"],[3,1969,3873,354,11.5,0,"a"]]}
+{"t":472.6,"s":[[0,2408,4426,333,3.5,0,"a"],[1,4559,5104,355,11.5,0,"a"],[2,2988,-980,5,5.0,0,"a"],[3,1954,3978,350,12.7,0,"a"]]}
+{"t":474.3,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: speed check at the charge - SpeedMax(fff) 5.1, (ttt) 23.3, (tff) 7.1, (ftf) 5.1, (fft) 10.2, moving 5.8; target 10.1"}
+{"t":474.3,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany] (cl) charges BB Nevada (Nevada) [usa] (bb) at 2262 m, torpedo range 670 m, start distance 2969 m"}
+{"t":474.3,"ev":"ai","k":"smoke","msg":"CL Lübeck (Lübeck) [germany]: hit during the approach to BB Nevada (Nevada) [usa] at 2262 m (division damage 0.00 -> 0.28) - smoke"}
+{"t":478.2,"s":[[0,2395,4455,338,3.5,0,"a"],[1,4549,5209,354,11.5,0,"a"],[2,2992,-934,4,5.1,0,"a"],[3,1932,4088,347,12.1,0,"a"]]}
+{"t":481.2,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany] main guns (178 mm): target CL Boise (Boise) [usa] (cl, dmg 0.11) instead of BB Nevada (Nevada) [usa] [3 changes]"}
+{"t":483.7,"s":[[0,2385,4484,344,3.9,0,"a"],[1,4537,5312,353,13.5,0,"a"],[2,2995,-888,4,5.9,0,"a"],[3,1904,4191,344,13.7,0,"a"]],"tp":[[2023,4235,1]]}
+{"t":488.8,"s":[[0,2379,4509,349,3.2,0,"a"],[1,4523,5409,352,12.9,0,"a"],[2,2998,-845,3,5.7,0,"a"],[3,1875,4284,341,12.8,0,"a"]],"tp":[[2155,4359,1]]}
+{"t":493.8,"s":[[0,2377,4526,355,3.1,0,"a"],[1,4509,5502,351,18.3,0,"a"],[2,3000,-803,3,8.1,0,"a"],[3,1844,4371,339,17.7,0,"a"]],"tp":[[2327,4521,1]]}
+{"t":498.9,"s":[[0,2376,4541,1,1.8,0,"a"],[1,4493,5596,350,11.6,0,"a"],[2,3002,-761,3,5.2,0,"a"],[3,1810,4455,337,11.0,0,"a"]]}
+{"t":503.9,"s":[[0,2376,4555,7,1.7,0,"a"],[1,4476,5690,349,11.7,0,"a"],[2,3004,-718,3,5.2,0,"a"],[3,1776,4532,334,10.1,0,"a"]]}
+{"t":508.9,"s":[[0,2378,4568,12,1.6,0,"a"],[1,4458,5783,349,11.4,0,"a"],[2,3006,-676,3,5.1,0,"a"],[3,1742,4595,330,8.4,0,"a"]]}
+{"t":513.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (102 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 27 opposite)"}
+{"t":513.5,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 28 opposite)"}
+{"t":513.9,"ev":"sunk","id":3}
+{"t":513.9,"s":[[0,2380,4581,17,1.6,0,"a"],[1,4439,5876,348,11.6,0,"a"],[2,3008,-633,3,5.2,0,"a"],[3,1714,4642,329,6.2,0,"x"]]}
+{"t":516.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (102 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 29 opposite)"}
+{"t":516.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 30 opposite)"}
+{"t":518.9,"s":[[0,2384,4593,22,1.6,0,"a"],[1,4418,5969,347,11.6,0,"a"],[2,3010,-590,2,5.2,0,"a"],[3,1703,4660,329,2.6,0,"x"]]}
+{"t":519.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (102 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 31 opposite)"}
+{"t":519.3,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 32 opposite)"}
+{"t":522.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (102 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 33 opposite)"}
+{"t":522.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (76 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 34 opposite)"}
+{"t":523.9,"s":[[0,2389,4605,26,1.6,0,"a"],[1,4396,6062,346,11.6,0,"a"],[2,3012,-547,2,5.2,0,"a"],[3,1701,4664,329,0.6,0,"x"]]}
+{"t":525.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Lübeck (Lübeck) [germany] enemiesLeftSide (102 mm): the game's own target BB Nevada (Nevada) [usa] is on her starboard - OPPOSITE (so far 5 match, 35 opposite)"}
+{"t":528.9,"s":[[0,2394,4617,30,1.6,0,"a"],[1,4372,6152,343,11.5,0,"a"],[2,3014,-505,2,5.1,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":534.0,"s":[[0,2400,4628,33,1.9,0,"a"],[1,4343,6238,340,12.1,0,"a"],[2,3014,-466,360,5.2,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":536.4,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":536.4,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: charge on BB Nevada (Nevada) [usa] not started - 2529 m beyond start distance 2969 m at 3.2 vs 10.1 (under half its speed) - fighting with guns"}
+{"t":539.0,"s":[[0,2410,4644,36,3.0,0,"a"],[1,4310,6322,337,14.5,0,"a"],[2,3013,-427,358,6.2,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":544.0,"s":[[0,2422,4659,39,1.6,0,"a"],[1,4273,6402,334,7.7,0,"a"],[2,3011,-389,356,3.4,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":549.1,"s":[[0,2433,4673,41,2.2,0,"a"],[1,4234,6478,331,10.4,0,"a"],[2,3008,-350,354,4.7,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":554.1,"s":[[0,2445,4687,42,2.2,0,"a"],[1,4190,6552,329,10.4,0,"a"],[2,3003,-311,353,4.7,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":559.1,"s":[[0,2457,4700,43,2.0,0,"a"],[1,4145,6624,327,10.0,0,"a"],[2,2998,-273,351,4.5,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":564.1,"s":[[0,2468,4712,45,2.0,0,"a"],[1,4097,6695,325,10.4,0,"a"],[2,2991,-235,350,4.7,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":568.7,"ev":"ai","k":"charge","msg":"CL Lübeck (Lübeck) [germany]: group losses 100% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":569.1,"s":[[0,2479,4723,47,1.8,0,"a"],[1,4046,6765,323,10.1,0,"a"],[2,2984,-196,349,4.6,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":572.7,"ev":"ai","k":"withdraw","msg":"CL Lübeck (Lübeck) [germany] (cl): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":572.7,"ev":"ai","k":"withdraw","msg":"CL Lübeck (Lübeck) [germany]: withdrawing under cover"}
+{"t":574.2,"ev":"withdraw","id":0}
+{"t":574.2,"s":[[0,2489,4732,50,1.5,0,"r"],[1,3993,6834,322,9.8,0,"a"],[2,2976,-157,348,4.5,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":579.2,"s":[[0,2499,4740,52,1.6,0,"r"],[1,3937,6902,320,10.3,0,"a"],[2,2967,-118,347,4.7,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":584.2,"s":[[0,2509,4748,55,1.5,0,"r"],[1,3879,6970,319,10.9,0,"a"],[2,2958,-78,346,5.0,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":589.2,"s":[[0,2518,4755,58,1.4,0,"r"],[1,3819,7037,318,11.1,0,"a"],[2,2947,-38,345,5.0,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":594.2,"s":[[0,2527,4761,61,1.3,0,"r"],[1,3757,7104,316,11.1,0,"a"],[2,2936,1,344,5.0,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":599.2,"s":[[0,2532,4764,63,0.4,0,"r"],[1,3693,7169,315,11.7,0,"a"],[2,2925,41,344,5.3,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":604.3,"s":[[0,2534,4766,65,0.4,0,"r"],[1,3627,7234,314,11.7,0,"a"],[2,2913,81,343,5.3,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":609.4,"s":[[0,2537,4768,67,0.5,0,"r"],[1,3559,7299,313,11.7,0,"a"],[2,2900,122,342,5.3,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":614.4,"s":[[0,2541,4769,69,0.4,0,"r"],[1,3490,7362,312,11.2,0,"a"],[2,2888,161,342,5.1,0,"a"],[3,1701,4664,329,0.0,0,"x"]]}
+{"t":619.5,"s":[[0,2544,4771,71,0.4,0,"r"],[1,3420,7424,311,11.2,0,"a"],[2,2874,202,342,5.1,0,"a"],[3,1701,4664,328,0.0,0,"x"]]}
+{"t":624.5,"s":[[0,2546,4772,73,0.2,0,"r"],[1,3350,7484,310,10.8,0,"a"],[2,2861,242,342,4.9,0,"a"],[3,1701,4664,328,0.0,0,"x"]]}
+{"t":629.5,"s":[[0,2549,4773,75,0.4,0,"r"],[1,3279,7543,310,11.3,0,"a"],[2,2848,282,341,5.2,0,"a"],[3,1701,4664,328,0.0,0,"x"]]}
+{"t":634.5,"s":[[0,2551,4774,78,0.4,0,"r"],[1,3207,7602,309,11.4,0,"a"],[2,2834,322,341,5.2,0,"a"],[3,1701,4664,327,0.0,0,"x"]]}
+{"t":639.5,"s":[[0,2553,4775,80,0.2,0,"r"],[1,3134,7660,308,11.9,0,"a"],[2,2820,363,341,5.5,0,"a"],[3,1701,4664,326,0.0,0,"x"]]}
+{"t":644.5,"s":[[0,2554,4775,82,0.2,0,"r"],[1,3060,7718,307,11.5,0,"a"],[2,2807,404,341,5.2,0,"a"],[3,1701,4664,325,0.0,0,"x"]]}
+{"t":649.5,"s":[[0,2555,4776,85,0.2,0,"r"],[1,2984,7775,307,11.5,0,"a"],[2,2793,444,341,5.2,0,"a"],[3,1701,4664,323,0.0,0,"x"]]}
+{"t":653.2,"ev":"ai","k":"target","msg":"CL Lübeck (Lübeck) [germany] secondary guns (102 mm): target CA Saratoga (Saratoga) [usa] (ca, dmg 0.00) instead of BB Nevada (Nevada) [usa] [4 changes]"}
+{"t":654.5,"s":[[0,2556,4776,87,0.1,0,"r"],[1,2909,7831,306,11.3,0,"a"],[2,2779,485,341,5.1,0,"a"],[3,1701,4664,320,0.0,0,"x"]]}
+{"t":659.6,"s":[[0,2555,4777,90,0.2,0,"r"],[1,2831,7886,304,11.8,0,"a"],[2,2765,526,341,5.3,0,"a"],[3,1701,4664,317,0.0,0,"x"]]}
+{"t":664.6,"s":[[0,2554,4778,92,0.1,0,"r"],[1,2752,7939,303,12.0,0,"a"],[2,2751,566,342,5.4,0,"a"],[3,1701,4664,312,0.0,0,"x"]]}
+{"t":670.0,"s":[[0,2555,4779,95,0.1,0,"r"],[1,2667,7993,302,5.1,0,"a"],[2,2739,608,345,2.2,0,"a"],[3,1701,4664,304,0.0,0,"x"]]}
+{"t":675.5,"s":[[0,2559,4778,97,0.4,0,"r"],[1,2578,8046,300,10.6,0,"a"],[2,2731,648,351,4.1,0,"a"],[3,1701,4664,291,0.0,0,"x"]]}
+{"t":680.6,"s":[[0,2562,4778,100,0.3,0,"r"],[1,2493,8094,299,11.6,0,"a"],[2,2726,684,356,4.3,0,"a"],[3,1701,4664,274,0.0,0,"x"]]}
+{"t":685.8,"s":[[0,2566,4777,102,0.5,0,"r"],[1,2406,8142,298,11.6,0,"a"],[2,2726,718,1,3.9,0,"a"],[3,1701,4664,253,0.0,0,"x"]]}
+{"t":691.1,"s":[[0,2569,4777,104,0.3,0,"r"],[1,2318,8188,297,9.5,0,"a"],[2,2728,751,6,3.1,0,"a"],[3,1701,4664,234,0.0,0,"x"]]}
+{"t":696.3,"s":[[0,2573,4776,106,0.6,0,"r"],[1,2228,8232,296,16.4,0,"a"],[2,2732,783,10,5.4,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":701.3,"s":[[0,2576,4775,108,0.4,0,"r"],[1,2143,8273,295,11.6,0,"a"],[2,2739,814,14,3.9,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":706.7,"s":[[0,2579,4774,111,0.4,0,"r"],[1,2050,8316,294,10.6,0,"a"],[2,2748,847,18,3.6,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":711.7,"s":[[0,2583,4773,113,0.4,0,"r"],[1,1963,8355,293,11.7,0,"a"],[2,2760,878,22,4.1,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":717.0,"s":[[0,2586,4771,114,0.4,0,"r"],[1,1870,8394,293,11.7,0,"a"],[2,2774,911,26,4.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":722.2,"s":[[0,2590,4770,116,0.4,0,"r"],[1,1777,8432,292,10.4,0,"a"],[2,2791,943,29,3.8,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":727.3,"s":[[0,2593,4768,118,0.4,0,"r"],[1,1686,8468,291,10.4,0,"a"],[2,2809,974,32,3.8,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":732.6,"s":[[0,2597,4766,120,0.4,0,"r"],[1,1592,8504,291,11.7,0,"a"],[2,2829,1005,35,4.3,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":737.6,"s":[[0,2599,4764,121,0.4,0,"r"],[1,1503,8538,290,11.7,0,"a"],[2,2850,1034,37,4.3,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":742.7,"s":[[0,2603,4762,123,0.3,0,"r"],[1,1410,8571,290,10.3,0,"a"],[2,2873,1063,39,3.8,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":747.7,"s":[[0,2605,4760,124,0.3,0,"r"],[1,1320,8603,289,10.4,0,"a"],[2,2896,1090,41,3.9,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":753.8,"s":[[0,2609,4757,126,0.3,0,"r"],[1,1209,8641,289,7.2,0,"a"],[2,2926,1123,44,2.8,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":759.0,"ev":"sunk","id":0}
+{"t":759.0,"s":[[0,2613,4755,127,0.4,0,"x"],[1,1115,8672,288,10.8,0,"a"],[2,2954,1150,45,4.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":764.3,"s":[[0,2613,4755,127,0.1,0,"x"],[1,1016,8704,288,12.4,0,"a"],[2,2983,1179,47,4.9,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":764.8,"ev":"ai","k":"target","msg":"player order: BB Nevada (Nevada) [usa] - CL Lübeck (Lübeck) [germany] is out of the fight, the mod picks targets again"}
+{"t":769.6,"s":[[0,2613,4755,127,0.0,0,"x"],[1,920,8734,287,11.8,0,"a"],[2,3013,1206,48,4.7,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":774.7,"s":[[0,2613,4755,127,0.0,0,"x"],[1,826,8763,287,13.1,0,"a"],[2,3043,1232,50,5.3,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":779.7,"s":[[0,2613,4755,127,0.0,0,"x"],[1,733,8791,287,13.1,0,"a"],[2,3073,1257,51,5.4,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":784.2,"ev":"ai","k":"target","msg":"player order: CA Saratoga (Saratoga) [usa] - CL Lübeck (Lübeck) [germany] is out of the fight, the mod picks targets again"}
+{"t":784.8,"s":[[0,2613,4755,127,0.0,0,"x"],[1,638,8820,287,10.3,0,"a"],[2,3106,1283,52,4.3,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":790.0,"s":[[0,2613,4755,128,0.0,0,"x"],[1,543,8848,287,11.8,0,"a"],[2,3139,1308,53,5.0,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":795.2,"s":[[0,2613,4755,128,0.0,0,"x"],[1,445,8877,286,8.9,0,"a"],[2,3173,1334,54,3.7,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":800.3,"s":[[0,2613,4755,129,0.0,0,"x"],[1,350,8905,286,8.9,0,"a"],[2,3207,1358,55,3.7,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":805.6,"s":[[0,2613,4755,130,0.0,0,"x"],[1,253,8934,286,14.5,0,"a"],[2,3242,1383,55,6.1,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":810.8,"s":[[0,2613,4755,131,0.0,0,"x"],[1,155,8962,286,11.9,0,"a"],[2,3277,1407,56,5.0,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":816.0,"s":[[0,2613,4755,132,0.0,0,"x"],[1,59,8990,286,11.9,0,"a"],[2,3313,1431,57,5.1,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":821.3,"s":[[0,2613,4755,133,0.0,0,"x"],[1,-41,9020,286,13.1,0,"a"],[2,3350,1455,57,5.6,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":826.6,"s":[[0,2613,4755,135,0.0,0,"x"],[1,-139,9048,286,10.6,0,"a"],[2,3387,1479,57,4.6,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":831.6,"s":[[0,2613,4755,137,0.0,0,"x"],[1,-233,9076,286,11.9,0,"a"],[2,3423,1502,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":836.7,"s":[[0,2613,4755,139,0.0,0,"x"],[1,-329,9104,286,14.6,0,"a"],[2,3460,1525,58,6.4,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":841.8,"s":[[0,2613,4755,142,0.0,0,"x"],[1,-425,9131,286,13.4,0,"a"],[2,3497,1548,58,5.9,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":846.8,"s":[[0,2613,4755,145,0.0,0,"x"],[1,-519,9159,286,14.6,0,"a"],[2,3534,1571,58,6.4,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":852.0,"s":[[0,2613,4755,148,0.0,0,"x"],[1,-615,9187,286,7.0,0,"a"],[2,3571,1594,58,3.1,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":857.2,"s":[[0,2613,4755,152,0.0,0,"x"],[1,-714,9215,286,10.8,0,"a"],[2,3609,1618,58,4.7,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":862.2,"s":[[0,2613,4755,157,0.0,0,"x"],[1,-808,9243,286,14.7,0,"a"],[2,3646,1640,58,6.4,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":867.3,"s":[[0,2613,4755,161,0.0,0,"x"],[1,-904,9271,286,14.7,0,"a"],[2,3683,1663,58,6.4,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":872.5,"s":[[0,2613,4755,166,0.0,0,"x"],[1,-1001,9299,286,9.0,0,"a"],[2,3720,1686,58,3.9,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":877.7,"s":[[0,2613,4755,172,0.0,0,"x"],[1,-1100,9328,286,12.0,0,"a"],[2,3759,1710,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":882.8,"s":[[0,2613,4755,178,0.0,0,"x"],[1,-1197,9356,286,10.8,0,"a"],[2,3796,1733,58,4.7,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":888.0,"s":[[0,2613,4755,184,0.0,0,"x"],[1,-1294,9384,286,9.0,0,"a"],[2,3833,1756,58,3.9,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":893.1,"s":[[0,2613,4755,191,0.0,0,"x"],[1,-1391,9412,286,12.0,0,"a"],[2,3871,1779,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":898.1,"s":[[0,2613,4755,198,0.0,0,"x"],[1,-1486,9440,286,10.6,0,"a"],[2,3907,1802,58,4.6,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":903.2,"s":[[0,2613,4755,205,0.0,0,"x"],[1,-1583,9468,286,10.6,0,"a"],[2,3945,1825,58,4.6,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":908.2,"s":[[0,2613,4755,213,0.0,0,"x"],[1,-1678,9496,286,9.9,0,"a"],[2,3981,1847,58,4.3,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":913.3,"s":[[0,2613,4755,221,0.0,0,"x"],[1,-1776,9524,286,12.1,0,"a"],[2,4019,1870,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":918.5,"s":[[0,2613,4755,230,0.0,0,"x"],[1,-1873,9552,286,12.1,0,"a"],[2,4056,1893,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":923.5,"s":[[0,2613,4755,239,0.0,0,"x"],[1,-1968,9580,286,12.1,0,"a"],[2,4092,1916,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":928.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-2066,9608,286,10.8,0,"a"],[2,4130,1939,58,4.7,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":933.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-2161,9636,286,12.1,0,"a"],[2,4166,1961,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":938.7,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-2259,9664,286,12.1,0,"a"],[2,4204,1984,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":943.7,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-2354,9692,286,12.2,0,"a"],[2,4240,2006,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":948.8,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-2453,9721,286,10.7,0,"a"],[2,4278,2029,58,4.6,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":953.8,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-2548,9749,286,12.2,0,"a"],[2,4314,2052,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":959.0,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-2647,9777,286,12.2,0,"a"],[2,4351,2075,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":964.0,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-2743,9805,286,12.2,0,"a"],[2,4388,2097,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":969.0,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-2839,9833,286,13.8,0,"a"],[2,4424,2120,58,5.9,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":974.1,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-2938,9862,286,12.2,0,"a"],[2,4462,2143,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":979.3,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-3039,9891,286,12.2,0,"a"],[2,4500,2166,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":984.3,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-3135,9919,286,12.3,0,"a"],[2,4537,2189,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":989.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-3236,9948,286,12.3,0,"a"],[2,4575,2212,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":994.7,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-3335,9977,286,13.8,0,"a"],[2,4612,2235,58,5.9,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":999.8,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-3434,10006,286,12.3,0,"a"],[2,4650,2258,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1006.3,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-3560,10042,286,3.0,0,"a"],[2,4697,2288,58,1.3,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1011.5,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-3659,10071,286,12.3,0,"a"],[2,4735,2311,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1016.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-3759,10100,286,11.0,0,"a"],[2,4772,2334,58,4.7,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1021.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-3856,10128,286,12.3,0,"a"],[2,4808,2356,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1026.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-3953,10156,286,10.8,0,"a"],[2,4845,2378,58,4.6,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1031.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-4050,10185,286,12.4,0,"a"],[2,4881,2401,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1036.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-4147,10213,286,12.4,0,"a"],[2,4918,2423,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1041.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-4245,10241,286,12.4,0,"a"],[2,4954,2446,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1047.8,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-4367,10277,286,1.0,0,"a"],[2,5000,2474,58,0.4,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1053.0,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-4467,10306,286,12.4,0,"a"],[2,5037,2497,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1058.0,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-4565,10334,286,18.7,0,"a"],[2,5074,2519,58,7.9,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1063.0,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-4663,10363,286,12.5,0,"a"],[2,5110,2542,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1068.1,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-4763,10392,286,12.5,0,"a"],[2,5148,2565,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1073.2,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-4864,10421,286,12.5,0,"a"],[2,5185,2588,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1078.2,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-4962,10450,286,12.5,0,"a"],[2,5222,2610,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1083.3,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-5063,10479,286,12.5,0,"a"],[2,5259,2633,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1088.3,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-5162,10508,286,12.5,0,"a"],[2,5295,2656,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1093.3,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-5260,10536,286,12.5,0,"a"],[2,5332,2678,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1098.5,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-5361,10566,286,12.6,0,"a"],[2,5369,2701,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1103.5,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-5460,10594,286,12.6,0,"a"],[2,5406,2724,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1108.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-5561,10624,286,11.2,0,"a"],[2,5443,2747,58,4.7,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1113.8,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-5665,10654,286,14.0,0,"a"],[2,5481,2770,58,5.8,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1118.8,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-5765,10683,286,12.6,0,"a"],[2,5518,2793,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1123.8,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-5864,10712,286,12.6,0,"a"],[2,5554,2815,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1129.0,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-5965,10741,286,12.6,0,"a"],[2,5592,2838,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1134.0,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-6064,10770,286,12.6,0,"a"],[2,5628,2860,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1139.0,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-6164,10799,286,11.2,0,"a"],[2,5665,2883,58,4.7,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1144.1,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-6265,10828,286,12.6,0,"a"],[2,5702,2906,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1149.1,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-6365,10857,286,12.7,0,"a"],[2,5739,2928,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1154.1,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-6464,10886,286,26.6,0,"a"],[2,5775,2951,58,11.0,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1159.1,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-6564,10915,286,14.3,0,"a"],[2,5812,2973,58,5.9,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1164.1,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-6664,10944,286,12.7,0,"a"],[2,5848,2996,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1169.3,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-6769,10974,286,12.7,0,"a"],[2,5886,3019,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1174.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-6874,11005,286,12.7,0,"a"],[2,5925,3043,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1179.6,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-6974,11034,286,12.7,0,"a"],[2,5961,3065,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1184.8,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-7079,11064,286,12.7,0,"a"],[2,6000,3089,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1189.8,"s":[[0,2613,4755,250,0.0,0,"x"],[1,-7179,11094,286,12.7,0,"a"],[2,6036,3111,58,5.2,0,"a"],[3,1701,4664,226,0.0,0,"x"]]}
+{"t":1191.2,"ev":"end"}
