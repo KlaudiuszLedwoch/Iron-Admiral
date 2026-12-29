@@ -39,6 +39,7 @@ minesweep,$compTypes_name_short_minesweep,$compTypes_name_minesweep,$comptypes_c
 depthcharge,$Ui_Constr_DepthCharges,$Ui_Constr_DepthCharges,$comptypes_category_special,"dd, cl, tb",campaign,5,random(55),,,,,,
 cv_hangar,$compTypes_name_short_cv_hangar,$compTypes_name_cv_hangar,$comptypes_category_equipment,"cv",assign,10,,,,,,,
 cv_avgas,$compTypes_name_short_cv_avgas,$compTypes_name_cv_avgas,$comptypes_category_equipment,"cv",assign,10,,,,,,,
+sp_catapult,$compTypes_name_short_sp_catapult,$compTypes_name_sp_catapult,$comptypes_category_equipment,"bb, bc, ca, cl",,10,,,,,,,
 ##,,,,,,,submarine components (Iron Admiral SS design)
 ss_prop,$compTypes_name_short_ss_prop,$compTypes_name_ss_prop,$comptypes_category_propulsion,ssd,assign,10,,,,,,,
 ss_battery,$compTypes_name_short_ss_battery,$compTypes_name_ss_battery,$comptypes_category_propulsion,ssd,assign,10,,,,,,,

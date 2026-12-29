@@ -234,6 +234,7 @@ cv_hangar_closed,,cv_hangar,$component_name_short_cv_hangar_closed,10,$component
 cv_hangar_armoured,,cv_hangar,$component_name_short_cv_hangar_armoured,10,$component_name_cv_hangar_armoured,$component_desc_cv_hangar_armoured,,#104 CV
 cv_avgas_1,,cv_avgas,$component_name_short_cv_avgas_1,10,$component_name_cv_avgas_1,$component_desc_cv_avgas_1,,#104 CV
 cv_avgas_2,,cv_avgas,$component_name_short_cv_avgas_2,20,$component_name_cv_avgas_2,$component_desc_cv_avgas_2,,#104 CV
+sp_catapult_1,,sp_catapult,$component_name_short_sp_catapult_1,10,$component_name_sp_catapult_1,$component_desc_sp_catapult_1,,#OD-422
 ##,,submarine components (Iron Admiral SS design),,,,,,
 ss_prop_petrol,,ss_prop,$component_name_short_ss_prop_petrol,10,$component_name_ss_prop_petrol,$component_desc_ss_prop_petrol,,#SS design
 ss_prop_kerosene,,ss_prop,$component_name_short_ss_prop_kerosene,10,$component_name_ss_prop_kerosene,$component_desc_ss_prop_kerosene,,#SS design

@@ -354,13 +354,13 @@ All of this can be switched or tuned in the F10 panel (Battle AI tab: carrier di
 
 ### Spotting aircraft and catapults on battleships and cruisers
 
-There is no catapult part to place in the designer. A ship carries a spotting aircraft by itself when all of these hold:
+The catapult is a part of its own in the ship designer (Equipment). A ship carries a spotting aircraft when all of these hold:
 
 - it is a battleship, battlecruiser, heavy or light cruiser;
-- it displaces at least 10,000 tons;
-- its nation has researched **Shipboard Catapult** (Naval Aviation), in a campaign and in a custom battle. The year of the design does not matter (since 1.2.80-beta.3).
+- its nation has researched **Shipboard Catapult** (Naval Aviation), in a campaign and in a custom battle. The year of the design does not matter,
+- the **catapult** is built into her: a part of its own in the ship designer (Equipment) since 1.2.80-beta.4. With the aircraft it weighs 17 tons (an estimate). A ship or a ready design without the part has no aircraft until she is refitted.
 
-Smaller or older ships carry no aircraft.
+There is no lower limit of tonnage. The computer builds the part into its ships when it has the technology and the weight allows it.
 
 **How you see it.** In daylight, shortly before the main battery opens fire, the aircraft is fired off the catapult. The dispatch log reports "spotting aircraft catapulted", and the aircraft circles on your side of the target, out of reach of its anti-aircraft guns. At dusk, or when its ship sinks, it lands in the wake and is hoisted in.
 
