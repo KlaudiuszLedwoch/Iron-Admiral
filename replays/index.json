@@ -6559,20 +6559,6 @@
         "ver":  "1.2.78-beta.1032"
     },
     {
-        "file":  "2c76859a_1892-11_20261223_005511_battle.jsonl",
-        "who":  "Anonymous tester 2c7685",
-        "title":  "1892 Portugal vs Spain - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "2c76859a_1892-05_20261223_004057_battle.jsonl",
-        "who":  "Anonymous tester 2c7685",
-        "title":  "1892 Portugal vs Spain - 6 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
         "file":  "86eeee1d_1890-07_20261223_013301_battle.jsonl",
         "who":  "Anonymous tester 86eeee",
         "title":  "1890 Japan vs China - 3 sunk",
@@ -6583,13 +6569,6 @@
         "file":  "0e114b1d_1920-11_20261223_010221_battle.jsonl",
         "who":  "Anonymous tester 0e114b",
         "title":  "1920 Germany vs Russia - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "0e114b1d_1920-10_20261223_005110_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1920 Germany vs Russia - 2 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1032"
     },
@@ -6606,13 +6585,6 @@
         "title":  "1898 Japan vs Spain - 5 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1031"
-    },
-    {
-        "file":  "0e114b1d_1920-09_20261223_003911_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1920 Germany vs Russia - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
     },
     {
         "file":  "fd0b6872_1898-03_20261223_012701_battle.jsonl",
