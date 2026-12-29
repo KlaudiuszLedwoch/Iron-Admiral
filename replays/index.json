@@ -6650,13 +6650,6 @@
         "ver":  "1.2.78-beta.1028"
     },
     {
-        "file":  "b2aa7f4a_1914-03_20261222_143422_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1914 Germany vs Russia - 58 sunk",
-        "date":  "2026-12-22",
-        "ver":  "1.2.78-beta.1027"
-    },
-    {
         "file":  "8cff4fec_1892-08_20261222_213228_battle.jsonl",
         "who":  "Anonymous tester 8cff4f",
         "title":  "1892 Germany vs Denmark - 1 sunk",
@@ -6674,20 +6667,6 @@
         "file":  "fae0617a_1928-03_20261222_235008_battle.jsonl",
         "who":  "Anonymous tester fae061",
         "title":  "1928 Denmark vs Sweden - 26 sunk",
-        "date":  "2026-12-22",
-        "ver":  "1.2.78-beta.1027"
-    },
-    {
-        "file":  "b2aa7f4a_1914-03_20261222_142803_battle.jsonl",
-        "who":  "Ice Guy",
-        "title":  "1914 Germany vs Russia - 8 sunk",
-        "date":  "2026-12-22",
-        "ver":  "1.2.78-beta.1027"
-    },
-    {
-        "file":  "0e114b1d_1917-12_20261222_142452_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1917 Germany vs Britain - 1 sunk",
         "date":  "2026-12-22",
         "ver":  "1.2.78-beta.1027"
     },
