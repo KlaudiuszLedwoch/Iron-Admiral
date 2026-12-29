@@ -5,3 +5,10 @@
 
 TechGroups/guns,guns.png,256,256
 TechGroups/gun2,gun2.png,256,256
+Components/ss_prop,ia_ss_prop.png,64,64
+Components/ss_battery,ia_ss_battery.png,64,64
+Components/ss_phull,ia_ss_phull.png,64,64
+Components/ss_sensor,ia_ss_sensor.png,64,64
+Components/ss_snorkel,ia_ss_snorkel.png,64,64
+Components/cv_hangar,ia_cv_hangar.png,64,64
+Components/cv_avgas,ia_cv_avgas.png,64,64
