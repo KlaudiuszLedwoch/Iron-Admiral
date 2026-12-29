@@ -6650,23 +6650,9 @@
         "ver":  "1.2.78-beta.1030 (Ready designs first in custom battles)"
     },
     {
-        "file":  "537afd9f_1927-07_20261222_155258_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1927 Germany vs Portugal - 24 sunk",
-        "date":  "2026-12-22",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "0e114b1d_1918-03_20261222_160402_battle.jsonl",
         "who":  "Anonymous tester 0e114b",
         "title":  "1918 Germany vs Britain - 2 sunk",
-        "date":  "2026-12-22",
-        "ver":  "1.2.78-beta.1027"
-    },
-    {
-        "file":  "0e114b1d_1918-03_20261222_154732_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1918 Germany vs Britain - 1 sunk",
         "date":  "2026-12-22",
         "ver":  "1.2.78-beta.1027"
     },
