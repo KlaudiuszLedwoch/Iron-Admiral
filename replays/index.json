@@ -6342,13 +6342,6 @@
         "ver":  "1.2.78-beta.1032 (Spotting aircraft: safer way home)"
     },
     {
-        "file":  "6c80bc81_1905-07_20261223_124729_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1905 Austria vs France - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
         "file":  "537afd9f_1929-07_20261223_185027_battle.jsonl",
         "who":  "VonTrinkzuviel",
         "title":  "1929 Germany vs France - 1 sunk",
@@ -6608,13 +6601,6 @@
         "ver":  "1.2.78-beta.1032"
     },
     {
-        "file":  "537afd9f_1929-01_20261223_125140_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1929 Germany vs France - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "12a0ca2e_1930-10_20261223_205939_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1930 Germany vs Italy - 1 sunk",
@@ -6681,13 +6667,6 @@
         "file":  "e0389529_1903-06_20261223_223331_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1903 Ottoman Empire vs Germany - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "d7d2d21c_1928-10_20261223_125038_battle.jsonl",
-        "who":  "Anonymous tester d7d2d2",
-        "title":  "1928 USA vs France - 8 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1032"
     },
