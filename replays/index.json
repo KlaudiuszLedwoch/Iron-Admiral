@@ -1,5 +1,12 @@
 [
     {
+        "file":  "582d894c_1935-04_20261229_193951_battle.jsonl",
+        "who":  "Thunder",
+        "title":  "1935 France vs USA - 1 sunk",
+        "date":  "2026-12-30",
+        "ver":  "1.2.80-beta.4"
+    },
+    {
         "file":  "6f280f63_1902-02_20261229_200306_battle.jsonl",
         "who":  "Anonymous tester 6f280f",
         "title":  "1902 USA vs Denmark - 9 sunk",
