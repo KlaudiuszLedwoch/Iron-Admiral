@@ -6580,20 +6580,6 @@
         "ver":  "1.2.78-beta.1029"
     },
     {
-        "file":  "2c76859a_1893-10_20261223_013058_battle.jsonl",
-        "who":  "Anonymous tester 2c7685",
-        "title":  "1893 Portugal vs Spain - 12 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "86eeee1d_1890-07_20261223_013301_battle.jsonl",
-        "who":  "Anonymous tester 86eeee",
-        "title":  "1890 Japan vs China - 3 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032 (Spotting aircraft: safer way home)"
-    },
-    {
         "file":  "fd0b6872_1899-01_20261223_015213_battle.jsonl",
         "who":  "Bariett",
         "title":  "1899 Spain vs Japan - 12 sunk",
@@ -6604,13 +6590,6 @@
         "file":  "fd0b6872_1898-08_20261223_013809_battle.jsonl",
         "who":  "Bariett",
         "title":  "1898 Japan vs Spain - 5 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1031"
-    },
-    {
-        "file":  "fd0b6872_1898-03_20261223_012701_battle.jsonl",
-        "who":  "Bariett",
-        "title":  "1898 Japan vs Portugal - 4 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1031"
     },
