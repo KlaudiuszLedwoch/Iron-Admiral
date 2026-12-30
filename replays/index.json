@@ -6139,13 +6139,6 @@
         "ver":  "1.2.78.2"
     },
     {
-        "file":  "f2be2387_1899-12_20261223_215101_battle.jsonl",
-        "who":  "Anonymous tester f2be23",
-        "title":  "1899 Netherlands vs USA - 29 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78.2"
-    },
-    {
         "file":  "392418b9_1892-02_20261223_225011_battle.jsonl",
         "who":  "Anonymous tester 392418",
         "title":  "1892 Britain vs Germany - 1 sunk",
@@ -6377,13 +6370,6 @@
         "ver":  "1.2.78-beta.1030"
     },
     {
-        "file":  "752d8c1b_1898-05_20261223_215216_battle.jsonl",
-        "who":  "Anonymous tester 752d8c",
-        "title":  "1898 Britain vs USA - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1025"
-    },
-    {
         "file":  "8cff4fec_1910-10_20261223_234621_battle.jsonl",
         "who":  "Anonymous tester 8cff4f",
         "title":  "1910 Japan vs China - 19 sunk",
@@ -6429,20 +6415,6 @@
         "file":  "e0389529_1904-08_20261224_005846_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1904 Ottoman Empire vs Germany - 13 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "12a0ca2e_1930-10_20261223_215118_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1930 Germany vs Italy - 6 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "12a0ca2e_1930-10_20261223_214628_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1930 Germany vs Italy - 4 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1032"
     },
