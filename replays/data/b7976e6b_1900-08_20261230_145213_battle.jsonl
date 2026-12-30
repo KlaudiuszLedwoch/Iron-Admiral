@@ -1,0 +1,464 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Sydney (Medusa) [britain]","type":"cl","nation":"britain","player":false,"tons":2643},{"id":1,"name":"CL Blonde (Medusa) [britain]","type":"cl","nation":"britain","player":false,"tons":2643},{"id":2,"name":"CA Kent (Orion) [britain]","type":"ca","nation":"britain","player":false,"tons":7500},{"id":3,"name":"BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]","type":"bb","nation":"russia","player":true,"tons":13000}]}
+{"t":0.0,"s":[[0,-8444,2928,98,0.0,0,"a"],[1,-8938,2994,98,0.0,0,"a"],[2,-8476,3125,98,0.0,0,"a"],[3,8230,-2291,292,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for britain: enemy combat tonnage 13000 t vs own 12787 t, 2 torpedo craft vs 1 targets (needed 4 per target by day) - short of the full strength: delaying attack with at least one craft per targe"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CA Kent (Orion) [britain]: no visible capital target"}
+{"t":5.0,"s":[[0,-786,677,97,16.6,0,"a"],[1,-1403,759,98,13.3,0,"a"],[2,-2978,617,97,6.3,0,"a"],[3,8153,-2261,292,11.6,0,"a"]]}
+{"t":10.1,"s":[[0,-650,658,98,16.5,0,"a"],[1,-1293,744,98,13.2,0,"a"],[2,-2923,611,96,6.9,0,"a"],[3,8064,-2225,292,11.5,0,"a"]]}
+{"t":15.1,"s":[[0,-518,640,98,16.1,0,"a"],[1,-1188,730,98,12.9,0,"a"],[2,-2862,604,96,7.5,0,"a"],[3,7978,-2191,292,11.2,0,"a"]]}
+{"t":16.1,"ev":"ai","k":"massattack","msg":"CA Kent (Orion) [britain] (ca): massed torpedo attack - charges BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] from 11169 m (torpedoes 717 m, by day - the target is closing on the flotillas); alone it would not "}
+{"t":16.1,"ev":"ai","k":"charge","msg":"CA Kent (Orion) [britain]: speed check at the charge - SpeedMax(fff) 9.0, (ttt) 17.3, (tff) 17.3, (ftf) 9.0, (fft) 9.0, moving 12.2; target 8.3"}
+{"t":16.1,"ev":"ai","k":"charge","msg":"CA Kent (Orion) [britain] (ca) charges BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] (bb) at 11169 m, torpedo range 717 m, massed attack"}
+{"t":16.1,"ev":"ai","k":"massattack","msg":"CL Sydney (Medusa) [britain] (cl): massed torpedo attack - charges BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] from 8918 m (torpedoes 717 m, by day - the target is closing on the flotillas); alone it would no"}
+{"t":16.1,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: speed check at the charge - SpeedMax(fff) 9.9, (ttt) 21.7, (tff) 21.7, (ftf) 9.9, (fft) 9.9, moving 26.2; target 8.3"}
+{"t":16.1,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain] (cl) charges BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] (bb) at 8918 m, torpedo range 717 m, massed attack"}
+{"t":16.1,"ev":"ai","k":"target","msg":"CL Sydney (Medusa) [britain]: sector port bow of BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] (division 1 on this target)"}
+{"t":18.6,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemies (279 mm): the game's own target CA Kent (Orion) [britain] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":18.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Kent (Orion) [britain] enemies (229 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 1 match, 1 opposite)"}
+{"t":19.8,"ev":"ai","k":"target","msg":"[SideCheck] CL Blonde (Medusa) [britain] enemies (178 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 2 match, 1 opposite)"}
+{"t":20.3,"s":[[0,-385,621,98,15.8,0,"a"],[1,-1081,716,98,12.7,0,"a"],[2,-2799,598,94,7.5,0,"a"],[3,7891,-2157,292,11.0,0,"a"]]}
+{"t":21.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Sydney (Medusa) [britain] enemies (178 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 3 match, 1 opposite)"}
+{"t":24.3,"ev":"ai","k":"smoke","msg":"CL Sydney (Medusa) [britain]: 1 ship(s) lay a smoke screen"}
+{"t":24.3,"ev":"ai","k":"target","msg":"CL Sydney (Medusa) [britain]: torpedo run-in to a bow launch station (0.5 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 21.5 vs target 18.0, 136 s to the launch point"}
+{"t":25.4,"s":[[0,-252,605,96,15.7,0,"a"],[1,-975,701,98,12.6,0,"a"],[2,-2735,595,92,7.7,0,"a"],[3,7805,-2122,292,10.9,0,"a"]]}
+{"t":30.6,"s":[[0,-121,594,95,15.5,0,"a"],[1,-871,688,97,12.4,0,"a"],[2,-2669,594,90,7.8,0,"a"],[3,7719,-2089,292,10.8,0,"a"]]}
+{"t":32.3,"ev":"ai","k":"target","msg":"CA Kent (Orion) [britain]: no visible capital target"}
+{"t":32.3,"ev":"ai","k":"target","msg":"CL Sydney (Medusa) [britain]: no visible capital target"}
+{"t":35.8,"s":[[0,7,582,96,15.1,0,"a"],[1,-768,675,97,12.1,0,"a"],[2,-2602,593,91,7.9,0,"a"],[3,7636,-2056,292,10.6,0,"a"]]}
+{"t":40.9,"s":[[0,133,568,97,15.0,0,"a"],[1,-668,663,97,12.0,0,"a"],[2,-2535,592,91,7.9,0,"a"],[3,7553,-2023,292,10.5,0,"a"]]}
+{"t":46.1,"s":[[0,257,552,98,14.6,0,"a"],[1,-568,651,97,11.7,0,"a"],[2,-2468,590,92,8.0,0,"a"],[3,7472,-1991,292,10.2,0,"a"]]}
+{"t":51.6,"s":[[0,386,534,99,14.4,0,"a"],[1,-465,638,97,11.5,0,"a"],[2,-2395,587,93,8.1,0,"a"],[3,7388,-1957,292,10.1,0,"a"]]}
+{"t":56.8,"s":[[0,505,515,99,14.3,0,"a"],[1,-369,627,97,11.4,0,"a"],[2,-2326,584,93,8.2,0,"a"],[3,7309,-1926,292,10.0,0,"a"]]}
+{"t":61.9,"s":[[0,622,495,100,13.9,0,"a"],[1,-275,615,97,11.1,0,"a"],[2,-2256,580,93,8.3,0,"a"],[3,7232,-1896,292,9.7,0,"a"]]}
+{"t":67.1,"s":[[0,736,475,100,13.8,0,"a"],[1,-183,603,98,11.0,0,"a"],[2,-2186,576,93,8.3,0,"a"],[3,7156,-1865,292,9.7,0,"a"]]}
+{"t":72.6,"s":[[0,856,453,101,22.6,0,"a"],[1,-86,590,98,18.1,0,"a"],[2,-2111,572,93,14.0,0,"a"],[3,7076,-1834,292,15.9,0,"a"]]}
+{"t":78.1,"s":[[0,974,431,101,13.2,0,"a"],[1,9,576,98,10.6,0,"a"],[2,-2034,567,94,8.5,0,"a"],[3,6998,-1803,292,9.3,0,"a"]]}
+{"t":83.6,"s":[[0,1089,409,101,13.1,0,"a"],[1,103,563,98,10.5,0,"a"],[2,-1957,562,94,8.6,0,"a"],[3,6921,-1772,292,9.2,0,"a"]]}
+{"t":89.1,"s":[[0,1203,387,101,12.8,0,"a"],[1,194,550,98,10.2,0,"a"],[2,-1880,557,94,8.6,0,"a"],[3,6845,-1742,292,9.0,0,"a"]]}
+{"t":89.6,"ev":"ai","k":"charge","msg":"CA Kent (Orion) [britain]: speed check at the charge - SpeedMax(fff) 8.8, (ttt) 16.4, (tff) 16.4, (ftf) 8.8, (fft) 8.8, moving 14.1; target 8.1"}
+{"t":89.6,"ev":"ai","k":"charge","msg":"CA Kent (Orion) [britain] (ca) charges BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] (bb) at 9023 m, torpedo range 717 m, massed attack"}
+{"t":89.6,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: speed check at the charge - SpeedMax(fff) 9.7, (ttt) 20.7, (tff) 20.7, (ftf) 9.7, (fft) 9.7, moving 20.7; target 8.1"}
+{"t":89.6,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain] (cl) charges BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] (bb) at 6031 m, torpedo range 717 m, massed attack"}
+{"t":94.6,"s":[[0,1314,365,100,12.5,0,"a"],[1,284,536,99,10.0,0,"a"],[2,-1802,552,93,8.7,0,"a"],[3,6771,-1713,292,8.8,0,"a"]]}
+{"t":97.6,"ev":"ai","k":"target","msg":"CL Sydney (Medusa) [britain]: torpedo run-in to a bow launch station (0.5 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 17.2 vs target 14.4, 114 s to the launch point"}
+{"t":100.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Blonde (Medusa) [britain] enemies (178 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 4 match, 1 opposite)"}
+{"t":100.1,"s":[[0,1423,349,97,12.3,0,"a"],[1,372,522,99,9.9,0,"a"],[2,-1724,550,91,8.7,0,"a"],[3,6699,-1684,292,8.6,0,"a"]]}
+{"t":103.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Sydney (Medusa) [britain] enemies (178 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 5 match, 1 opposite)"}
+{"t":105.6,"s":[[0,1530,339,94,11.7,0,"a"],[1,456,509,99,9.4,0,"a"],[2,-1645,550,88,8.7,0,"a"],[3,6629,-1657,292,8.3,0,"a"]]}
+{"t":109.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Kent (Orion) [britain] enemies (229 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 6 match, 1 opposite)"}
+{"t":111.1,"s":[[0,1634,335,92,15.4,0,"a"],[1,541,496,99,12.8,0,"a"],[2,-1568,555,86,11.5,0,"a"],[3,6560,-1630,292,10.9,0,"a"]]}
+{"t":116.1,"s":[[0,1728,334,89,5.7,0,"a"],[1,618,484,99,4.7,0,"a"],[2,-1498,562,83,4.3,0,"a"],[3,6499,-1605,292,4.0,0,"a"]]}
+{"t":121.6,"s":[[0,1830,339,86,11.3,0,"a"],[1,704,471,98,9.6,0,"a"],[2,-1423,574,79,8.3,0,"a"],[3,6434,-1579,292,7.8,0,"a"]]}
+{"t":127.1,"s":[[0,1932,347,85,17.1,0,"a"],[1,787,460,98,14.1,0,"a"],[2,-1351,591,76,12.4,0,"a"],[3,6371,-1555,292,11.2,0,"a"]]}
+{"t":132.6,"s":[[0,2034,358,83,5.7,0,"a"],[1,873,449,97,4.8,0,"a"],[2,-1278,612,73,4.2,0,"a"],[3,6310,-1530,292,3.6,0,"a"]]}
+{"t":133.6,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemies (152 mm): the game's own target CL Sydney (Medusa) [britain] is on her starboard - matches (so far 7 match, 1 opposite)"}
+{"t":133.6,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemies (76 mm): the game's own target CL Sydney (Medusa) [britain] is on her starboard - matches (so far 8 match, 1 opposite)"}
+{"t":133.6,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemies (279 mm): the game's own target CL Sydney (Medusa) [britain] is on her starboard - matches (so far 9 match, 1 opposite)"}
+{"t":138.1,"s":[[0,2137,371,83,5.8,0,"a"],[1,963,439,96,5.1,0,"a"],[2,-1206,636,71,4.2,0,"a"],[3,6251,-1506,293,3.5,0,"a"]]}
+{"t":143.6,"s":[[0,2241,385,82,11.6,0,"a"],[1,1058,431,95,10.6,0,"a"],[2,-1134,663,68,8.6,0,"a"],[3,6193,-1481,295,7.0,0,"a"]]}
+{"t":149.1,"s":[[0,2344,401,80,7.8,0,"a"],[1,1153,424,94,7.1,0,"a"],[2,-1063,695,65,5.7,0,"a"],[3,6138,-1452,300,4.6,0,"a"]]}
+{"t":154.1,"s":[[0,2438,417,80,11.7,0,"a"],[1,1242,418,93,11.0,0,"a"],[2,-1000,726,63,8.7,0,"a"],[3,6093,-1423,305,6.5,0,"a"]]}
+{"t":159.6,"s":[[0,2542,436,79,5.8,0,"a"],[1,1342,414,92,5.5,0,"a"],[2,-931,764,60,4.3,0,"a"],[3,6049,-1388,311,3.1,0,"a"]]}
+{"t":162.1,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemiesLeftSide (152 mm): the game's own target CL Sydney (Medusa) [britain] is on her port - matches (so far 10 match, 1 opposite)"}
+{"t":162.1,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemiesLeftSide (76 mm): the game's own target CL Sydney (Medusa) [britain] is on her port - matches (so far 11 match, 1 opposite)"}
+{"t":164.6,"s":[[0,2636,453,80,17.6,0,"a"],[1,1433,412,91,16.8,0,"a"],[2,-869,800,58,13.2,0,"a"],[3,6012,-1354,316,9.2,0,"a"]]}
+{"t":166.1,"ev":"ai","k":"target","msg":"CL Sydney (Medusa) [britain]: torpedo run-in to a bow launch station (0.5 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 12.2 vs target 10.2, 101 s to the launch point"}
+{"t":168.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Kent (Orion) [britain] enemies (76 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 12 match, 1 opposite)"}
+{"t":168.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Kent (Orion) [britain] enemies (76 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 13 match, 1 opposite)"}
+{"t":170.1,"s":[[0,2740,473,79,7.9,0,"a"],[1,1535,411,90,7.6,0,"a"],[2,-803,844,55,5.9,0,"a"],[3,5976,-1312,321,4.1,0,"a"]]}
+{"t":176.1,"s":[[0,2854,496,79,7.9,0,"a"],[1,1646,412,89,7.5,0,"a"],[2,-736,894,51,5.6,0,"a"],[3,5943,-1265,328,3.9,0,"a"]]}
+{"t":181.6,"s":[[0,2958,516,79,5.9,0,"a"],[1,1748,414,88,5.7,0,"a"],[2,-679,944,47,4.2,0,"a"],[3,5918,-1220,334,2.8,0,"a"]]}
+{"t":189.6,"s":[[0,3109,544,80,8.9,0,"a"],[1,1898,422,87,8.5,0,"a"],[2,-603,1023,42,6.3,0,"a"],[3,5894,-1152,344,4.2,0,"a"]]}
+{"t":191.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Sydney (Medusa) [britain] enemies (51 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 14 match, 1 opposite)"}
+{"t":195.1,"s":[[0,3210,560,81,15.0,0,"a"],[1,2000,429,86,15.1,0,"a"],[2,-554,1080,40,11.2,0,"a"],[3,5884,-1107,349,6.8,0,"a"]]}
+{"t":201.1,"s":[[0,3316,576,82,7.3,0,"a"],[1,2108,438,85,7.3,0,"a"],[2,-504,1145,36,5.6,0,"a"],[3,5878,-1060,356,3.1,0,"a"]]}
+{"t":207.6,"s":[[0,3430,594,80,8.2,0,"a"],[1,2227,448,85,8.4,0,"a"],[2,-452,1220,34,6.4,0,"a"],[3,5878,-1011,3,3.5,0,"a"]]}
+{"t":213.1,"s":[[0,3526,616,75,10.9,0,"a"],[1,2328,459,83,11.4,0,"a"],[2,-411,1286,31,8.6,0,"a"],[3,5882,-970,8,4.6,0,"a"]]}
+{"t":216.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Blonde (Medusa) [britain] enemies (51 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 15 match, 1 opposite)"}
+{"t":218.6,"s":[[0,3617,649,67,8.1,0,"a"],[1,2430,474,82,8.6,0,"a"],[2,-373,1354,28,6.5,0,"a"],[3,5889,-931,12,3.3,0,"a"]]}
+{"t":224.1,"s":[[0,3701,696,56,10.7,0,"a"],[1,2533,489,81,11.6,0,"a"],[2,-337,1424,26,8.8,0,"a"],[3,5899,-892,17,4.6,0,"a"]]}
+{"t":227.1,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.5 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 8.9 vs target 7.5, 404 s to the launch point"}
+{"t":229.6,"s":[[0,3773,758,45,8.0,0,"a"],[1,2637,505,81,8.7,0,"a"],[2,-303,1497,24,6.6,0,"a"],[3,5913,-852,21,3.5,0,"a"]]}
+{"t":235.1,"s":[[0,3832,832,34,10.5,0,"a"],[1,2740,522,80,11.7,0,"a"],[2,-272,1571,22,9.0,0,"a"],[3,5930,-812,24,4.8,0,"a"]]}
+{"t":240.3,"s":[[0,3874,910,24,8.7,0,"a"],[1,2838,538,81,9.8,0,"a"],[2,-244,1642,21,7.5,0,"a"],[3,5948,-775,28,4.2,0,"a"]]}
+{"t":245.8,"s":[[0,3904,999,13,9.1,0,"a"],[1,2942,554,81,10.3,0,"a"],[2,-216,1718,19,7.9,0,"a"],[3,5971,-735,31,4.5,0,"a"]]}
+{"t":250.9,"s":[[0,3915,1085,3,7.7,0,"a"],[1,3040,570,80,8.8,0,"a"],[2,-192,1791,18,6.8,0,"a"],[3,5994,-698,34,3.9,0,"a"]]}
+{"t":255.9,"s":[[0,3911,1168,353,10.2,0,"a"],[1,3135,587,80,11.8,0,"a"],[2,-170,1863,16,9.2,0,"a"],[3,6019,-663,36,5.3,0,"a"]]}
+{"t":261.1,"s":[[0,3893,1251,342,8.8,0,"a"],[1,3234,605,80,10.4,0,"a"],[2,-149,1938,15,8.1,0,"a"],[3,6046,-627,38,4.7,0,"a"]]}
+{"t":266.3,"s":[[0,3860,1329,332,8.5,0,"a"],[1,3332,622,80,10.2,0,"a"],[2,-129,2013,15,7.9,0,"a"],[3,6076,-590,40,4.8,0,"a"]]}
+{"t":271.4,"s":[[0,3814,1399,322,9.9,0,"a"],[1,3431,640,80,11.9,0,"a"],[2,-110,2089,14,9.3,0,"a"],[3,6110,-549,40,6.4,0,"a"]]}
+{"t":271.6,"ev":"ai","k":"target","msg":"BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] secondary guns (152 mm): target CL Blonde (Medusa) [britain] (cl, dmg 0.00) instead of CL Sydney (Medusa) [britain] [1 changes]"}
+{"t":271.6,"ev":"ai","k":"target","msg":"BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] secondary guns (76 mm): target CL Blonde (Medusa) [britain] (cl, dmg 0.00) instead of CL Sydney (Medusa) [britain] [2 changes]"}
+{"t":276.8,"s":[[0,3755,1461,311,8.6,0,"a"],[1,3533,659,79,10.4,0,"a"],[2,-91,2169,13,8.2,0,"a"],[3,6145,-507,39,5.5,0,"a"]]}
+{"t":281.9,"s":[[0,3689,1508,301,9.6,0,"a"],[1,3632,678,79,11.9,0,"a"],[2,-74,2247,12,9.4,0,"a"],[3,6178,-467,38,6.1,0,"a"]]}
+{"t":284.4,"ev":"ai","k":"target","msg":"player order: BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] all guns fire at CL Blonde (Medusa) [britain] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":287.3,"s":[[0,3615,1544,290,11.0,0,"a"],[1,3735,698,79,14.0,0,"a"],[2,-57,2327,12,11.0,0,"a"],[3,6210,-424,38,7.2,0,"a"]]}
+{"t":292.4,"s":[[0,3538,1565,280,7.8,0,"a"],[1,3834,716,79,10.0,0,"a"],[2,-40,2406,12,7.9,0,"a"],[3,6242,-383,37,5.1,0,"a"]]}
+{"t":292.8,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.5 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 11.8 vs target 9.9, 429 s to the launch point"}
+{"t":297.6,"s":[[0,3459,1571,270,10.6,0,"a"],[1,3934,735,80,13.7,0,"a"],[2,-23,2485,13,10.8,0,"a"],[3,6273,-341,36,7.1,0,"a"]]}
+{"t":302.8,"s":[[0,3383,1564,260,10.4,0,"a"],[1,4034,753,80,13.7,0,"a"],[2,-4,2562,14,10.8,0,"a"],[3,6304,-298,36,7.1,0,"a"]]}
+{"t":307.9,"s":[[0,3310,1543,249,8.9,0,"a"],[1,4134,772,79,12.0,0,"a"],[2,15,2640,14,9.5,0,"a"],[3,6334,-255,35,6.2,0,"a"]]}
+{"t":313.1,"s":[[0,3245,1512,239,9.5,0,"a"],[1,4234,792,78,13.8,0,"a"],[2,35,2718,15,10.9,0,"a"],[3,6365,-212,35,7.1,0,"a"]]}
+{"t":318.1,"s":[[0,3191,1473,229,8.2,0,"a"],[1,4331,812,78,12.1,0,"a"],[2,55,2794,15,9.6,0,"a"],[3,6394,-170,34,6.3,0,"a"]]}
+{"t":323.3,"s":[[0,3145,1425,219,6.6,0,"a"],[1,4431,834,78,10.4,0,"a"],[2,78,2871,17,8.1,0,"a"],[3,6424,-125,34,5.4,0,"a"]]}
+{"t":327.8,"ev":"ai","k":"target","msg":"player order: BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] all guns fire at CL Blonde (Medusa) [britain] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":328.4,"s":[[0,3110,1373,209,6.5,0,"a"],[1,4531,857,76,10.6,0,"a"],[2,101,2947,18,8.3,0,"a"],[3,6454,-81,34,5.6,0,"a"]]}
+{"t":331.8,"ev":"ai","k":"target","msg":"player order: BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] all guns fire at CL Blonde (Medusa) [britain] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":333.6,"ev":"ai","k":"target","msg":"player order: BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] all guns fire at CL Blonde (Medusa) [britain] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":333.6,"s":[[0,3086,1319,198,6.9,0,"a"],[1,4629,883,75,12.0,0,"a"],[2,126,3022,19,9.3,0,"a"],[3,6484,-36,34,6.4,0,"a"]]}
+{"t":334.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Blonde (Medusa) [britain] enemies (51 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her starboard - matches (so far 16 match, 1 opposite)"}
+{"t":338.8,"s":[[0,3073,1264,188,6.7,0,"a"],[1,4726,910,74,12.0,0,"a"],[2,152,3097,20,9.4,0,"a"],[3,6514,9,34,6.4,0,"a"]]}
+{"t":341.8,"ev":"ai","k":"smoke","msg":"CL Sydney (Medusa) [britain]: hit during the approach to BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] at 3662 m (division damage 0.01 -> 0.03) - smoke"}
+{"t":343.9,"s":[[0,3070,1211,179,6.1,0,"a"],[1,4822,939,72,11.8,0,"a"],[2,180,3171,21,9.4,0,"a"],[3,6544,55,33,6.4,0,"a"]]}
+{"t":349.1,"s":[[0,3074,1162,171,5.6,0,"a"],[1,4914,975,66,11.6,0,"a"],[2,208,3246,21,9.5,0,"a"],[3,6574,100,33,6.4,0,"a"]]}
+{"t":354.3,"s":[[0,3084,1115,164,5.5,0,"a"],[1,4999,1021,58,11.3,0,"a"],[2,238,3320,22,9.4,0,"a"],[3,6604,146,33,6.4,0,"a"]]}
+{"t":358.1,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":358.1,"ev":"ai","k":"target","msg":"CL Sydney (Medusa) [britain]: torpedo run-in to the nearest launch point (0.6 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 9.6 vs target 10.6, 1200 s to the launch point"}
+{"t":359.4,"s":[[0,3101,1068,158,6.2,0,"a"],[1,5074,1080,47,11.3,0,"a"],[2,269,3393,23,9.5,0,"a"],[3,6634,191,33,6.4,0,"a"]]}
+{"t":364.4,"s":[[0,3121,1023,152,6.7,0,"a"],[1,5133,1148,36,12.6,0,"a"],[2,300,3464,25,10.6,0,"a"],[3,6663,235,33,7.4,0,"a"]]}
+{"t":369.6,"s":[[0,3147,980,147,5.2,0,"a"],[1,5178,1226,25,8.9,0,"a"],[2,334,3535,25,8.0,0,"a"],[3,6692,281,33,5.5,0,"a"]]}
+{"t":374.8,"s":[[0,3177,937,144,6.3,0,"a"],[1,5206,1308,14,10.3,0,"a"],[2,368,3606,26,9.4,0,"a"],[3,6722,326,33,6.4,0,"a"]]}
+{"t":379.8,"s":[[0,3206,899,142,5.7,0,"a"],[1,5216,1388,3,9.7,0,"a"],[2,401,3676,26,9.4,0,"a"],[3,6751,370,33,6.4,0,"a"]]}
+{"t":384.9,"s":[[0,3234,863,140,4.5,0,"a"],[1,5211,1468,352,7.8,0,"a"],[2,437,3748,27,7.9,0,"a"],[3,6781,416,33,5.4,0,"a"]]}
+{"t":390.3,"s":[[0,3265,828,138,4.6,0,"a"],[1,5191,1546,340,7.8,0,"a"],[2,474,3821,27,8.1,0,"a"],[3,6812,463,33,5.5,0,"a"]]}
+{"t":390.8,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":395.4,"s":[[0,3296,795,136,6.8,0,"a"],[1,5158,1611,329,11.0,0,"a"],[2,512,3892,28,12.2,0,"a"],[3,6842,509,33,8.3,0,"a"]]}
+{"t":400.6,"s":[[0,3327,763,134,5.3,0,"a"],[1,5116,1668,319,8.3,0,"a"],[2,551,3962,29,9.5,0,"a"],[3,6871,554,33,6.4,0,"a"]]}
+{"t":405.8,"s":[[0,3359,733,132,5.2,0,"a"],[1,5066,1714,309,7.8,0,"a"],[2,590,4032,29,9.5,0,"a"],[3,6901,600,33,6.4,0,"a"]]}
+{"t":410.9,"s":[[0,3392,703,131,6.1,0,"a"],[1,5016,1747,300,8.2,0,"a"],[2,630,4103,30,11.2,0,"a"],[3,6931,645,33,7.5,0,"a"]]}
+{"t":416.3,"s":[[0,3426,674,130,4.5,0,"a"],[1,4963,1772,291,5.7,0,"a"],[2,671,4176,30,8.4,0,"a"],[3,6962,692,33,5.6,0,"a"]]}
+{"t":421.4,"s":[[0,3459,646,129,4.4,0,"a"],[1,4914,1786,284,5.0,0,"a"],[2,711,4246,30,8.2,0,"a"],[3,6992,738,33,5.5,0,"a"]]}
+{"t":423.9,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":423.9,"ev":"ai","k":"target","msg":"CL Sydney (Medusa) [britain]: torpedo run-in to the nearest launch point (0.6 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 7.6 vs target 10.6, 1200 s to the launch point"}
+{"t":426.6,"s":[[0,3492,619,129,5.1,0,"a"],[1,4867,1794,276,5.6,0,"a"],[2,752,4315,31,9.6,0,"a"],[3,7022,783,33,6.4,0,"a"]]}
+{"t":431.8,"s":[[0,3526,592,128,4.4,0,"a"],[1,4822,1796,270,4.4,0,"a"],[2,794,4384,32,8.3,0,"a"],[3,7051,829,33,5.6,0,"a"]]}
+{"t":432.3,"ev":"ai","k":"smoke","msg":"CL Blonde (Medusa) [britain]: 1 ship(s) lay a smoke screen"}
+{"t":432.3,"ev":"ai","k":"withdraw","msg":"CL Sydney (Medusa) [britain]: badly damaged ship(s) CL Blonde (Medusa) [britain] 58% leave the division and withdraw"}
+{"t":432.3,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":432.3,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: charge on BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] not started - 2431 m beyond start distance 3002 m at 4.0 vs 8.1 (under half its speed) - fighting with guns"}
+{"t":436.9,"s":[[0,3559,567,127,5.0,0,"a"],[1,4781,1793,264,4.9,0,"a"],[2,836,4452,31,9.5,0,"a"],[3,7081,874,32,6.4,0,"a"]]}
+{"t":440.6,"ev":"ai","k":"massattack","msg":"CL Blonde (Medusa) [britain] (cl): massed torpedo attack - charges BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] from 2505 m (torpedoes 717 m, by day from 6004 m); alone it would not get through, part of the at"}
+{"t":440.6,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: speed check at the charge - SpeedMax(fff) 4.4, (ttt) 20.7, (tff) 6.0, (ftf) 4.4, (fft) 9.7, moving 7.9; target 8.1"}
+{"t":440.6,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain] (cl) charges BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] (bb) at 2505 m, torpedo range 717 m, massed attack"}
+{"t":440.6,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: sector starboard bow of BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] (division 2 on this target)"}
+{"t":440.6,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.6 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 5.8 vs target 10.5, 1200 s to the launch point"}
+{"t":442.3,"s":[[0,3594,541,125,4.2,0,"a"],[1,4740,1785,257,4.0,0,"a"],[2,879,4524,31,8.0,0,"a"],[3,7109,922,30,5.3,0,"a"]]}
+{"t":447.6,"s":[[0,3630,516,124,5.0,0,"a"],[1,4705,1774,249,4.1,0,"a"],[2,923,4595,31,9.6,0,"a"],[3,7134,969,27,6.1,0,"a"]]}
+{"t":453.1,"s":[[0,3668,492,122,5.0,0,"a"],[1,4674,1759,240,3.9,0,"a"],[2,968,4669,32,9.6,0,"a"],[3,7158,1019,24,6.1,0,"a"]]}
+{"t":457.1,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":458.6,"s":[[0,3706,470,120,4.9,0,"a"],[1,4648,1740,230,3.4,0,"a"],[2,1015,4742,32,9.6,0,"a"],[3,7178,1068,21,5.9,0,"a"]]}
+{"t":464.1,"s":[[0,3743,449,118,4.7,0,"a"],[1,4628,1719,220,3.2,0,"a"],[2,1061,4815,32,9.7,0,"a"],[3,7196,1118,19,5.9,0,"a"]]}
+{"t":469.6,"s":[[0,3781,431,115,5.9,0,"a"],[1,4615,1699,209,3.2,0,"a"],[2,1108,4889,32,12.1,0,"a"],[3,7212,1168,17,7.2,0,"a"]]}
+{"t":475.6,"s":[[0,3823,412,113,4.7,0,"a"],[1,4605,1676,197,2.6,0,"a"],[2,1159,4970,32,9.7,0,"a"],[3,7227,1221,15,5.6,0,"a"]]}
+{"t":481.1,"s":[[0,3862,397,110,4.6,0,"a"],[1,4601,1653,186,2.5,0,"a"],[2,1206,5043,33,9.6,0,"a"],[3,7238,1270,13,5.7,0,"a"]]}
+{"t":487.1,"s":[[0,3905,383,107,4.6,0,"a"],[1,4601,1628,174,2.5,0,"a"],[2,1258,5121,34,9.5,0,"a"],[3,7250,1325,11,5.7,0,"a"]]}
+{"t":491.6,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":491.6,"ev":"ai","k":"target","msg":"CL Sydney (Medusa) [britain]: torpedo run-in to the nearest launch point (0.6 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 6.3 vs target 9.3, 1200 s to the launch point"}
+{"t":493.1,"s":[[0,3949,371,103,4.6,0,"a"],[1,4607,1603,163,2.6,0,"a"],[2,1310,5200,34,9.6,0,"a"],[3,7259,1381,9,5.8,0,"a"]]}
+{"t":498.6,"s":[[0,3990,363,100,4.6,0,"a"],[1,4616,1582,152,2.6,0,"a"],[2,1358,5272,34,9.7,0,"a"],[3,7267,1433,8,5.8,0,"a"]]}
+{"t":504.1,"s":[[0,4030,357,97,4.6,0,"a"],[1,4630,1562,143,2.7,0,"a"],[2,1406,5345,33,9.7,0,"a"],[3,7273,1485,6,5.9,0,"a"]]}
+{"t":508.1,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.5 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 5.0 vs target 9.4, 1200 s to the launch point"}
+{"t":510.1,"s":[[0,4075,353,93,2.3,0,"a"],[1,4648,1542,133,1.4,0,"a"],[2,1458,5424,33,4.8,0,"a"],[3,7279,1543,5,2.9,0,"a"]]}
+{"t":515.6,"s":[[0,4116,352,91,4.6,0,"a"],[1,4669,1527,125,2.9,0,"a"],[2,1505,5497,32,9.7,0,"a"],[3,7281,1594,1,5.7,0,"a"]]}
+{"t":521.1,"s":[[0,4157,353,87,4.5,0,"a"],[1,4692,1513,118,2.9,0,"a"],[2,1551,5570,32,9.6,0,"a"],[3,7280,1645,356,5.6,0,"a"]]}
+{"t":526.6,"s":[[0,4194,355,84,5.6,0,"a"],[1,4717,1502,111,4.1,0,"a"],[2,1597,5644,31,12.8,0,"a"],[3,7274,1695,351,7.4,0,"a"]]}
+{"t":532.1,"s":[[0,4230,360,81,4.0,0,"a"],[1,4745,1494,105,3.2,0,"a"],[2,1641,5719,30,9.6,0,"a"],[3,7264,1742,346,5.4,0,"a"]]}
+{"t":538.1,"s":[[0,4268,367,78,3.9,0,"a"],[1,4776,1487,100,3.3,0,"a"],[2,1689,5800,31,9.6,0,"a"],[3,7249,1791,341,5.2,0,"a"]]}
+{"t":544.1,"s":[[0,4305,376,75,3.9,0,"a"],[1,4809,1483,95,3.4,0,"a"],[2,1738,5880,33,9.5,0,"a"],[3,7231,1838,337,5.1,0,"a"]]}
+{"t":550.1,"s":[[0,4341,387,71,3.8,0,"a"],[1,4843,1481,91,3.5,0,"a"],[2,1791,5953,38,9.1,0,"a"],[3,7210,1881,333,4.8,0,"a"]]}
+{"t":552.1,"ev":"ai","k":"target","msg":"CL Sydney (Medusa) [britain]: torpedo run-in to the nearest launch point (0.5 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 4.6 vs target 8.1, 1200 s to the launch point"}
+{"t":555.6,"s":[[0,4373,399,68,3.8,0,"a"],[1,4875,1482,88,3.5,0,"a"],[2,1844,6014,43,9.0,0,"a"],[3,7188,1920,329,4.9,0,"a"]]}
+{"t":561.1,"s":[[0,4404,413,65,3.8,0,"a"],[1,4907,1484,85,3.6,0,"a"],[2,1900,6070,47,8.7,0,"a"],[3,7164,1958,326,5.1,0,"a"]]}
+{"t":567.1,"s":[[0,4437,429,61,3.7,0,"a"],[1,4942,1488,82,3.6,0,"a"],[2,1962,6125,50,8.5,0,"a"],[3,7134,1999,323,5.2,0,"a"]]}
+{"t":569.6,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.5 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 4.6 vs target 8.6, 1200 s to the launch point"}
+{"t":572.1,"s":[[0,4462,445,58,3.6,0,"a"],[1,4971,1493,81,3.6,0,"a"],[2,2017,6169,53,8.6,0,"a"],[3,7107,2033,320,5.3,0,"a"]]}
+{"t":578.1,"s":[[0,4491,465,53,3.6,0,"a"],[1,5006,1499,79,3.6,0,"a"],[2,2086,6217,55,8.6,0,"a"],[3,7073,2072,318,5.3,0,"a"]]}
+{"t":584.1,"s":[[0,4518,488,48,3.7,0,"a"],[1,5040,1507,78,3.6,0,"a"],[2,2157,6263,58,8.6,0,"a"],[3,7036,2111,315,5.5,0,"a"]]}
+{"t":589.1,"s":[[0,4540,509,44,5.7,0,"a"],[1,5069,1513,77,5.4,0,"a"],[2,2218,6299,61,13.0,0,"a"],[3,7003,2142,313,8.3,0,"a"]]}
+{"t":594.1,"s":[[0,4561,533,40,5.8,0,"a"],[1,5097,1521,76,5.4,0,"a"],[2,2280,6332,62,13.1,0,"a"],[3,6969,2173,311,8.4,0,"a"]]}
+{"t":597.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Blonde (Medusa) [britain] enemies (51 mm): the game's own target BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] is on her port - OPPOSITE (so far 16 match, 2 opposite)"}
+{"t":600.1,"s":[[0,4584,564,35,3.9,0,"a"],[1,5131,1530,75,3.6,0,"a"],[2,2358,6371,64,8.8,0,"a"],[3,6927,2209,310,5.7,0,"a"]]}
+{"t":606.1,"s":[[0,4603,595,29,3.4,0,"a"],[1,5165,1539,74,3.6,0,"a"],[2,2436,6409,65,8.9,0,"a"],[3,6883,2244,308,5.7,0,"a"]]}
+{"t":611.1,"s":[[0,4615,619,24,2.2,0,"a"],[1,5194,1547,74,2.4,0,"a"],[2,2503,6438,67,5.9,0,"a"],[3,6845,2272,306,3.9,0,"a"]]}
+{"t":612.6,"ev":"ai","k":"target","msg":"CL Sydney (Medusa) [britain]: torpedo run-in to the nearest launch point (0.5 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 5.1 vs target 9.3, 1200 s to the launch point"}
+{"t":617.1,"s":[[0,4625,649,17,3.3,0,"a"],[1,5227,1557,74,3.6,0,"a"],[2,2584,6472,68,9.0,0,"a"],[3,6798,2306,305,5.9,0,"a"]]}
+{"t":622.6,"s":[[0,4632,677,12,2.1,0,"a"],[1,5259,1566,74,2.4,0,"a"],[2,2660,6501,69,6.0,0,"a"],[3,6754,2335,303,3.9,0,"a"]]}
+{"t":627.6,"s":[[0,4636,701,7,3.0,0,"a"],[1,5287,1574,74,3.6,0,"a"],[2,2730,6527,70,9.1,0,"a"],[3,6713,2362,302,5.9,0,"a"]]}
+{"t":631.1,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.5 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 5.2 vs target 9.7, 1200 s to the launch point"}
+{"t":632.6,"s":[[0,4637,724,1,2.9,0,"a"],[1,5315,1582,75,3.6,0,"a"],[2,2800,6553,70,9.1,0,"a"],[3,6672,2387,301,6.0,0,"a"]]}
+{"t":638.1,"s":[[0,4636,750,355,2.9,0,"a"],[1,5346,1590,76,3.6,0,"a"],[2,2877,6581,70,9.1,0,"a"],[3,6625,2415,300,6.0,0,"a"]]}
+{"t":643.6,"s":[[0,4632,775,348,2.8,0,"a"],[1,5378,1598,77,3.6,0,"a"],[2,2955,6609,71,9.1,0,"a"],[3,6578,2442,299,6.1,0,"a"]]}
+{"t":650.1,"s":[[0,4624,804,341,2.1,0,"a"],[1,5415,1606,78,2.7,0,"a"],[2,3047,6641,70,6.9,0,"a"],[3,6521,2473,298,4.6,0,"a"]]}
+{"t":655.6,"s":[[0,4614,827,334,2.7,0,"a"],[1,5447,1613,80,3.6,0,"a"],[2,3126,6669,70,9.3,0,"a"],[3,6473,2499,298,6.1,0,"a"]]}
+{"t":661.6,"s":[[0,4600,849,326,2.7,0,"a"],[1,5481,1618,81,3.6,0,"a"],[2,3211,6701,70,9.3,0,"a"],[3,6419,2527,297,6.2,0,"a"]]}
+{"t":667.6,"s":[[0,4583,871,319,4.1,0,"a"],[1,5516,1623,83,5.3,0,"a"],[2,3297,6734,69,14.1,0,"a"],[3,6365,2553,296,9.3,0,"a"]]}
+{"t":674.1,"ev":"ai","k":"withdraw","msg":"CL Sydney (Medusa) [britain] (cl): every ship badly damaged (CL Sydney (Medusa) [britain] 56%) - the division withdraws"}
+{"t":674.1,"ev":"ai","k":"withdraw","msg":"CL Sydney (Medusa) [britain]: withdrawing - badly damaged"}
+{"t":674.1,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":674.1,"ev":"ai","k":"smoke","msg":"CL Blonde (Medusa) [britain]: hit during the approach to BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] at 1226 m (division damage 0.29 -> 0.31) - smoke"}
+{"t":674.1,"ev":"withdraw","id":0}
+{"t":674.1,"s":[[0,4564,890,312,2.4,0,"r"],[1,5550,1627,84,3.2,0,"a"],[2,3390,6770,68,9.4,0,"a"],[3,6305,2582,295,6.2,0,"a"]]}
+{"t":679.6,"s":[[0,4550,901,307,2.4,0,"r"],[1,5579,1630,86,3.8,0,"a"],[2,3468,6803,66,11.3,0,"a"],[3,6255,2606,295,7.5,0,"a"]]}
+{"t":683.1,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":683.1,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: charge on BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] not started - 2404 m beyond start distance 3002 m at 1.5 vs 8.0 (under half its speed) - fighting with guns"}
+{"t":685.1,"s":[[0,4541,907,303,1.2,0,"a"],[1,5607,1631,88,3.1,0,"a"],[2,3544,6838,65,9.2,0,"a"],[3,6203,2629,294,6.2,0,"a"]]}
+{"t":690.6,"s":[[0,4538,909,302,0.4,0,"a"],[1,5634,1632,89,3.0,0,"a"],[2,3618,6874,63,9.2,0,"a"],[3,6152,2652,294,6.3,0,"a"]]}
+{"t":691.6,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.6 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 4.7 vs target 10.4, 1200 s to the launch point"}
+{"t":695.6,"s":[[0,4533,912,301,1.0,0,"a"],[1,5658,1632,91,3.0,0,"a"],[2,3685,6910,61,9.2,0,"a"],[3,6104,2672,294,6.3,0,"a"]]}
+{"t":701.6,"s":[[0,4524,917,299,1.0,0,"a"],[1,5687,1631,93,3.0,0,"a"],[2,3763,6954,59,9.1,0,"a"],[3,6047,2697,293,6.4,0,"a"]]}
+{"t":707.6,"s":[[0,4515,922,297,1.1,0,"a"],[1,5716,1630,94,3.0,0,"a"],[2,3838,7002,57,9.1,0,"a"],[3,5989,2722,293,6.4,0,"a"]]}
+{"t":709.6,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":714.1,"s":[[0,4505,927,296,0.7,0,"a"],[1,5748,1628,94,2.0,0,"a"],[2,3917,7057,54,6.0,0,"a"],[3,5926,2749,293,4.3,0,"a"]]}
+{"t":718.1,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":720.1,"s":[[0,4496,931,294,1.3,0,"a"],[1,5777,1627,93,3.7,0,"a"],[2,3986,7109,52,11.2,0,"a"],[3,5868,2774,293,8.1,0,"a"]]}
+{"t":725.6,"s":[[0,4487,934,293,0.8,0,"a"],[1,5803,1626,91,2.2,0,"a"],[2,4048,7160,51,6.6,0,"a"],[3,5815,2796,293,4.8,0,"a"]]}
+{"t":726.6,"ev":"ai","k":"charge","msg":"CL Sydney (Medusa) [britain]: damaged beyond the charge limit - escapes on its own bearing (+40 deg off straight away) under smoke"}
+{"t":726.6,"ev":"ai","k":"smoke","msg":"CL Sydney (Medusa) [britain]: too damaged - escaping under smoke"}
+{"t":730.6,"s":[[0,4480,937,293,0.9,0,"a"],[1,5827,1626,89,2.9,0,"a"],[2,4104,7207,48,8.9,0,"a"],[3,5766,2817,293,6.4,0,"a"]]}
+{"t":736.1,"s":[[0,4472,941,292,0.9,0,"a"],[1,5853,1628,86,2.9,0,"a"],[2,4163,7261,47,8.9,0,"a"],[3,5713,2839,293,6.4,0,"a"]]}
+{"t":741.1,"s":[[0,4465,943,291,0.7,0,"a"],[1,5876,1630,83,2.1,0,"a"],[2,4216,7312,46,6.8,0,"a"],[3,5664,2860,293,4.8,0,"a"]]}
+{"t":743.6,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":747.1,"s":[[0,4456,946,291,1.2,0,"a"],[1,5903,1635,78,3.7,0,"a"],[2,4279,7374,45,12.1,0,"a"],[3,5606,2884,293,8.6,0,"a"]]}
+{"t":752.6,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.6 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 4.8 vs target 10.6, 1200 s to the launch point"}
+{"t":752.6,"s":[[0,4449,949,290,0.9,0,"a"],[1,5928,1641,75,2.8,0,"a"],[2,4337,7433,44,9.2,0,"a"],[3,5552,2907,293,6.4,0,"a"]]}
+{"t":758.6,"s":[[0,4441,952,290,0.6,0,"a"],[1,5954,1650,70,1.8,0,"a"],[2,4400,7498,44,6.2,0,"a"],[3,5494,2931,293,4.3,0,"a"]]}
+{"t":764.6,"s":[[0,4436,953,290,0.4,0,"a"],[1,5979,1661,66,2.8,0,"a"],[2,4463,7564,44,9.3,0,"a"],[3,5436,2956,293,6.4,0,"a"]]}
+{"t":770.1,"s":[[0,4433,955,290,0.4,0,"a"],[1,6001,1672,61,2.8,0,"a"],[2,4521,7625,43,9.4,0,"a"],[3,5382,2978,293,6.4,0,"a"]]}
+{"t":776.1,"s":[[0,4429,956,289,0.4,0,"a"],[1,6024,1686,57,2.8,0,"a"],[2,4585,7692,44,9.4,0,"a"],[3,5324,3003,293,6.4,0,"a"]]}
+{"t":779.1,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":781.6,"s":[[0,4426,957,290,0.4,0,"a"],[1,6044,1701,52,2.7,0,"a"],[2,4644,7752,45,9.4,0,"a"],[3,5271,3025,293,6.4,0,"a"]]}
+{"t":787.6,"s":[[0,4422,958,290,0.4,0,"a"],[1,6065,1719,48,2.8,0,"a"],[2,4711,7816,46,9.4,0,"a"],[3,5212,3049,293,6.4,0,"a"]]}
+{"t":793.1,"ev":"withdraw","id":0}
+{"t":793.1,"s":[[0,4419,959,290,0.6,0,"r"],[1,6082,1736,43,4.1,0,"a"],[2,4773,7875,47,14.2,0,"a"],[3,5159,3072,293,9.7,0,"a"]]}
+{"t":798.6,"s":[[0,4416,960,290,0.3,0,"a"],[1,6097,1755,38,2.7,0,"a"],[2,4835,7932,48,9.4,0,"a"],[3,5106,3094,293,6.4,0,"a"]]}
+{"t":804.6,"s":[[0,4413,961,290,0.2,0,"a"],[1,6113,1777,33,1.8,0,"a"],[2,4904,7991,50,6.2,0,"a"],[3,5047,3119,293,4.3,0,"a"]]}
+{"t":811.1,"ev":"sunk","id":0}
+{"t":811.1,"s":[[0,4411,962,290,0.2,0,"x"],[1,6127,1802,28,1.8,0,"a"],[2,4981,8053,52,6.2,0,"a"],[3,4984,3144,291,4.2,0,"a"]]}
+{"t":814.1,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":814.1,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.6 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 4.7 vs target 10.4, 1200 s to the launch point"}
+{"t":817.1,"s":[[0,4411,962,290,0.0,0,"x"],[1,6139,1826,23,2.7,0,"a"],[2,5052,8107,53,9.1,0,"a"],[3,4927,3164,288,6.1,0,"a"]]}
+{"t":822.6,"s":[[0,4411,962,290,0.0,0,"x"],[1,6147,1850,19,2.8,0,"a"],[2,5119,8155,55,9.1,0,"a"],[3,4875,3179,285,6.0,0,"a"]]}
+{"t":828.1,"s":[[0,4411,962,290,0.0,0,"x"],[1,6154,1873,14,2.7,0,"a"],[2,5186,8201,56,9.1,0,"a"],[3,4823,3191,283,6.0,0,"a"]]}
+{"t":833.6,"s":[[0,4411,962,290,0.0,0,"x"],[1,6158,1897,9,4.1,0,"a"],[2,5255,8246,57,13.8,0,"a"],[3,4771,3202,280,8.7,0,"a"]]}
+{"t":838.6,"s":[[0,4411,962,290,0.0,0,"x"],[1,6161,1919,5,2.7,0,"a"],[2,5319,8286,59,9.2,0,"a"],[3,4725,3209,278,5.6,0,"a"]]}
+{"t":845.1,"s":[[0,4411,962,290,0.0,0,"x"],[1,6161,1948,359,2.7,0,"a"],[2,5404,8334,62,9.1,0,"a"],[3,4666,3215,275,5.6,0,"a"]]}
+{"t":848.1,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":851.1,"s":[[0,4411,962,290,0.0,0,"x"],[1,6160,1974,354,2.7,0,"a"],[2,5484,8374,65,9.1,0,"a"],[3,4612,3218,272,5.5,0,"a"]]}
+{"t":856.6,"s":[[0,4411,962,289,0.0,0,"x"],[1,6156,1998,349,1.6,0,"a"],[2,5558,8408,66,5.5,0,"a"],[3,4563,3218,270,3.3,0,"a"]]}
+{"t":862.6,"s":[[0,4411,962,289,0.0,0,"x"],[1,6149,2023,343,2.7,0,"a"],[2,5641,8443,68,9.1,0,"a"],[3,4509,3216,267,5.5,0,"a"]]}
+{"t":868.1,"s":[[0,4411,962,289,0.0,0,"x"],[1,6140,2046,338,2.7,0,"a"],[2,5716,8470,72,8.8,0,"a"],[3,4459,3213,265,5.6,0,"a"]]}
+{"t":873.1,"s":[[0,4411,962,288,0.0,0,"x"],[1,6131,2066,334,1.8,0,"a"],[2,5785,8490,75,5.9,0,"a"],[3,4413,3208,263,3.7,0,"a"]]}
+{"t":879.1,"s":[[0,4411,962,288,0.0,0,"x"],[1,6118,2089,329,2.7,0,"a"],[2,5869,8509,79,8.7,0,"a"],[3,4359,3199,259,5.6,0,"a"]]}
+{"t":882.1,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":882.1,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.6 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 4.1 vs target 9.1, 1200 s to the launch point"}
+{"t":885.1,"s":[[0,4411,962,287,0.0,0,"x"],[1,6103,2111,324,2.7,0,"a"],[2,5952,8521,84,8.5,0,"a"],[3,4307,3185,252,5.4,0,"a"]]}
+{"t":891.1,"s":[[0,4411,962,287,0.0,0,"x"],[1,6085,2133,320,2.8,0,"a"],[2,6032,8526,88,8.1,0,"a"],[3,4261,3166,244,5.0,0,"a"]]}
+{"t":896.1,"s":[[0,4411,962,286,0.0,0,"x"],[1,6070,2149,316,4.1,0,"a"],[2,6098,8526,91,12.2,0,"a"],[3,4227,3146,237,7.2,0,"a"]]}
+{"t":901.6,"s":[[0,4411,962,285,0.0,0,"x"],[1,6052,2166,312,1.9,0,"a"],[2,6172,8522,95,5.5,0,"a"],[3,4193,3121,230,3.1,0,"a"]]}
+{"t":906.6,"s":[[0,4411,962,284,0.0,0,"x"],[1,6034,2181,309,1.4,0,"a"],[2,6239,8514,98,4.1,0,"a"],[3,4166,3097,225,2.2,0,"a"]]}
+{"t":912.6,"s":[[0,4411,962,283,0.0,0,"x"],[1,6011,2198,306,2.9,0,"a"],[2,6319,8499,103,8.3,0,"a"],[3,4139,3065,219,4.3,0,"a"]]}
+{"t":916.6,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":918.1,"s":[[0,4411,962,281,0.0,0,"x"],[1,5989,2212,303,3.9,0,"a"],[2,6392,8480,106,11.2,0,"a"],[3,4117,3034,213,5.6,0,"a"]]}
+{"t":923.1,"s":[[0,4411,962,280,0.0,0,"x"],[1,5968,2225,300,2.9,0,"a"],[2,6457,8458,110,8.3,0,"a"],[3,4099,3004,209,4.3,0,"a"]]}
+{"t":929.1,"s":[[0,4411,962,278,0.0,0,"x"],[1,5943,2238,297,1.9,0,"a"],[2,6533,8428,114,5.5,0,"a"],[3,4080,2966,204,3.0,0,"a"]]}
+{"t":935.6,"s":[[0,4411,962,275,0.0,0,"x"],[1,5915,2251,295,2.9,0,"a"],[2,6612,8389,118,8.3,0,"a"],[3,4062,2920,199,4.6,0,"a"]]}
+{"t":941.6,"s":[[0,4411,962,272,0.0,0,"x"],[1,5889,2263,293,2.9,0,"a"],[2,6685,8348,121,8.5,0,"a"],[3,4049,2875,195,4.8,0,"a"]]}
+{"t":947.6,"s":[[0,4411,962,269,0.0,0,"x"],[1,5862,2273,291,2.9,0,"a"],[2,6756,8303,124,8.6,0,"a"],[3,4038,2828,191,4.9,0,"a"]]}
+{"t":951.1,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":951.1,"ev":"ai","k":"target","msg":"CL Blonde (Medusa) [britain]: torpedo run-in to the nearest launch point (0.6 km from BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia]), own speed 3.4 vs target 7.6, 1200 s to the launch point"}
+{"t":953.1,"s":[[0,4411,962,265,0.0,0,"x"],[1,5838,2282,290,2.9,0,"a"],[2,6820,8258,126,8.8,0,"a"],[3,4031,2784,188,5.0,0,"a"]]}
+{"t":959.1,"s":[[0,4411,962,260,0.0,0,"x"],[1,5811,2291,288,2.2,0,"a"],[2,6888,8205,129,6.6,0,"a"],[3,4026,2734,185,3.9,0,"a"]]}
+{"t":964.1,"s":[[0,4411,962,255,0.0,0,"x"],[1,5788,2297,286,2.9,0,"a"],[2,6942,8158,132,8.7,0,"a"],[3,4024,2691,182,5.3,0,"a"]]}
+{"t":969.6,"s":[[0,4411,962,250,0.0,0,"x"],[1,5762,2304,284,2.9,0,"a"],[2,6998,8104,134,8.7,0,"a"],[3,4023,2643,180,5.4,0,"a"]]}
+{"t":975.6,"s":[[0,4411,962,243,0.0,0,"x"],[1,5734,2310,283,2.9,0,"a"],[2,7058,8044,136,8.7,0,"a"],[3,4025,2590,177,5.4,0,"a"]]}
+{"t":981.1,"s":[[0,4411,962,236,0.0,0,"x"],[1,5709,2315,281,4.4,0,"a"],[2,7111,7986,139,13.2,0,"a"],[3,4029,2540,175,8.3,0,"a"]]}
+{"t":986.1,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":986.1,"s":[[0,4411,962,230,0.0,0,"x"],[1,5685,2319,280,2.9,0,"a"],[2,7158,7931,140,8.8,0,"a"],[3,4034,2495,173,5.6,0,"a"]]}
+{"t":992.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5657,2324,278,2.9,0,"a"],[2,7212,7863,142,8.9,0,"a"],[3,4041,2440,171,5.7,0,"a"]]}
+{"t":997.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5635,2327,277,1.8,0,"a"],[2,7256,7805,144,5.9,0,"a"],[3,4050,2394,169,3.8,0,"a"]]}
+{"t":1002.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5612,2329,276,2.5,0,"a"],[2,7302,7740,146,8.9,0,"a"],[3,4060,2343,168,5.8,0,"a"]]}
+{"t":1008.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5589,2332,274,1.6,0,"a"],[2,7351,7667,147,6.0,0,"a"],[3,4073,2287,166,3.9,0,"a"]]}
+{"t":1011.1,"ev":"ai","k":"withdraw","msg":"CA Kent (Orion) [britain] (ca): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":1011.1,"ev":"ai","k":"withdraw","msg":"CA Kent (Orion) [britain]: withdrawing under cover"}
+{"t":1011.1,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: charge aborted (damage 0.69) - keeps fighting with guns (cannot escape)"}
+{"t":1013.6,"ev":"withdraw","id":2}
+{"t":1013.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5570,2333,273,3.4,0,"a"],[2,7390,7606,147,13.1,0,"r"],[3,4085,2241,165,8.8,0,"a"]]}
+{"t":1019.6,"ev":"ai","k":"charge","msg":"CL Blonde (Medusa) [britain]: damaged beyond the charge limit - escapes on its own bearing (-40 deg off straight away) under smoke"}
+{"t":1019.6,"ev":"ai","k":"smoke","msg":"CL Blonde (Medusa) [britain]: too damaged - escaping under smoke"}
+{"t":1019.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5549,2334,272,2.2,0,"a"],[2,7438,7534,146,8.8,0,"r"],[3,4100,2185,164,5.9,0,"a"]]}
+{"t":1025.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5529,2335,272,2.2,0,"a"],[2,7485,7470,142,8.8,0,"r"],[3,4116,2133,163,6.0,0,"a"]]}
+{"t":1031.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5509,2336,271,2.1,0,"a"],[2,7540,7409,135,8.3,0,"r"],[3,4134,2077,161,6.0,0,"a"]]}
+{"t":1036.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5492,2336,270,1.0,0,"a"],[2,7589,7366,128,4.0,0,"r"],[3,4150,2030,161,3.0,0,"a"]]}
+{"t":1042.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5476,2337,270,1.9,0,"a"],[2,7654,7325,118,10.3,0,"r"],[3,4171,1974,160,8.1,0,"a"]]}
+{"t":1047.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5468,2337,269,1.3,0,"a"],[2,7710,7301,111,10.0,0,"r"],[3,4189,1928,159,8.2,0,"a"]]}
+{"t":1052.6,"ev":"withdraw","id":1}
+{"t":1052.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5459,2337,269,1.0,0,"r"],[2,7774,7282,103,7.3,0,"r"],[3,4209,1876,158,6.1,0,"a"]]}
+{"t":1058.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5451,2337,269,0.4,0,"a"],[2,7838,7272,96,3.6,0,"r"],[3,4230,1825,157,3.1,0,"a"]]}
+{"t":1063.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5442,2337,269,1.0,0,"a"],[2,7902,7269,90,7.1,0,"r"],[3,4251,1774,157,6.2,0,"a"]]}
+{"t":1069.1,"ev":"sunk","id":1}
+{"t":1069.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,269,0.6,0,"x"],[2,7967,7273,85,5.8,0,"r"],[3,4274,1722,156,5.0,0,"a"]]}
+{"t":1070.6,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for britain: enemy combat tonnage 13000 t vs own 7500 t, 0 torpedo craft vs 0 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":1070.6,"ev":"ai","k":"withdraw","msg":"CA Kent (Orion) [britain] (ca): enemy force too strong and too few torpedo craft for a massed attack - withdraws (can get away: faster than every visible enemy (8.8 vs 7.8))"}
+{"t":1070.6,"ev":"ai","k":"withdraw","msg":"CA Kent (Orion) [britain]: withdrawing - outmatched"}
+{"t":1074.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,269,0.0,0,"x"],[2,8031,7282,80,10.6,0,"r"],[3,4297,1671,156,9.4,0,"a"]]}
+{"t":1079.1,"ev":"ai","k":"withdraw","msg":"CA Kent (Orion) [britain]: withdrawing under cover"}
+{"t":1080.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,269,0.0,0,"x"],[2,8099,7297,75,7.1,0,"r"],[3,4322,1616,155,6.2,0,"a"]]}
+{"t":1086.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,269,0.0,0,"x"],[2,8161,7316,71,5.4,0,"r"],[3,4346,1567,153,4.5,0,"a"]]}
+{"t":1088.1,"ev":"ai","k":"target","msg":"player order: BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] - CL Blonde (Medusa) [britain] is out of the fight, the mod picks targets again"}
+{"t":1088.1,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemies (152 mm): the game's own target CA Kent (Orion) [britain] is on her port - OPPOSITE (so far 16 match, 3 opposite)"}
+{"t":1088.1,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemies (279 mm): the game's own target CA Kent (Orion) [britain] is on her port - OPPOSITE (so far 16 match, 4 opposite)"}
+{"t":1088.1,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemiesLeftSide (152 mm): the game's own target CA Kent (Orion) [britain] is on her port - matches (so far 17 match, 4 opposite)"}
+{"t":1092.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,269,0.0,0,"x"],[2,8227,7342,67,4.9,0,"r"],[3,4374,1517,148,3.8,0,"a"]]}
+{"t":1097.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,269,0.0,0,"x"],[2,8287,7370,63,7.4,0,"r"],[3,4403,1475,144,5.6,0,"a"]]}
+{"t":1103.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,270,0.0,0,"x"],[2,8351,7405,60,7.5,0,"r"],[3,4436,1434,138,5.4,0,"a"]]}
+{"t":1109.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,270,0.0,0,"x"],[2,8414,7444,57,3.8,0,"r"],[3,4473,1397,133,2.7,0,"a"]]}
+{"t":1115.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,270,0.0,0,"x"],[2,8476,7486,54,3.8,0,"r"],[3,4512,1364,128,2.6,0,"a"]]}
+{"t":1121.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,271,0.0,0,"x"],[2,8531,7529,52,5.1,0,"r"],[3,4549,1337,124,3.4,0,"a"]]}
+{"t":1126.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,272,0.0,0,"x"],[2,8585,7573,50,5.8,0,"r"],[3,4587,1314,120,3.7,0,"a"]]}
+{"t":1131.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,272,0.0,0,"x"],[2,8633,7616,48,11.9,0,"r"],[3,4622,1295,116,7.3,0,"a"]]}
+{"t":1137.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,273,0.0,0,"x"],[2,8685,7665,46,11.9,0,"r"],[3,4663,1277,113,7.5,0,"a"]]}
+{"t":1142.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,274,0.0,0,"x"],[2,8736,7716,44,5.4,0,"r"],[3,4705,1261,110,3.4,0,"a"]]}
+{"t":1147.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,276,0.0,0,"x"],[2,8782,7764,43,12.2,0,"r"],[3,4746,1247,107,7.8,0,"a"]]}
+{"t":1150.1,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemies (152 mm): the game's own target CA Kent (Orion) [britain] is on her port - OPPOSITE (so far 17 match, 5 opposite)"}
+{"t":1153.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,277,0.0,0,"x"],[2,8831,7819,41,8.2,0,"r"],[3,4791,1235,104,5.3,0,"a"]]}
+{"t":1158.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,279,0.0,0,"x"],[2,8875,7870,40,8.3,0,"r"],[3,4834,1225,102,5.4,0,"a"]]}
+{"t":1163.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,281,0.0,0,"x"],[2,8918,7922,39,5.6,0,"r"],[3,4877,1216,100,3.6,0,"a"]]}
+{"t":1169.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,283,0.0,0,"x"],[2,8969,7987,38,11.2,0,"r"],[3,4931,1208,98,7.4,0,"a"]]}
+{"t":1174.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,286,0.0,0,"x"],[2,9015,8048,37,4.2,0,"r"],[3,4981,1203,96,2.8,0,"a"]]}
+{"t":1180.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,289,0.0,0,"x"],[2,9065,8115,36,5.7,0,"r"],[3,5036,1198,94,3.8,0,"a"]]}
+{"t":1182.1,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemies (152 mm): the game's own target CA Kent (Orion) [britain] is on her port - OPPOSITE (so far 17 match, 6 opposite)"}
+{"t":1185.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,292,0.0,0,"x"],[2,9105,8172,35,8.6,0,"r"],[3,5083,1196,92,5.7,0,"a"]]}
+{"t":1191.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,296,0.0,0,"x"],[2,9149,8237,34,5.8,0,"r"],[3,5135,1195,91,3.9,0,"a"]]}
+{"t":1196.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,300,0.0,0,"x"],[2,9188,8297,33,5.8,0,"r"],[3,5183,1195,89,3.9,0,"a"]]}
+{"t":1201.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,305,0.0,0,"x"],[2,9231,8363,32,4.4,0,"r"],[3,5235,1197,88,2.9,0,"a"]]}
+{"t":1206.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,310,0.0,0,"x"],[2,9270,8425,32,5.9,0,"r"],[3,5284,1199,87,4.0,0,"a"]]}
+{"t":1212.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,316,0.0,0,"x"],[2,9312,8494,31,8.9,0,"r"],[3,5337,1203,86,6.0,0,"a"]]}
+{"t":1213.6,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemies (152 mm): the game's own target CA Kent (Orion) [britain] is on her port - OPPOSITE (so far 17 match, 7 opposite)"}
+{"t":1217.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,321,0.0,0,"x"],[2,9353,8564,30,4.5,0,"r"],[3,5391,1208,84,3.0,0,"a"]]}
+{"t":1222.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,327,0.0,0,"x"],[2,9391,8628,30,13.7,0,"r"],[3,5437,1214,81,8.5,0,"a"]]}
+{"t":1228.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,333,0.0,0,"x"],[2,9431,8700,29,9.2,0,"r"],[3,5486,1222,79,5.4,0,"a"]]}
+{"t":1234.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,340,0.0,0,"x"],[2,9475,8779,29,4.6,0,"r"],[3,5537,1234,76,2.7,0,"a"]]}
+{"t":1240.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,347,0.0,0,"x"],[2,9519,8859,28,6.2,0,"r"],[3,5589,1248,73,3.7,0,"a"]]}
+{"t":1244.6,"ev":"ai","k":"target","msg":"[SideCheck] BB 1890 Pochatok 5 (1890 Pochatok (Apr. 1898)) [russia] enemies (152 mm): the game's own target CA Kent (Orion) [britain] is on her port - OPPOSITE (so far 17 match, 8 opposite)"}
+{"t":1245.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,353,0.0,0,"x"],[2,9558,8933,28,14.0,0,"r"],[3,5634,1263,71,7.9,0,"a"]]}
+{"t":1250.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9594,9001,28,6.3,0,"r"],[3,5675,1278,68,3.5,0,"a"]]}
+{"t":1256.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9634,9076,28,9.4,0,"r"],[3,5720,1297,66,5.4,0,"a"]]}
+{"t":1261.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9673,9152,27,9.5,0,"r"],[3,5764,1318,64,5.5,0,"a"]]}
+{"t":1266.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9709,9221,27,14.3,0,"r"],[3,5808,1341,62,9.5,0,"a"]]}
+{"t":1272.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9748,9298,27,9.6,0,"r"],[3,5861,1371,60,6.7,0,"a"]]}
+{"t":1277.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9787,9375,27,14.4,0,"r"],[3,5913,1402,58,10.2,0,"a"]]}
+{"t":1282.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9822,9446,26,9.7,0,"r"],[3,5960,1432,57,6.9,0,"a"]]}
+{"t":1288.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9861,9525,26,9.7,0,"r"],[3,6012,1467,55,6.9,0,"a"]]}
+{"t":1293.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9897,9597,26,9.8,0,"r"],[3,6058,1501,54,7.0,0,"a"]]}
+{"t":1299.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9939,9683,26,4.9,0,"r"],[3,6111,1541,51,3.4,0,"a"]]}
+{"t":1304.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,9978,9764,26,9.9,0,"r"],[3,6157,1580,49,6.6,0,"a"]]}
+{"t":1310.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10020,9851,25,6.6,0,"r"],[3,6205,1623,46,4.4,0,"a"]]}
+{"t":1316.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10058,9932,25,10.0,0,"r"],[3,6247,1665,44,6.6,0,"a"]]}
+{"t":1321.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10093,10006,25,5.0,0,"r"],[3,6284,1705,43,3.4,0,"a"]]}
+{"t":1327.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10134,10095,25,6.7,0,"r"],[3,6328,1755,41,4.5,0,"a"]]}
+{"t":1332.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10172,10176,25,10.0,0,"r"],[3,6368,1802,39,6.9,0,"a"]]}
+{"t":1337.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10207,10251,25,15.0,0,"r"],[3,6403,1847,38,10.4,0,"a"]]}
+{"t":1343.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10244,10332,25,10.0,0,"r"],[3,6440,1897,36,7.0,0,"a"]]}
+{"t":1348.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10282,10414,25,10.0,0,"r"],[3,6477,1949,35,7.1,0,"a"]]}
+{"t":1354.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10319,10496,24,10.0,0,"r"],[3,6513,2001,34,7.1,0,"a"]]}
+{"t":1359.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10353,10571,24,6.7,0,"r"],[3,6545,2050,33,4.8,0,"a"]]}
+{"t":1364.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10390,10653,24,10.0,0,"r"],[3,6580,2105,32,7.2,0,"a"]]}
+{"t":1370.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10427,10735,24,6.7,0,"r"],[3,6613,2161,31,4.8,0,"a"]]}
+{"t":1375.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10461,10810,24,10.0,0,"r"],[3,6643,2212,30,7.3,0,"a"]]}
+{"t":1380.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10498,10892,24,6.7,0,"r"],[3,6676,2269,29,4.9,0,"a"]]}
+{"t":1386.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10534,10974,24,15.0,0,"r"],[3,6708,2327,28,11.0,0,"a"]]}
+{"t":1391.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10568,11049,24,10.0,0,"r"],[3,6736,2380,28,7.4,0,"a"]]}
+{"t":1396.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10604,11131,24,6.7,0,"r"],[3,6767,2439,27,4.9,0,"a"]]}
+{"t":1401.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10638,11206,24,10.0,0,"r"],[3,6794,2493,27,7.4,0,"a"]]}
+{"t":1407.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10674,11288,24,15.0,0,"r"],[3,6824,2553,26,11.2,0,"a"]]}
+{"t":1412.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10707,11363,24,10.0,0,"r"],[3,6851,2608,26,7.5,0,"a"]]}
+{"t":1417.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10744,11446,24,10.0,0,"r"],[3,6880,2669,25,7.5,0,"a"]]}
+{"t":1423.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10780,11528,24,10.0,0,"r"],[3,6909,2731,25,7.6,0,"a"]]}
+{"t":1429.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10820,11618,24,6.7,0,"r"],[3,6940,2799,25,5.1,0,"a"]]}
+{"t":1434.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10856,11701,24,10.0,0,"r"],[3,6969,2862,25,7.7,0,"a"]]}
+{"t":1440.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10893,11783,24,10.0,0,"r"],[3,6998,2924,25,7.7,0,"a"]]}
+{"t":1445.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10926,11858,24,10.0,0,"r"],[3,7024,2982,25,7.7,0,"a"]]}
+{"t":1450.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10962,11941,24,20.1,0,"r"],[3,7053,3045,25,15.4,0,"a"]]}
+{"t":1455.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,10995,12016,24,10.1,0,"r"],[3,7079,3102,25,7.7,0,"a"]]}
+{"t":1461.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11032,12100,24,10.2,0,"r"],[3,7108,3165,24,7.7,0,"a"]]}
+{"t":1466.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11066,12176,24,15.3,0,"r"],[3,7134,3222,24,11.5,0,"a"]]}
+{"t":1471.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11103,12261,24,6.8,0,"r"],[3,7163,3285,24,5.1,0,"a"]]}
+{"t":1477.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11140,12345,24,10.2,0,"r"],[3,7191,3348,24,7.7,0,"a"]]}
+{"t":1482.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11177,12429,24,5.1,0,"r"],[3,7220,3411,24,3.8,0,"a"]]}
+{"t":1488.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11218,12522,24,6.9,0,"r"],[3,7251,3480,24,5.1,0,"a"]]}
+{"t":1494.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11255,12607,24,10.4,0,"r"],[3,7280,3543,24,7.7,0,"a"]]}
+{"t":1499.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11293,12693,24,10.4,0,"r"],[3,7308,3606,24,7.7,0,"a"]]}
+{"t":1505.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11331,12780,24,7.8,0,"r"],[3,7337,3669,24,5.8,0,"a"]]}
+{"t":1510.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11365,12858,24,10.5,0,"r"],[3,7363,3726,24,7.7,0,"a"]]}
+{"t":1515.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11402,12944,24,10.3,0,"r"],[3,7391,3789,24,7.7,0,"a"]]}
+{"t":1520.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11436,13021,24,10.3,0,"r"],[3,7417,3846,24,7.7,0,"a"]]}
+{"t":1525.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11469,13096,24,10.0,0,"r"],[3,7443,3903,24,7.6,0,"a"]]}
+{"t":1531.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11505,13177,24,9.8,0,"r"],[3,7471,3964,24,7.5,0,"a"]]}
+{"t":1536.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11537,13249,24,9.7,0,"r"],[3,7496,4020,24,7.4,0,"a"]]}
+{"t":1541.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11571,13329,24,9.7,0,"r"],[3,7524,4081,24,7.4,0,"a"]]}
+{"t":1546.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11603,13401,24,9.7,0,"r"],[3,7549,4136,24,7.4,0,"a"]]}
+{"t":1552.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11638,13481,24,6.4,0,"r"],[3,7577,4198,24,5.0,0,"a"]]}
+{"t":1558.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11676,13568,24,4.8,0,"r"],[3,7607,4264,24,3.7,0,"a"]]}
+{"t":1563.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11711,13647,24,12.9,0,"r"],[3,7635,4325,24,9.9,0,"a"]]}
+{"t":1568.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11742,13719,24,9.7,0,"r"],[3,7660,4381,24,7.4,0,"a"]]}
+{"t":1574.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11780,13806,24,4.8,0,"r"],[3,7690,4447,24,3.7,0,"a"]]}
+{"t":1579.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11812,13878,24,9.7,0,"r"],[3,7715,4503,24,7.4,0,"a"]]}
+{"t":1585.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11847,13958,24,9.7,0,"r"],[3,7743,4564,24,7.4,0,"a"]]}
+{"t":1590.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11878,14030,24,14.5,0,"r"],[3,7768,4619,24,11.2,0,"a"]]}
+{"t":1595.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11913,14110,24,9.7,0,"r"],[3,7796,4680,24,7.4,0,"a"]]}
+{"t":1601.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11948,14190,24,9.7,0,"r"],[3,7823,4741,24,7.4,0,"a"]]}
+{"t":1606.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,11983,14269,24,9.7,0,"r"],[3,7851,4802,24,7.4,0,"a"]]}
+{"t":1612.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12017,14349,24,9.6,0,"r"],[3,7879,4863,24,7.4,0,"a"]]}
+{"t":1617.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12052,14428,24,9.7,0,"r"],[3,7906,4924,24,7.5,0,"a"]]}
+{"t":1622.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12084,14501,24,9.7,0,"r"],[3,7932,4980,24,7.4,0,"a"]]}
+{"t":1628.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12119,14580,24,9.7,0,"r"],[3,7959,5041,24,7.4,0,"a"]]}
+{"t":1633.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12153,14660,24,9.7,0,"r"],[3,7987,5102,24,7.4,0,"a"]]}
+{"t":1638.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12185,14732,24,9.7,0,"r"],[3,8012,5158,24,7.4,0,"a"]]}
+{"t":1643.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12216,14804,24,9.7,0,"r"],[3,8037,5213,24,7.4,0,"a"]]}
+{"t":1649.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12251,14884,24,9.7,0,"r"],[3,8065,5274,24,7.4,0,"a"]]}
+{"t":1654.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12283,14956,24,4.8,0,"r"],[3,8090,5330,24,3.7,0,"a"]]}
+{"t":1659.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12314,15029,24,9.7,0,"r"],[3,8115,5385,24,7.4,0,"a"]]}
+{"t":1664.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12349,15108,24,9.7,0,"r"],[3,8143,5446,24,7.4,0,"a"]]}
+{"t":1670.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12384,15188,24,9.7,0,"r"],[3,8171,5507,24,7.4,0,"a"]]}
+{"t":1675.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12418,15268,24,9.7,0,"r"],[3,8198,5568,24,7.4,0,"a"]]}
+{"t":1681.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12453,15347,24,6.4,0,"r"],[3,8226,5629,24,5.0,0,"a"]]}
+{"t":1686.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12488,15427,24,9.7,0,"r"],[3,8254,5690,24,7.4,0,"a"]]}
+{"t":1691.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12519,15499,24,7.2,0,"r"],[3,8279,5746,24,5.6,0,"a"]]}
+{"t":1696.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12551,15572,24,9.7,0,"r"],[3,8304,5801,24,7.4,0,"a"]]}
+{"t":1702.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12585,15651,24,14.5,0,"r"],[3,8332,5862,24,11.2,0,"a"]]}
+{"t":1707.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12620,15731,24,9.7,0,"r"],[3,8359,5923,24,7.4,0,"a"]]}
+{"t":1713.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12654,15810,23,14.5,0,"r"],[3,8387,5984,24,11.2,0,"a"]]}
+{"t":1718.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12689,15890,23,9.7,0,"r"],[3,8415,6045,24,7.4,0,"a"]]}
+{"t":1724.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12724,15970,23,9.7,0,"r"],[3,8442,6106,24,7.4,0,"a"]]}
+{"t":1729.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12758,16049,23,9.7,0,"r"],[3,8470,6168,24,7.4,0,"a"]]}
+{"t":1735.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12793,16129,23,9.7,0,"r"],[3,8498,6229,24,7.4,0,"a"]]}
+{"t":1740.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12827,16209,23,9.7,0,"r"],[3,8526,6290,24,7.5,0,"a"]]}
+{"t":1745.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12859,16281,23,9.7,0,"r"],[3,8551,6345,24,7.4,0,"a"]]}
+{"t":1750.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12890,16353,23,4.8,0,"r"],[3,8576,6401,24,3.7,0,"a"]]}
+{"t":1756.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12925,16433,23,6.4,0,"r"],[3,8604,6462,24,5.0,0,"a"]]}
+{"t":1761.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12956,16506,23,14.5,0,"r"],[3,8629,6517,24,11.2,0,"a"]]}
+{"t":1766.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,12991,16585,23,14.5,0,"r"],[3,8656,6578,24,11.2,0,"a"]]}
+{"t":1771.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13022,16658,23,9.7,0,"r"],[3,8682,6634,24,7.4,0,"a"]]}
+{"t":1777.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13057,16737,23,9.7,0,"r"],[3,8709,6695,24,7.4,0,"a"]]}
+{"t":1782.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13091,16817,23,9.7,0,"r"],[3,8737,6756,24,7.4,0,"a"]]}
+{"t":1787.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13123,16889,23,9.7,0,"r"],[3,8762,6811,24,7.4,0,"a"]]}
+{"t":1793.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13157,16969,23,9.6,0,"r"],[3,8790,6872,24,7.4,0,"a"]]}
+{"t":1799.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13195,17056,23,6.4,0,"r"],[3,8820,6939,24,5.0,0,"a"]]}
+{"t":1804.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13229,17136,23,9.7,0,"r"],[3,8848,7000,24,7.4,0,"a"]]}
+{"t":1809.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13261,17208,23,9.7,0,"r"],[3,8873,7055,24,7.4,0,"a"]]}
+{"t":1814.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13292,17281,23,9.6,0,"r"],[3,8898,7111,24,7.4,0,"a"]]}
+{"t":1820.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13327,17360,23,9.7,0,"r"],[3,8926,7172,24,7.4,0,"a"]]}
+{"t":1825.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13358,17433,23,9.7,0,"r"],[3,8951,7227,24,7.4,0,"a"]]}
+{"t":1830.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13392,17512,23,9.7,0,"r"],[3,8979,7288,24,7.4,0,"a"]]}
+{"t":1835.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13424,17585,23,6.4,0,"r"],[3,9004,7344,24,5.0,0,"a"]]}
+{"t":1840.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13455,17657,23,9.7,0,"r"],[3,9029,7399,24,7.4,0,"a"]]}
+{"t":1846.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13489,17737,23,14.5,0,"r"],[3,9057,7461,24,11.2,0,"a"]]}
+{"t":1851.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13524,17817,23,9.7,0,"r"],[3,9084,7522,24,7.4,0,"a"]]}
+{"t":1857.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13558,17897,23,14.5,0,"r"],[3,9112,7583,24,11.2,0,"a"]]}
+{"t":1862.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13593,17976,23,9.7,0,"r"],[3,9140,7644,24,7.4,0,"a"]]}
+{"t":1868.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13627,18056,23,9.7,0,"r"],[3,9167,7705,24,7.4,0,"a"]]}
+{"t":1873.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13658,18129,23,9.7,0,"r"],[3,9193,7760,24,7.4,0,"a"]]}
+{"t":1878.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13689,18201,23,4.8,0,"r"],[3,9218,7816,24,3.7,0,"a"]]}
+{"t":1883.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13724,18281,23,14.5,0,"r"],[3,9245,7877,24,11.2,0,"a"]]}
+{"t":1888.6,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13755,18353,23,9.7,0,"r"],[3,9271,7932,24,7.4,0,"a"]]}
+{"t":1894.1,"s":[[0,4411,962,224,0.0,0,"x"],[1,5437,2337,355,0.0,0,"x"],[2,13789,18433,23,14.5,0,"r"],[3,9298,7993,24,11.2,0,"a"]]}
+{"t":1899.1,"ev":"end"}
