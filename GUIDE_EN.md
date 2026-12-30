@@ -669,3 +669,21 @@ A nation with coal and the oil-firing technology for ships can build plants that
 **Sweeping.** Escorts with minesweeping gear clear a field when they pass through it at 10 knots or less. A sweeping ship can strike a mine too, but the risk is about a tenth of the usual one.
 
 **Switches.** BattleMines and BattleMinesLaying in F10. The mod adds no damage from weather, so an explosion without an enemy near is a mine or a torpedo from a submarine.
+
+## 27. Tokens of designs, and questions at the start of a campaign (1.2.80-beta.6)
+
+**What a token is.** Every ship design of a campaign has a token such as P0042-R02-7F3A. P0042 is the project, R02 its second revision, and the last four signs help you to tell two designs apart at a glance. It says exactly which design is meant, for example when you report a fault. The ship designer shows it when you switch on "Design token strip" (659, tab Ship design in F10). It is off by default, and the tokens are given with or without it.
+
+**When it is given.** When the game is saved. When you change a design or refit a ship, the next save makes it the next revision. A design that nobody changes keeps its token. A design that you delete keeps it as long as the game needs the design, for example for ships built from it.
+
+**What is not part of it.** The air group of a carrier and citadel ends that you set by hand. Two designs with the same token can differ in these.
+
+**Campaigns from older versions.** An older campaign may have no tokens at first. Then the ship designer has the button "Design tokens: start a new book". Press it and confirm. The tokens begin with the next save. Your ships, your designs and the save of the game are not changed. You can also leave it and play on without tokens.
+
+**When the mod is not sure.** If the data of the mod beside a save are missing or belong to another save, the mod gives no tokens and shows none. It never guesses. Tokens from before cannot be made again, but you can start a new book in the same way.
+
+**Questions at the start.** A new campaign asks whether it has aviation, submarines and mines, and in which year it ends. The answers belong to that campaign and are kept with its save.
+
+**Pictures in the list of designs.** The designer opens at once and draws missing pictures one after the other.
+
+**Switches.** Design tokens 655, the token shown in the designer 659 (off), pictures drawn later 656, submarines 657, mines 658, all in F10.
