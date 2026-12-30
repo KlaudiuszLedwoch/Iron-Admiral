@@ -1,0 +1,46 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL CL-1887 (Zhuhai (Aug. 1923)) [china]","type":"cl","nation":"china","player":true,"tons":5282},{"id":1,"name":"CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain]","type":"cl","nation":"spain","player":false,"tons":4423}]}
+{"t":0.0,"s":[[0,22791,723,298,0.0,0,"a"],[1,-15123,-18401,10,0.0,0,"a"]]}
+{"t":5.0,"s":[[0,-8041,-14765,298,10.8,0,"a"],[1,-12439,-17016,11,4.4,0,"a"]]}
+{"t":10.0,"s":[[0,-8156,-14704,298,17.4,0,"a"],[1,-12431,-16976,12,5.3,0,"a"]]}
+{"t":12.6,"ev":"ai","k":"target","msg":"CL CL-1887 (Zhuhai (Aug. 1923)) [china]: torpedoes held - CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] is a small target at 4784 m, not closing (launch from 2500 m)"}
+{"t":14.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] enemies (127 mm): the game's own target CL CL-1887 (Zhuhai (Aug. 1923)) [china] is on her starboard - matches (so far 4 match, 2 opposite)"}
+{"t":14.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] enemies (178 mm): the game's own target CL CL-1887 (Zhuhai (Aug. 1923)) [china] is on her starboard - matches (so far 5 match, 2 opposite)"}
+{"t":14.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] enemies (76 mm): the game's own target CL CL-1887 (Zhuhai (Aug. 1923)) [china] is on her starboard - matches (so far 6 match, 2 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL CL-1887 (Zhuhai (Aug. 1923)) [china] enemies (152 mm): the game's own target CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] is on her port - OPPOSITE (so far 6 match, 3 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL CL-1887 (Zhuhai (Aug. 1923)) [china] enemies (51 mm): the game's own target CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] is on her port - OPPOSITE (so far 6 match, 4 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL CL-1887 (Zhuhai (Aug. 1923)) [china] enemies (76 mm): the game's own target CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] is on her port - OPPOSITE (so far 6 match, 5 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL CL-1887 (Zhuhai (Aug. 1923)) [china] enemies (76 mm): the game's own target CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] is on her port - OPPOSITE (so far 6 match, 6 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL CL-1887 (Zhuhai (Aug. 1923)) [china] enemies (51 mm): the game's own target CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] is on her port - OPPOSITE (so far 6 match, 7 opposite)"}
+{"t":15.1,"s":[[0,-8286,-14635,297,20.2,0,"a"],[1,-12420,-16930,14,6.2,0,"a"]]}
+{"t":16.1,"ev":"ai","k":"scatter","msg":"spain: own salvo 5,6 range 12655 m torpedoes 3684 m speed 8,4 (1 ships, 4423 t) vs enemy salvo 10,5 range 30828 m torpedoes 7245 m speed 14,1 (1 ships, 5282 t) - enemy better in guns True, torpedoes True, speed True -> s"}
+{"t":16.1,"ev":"ai","k":"scatter","msg":"spain: lost 0% of its force without an answer - 1 division(s) scatter on separate bearings"}
+{"t":16.1,"ev":"ai","k":"withdraw","msg":"CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain]: withdrawing with loaded tubes - 1 ship(s) fire torpedoes at the pursuer at the edge of range (torpedoes 3,7 km)"}
+{"t":16.1,"ev":"ai","k":"scatter","msg":"CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain]: scattering - no chance against this enemy"}
+{"t":20.1,"s":[[0,-8424,-14572,291,18.4,0,"a"],[1,-12407,-16883,16,6.0,0,"a"]]}
+{"t":25.1,"s":[[0,-8565,-14528,284,17.5,0,"a"],[1,-12393,-16833,17,6.3,0,"a"]]}
+{"t":29.8,"ev":"ai","k":"target","msg":"CL CL-1887 (Zhuhai (Aug. 1923)) [china]: torpedo shot possible again (was: CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] is a small target at 4349 m (launch from 4347 m))"}
+{"t":30.1,"s":[[0,-8707,-14500,279,18.0,0,"a"],[1,-12378,-16782,17,6.7,0,"a"]]}
+{"t":35.2,"s":[[0,-8851,-14483,275,18.0,0,"a"],[1,-12363,-16732,16,6.4,0,"a"]],"tp":[[-8836,-14558,1],[-8834,-14565,1]]}
+{"t":40.2,"s":[[0,-8996,-14475,271,18.0,0,"a"],[1,-12348,-16682,16,6.3,0,"a"]],"tp":[[-9029,-14649,1],[-9025,-14662,1]]}
+{"t":45.2,"s":[[0,-9140,-14476,269,17.9,0,"a"],[1,-12335,-16634,15,6.2,0,"a"]],"tp":[[-9222,-14740,1],[-9216,-14760,1]]}
+{"t":50.2,"s":[[0,-9285,-14481,267,16.6,0,"a"],[1,-12322,-16586,15,5.7,0,"a"]],"tp":[[-9414,-14831,1],[-9407,-14858,1]]}
+{"t":51.0,"ev":"ai","k":"target","msg":"CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain]: torpedoes held - CL CL-1887 (Zhuhai (Aug. 1923)) [china] is a small target at 3669 m (launch from 2500 m)"}
+{"t":55.2,"s":[[0,-9430,-14489,266,19.4,0,"a"],[1,-12310,-16541,14,6.1,0,"a"]],"tp":[[-9607,-14922,1],[-9598,-14956,1]]}
+{"t":60.2,"s":[[0,-9574,-14500,266,17.6,0,"a"],[1,-12300,-16498,14,5.3,0,"a"]],"tp":[[-9799,-15013,1],[-9789,-15054,1]]}
+{"t":65.2,"s":[[0,-9717,-14511,265,17.4,0,"a"],[1,-12290,-16457,13,4.9,0,"a"]],"tp":[[-9988,-15116,1],[-9982,-15153,1]]}
+{"t":70.3,"s":[[0,-9858,-14523,265,17.9,0,"a"],[1,-12282,-16423,13,4.1,0,"a"]],"tp":[[-10158,-15247,1],[-10175,-15252,1]]}
+{"t":75.3,"s":[[0,-9995,-14535,265,18.2,0,"a"],[1,-12280,-16394,12,3.6,0,"a"]],"tp":[[-10322,-15383,1],[-10366,-15350,1]]}
+{"t":80.3,"s":[[0,-10131,-14545,268,16.8,0,"a"],[1,-12282,-16371,11,2.7,0,"a"]],"tp":[[-10485,-15520,1],[-10557,-15448,1]]}
+{"t":85.3,"s":[[0,-10264,-14544,272,16.1,0,"a"],[1,-12292,-16351,11,2.7,0,"a"]],"tp":[[-10647,-15658,1],[-10748,-15546,1]]}
+{"t":90.3,"s":[[0,-10395,-14534,276,13.0,0,"a"],[1,-12300,-16334,10,1.8,0,"a"]],"tp":[[-10812,-15796,1],[-10941,-15645,1]]}
+{"t":93.4,"ev":"ai","k":"target","msg":"CL CL-1887 (Zhuhai (Aug. 1923)) [china]: torpedoes held - CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] is a small target at 2568 m (launch from 2500 m)"}
+{"t":95.3,"s":[[0,-10521,-14516,279,15.5,0,"a"],[1,-12304,-16319,10,1.7,0,"a"]],"tp":[[-10975,-15933,1],[-11132,-15743,1],[-10499,-14615,1],[-10504,-14620,1],[-10501,-14613,1]]}
+{"t":98.0,"ev":"ai","k":"target","msg":"CL CL-1887 (Zhuhai (Aug. 1923)) [china]: torpedo shot possible again (was: CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain] is a small target at 2502 m (launch from 2500 m))"}
+{"t":98.0,"ev":"ai","k":"target","msg":"CL Don Antonio de Ulloa (Chasseloup Laubat (Sep. 1918)) [spain]: torpedo shot possible again (was: CL CL-1887 (Zhuhai (Aug. 1923)) [china] is a small target at 2502 m (launch from 2500 m))"}
+{"t":100.4,"s":[[0,-10645,-14493,282,16.1,0,"a"],[1,-12310,-16305,9,2.0,0,"a"]],"tp":[[-11143,-16068,1],[-11325,-15842,1],[-10661,-14756,1],[-10683,-14767,1],[-10664,-14756,1]]}
+{"t":105.4,"s":[[0,-10768,-14464,284,14.9,0,"a"],[1,-12316,-16292,8,1.6,0,"a"]],"tp":[[-11309,-16201,1],[-11516,-15940,1],[-10822,-14896,1],[-10859,-14913,1],[-10826,-14897,1],[-12263,-16139,0]]}
+{"t":110.4,"s":[[0,-10891,-14431,286,16.5,0,"a"],[1,-12320,-16281,8,1.1,0,"a"]],"tp":[[-11475,-16334,1],[-11707,-16038,1],[-10983,-15037,1],[-11036,-15059,1],[-10987,-15039,1],[-12217,-15903,0]]}
+{"t":115.4,"ev":"sunk","id":1}
+{"t":115.4,"s":[[0,-11013,-14395,287,15.5,0,"a"],[1,-12320,-16279,8,0.3,0,"x"]],"tp":[[-11643,-16469,1],[-11145,-15178,1],[-11214,-15206,1],[-11150,-15182,1],[-12170,-15664,0],[-12300,-16092,0]]}
+{"t":120.4,"s":[[0,-11135,-14357,288,15.4,0,"a"],[1,-12320,-16279,8,0.0,0,"x"]],"tp":[[-11809,-16602,1],[-11306,-15318,1],[-11391,-15352,1],[-11312,-15323,1],[-12123,-15428,0],[-12284,-15868,0]]}
+{"t":123.2,"ev":"end"}
