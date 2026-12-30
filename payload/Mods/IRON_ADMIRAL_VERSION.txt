@@ -1,4 +1,4 @@
-1.2.80-beta.6
-DIP_GG_Fixes 1.11.2376
-2026-12-30 06:28
-Design tokens, submarines and mines asked at the start
+1.2.80-beta.7
+DIP_GG_Fixes 1.11.2377
+2026-12-30 15:04
+Search for a port, sinking ships, aerial torpedoes

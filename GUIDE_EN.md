@@ -687,3 +687,15 @@ A nation with coal and the oil-firing technology for ships can build plants that
 **Pictures in the list of designs.** The designer opens at once and draws missing pictures one after the other.
 
 **Switches.** Design tokens 655, the token shown in the designer 659 (off), pictures drawn later 656, submarines 657, mines 658, all in F10.
+
+## 28. Searching for a port, sinking ships and aerial torpedoes (1.2.80-beta.7)
+
+**Searching for a port.** The window Select port has a search field. Write a part of the name and only the ports that fit stay in the list. Capitals and accents do not matter. Empty the field and the whole list is back. Switch: 660 in F10.
+
+**How a large ship goes down.** Large means a battleship, a battlecruiser, a heavy cruiser or any ship from 9000 t. Without an explosion she settles by the end that is flooded and is below the surface after about 90 seconds to 4 minutes of battle time. A ship that capsizes always rolls over to the side of her list and is gone after about 1 to 2.5 minutes. After a magazine explosion a ship goes down as before. This changes only the picture, not when a ship is lost. The game ends a battle as before, so the last ship may not be seen to the end. Switch: 661 in F10.
+
+**Aerial torpedoes in the statistics.** Hits of aerial torpedoes go to the carrier whose aircraft dropped them, with the damage really done. The ship that was hit still shows the number of the game as damage received, so the two numbers can differ.
+
+**End year and aviation belong to one campaign.** They no longer pass from one campaign to another. A campaign from an older version that has no settings of its own saved has no end year and full aviation, for the computer nations too. To set both again, open that campaign, press F10, set AviationMode (511) and CampaignEndYear (512) before you end the turn, then save the game.
+
+**What has not been tried in the game yet** stands in the changelog line by line.
