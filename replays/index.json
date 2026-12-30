@@ -6258,20 +6258,6 @@
         "ver":  "1.2.78-beta.1032"
     },
     {
-        "file":  "17227a3a_1899-05_20261223_115608_battle.jsonl",
-        "who":  "Anonymous tester 17227a",
-        "title":  "1899 France vs China - 3 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1031"
-    },
-    {
-        "file":  "17227a3a_1899-04_20261223_114335_battle.jsonl",
-        "who":  "Anonymous tester 17227a",
-        "title":  "1899 China vs France - 4 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1031"
-    },
-    {
         "file":  "d53bca1f_1908-03_20261223_143730_battle.jsonl",
         "who":  "Anonymous tester d53bca",
         "title":  "1908 USA vs Russia - 4 sunk",
@@ -6303,13 +6289,6 @@
         "file":  "6c80bc81_1905-10_20261223_132356_battle.jsonl",
         "who":  "LauncesMechanist",
         "title":  "1905 Austria vs Russia - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "88df318b_1898-07_20261223_115301_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1898 USA vs Britain - 14 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1032"
     },
@@ -6349,13 +6328,6 @@
         "ver":  "1.2.78-beta.1003"
     },
     {
-        "file":  "88df318b_1898-07_20261223_115048_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1898 Britain vs USA - 4 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
         "file":  "6c80bc81_1905-04_20261223_122443_battle.jsonl",
         "who":  "LauncesMechanist",
         "title":  "1905 Austria vs Russia - 1 sunk",
@@ -6366,13 +6338,6 @@
         "file":  "b37536ad_1950-10_20261223_190416_battle.jsonl",
         "who":  "Anonymous tester b37536",
         "title":  "1950 Germany vs Britain - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "6c80bc81_1905-02_20261223_120821_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1905 Austria vs France - 1 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1032"
     },
@@ -6692,13 +6657,6 @@
         "ver":  "1.2.78-beta.1032"
     },
     {
-        "file":  "537afd9f_1928-08_20261223_115810_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1928 Germany vs France - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "0e114b1d_1921-10_20261223_122003_battle.jsonl",
         "who":  "Anonymous tester 0e114b",
         "title":  "1921 Germany vs Japan - 29 sunk",
@@ -6713,13 +6671,6 @@
         "ver":  "1.2.78-beta.1032"
     },
     {
-        "file":  "537afd9f_1928-07_20261223_113644_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1928 Germany vs France - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "e0389529_1903-06_20261223_223331_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1903 Ottoman Empire vs Germany - 1 sunk",
@@ -6730,20 +6681,6 @@
         "file":  "d7d2d21c_1928-10_20261223_125038_battle.jsonl",
         "who":  "Anonymous tester d7d2d2",
         "title":  "1928 USA vs France - 8 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "0e114b1d_1921-07_20261223_115218_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1921 Germany vs Japan - 4 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "0e114b1d_1921-06_20261223_114650_battle.jsonl",
-        "who":  "Anonymous tester 0e114b",
-        "title":  "1921 Germany vs Russia - 1 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1032"
     },
