@@ -1,0 +1,1111 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CA Berwick (Argyll) [britain]","type":"ca","nation":"britain","player":true,"tons":6000},{"id":1,"name":"CL Adventure (Melampus) [britain]","type":"cl","nation":"britain","player":true,"tons":3000},{"id":2,"name":"BB Almudena (Shinano) [spain]","type":"bb","nation":"spain","player":false,"tons":8235},{"id":3,"name":"CL Prosperidad (Vicksburg) [colombia]","type":"cl","nation":"colombia","player":false,"tons":2394}]}
+{"t":0.0,"s":[[0,3064,-2411,316,0.0,0,"a"],[1,921,-4481,316,0.0,0,"a"],[2,-5372,3564,118,0.0,0,"a"],[3,-4121,1534,118,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"target","msg":"BB Almudena (Shinano) [spain]: no visible capital target"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: no visible capital target"}
+{"t":2.1,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] main guns (229 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of none [5 changes]"}
+{"t":2.1,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] main guns (178 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of none [6 changes]"}
+{"t":5.0,"s":[[0,1752,-3194,316,6.6,0,"a"],[1,2998,-3992,315,17.2,0,"a"],[2,-5341,3547,119,4.6,0,"a"],[3,-4052,1497,119,10.4,0,"a"]]}
+{"t":10.0,"s":[[0,1714,-3154,316,6.7,0,"a"],[1,2897,-3896,311,16.9,0,"a"],[2,-5307,3528,121,4.7,0,"a"],[3,-3976,1455,119,10.6,0,"a"]]}
+{"t":15.0,"s":[[0,1675,-3114,316,6.8,0,"a"],[1,2790,-3810,306,16.6,0,"a"],[2,-5275,3507,124,4.8,0,"a"],[3,-3901,1414,118,10.4,0,"a"]]}
+{"t":20.0,"s":[[0,1636,-3074,316,7.0,0,"a"],[1,2677,-3738,300,16.7,0,"a"],[2,-5243,3484,128,4.9,0,"a"],[3,-3826,1376,116,10.4,0,"a"]]}
+{"t":25.0,"s":[[0,1597,-3033,314,6.9,0,"a"],[1,2557,-3678,294,16.4,0,"a"],[2,-5213,3459,134,4.8,0,"a"],[3,-3751,1341,114,10.1,0,"a"]]}
+{"t":25.5,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] main guns (229 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of BB Almudena (Shinano) [spain] [7 changes]"}
+{"t":26.0,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] main guns (178 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of BB Almudena (Shinano) [spain] [8 changes]"}
+{"t":28.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":30.0,"s":[[0,1555,-2995,312,7.3,0,"a"],[1,2434,-3627,291,17.3,0,"a"],[2,-5187,3431,140,4.9,0,"a"],[3,-3675,1310,111,10.6,0,"a"]]}
+{"t":35.1,"s":[[0,1512,-2957,310,7.1,0,"a"],[1,2308,-3581,290,16.6,0,"a"],[2,-5166,3403,146,4.2,0,"a"],[3,-3599,1283,108,9.9,0,"a"]]}
+{"t":40.1,"s":[[0,1468,-2921,308,7.0,0,"a"],[1,2182,-3535,290,16.3,0,"a"],[2,-5148,3373,151,4.4,0,"a"],[3,-3524,1261,103,9.4,0,"a"]]}
+{"t":45.1,"s":[[0,1421,-2886,306,6.9,0,"a"],[1,2057,-3489,290,15.7,0,"a"],[2,-5131,3340,155,4.3,0,"a"],[3,-3449,1247,98,8.9,0,"a"]]}
+{"t":46.5,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CA Berwick (Argyll) [britain] at 6.4 km, guns 6.4 km, cannot get out) - attack on CA Berw"}
+{"t":50.1,"s":[[0,1371,-2851,304,7.3,0,"a"],[1,1931,-3442,291,16.1,0,"a"],[2,-5116,3305,158,4.7,0,"a"],[3,-3374,1239,94,9.1,0,"a"]]}
+{"t":55.1,"s":[[0,1319,-2816,303,7.7,0,"a"],[1,1804,-3394,291,16.5,0,"a"],[2,-5101,3267,159,5.0,0,"a"],[3,-3298,1236,92,9.5,0,"a"]]}
+{"t":60.1,"s":[[0,1265,-2782,301,7.9,0,"a"],[1,1678,-3347,291,16.6,0,"a"],[2,-5087,3227,160,5.3,0,"a"],[3,-3214,1234,91,10.5,0,"a"]]}
+{"t":65.1,"s":[[0,1208,-2748,300,8.2,0,"a"],[1,1550,-3298,291,16.6,0,"a"],[2,-5072,3185,162,5.5,0,"a"],[3,-3126,1233,90,10.8,0,"a"]]}
+{"t":69.6,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (102 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [9 changes]"}
+{"t":69.6,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (102 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [10 changes]"}
+{"t":70.1,"s":[[0,1149,-2715,299,8.0,0,"a"],[1,1423,-3250,291,16.0,0,"a"],[2,-5058,3142,162,5.4,0,"a"],[3,-3037,1232,90,10.5,0,"a"]]}
+{"t":75.1,"s":[[0,1088,-2682,298,8.5,0,"a"],[1,1295,-3201,291,16.8,0,"a"],[2,-5044,3097,163,5.8,0,"a"],[3,-2948,1232,91,10.9,0,"a"]]}
+{"t":75.8,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] main guns (229 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of none [11 changes]"}
+{"t":76.2,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: no visible capital target"}
+{"t":76.2,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] main guns (178 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of none [12 changes]"}
+{"t":80.1,"ev":"ai","k":"target","msg":"BB Almudena (Shinano) [spain]: no visible capital target"}
+{"t":80.1,"s":[[0,1027,-2650,297,8.5,0,"a"],[1,1167,-3152,291,16.7,0,"a"],[2,-5031,3051,164,5.8,0,"a"],[3,-2860,1230,91,10.7,0,"a"]]}
+{"t":85.1,"s":[[0,964,-2619,296,8.5,0,"a"],[1,1038,-3103,291,16.8,0,"a"],[2,-5018,3005,166,5.9,0,"a"],[3,-2772,1229,91,10.7,0,"a"]]}
+{"t":90.1,"s":[[0,901,-2589,295,8.5,0,"a"],[1,910,-3054,291,16.8,0,"a"],[2,-5007,2958,166,5.9,0,"a"],[3,-2685,1226,92,10.6,0,"a"]]}
+{"t":95.2,"s":[[0,838,-2560,294,8.4,0,"a"],[1,782,-3005,291,16.5,0,"a"],[2,-4996,2911,167,5.8,0,"a"],[3,-2599,1223,93,10.4,0,"a"]]}
+{"t":100.2,"s":[[0,774,-2532,293,8.6,0,"a"],[1,654,-2956,291,16.8,0,"a"],[2,-4986,2864,168,5.9,0,"a"],[3,-2513,1219,93,10.5,0,"a"]]}
+{"t":105.2,"s":[[0,709,-2504,293,8.6,0,"a"],[1,525,-2907,291,16.8,0,"a"],[2,-4976,2816,169,6.0,0,"a"],[3,-2427,1213,94,10.6,0,"a"]]}
+{"t":109.2,"ev":"ai","k":"target","msg":"player order: CL Adventure (Melampus) [britain] all guns fire at TR Santa Maria de Gracia (Santa Maria de Gracia) [spain] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":110.1,"ev":"ai","k":"target","msg":"player order: CL Adventure (Melampus) [britain] - TR Santa Maria de Gracia (Santa Maria de Gracia) [spain] is out of the fight, the mod picks targets again"}
+{"t":110.2,"s":[[0,643,-2477,292,8.9,0,"a"],[1,397,-2858,291,17.1,0,"a"],[2,-4966,2767,170,6.2,0,"a"],[3,-2341,1207,94,10.7,0,"a"]]}
+{"t":115.2,"s":[[0,575,-2450,292,8.9,0,"a"],[1,267,-2808,291,16.9,0,"a"],[2,-4958,2717,170,6.3,0,"a"],[3,-2255,1200,95,10.5,0,"a"]]}
+{"t":120.2,"s":[[0,506,-2423,291,9.1,0,"a"],[1,137,-2758,291,17.0,0,"a"],[2,-4949,2665,171,6.5,0,"a"],[3,-2169,1191,96,10.5,0,"a"]]}
+{"t":125.2,"s":[[0,436,-2397,291,9.5,0,"a"],[1,7,-2708,291,17.6,0,"a"],[2,-4941,2611,172,6.9,0,"a"],[3,-2084,1182,97,10.7,0,"a"]]}
+{"t":130.1,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] main guns (229 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of BB Almudena (Shinano) [spain] [13 changes]"}
+{"t":130.2,"s":[[0,364,-2370,290,9.3,0,"a"],[1,-124,-2658,291,17.1,0,"a"],[2,-4933,2556,172,6.8,0,"a"],[3,-2001,1171,98,10.2,0,"a"]]}
+{"t":135.2,"s":[[0,291,-2343,290,9.6,0,"a"],[1,-255,-2608,291,17.4,0,"a"],[2,-4926,2499,173,7.1,0,"a"],[3,-1917,1158,99,10.6,0,"a"]]}
+{"t":136.1,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (76 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [14 changes]"}
+{"t":136.1,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (76 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [15 changes]"}
+{"t":136.8,"ev":"ai","k":"smoke","msg":"BB Almudena (Shinano) [spain]: under fire - waiting not allowed (hopeless penetration - waiting before breaking off; CL Adventure (Melampus) [britain] at 6.9 km, guns 6.9 km) - leaving the guns under smoke chosen"}
+{"t":140.2,"s":[[0,218,-2317,290,9.5,0,"a"],[1,-387,-2557,291,17.2,0,"a"],[2,-4919,2441,174,7.1,0,"a"],[3,-1833,1144,100,10.4,0,"a"]]}
+{"t":145.2,"s":[[0,144,-2290,290,9.8,0,"a"],[1,-518,-2507,291,17.6,0,"a"],[2,-4914,2384,175,7.3,0,"a"],[3,-1749,1128,101,10.6,0,"a"]]}
+{"t":150.2,"s":[[0,70,-2264,290,9.6,0,"a"],[1,-651,-2456,291,17.2,0,"a"],[2,-4909,2325,176,7.1,0,"a"],[3,-1666,1112,102,10.3,0,"a"]]}
+{"t":155.2,"s":[[0,-4,-2238,290,9.6,0,"a"],[1,-783,-2405,291,17.2,0,"a"],[2,-4905,2267,176,7.1,0,"a"],[3,-1584,1094,103,10.3,0,"a"]]}
+{"t":160.2,"s":[[0,-78,-2211,289,9.6,0,"a"],[1,-914,-2355,291,17.3,0,"a"],[2,-4902,2208,177,7.2,0,"a"],[3,-1502,1074,104,10.2,0,"a"]]}
+{"t":165.3,"s":[[0,-153,-2185,289,9.7,0,"a"],[1,-1046,-2304,291,17.4,0,"a"],[2,-4899,2149,177,7.3,0,"a"],[3,-1421,1053,105,10.3,0,"a"]]}
+{"t":166.8,"ev":"ai","k":"smoke","msg":"BB Almudena (Shinano) [spain]: under fire - waiting not allowed (hopeless penetration - waiting before breaking off; CL Adventure (Melampus) [britain] at 5.8 km, guns 6.9 km) - leaving the guns under smoke chosen"}
+{"t":170.3,"s":[[0,-227,-2159,289,9.9,0,"a"],[1,-1179,-2254,291,17.6,0,"a"],[2,-4896,2090,178,7.4,0,"a"],[3,-1341,1031,106,10.4,0,"a"]]}
+{"t":171.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia] main guns (152 mm): target CL Adventure (Melampus) [britain] (cl, dmg 0.00) instead of CA Berwick (Argyll) [britain] [16 changes]"}
+{"t":175.3,"s":[[0,-303,-2132,289,9.8,0,"a"],[1,-1311,-2203,291,17.4,0,"a"],[2,-4894,2030,179,7.4,0,"a"],[3,-1261,1007,108,10.2,0,"a"]]}
+{"t":180.3,"s":[[0,-379,-2105,289,9.9,0,"a"],[1,-1445,-2152,291,17.4,0,"a"],[2,-4893,1968,179,7.5,0,"a"],[3,-1183,981,109,10.0,0,"a"]]}
+{"t":185.3,"s":[[0,-456,-2078,289,9.6,0,"a"],[1,-1578,-2100,291,16.8,0,"a"],[2,-4892,1906,180,7.4,0,"a"],[3,-1108,953,112,9.3,0,"a"]]}
+{"t":188.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia] secondary guns (76 mm): target CA Berwick (Argyll) [britain] (ca, dmg 0.00) instead of CL Adventure (Melampus) [britain] [17 changes]"}
+{"t":188.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia] secondary guns (76 mm): target CA Berwick (Argyll) [britain] (ca, dmg 0.00) instead of CL Adventure (Melampus) [britain] [18 changes]"}
+{"t":190.3,"s":[[0,-534,-2051,289,9.8,0,"a"],[1,-1713,-2049,291,17.0,0,"a"],[2,-4892,1842,180,7.6,0,"a"],[3,-1035,922,114,9.3,0,"a"]]}
+{"t":195.3,"s":[[0,-613,-2023,289,10.2,0,"a"],[1,-1847,-1997,291,17.6,0,"a"],[2,-4892,1777,181,8.0,0,"a"],[3,-963,889,116,9.6,0,"a"]]}
+{"t":196.8,"ev":"ai","k":"smoke","msg":"BB Almudena (Shinano) [spain]: under fire - waiting not allowed (hopeless penetration - waiting before breaking off; CL Adventure (Melampus) [britain] at 4.8 km, guns 6.9 km) - leaving the guns under smoke chosen"}
+{"t":197.5,"ev":"ai","k":"target","msg":"player order: CL Adventure (Melampus) [britain] all guns fire at BB Almudena (Shinano) [spain] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":200.3,"s":[[0,-692,-1996,289,10.3,0,"a"],[1,-1982,-1945,291,17.7,0,"a"],[2,-4893,1711,181,8.0,0,"a"],[3,-893,854,118,9.6,0,"a"]]}
+{"t":205.3,"s":[[0,-772,-1968,289,10.3,0,"a"],[1,-2117,-1896,289,17.5,0,"a"],[2,-4895,1645,182,8.1,0,"a"],[3,-824,817,120,9.5,0,"a"]]}
+{"t":210.3,"s":[[0,-851,-1940,289,10.9,0,"a"],[1,-2253,-1854,285,18.3,0,"a"],[2,-4897,1578,182,8.6,0,"a"],[3,-757,777,122,10.1,0,"a"]]}
+{"t":211.4,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] main guns (229 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of CL Prosperidad (Vicksburg) [colombia] [19 changes]"}
+{"t":215.3,"s":[[0,-931,-1912,289,10.3,0,"a"],[1,-2390,-1824,280,17.1,0,"a"],[2,-4901,1512,183,8.1,0,"a"],[3,-691,735,124,9.5,0,"a"]]}
+{"t":220.3,"s":[[0,-1011,-1884,289,10.3,0,"a"],[1,-2529,-1804,276,17.1,0,"a"],[2,-4905,1446,184,8.1,0,"a"],[3,-628,690,127,9.4,0,"a"]]}
+{"t":221.5,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (51 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [20 changes]"}
+{"t":221.5,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (51 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [21 changes]"}
+{"t":225.4,"s":[[0,-1091,-1856,289,10.2,0,"a"],[1,-2667,-1796,272,16.6,0,"a"],[2,-4910,1380,185,7.9,0,"a"],[3,-567,642,129,9.3,0,"a"]]}
+{"t":230.4,"s":[[0,-1171,-1828,289,10.4,0,"a"],[1,-2804,-1796,268,16.7,0,"a"],[2,-4917,1316,187,7.9,0,"a"],[3,-509,593,131,9.4,0,"a"]]}
+{"t":235.4,"s":[[0,-1251,-1800,289,10.8,0,"a"],[1,-2938,-1804,265,17.1,0,"a"],[2,-4925,1253,188,8.1,0,"a"],[3,-453,541,134,9.7,0,"a"]]}
+{"t":240.4,"s":[[0,-1332,-1772,289,10.5,0,"a"],[1,-3071,-1820,262,16.4,0,"a"],[2,-4935,1191,190,7.7,0,"a"],[3,-399,488,136,9.3,0,"a"]]}
+{"t":245.4,"s":[[0,-1413,-1744,289,10.5,0,"a"],[1,-3204,-1842,259,16.4,0,"a"],[2,-4947,1130,191,7.5,0,"a"],[3,-349,432,139,9.1,0,"a"]]}
+{"t":250.4,"s":[[0,-1495,-1715,289,10.7,0,"a"],[1,-3336,-1869,257,16.7,0,"a"],[2,-4960,1070,193,7.5,0,"a"],[3,-300,374,141,9.3,0,"a"]]}
+{"t":253.2,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] main guns (229 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of CL Prosperidad (Vicksburg) [colombia] [22 changes]"}
+{"t":253.2,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (51 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [23 changes]"}
+{"t":253.2,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (51 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [24 changes]"}
+{"t":255.4,"s":[[0,-1577,-1686,289,10.5,0,"a"],[1,-3467,-1903,255,16.3,0,"a"],[2,-4974,1011,195,7.3,0,"a"],[3,-255,315,144,9.1,0,"a"]]}
+{"t":256.0,"ev":"ai","k":"target","msg":"player order: CL Adventure (Melampus) [britain] back to automatic targeting"}
+{"t":256.5,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] secondary guns (76 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of none [25 changes]"}
+{"t":256.5,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] secondary guns (76 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of none [26 changes]"}
+{"t":256.5,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] secondary guns (76 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of none [27 changes]"}
+{"t":256.5,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] secondary guns (76 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of none [28 changes]"}
+{"t":260.4,"s":[[0,-1659,-1657,289,10.6,0,"a"],[1,-3597,-1941,253,16.4,0,"a"],[2,-4991,954,197,7.2,0,"a"],[3,-212,253,146,9.1,0,"a"]]}
+{"t":260.6,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":264.6,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: speed check at the charge - SpeedMax(fff) 9.1, (ttt) 17.9, (tff) 17.9, (ftf) 9.1, (fft) 9.1, moving 15.1; target 9.1"}
+{"t":264.6,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia] (cl) charges CA Berwick (Argyll) [britain] (ca) at 2401 m, torpedo range 670 m, start distance 2969 m"}
+{"t":264.6,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: sector starboard bow of CA Berwick (Argyll) [britain] (division 1 on this target)"}
+{"t":265.4,"s":[[0,-1742,-1628,289,10.9,0,"a"],[1,-3726,-1983,250,16.7,0,"a"],[2,-5010,898,200,7.1,0,"a"],[3,-172,189,149,9.3,0,"a"]]}
+{"t":268.6,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: torpedo run-in to the nearest launch point (0.5 km from CA Berwick (Argyll) [britain]), own speed 17.6 vs target 17.6, 463 s to the launch point"}
+{"t":270.4,"s":[[0,-1826,-1599,289,10.8,0,"a"],[1,-3850,-2034,245,16.4,0,"a"],[2,-5029,848,203,6.4,0,"a"],[3,-134,124,151,9.2,0,"a"]]}
+{"t":275.5,"s":[[0,-1909,-1570,289,10.7,0,"a"],[1,-3966,-2097,237,16.0,0,"a"],[2,-5050,803,207,5.9,0,"a"],[3,-100,58,154,9.0,0,"a"]]}
+{"t":280.5,"s":[[0,-1993,-1541,289,11.1,0,"a"],[1,-4071,-2177,228,16.5,0,"a"],[2,-5074,761,212,6.0,0,"a"],[3,-70,-10,158,9.2,0,"a"]]}
+{"t":285.5,"s":[[0,-2076,-1512,289,10.7,0,"a"],[1,-4160,-2272,219,15.7,0,"a"],[2,-5100,722,216,5.8,0,"a"],[3,-45,-78,162,8.8,0,"a"]]}
+{"t":290.5,"s":[[0,-2159,-1483,288,10.6,0,"a"],[1,-4231,-2378,209,15.6,0,"a"],[2,-5129,684,219,5.9,0,"a"],[3,-26,-146,167,8.5,0,"a"]]}
+{"t":292.6,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":295.5,"s":[[0,-2241,-1459,285,9.9,0,"a"],[1,-4283,-2493,200,14.6,0,"a"],[2,-5161,647,223,5.7,0,"a"],[3,-13,-213,171,8.0,0,"a"]]}
+{"t":300.5,"s":[[0,-2323,-1439,282,10.2,0,"a"],[1,-4315,-2614,190,15.1,0,"a"],[2,-5196,612,226,6.0,0,"a"],[3,-3,-285,174,8.9,0,"a"]]}
+{"t":305.5,"s":[[0,-2406,-1424,278,10.3,0,"a"],[1,-4327,-2738,181,15.2,0,"a"],[2,-5233,577,228,6.3,0,"a"],[3,4,-361,176,9.4,0,"a"]]}
+{"t":307.0,"ev":"ai","k":"target","msg":"BB Almudena (Shinano) [spain] secondary guns (152 mm): target CA Berwick (Argyll) [britain] (ca, dmg 0.00) instead of CL Adventure (Melampus) [britain] [29 changes]"}
+{"t":307.0,"ev":"ai","k":"target","msg":"BB Almudena (Shinano) [spain] secondary guns (152 mm): target CA Berwick (Argyll) [britain] (ca, dmg 0.00) instead of CL Adventure (Melampus) [britain] [30 changes]"}
+{"t":307.0,"ev":"ai","k":"target","msg":"BB Almudena (Shinano) [spain] secondary guns (127 mm): target CA Berwick (Argyll) [britain] (ca, dmg 0.00) instead of CL Adventure (Melampus) [britain] [31 changes]"}
+{"t":310.5,"s":[[0,-2488,-1415,275,10.0,0,"a"],[1,-4318,-2860,171,14.9,0,"a"],[2,-5272,542,228,6.5,0,"a"],[3,7,-437,178,9.3,0,"a"]]}
+{"t":315.5,"s":[[0,-2569,-1410,272,10.1,0,"a"],[1,-4289,-2977,162,15.1,0,"a"],[2,-5313,506,228,6.9,0,"a"],[3,8,-512,181,9.3,0,"a"]]}
+{"t":320.5,"s":[[0,-2648,-1409,269,9.8,0,"a"],[1,-4242,-3087,152,14.7,0,"a"],[2,-5354,469,228,6.9,0,"a"],[3,4,-585,185,9.0,0,"a"]]}
+{"t":324.7,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":325.5,"s":[[0,-2728,-1412,267,9.7,0,"a"],[1,-4178,-3187,143,14.5,0,"a"],[2,-5396,430,227,7.0,0,"a"],[3,-5,-658,189,8.9,0,"a"]]}
+{"t":328.7,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: torpedo run-in to the nearest launch point (0.5 km from CA Berwick (Argyll) [britain]), own speed 15.8 vs target 15.8, 1064 s to the launch point"}
+{"t":330.5,"s":[[0,-2806,-1418,264,9.6,0,"a"],[1,-4099,-3274,133,14.3,0,"a"],[2,-5438,391,226,7.1,0,"a"],[3,-18,-730,192,9.1,0,"a"]]}
+{"t":335.5,"s":[[0,-2884,-1427,262,9.4,0,"a"],[1,-4009,-3346,124,13.7,0,"a"],[2,-5480,351,225,6.9,0,"a"],[3,-35,-803,194,9.1,0,"a"]]}
+{"t":340.6,"s":[[0,-2962,-1439,259,9.5,0,"a"],[1,-3908,-3400,114,13.8,0,"a"],[2,-5521,309,224,7.0,0,"a"],[3,-54,-878,195,9.3,0,"a"]]}
+{"t":341.9,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (102 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of CL Prosperidad (Vicksburg) [colombia] [32 changes]"}
+{"t":341.9,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (76 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of CL Prosperidad (Vicksburg) [colombia] [33 changes]"}
+{"t":345.6,"s":[[0,-3038,-1457,255,9.5,0,"a"],[1,-3801,-3438,104,13.8,0,"a"],[2,-5561,267,223,7.1,0,"a"],[3,-75,-952,196,9.4,0,"a"]]}
+{"t":350.6,"s":[[0,-3111,-1481,248,9.3,0,"a"],[1,-3691,-3457,95,13.6,0,"a"],[2,-5600,224,222,7.1,0,"a"],[3,-98,-1026,198,9.5,0,"a"]]}
+{"t":355.6,"s":[[0,-3178,-1513,241,8.8,0,"a"],[1,-3581,-3457,85,13.0,0,"a"],[2,-5638,180,220,7.0,0,"a"],[3,-123,-1099,200,9.0,0,"a"]]}
+{"t":356.8,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":358.6,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] secondary guns (76 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [34 changes]"}
+{"t":358.6,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] secondary guns (76 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [35 changes]"}
+{"t":360.6,"s":[[0,-3240,-1553,233,8.9,0,"a"],[1,-3474,-3439,76,13.1,0,"a"],[2,-5676,134,218,7.2,0,"a"],[3,-151,-1168,204,9.0,0,"a"]]}
+{"t":365.6,"s":[[0,-3295,-1600,227,8.9,0,"a"],[1,-3373,-3404,66,13.2,0,"a"],[2,-5713,86,217,7.4,0,"a"],[3,-183,-1235,208,9.1,0,"a"]]}
+{"t":370.6,"s":[[0,-3345,-1652,222,8.8,0,"a"],[1,-3279,-3354,57,13.0,0,"a"],[2,-5749,37,215,7.5,0,"a"],[3,-221,-1302,210,9.7,0,"a"]]}
+{"t":375.7,"s":[[0,-3391,-1707,218,8.7,0,"a"],[1,-3191,-3289,51,13.5,0,"a"],[2,-5784,-15,214,7.6,0,"a"],[3,-263,-1375,211,10.3,0,"a"]]}
+{"t":380.7,"s":[[0,-3434,-1765,216,8.9,0,"a"],[1,-3106,-3214,46,14.1,0,"a"],[2,-5817,-67,212,7.6,0,"a"],[3,-308,-1449,211,10.6,0,"a"]]}
+{"t":385.7,"s":[[0,-3478,-1825,216,9.0,0,"a"],[1,-3021,-3130,45,14.5,0,"a"],[2,-5849,-120,210,7.5,0,"a"],[3,-354,-1524,212,10.6,0,"a"]]}
+{"t":388.9,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":388.9,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: torpedo run-in to the nearest launch point (0.5 km from CA Berwick (Argyll) [britain]), own speed 14.7 vs target 14.7, 972 s to the launch point"}
+{"t":390.7,"s":[[0,-3522,-1886,217,9.2,0,"a"],[1,-2936,-3044,45,14.8,0,"a"],[2,-5879,-174,208,7.5,0,"a"],[3,-401,-1598,213,10.6,0,"a"]]}
+{"t":395.8,"s":[[0,-3568,-1946,218,9.4,0,"a"],[1,-2848,-2960,48,15.0,0,"a"],[2,-5908,-229,206,7.6,0,"a"],[3,-448,-1670,213,10.6,0,"a"]]}
+{"t":400.8,"s":[[0,-3616,-2005,219,9.2,0,"a"],[1,-2755,-2883,53,14.7,0,"a"],[2,-5934,-284,205,7.4,0,"a"],[3,-494,-1739,215,10.1,0,"a"]]}
+{"t":405.8,"s":[[0,-3664,-2063,221,9.1,0,"a"],[1,-2654,-2817,61,14.5,0,"a"],[2,-5958,-340,203,7.3,0,"a"],[3,-542,-1807,215,10.0,0,"a"]]}
+{"t":410.8,"s":[[0,-3714,-2120,222,9.3,0,"a"],[1,-2546,-2768,70,14.6,0,"a"],[2,-5981,-396,201,7.4,0,"a"],[3,-589,-1875,215,10.1,0,"a"]]}
+{"t":414.3,"ev":"ai","k":"target","msg":"BB Almudena (Shinano) [spain] main guns (229 mm): target CA Berwick (Argyll) [britain] (ca, dmg 0.00) instead of CL Adventure (Melampus) [britain] [36 changes]"}
+{"t":415.8,"s":[[0,-3765,-2176,223,9.3,0,"a"],[1,-2432,-2738,80,14.3,0,"a"],[2,-6001,-452,199,7.3,0,"a"],[3,-635,-1943,214,10.0,0,"a"]]}
+{"t":420.8,"s":[[0,-3818,-2232,224,9.3,0,"a"],[1,-2317,-2728,89,14.0,0,"a"],[2,-6020,-510,198,7.4,0,"a"],[3,-681,-2011,213,10.1,0,"a"]]}
+{"t":421.0,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":425.8,"s":[[0,-3871,-2287,225,9.4,0,"a"],[1,-2203,-2736,99,13.9,0,"a"],[2,-6039,-568,198,7.5,0,"a"],[3,-727,-2082,213,10.4,0,"a"]]}
+{"t":430.8,"s":[[0,-3926,-2342,225,9.6,0,"a"],[1,-2092,-2762,107,13.9,0,"a"],[2,-6058,-627,199,7.6,0,"a"],[3,-774,-2154,214,10.5,0,"a"]]}
+{"t":435.8,"s":[[0,-3983,-2397,226,9.7,0,"a"],[1,-1983,-2802,113,14.4,0,"a"],[2,-6078,-684,201,7.2,0,"a"],[3,-822,-2224,214,10.3,0,"a"]]}
+{"t":440.8,"s":[[0,-4041,-2452,227,9.7,0,"a"],[1,-1874,-2852,116,14.7,0,"a"],[2,-6099,-734,204,6.4,0,"a"],[3,-871,-2296,214,10.5,0,"a"]]}
+{"t":445.8,"s":[[0,-4100,-2507,227,10.0,0,"a"],[1,-1765,-2905,117,15.0,0,"a"],[2,-6122,-780,208,6.2,0,"a"],[3,-918,-2368,213,10.6,0,"a"]]}
+{"t":449.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: torpedo run-in to the nearest launch point (0.5 km from CA Berwick (Argyll) [britain]), own speed 16.1 vs target 16.1, 977 s to the launch point"}
+{"t":450.8,"s":[[0,-4160,-2562,228,10.0,0,"a"],[1,-1656,-2959,115,14.8,0,"a"],[2,-6147,-823,212,6.1,0,"a"],[3,-963,-2440,211,10.4,0,"a"]]}
+{"t":453.1,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":455.8,"s":[[0,-4222,-2617,229,10.3,0,"a"],[1,-1547,-3009,114,14.9,0,"a"],[2,-6175,-865,215,6.3,0,"a"],[3,-1006,-2513,209,10.5,0,"a"]]}
+{"t":460.9,"s":[[0,-4284,-2671,229,9.3,0,"a"],[1,-1437,-3056,113,13.3,0,"a"],[2,-6205,-906,217,5.8,0,"a"],[3,-1046,-2586,208,9.4,0,"a"]]}
+{"t":465.9,"s":[[0,-4347,-2725,229,10.2,0,"a"],[1,-1329,-3099,111,14.4,0,"a"],[2,-6237,-946,218,6.3,0,"a"],[3,-1085,-2660,208,10.3,0,"a"]],"tp":[[-1280,-2939,1]]}
+{"t":467.6,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] secondary guns (51 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.00) instead of none [37 changes]"}
+{"t":471.0,"s":[[0,-4410,-2780,230,10.3,0,"a"],[1,-1219,-3139,108,14.4,0,"a"],[2,-6268,-987,218,6.3,0,"a"],[3,-1125,-2734,208,10.3,0,"a"]],"tp":[[-1140,-2795,1]]}
+{"t":473.1,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] main guns (178 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of BB Almudena (Shinano) [spain] [38 changes]"}
+{"t":476.0,"s":[[0,-4473,-2833,230,10.0,0,"a"],[1,-1108,-3169,103,13.9,0,"a"],[2,-6299,-1028,216,6.2,0,"a"],[3,-1165,-2807,209,10.1,0,"a"]],"tp":[[-1000,-2653,1]]}
+{"t":481.0,"s":[[0,-4536,-2887,230,9.6,0,"a"],[1,-998,-3186,95,12.9,0,"a"],[2,-6328,-1070,213,6.0,0,"a"],[3,-1206,-2877,211,9.4,0,"a"]]}
+{"t":485.2,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":486.0,"s":[[0,-4600,-2941,230,10.1,0,"a"],[1,-890,-3191,89,12.9,0,"a"],[2,-6356,-1114,211,6.3,0,"a"],[3,-1249,-2944,214,9.6,0,"a"]]}
+{"t":491.0,"s":[[0,-4664,-2995,230,10.1,0,"a"],[1,-785,-3184,85,12.6,0,"a"],[2,-6382,-1160,209,6.4,0,"a"],[3,-1296,-3013,214,10.1,0,"a"]]}
+{"t":496.0,"ev":"withdraw","id":1}
+{"t":496.0,"s":[[0,-4729,-3049,230,10.3,0,"a"],[1,-681,-3175,83,12.7,0,"r"],[2,-6407,-1208,207,6.7,0,"a"],[3,-1344,-3083,215,10.5,0,"a"]]}
+{"t":501.0,"s":[[0,-4794,-3103,230,10.3,0,"a"],[1,-580,-3168,84,12.0,0,"r"],[2,-6431,-1258,205,6.8,0,"a"],[3,-1394,-3151,216,10.1,0,"a"]]}
+{"t":506.1,"s":[[0,-4859,-3158,230,10.5,0,"a"],[1,-485,-3164,85,11.5,0,"r"],[2,-6455,-1310,203,7.0,0,"a"],[3,-1444,-3219,217,10.3,0,"a"]]}
+{"t":509.3,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: torpedo run-in to the nearest launch point (0.5 km from CA Berwick (Argyll) [britain]), own speed 17.0 vs target 17.1, 988 s to the launch point"}
+{"t":511.1,"s":[[0,-4925,-3213,230,10.3,0,"a"],[1,-392,-3160,86,11.1,0,"r"],[2,-6477,-1364,202,7.0,0,"a"],[3,-1497,-3288,217,10.6,0,"a"]]}
+{"t":516.1,"s":[[0,-4992,-3269,230,10.5,0,"a"],[1,-300,-3157,85,11.1,0,"r"],[2,-6499,-1419,201,7.3,0,"a"],[3,-1550,-3359,216,10.7,0,"a"]]}
+{"t":517.3,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":521.1,"s":[[0,-5059,-3325,230,10.4,0,"a"],[1,-211,-3154,84,10.4,0,"r"],[2,-6520,-1476,200,7.2,0,"a"],[3,-1600,-3430,215,10.3,0,"a"]]}
+{"t":526.1,"s":[[0,-5125,-3381,230,10.9,0,"a"],[1,-128,-3151,83,10.2,0,"r"],[2,-6540,-1533,199,7.6,0,"a"],[3,-1647,-3500,213,10.5,0,"a"]]}
+{"t":531.1,"s":[[0,-5193,-3437,230,10.4,0,"a"],[1,-49,-3141,82,9.3,0,"r"],[2,-6560,-1591,199,7.2,0,"a"],[3,-1691,-3570,211,9.8,0,"a"]]}
+{"t":536.1,"s":[[0,-5259,-3493,230,10.5,0,"a"],[1,28,-3130,81,9.4,0,"r"],[2,-6579,-1648,198,7.3,0,"a"],[3,-1733,-3641,210,9.9,0,"a"]]}
+{"t":541.2,"s":[[0,-5327,-3549,230,10.7,0,"a"],[1,105,-3121,80,9.1,0,"r"],[2,-6598,-1707,198,7.4,0,"a"],[3,-1775,-3713,211,10.1,0,"a"]]}
+{"t":546.2,"s":[[0,-5394,-3605,230,11.0,0,"a"],[1,174,-3113,79,8.5,0,"r"],[2,-6617,-1765,198,7.7,0,"a"],[3,-1818,-3783,212,10.2,0,"a"]]}
+{"t":549.4,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":551.2,"s":[[0,-5461,-3661,230,10.7,0,"a"],[1,238,-3104,78,7.8,0,"r"],[2,-6637,-1823,199,7.6,0,"a"],[3,-1862,-3854,213,10.4,0,"a"]]}
+{"t":556.2,"s":[[0,-5529,-3718,230,10.8,0,"a"],[1,301,-3094,77,7.7,0,"r"],[2,-6658,-1882,200,7.7,0,"a"],[3,-1909,-3927,213,10.9,0,"a"]]}
+{"t":561.2,"s":[[0,-5597,-3774,230,10.8,0,"a"],[1,362,-3083,75,7.3,0,"r"],[2,-6679,-1942,200,7.8,0,"a"],[3,-1957,-4003,212,10.8,0,"a"]]}
+{"t":566.2,"s":[[0,-5665,-3831,230,10.9,0,"a"],[1,416,-3073,74,6.3,0,"r"],[2,-6702,-2003,201,8.0,0,"a"],[3,-2004,-4078,212,10.8,0,"a"]]}
+{"t":569.5,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: torpedo run-in to the nearest launch point (0.5 km from CA Berwick (Argyll) [britain]), own speed 17.7 vs target 17.7, 999 s to the launch point"}
+{"t":571.3,"s":[[0,-5734,-3889,230,10.8,0,"a"],[1,463,-3061,73,5.8,0,"r"],[2,-6727,-2064,202,8.0,0,"a"],[3,-2052,-4153,213,10.7,0,"a"]]}
+{"t":576.3,"s":[[0,-5803,-3946,230,11.6,0,"a"],[1,508,-3049,72,6.0,0,"r"],[2,-6753,-2126,203,8.7,0,"a"],[3,-2100,-4227,214,11.4,0,"a"]]}
+{"t":581.3,"s":[[0,-5872,-4003,231,10.8,0,"a"],[1,550,-3037,71,5.2,0,"r"],[2,-6779,-2187,204,8.0,0,"a"],[3,-2150,-4297,217,10.5,0,"a"]]}
+{"t":581.6,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":586.4,"s":[[0,-5941,-4056,234,10.6,0,"a"],[1,586,-3027,70,4.2,0,"r"],[2,-6807,-2247,205,8.0,0,"a"],[3,-2203,-4364,220,10.2,0,"a"]]}
+{"t":591.4,"s":[[0,-6012,-4105,236,10.5,0,"a"],[1,617,-3019,69,3.6,0,"r"],[2,-6836,-2306,206,8.0,0,"a"],[3,-2258,-4426,222,10.1,0,"a"]]}
+{"t":596.4,"s":[[0,-6084,-4151,239,10.8,0,"a"],[1,647,-3009,68,4.1,0,"r"],[2,-6865,-2365,208,8.2,0,"a"],[3,-2314,-4487,223,10.4,0,"a"]]}
+{"t":601.5,"s":[[0,-6159,-4194,241,10.3,0,"a"],[1,675,-2998,67,3.6,0,"r"],[2,-6896,-2423,209,8.0,0,"a"],[3,-2371,-4549,223,10.2,0,"a"]]}
+{"t":606.5,"s":[[0,-6232,-4232,243,9.9,0,"a"],[1,697,-2990,66,2.5,0,"r"],[2,-6928,-2479,210,7.8,0,"a"],[3,-2429,-4610,224,10.3,0,"a"]]}
+{"t":611.6,"s":[[0,-6305,-4267,245,10.1,0,"a"],[1,713,-2986,65,1.9,0,"r"],[2,-6961,-2533,212,7.9,0,"a"],[3,-2489,-4671,225,10.6,0,"a"]]}
+{"t":614.0,"ev":"ai","k":"massattack","msg":"CL Prosperidad (Vicksburg) [colombia] (cl): massed torpedo attack called off - the charge is broken off (3664 m from the nearest enemy), it would go in alone"}
+{"t":614.0,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: massed attack off - charge broken off"}
+{"t":614.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":614.0,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 3.7 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":616.6,"s":[[0,-6380,-4300,247,9.8,0,"a"],[1,729,-2981,65,2.0,0,"r"],[2,-6995,-2588,213,7.6,0,"a"],[3,-2550,-4731,226,10.2,0,"a"]]}
+{"t":621.7,"s":[[0,-6457,-4331,249,9.5,0,"a"],[1,741,-2978,64,1.1,0,"r"],[2,-7030,-2639,215,7.0,0,"a"],[3,-2611,-4789,227,9.9,0,"a"]]}
+{"t":626.7,"s":[[0,-6534,-4360,250,10.3,0,"a"],[1,749,-2976,64,1.0,0,"r"],[2,-7064,-2685,218,7.0,0,"a"],[3,-2675,-4849,227,11.0,0,"a"]]}
+{"t":631.7,"s":[[0,-6613,-4387,252,9.6,0,"a"],[1,757,-2975,63,0.9,0,"r"],[2,-7099,-2728,222,6.3,0,"a"],[3,-2738,-4910,225,10.0,0,"a"]]}
+{"t":636.8,"s":[[0,-6693,-4412,253,10.3,0,"a"],[1,765,-2973,63,1.1,0,"r"],[2,-7137,-2766,227,6.4,0,"a"],[3,-2798,-4973,221,10.6,0,"a"]]}
+{"t":641.8,"s":[[0,-6773,-4436,254,10.3,0,"a"],[1,774,-2970,62,1.1,0,"r"],[2,-7172,-2797,231,5.7,0,"a"],[3,-2850,-5038,216,10.2,0,"a"]]}
+{"t":644.1,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":644.1,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CA Berwick (Argyll) [britain] at 4.0 km, guns 6.4 km, cannot get out) - attack on CA Berw"}
+{"t":646.8,"s":[[0,-6855,-4458,255,10.2,0,"a"],[1,783,-2968,62,1.0,0,"r"],[2,-7208,-2824,236,5.3,0,"a"],[3,-2895,-5108,210,10.0,0,"a"]]}
+{"t":648.2,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":651.9,"s":[[0,-6937,-4479,256,10.0,0,"a"],[1,791,-2967,62,1.0,0,"r"],[2,-7245,-2847,240,5.0,0,"a"],[3,-2933,-5182,204,9.7,0,"a"]]}
+{"t":657.0,"s":[[0,-7021,-4498,257,6.7,0,"a"],[1,799,-2965,61,0.7,0,"r"],[2,-7281,-2866,245,3.1,0,"a"],[3,-2961,-5258,197,6.3,0,"a"]]}
+{"t":662.1,"s":[[0,-7104,-4516,258,10.2,0,"a"],[1,808,-2961,61,1.2,0,"r"],[2,-7316,-2880,249,4.5,0,"a"],[3,-2979,-5334,190,9.3,0,"a"]]}
+{"t":667.1,"s":[[0,-7187,-4533,259,10.7,0,"a"],[1,816,-2959,60,1.0,0,"r"],[2,-7352,-2892,254,4.8,0,"a"],[3,-2988,-5410,183,9.6,0,"a"]]}
+{"t":672.1,"s":[[0,-7271,-4549,260,10.8,0,"a"],[1,824,-2958,60,1.0,0,"r"],[2,-7390,-2902,258,4.9,0,"a"],[3,-2988,-5487,177,9.5,0,"a"]]}
+{"t":676.4,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":676.4,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CA Berwick (Argyll) [britain] at 4.5 km, guns 6.4 km, cannot get out) - attack on CA Berw"}
+{"t":677.1,"s":[[0,-7354,-4563,262,10.3,0,"a"],[1,832,-2955,59,1.0,0,"r"],[2,-7427,-2909,262,4.8,0,"a"],[3,-2979,-5560,170,9.0,0,"a"]]}
+{"t":680.5,"ev":"ai","k":"charge","msg":"CL Prosperidad (Vicksburg) [colombia]: group losses 0% since the charge began - launch at 0.6 km (90% of 0.7 km)"}
+{"t":682.2,"s":[[0,-7436,-4573,264,10.3,0,"a"],[1,840,-2952,59,1.0,0,"r"],[2,-7466,-2913,266,4.8,0,"a"],[3,-2962,-5629,163,8.9,0,"a"]]}
+{"t":687.2,"s":[[0,-7518,-4579,267,9.4,0,"a"],[1,848,-2950,58,1.0,0,"r"],[2,-7505,-2914,270,4.5,0,"a"],[3,-2938,-5696,157,8.1,0,"a"]]}
+{"t":692.2,"s":[[0,-7600,-4582,269,9.8,0,"a"],[1,856,-2947,58,1.0,0,"r"],[2,-7545,-2913,274,4.7,0,"a"],[3,-2907,-5758,150,8.3,0,"a"]]}
+{"t":697.3,"s":[[0,-7681,-4583,271,9.2,0,"a"],[1,863,-2946,57,0.8,0,"r"],[2,-7584,-2909,277,4.5,0,"a"],[3,-2869,-5815,143,7.6,0,"a"]]}
+{"t":702.4,"s":[[0,-7761,-4580,273,9.8,0,"a"],[1,870,-2945,57,1.0,0,"r"],[2,-7622,-2903,281,4.7,0,"a"],[3,-2827,-5864,137,7.9,0,"a"]]}
+{"t":707.4,"s":[[0,-7842,-4576,274,9.9,0,"a"],[1,878,-2942,56,1.1,0,"r"],[2,-7661,-2894,284,4.8,0,"a"],[3,-2780,-5909,130,7.9,0,"a"]]}
+{"t":708.7,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":708.7,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 4.7 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":712.4,"s":[[0,-7922,-4568,276,9.4,0,"a"],[1,885,-2940,55,0.7,0,"r"],[2,-7698,-2883,288,4.6,0,"a"],[3,-2729,-5946,123,7.3,0,"a"]]}
+{"t":717.4,"s":[[0,-8000,-4558,279,9.2,0,"a"],[1,891,-2941,55,0.7,0,"r"],[2,-7735,-2870,291,4.6,0,"a"],[3,-2677,-5977,117,7.0,0,"a"]]}
+{"t":722.4,"s":[[0,-8076,-4544,283,9.5,0,"a"],[1,899,-2937,54,1.1,0,"r"],[2,-7772,-2855,293,4.9,0,"a"],[3,-2623,-6000,111,7.2,0,"a"]]}
+{"t":727.5,"s":[[0,-8151,-4524,286,9.7,0,"a"],[1,908,-2934,54,1.1,0,"r"],[2,-7811,-2838,294,5.3,0,"a"],[3,-2567,-6018,104,7.3,0,"a"]]}
+{"t":732.6,"s":[[0,-8224,-4501,290,9.1,0,"a"],[1,917,-2930,53,1.2,0,"r"],[2,-7851,-2820,293,5.4,0,"a"],[3,-2511,-6029,98,6.8,0,"a"]]}
+{"t":737.6,"s":[[0,-8294,-4474,293,9.3,0,"a"],[1,927,-2924,52,1.5,0,"r"],[2,-7893,-2803,293,5.7,0,"a"],[3,-2457,-6034,92,6.7,0,"a"]]}
+{"t":738.8,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":738.8,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 4.6 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":742.6,"s":[[0,-8363,-4443,295,9.2,0,"a"],[1,939,-2917,51,1.7,0,"r"],[2,-7937,-2784,293,5.8,0,"a"],[3,-2401,-6033,86,7.0,0,"a"]]}
+{"t":747.6,"s":[[0,-8432,-4408,298,9.6,0,"a"],[1,952,-2908,50,2.1,0,"r"],[2,-7982,-2765,294,6.0,0,"a"],[3,-2344,-6026,80,7.1,0,"a"]]}
+{"t":752.7,"s":[[0,-8500,-4370,300,10.0,0,"a"],[1,967,-2897,49,2.4,0,"r"],[2,-8022,-2746,297,5.7,0,"a"],[3,-2289,-6013,74,7.2,0,"a"]]}
+{"t":757.7,"s":[[0,-8567,-4329,303,8.6,0,"a"],[1,981,-2886,49,1.9,0,"r"],[2,-8058,-2726,300,4.5,0,"a"],[3,-2236,-5995,68,6.2,0,"a"]]}
+{"t":762.8,"s":[[0,-8632,-4286,305,9.3,0,"a"],[1,994,-2877,48,2.1,0,"r"],[2,-8092,-2705,303,4.8,0,"a"],[3,-2185,-5972,63,6.8,0,"a"]]}
+{"t":767.8,"s":[[0,-8695,-4241,306,9.2,0,"a"],[1,1008,-2865,47,2.4,0,"r"],[2,-8125,-2683,307,4.7,0,"a"],[3,-2135,-5943,57,6.9,0,"a"]]}
+{"t":768.8,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":768.8,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 4.4 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":772.8,"s":[[0,-8757,-4194,308,9.3,0,"a"],[1,1022,-2852,47,2.2,0,"r"],[2,-8156,-2658,310,4.8,0,"a"],[3,-2086,-5908,52,7.5,0,"a"]]}
+{"t":777.8,"s":[[0,-8818,-4144,310,8.9,0,"a"],[1,1036,-2842,46,1.8,0,"r"],[2,-8187,-2631,313,4.6,0,"a"],[3,-2036,-5867,48,7.2,0,"a"]]}
+{"t":782.8,"s":[[0,-8878,-4093,311,8.3,0,"a"],[1,1048,-2833,46,1.5,0,"r"],[2,-8217,-2602,316,4.3,0,"a"],[3,-1991,-5822,43,6.6,0,"a"]]}
+{"t":787.9,"s":[[0,-8938,-4039,313,9.8,0,"a"],[1,1062,-2823,46,2.1,0,"r"],[2,-8246,-2571,318,5.2,0,"a"],[3,-1948,-5771,39,8.4,0,"a"]]}
+{"t":792.9,"s":[[0,-8998,-3983,314,10.4,0,"a"],[1,1075,-2811,46,2.5,0,"r"],[2,-8274,-2537,321,5.6,0,"a"],[3,-1906,-5715,35,8.9,0,"a"]]}
+{"t":797.9,"s":[[0,-9057,-3925,315,9.6,0,"a"],[1,1089,-2800,46,2.0,0,"r"],[2,-8302,-2502,323,5.3,0,"a"],[3,-1867,-5656,32,8.2,0,"a"]]}
+{"t":798.8,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":798.8,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 4.1 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":803.0,"s":[[0,-9115,-3866,316,10.7,0,"a"],[1,1102,-2791,46,2.1,0,"r"],[2,-8328,-2465,325,5.8,0,"a"],[3,-1831,-5594,29,9.2,0,"a"]]}
+{"t":808.1,"s":[[0,-9173,-3805,317,10.6,0,"a"],[1,1115,-2782,46,1.8,0,"r"],[2,-8354,-2427,327,5.8,0,"a"],[3,-1799,-5530,25,9.2,0,"a"]]}
+{"t":813.1,"s":[[0,-9229,-3744,318,10.7,0,"a"],[1,1128,-2772,46,2.2,0,"r"],[2,-8378,-2388,329,5.9,0,"a"],[3,-1769,-5464,23,9.4,0,"a"]]}
+{"t":818.1,"s":[[0,-9283,-3681,320,10.2,0,"a"],[1,1141,-2761,46,2.1,0,"r"],[2,-8401,-2348,331,5.6,0,"a"],[3,-1743,-5395,20,9.0,0,"a"]]}
+{"t":823.2,"s":[[0,-9335,-3615,324,11.8,0,"a"],[1,1155,-2750,47,2.4,0,"r"],[2,-8423,-2306,333,6.6,0,"a"],[3,-1719,-5324,17,10.6,0,"a"]]}
+{"t":828.2,"s":[[0,-9381,-3548,327,10.5,0,"a"],[1,1168,-2740,47,2.1,0,"r"],[2,-8443,-2265,334,6.1,0,"a"],[3,-1699,-5253,15,9.8,0,"a"]]}
+{"t":828.8,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":828.8,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 3.8 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":833.2,"s":[[0,-9422,-3481,330,9.3,0,"a"],[1,1181,-2732,48,1.8,0,"r"],[2,-8463,-2223,336,5.3,0,"a"],[3,-1682,-5180,12,8.7,0,"a"]]}
+{"t":838.4,"s":[[0,-9462,-3410,332,10.0,0,"a"],[1,1195,-2720,48,2.3,0,"r"],[2,-8481,-2179,339,5.9,0,"a"],[3,-1668,-5103,9,9.7,0,"a"]]}
+{"t":843.4,"s":[[0,-9497,-3339,335,9.5,0,"a"],[1,1208,-2711,49,1.7,0,"r"],[2,-8496,-2136,341,5.5,0,"a"],[3,-1657,-5027,7,9.3,0,"a"]]}
+{"t":848.4,"s":[[0,-9530,-3267,337,9.9,0,"a"],[1,1221,-2702,49,2.0,0,"r"],[2,-8510,-2093,344,5.6,0,"a"],[3,-1649,-4950,5,9.7,0,"a"]]}
+{"t":853.5,"s":[[0,-9559,-3193,340,9.0,0,"a"],[1,1234,-2694,50,1.7,0,"r"],[2,-8521,-2050,347,5.1,0,"a"],[3,-1644,-4872,3,8.9,0,"a"]]}
+{"t":858.5,"s":[[0,-9584,-3118,343,9.8,0,"a"],[1,1248,-2684,51,2.3,0,"r"],[2,-8530,-2006,349,5.5,0,"a"],[3,-1642,-4793,1,9.8,0,"a"]]}
+{"t":858.9,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":858.9,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 3.6 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":863.5,"s":[[0,-9603,-3044,347,9.5,0,"a"],[1,1262,-2675,52,1.8,0,"r"],[2,-8537,-1963,352,5.4,0,"a"],[3,-1642,-4716,358,9.5,0,"a"]]}
+{"t":868.5,"s":[[0,-9619,-2969,350,9.5,0,"a"],[1,1275,-2668,52,1.8,0,"r"],[2,-8542,-1920,355,5.5,0,"a"],[3,-1646,-4640,356,9.5,0,"a"]]}
+{"t":873.5,"s":[[0,-9630,-2895,353,9.2,0,"a"],[1,1288,-2660,53,1.9,0,"r"],[2,-8545,-1877,357,5.3,0,"a"],[3,-1653,-4565,354,9.2,0,"a"]]}
+{"t":878.6,"s":[[0,-9637,-2820,356,8.6,0,"a"],[1,1301,-2654,54,1.8,0,"r"],[2,-8547,-1833,358,5.1,0,"a"],[3,-1662,-4488,353,9.0,0,"a"]]}
+{"t":883.6,"s":[[0,-9640,-2746,359,9.4,0,"a"],[1,1316,-2644,55,2.3,0,"r"],[2,-8548,-1788,357,5.7,0,"a"],[3,-1673,-4408,351,10.4,0,"a"]]}
+{"t":888.7,"s":[[0,-9639,-2671,2,9.1,0,"a"],[1,1329,-2639,56,1.4,0,"r"],[2,-8551,-1741,356,5.6,0,"a"],[3,-1687,-4326,350,10.1,0,"a"]]}
+{"t":888.9,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":888.9,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 3.5 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":893.8,"s":[[0,-9634,-2595,5,8.9,0,"a"],[1,1341,-2635,57,1.6,0,"r"],[2,-8556,-1694,353,5.6,0,"a"],[3,-1702,-4244,349,9.6,0,"a"]]}
+{"t":898.8,"s":[[0,-9625,-2519,8,9.6,0,"a"],[1,1355,-2628,58,1.8,0,"r"],[2,-8563,-1648,349,5.7,0,"a"],[3,-1719,-4163,348,10.3,0,"a"]]}
+{"t":903.8,"s":[[0,-9613,-2442,10,9.3,0,"a"],[1,1369,-2621,59,1.9,0,"r"],[2,-8574,-1607,343,4.9,0,"a"],[3,-1738,-4082,347,9.9,0,"a"]]}
+{"t":908.8,"s":[[0,-9597,-2364,12,9.6,0,"a"],[1,1383,-2616,60,1.5,0,"r"],[2,-8587,-1568,338,4.9,0,"a"],[3,-1758,-3999,346,10.2,0,"a"]]}
+{"t":913.8,"s":[[0,-9579,-2286,14,10.0,0,"a"],[1,1395,-2613,61,1.6,0,"r"],[2,-8604,-1532,332,5.1,0,"a"],[3,-1780,-3918,345,10.6,0,"a"]]}
+{"t":918.9,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":918.9,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 3.4 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":918.9,"s":[[0,-9558,-2208,16,9.6,0,"a"],[1,1408,-2608,62,1.8,0,"r"],[2,-8625,-1496,327,4.9,0,"a"],[3,-1803,-3836,344,10.1,0,"a"]]}
+{"t":923.9,"s":[[0,-9534,-2132,18,9.7,0,"a"],[1,1423,-2602,63,1.8,0,"r"],[2,-8649,-1463,323,5.0,0,"a"],[3,-1828,-3755,342,10.2,0,"a"]]}
+{"t":929.0,"s":[[0,-9509,-2056,18,9.8,0,"a"],[1,1437,-2598,64,1.8,0,"r"],[2,-8675,-1431,318,5.0,0,"a"],[3,-1854,-3676,341,10.3,0,"a"]]}
+{"t":934.0,"s":[[0,-9484,-1980,18,10.5,0,"a"],[1,1448,-2596,65,1.5,0,"r"],[2,-8703,-1402,314,5.4,0,"a"],[3,-1882,-3596,341,11.1,0,"a"]]}
+{"t":939.0,"s":[[0,-9459,-1903,18,10.0,0,"a"],[1,1451,-2605,67,1.0,0,"r"],[2,-8734,-1374,310,5.2,0,"a"],[3,-1911,-3516,340,10.6,0,"a"]]}
+{"t":944.0,"s":[[0,-9434,-1826,17,9.2,0,"a"],[1,1454,-2614,68,1.1,0,"r"],[2,-8768,-1347,307,4.9,0,"a"],[3,-1941,-3435,339,9.8,0,"a"]]}
+{"t":948.9,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":948.9,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 3.5 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":949.0,"s":[[0,-9413,-1749,14,10.0,0,"a"],[1,1459,-2620,69,1.0,0,"r"],[2,-8804,-1322,304,5.5,0,"a"],[3,-1972,-3356,338,10.6,0,"a"]]}
+{"t":954.0,"s":[[0,-9396,-1670,10,9.7,0,"a"],[1,1452,-2636,70,3.0,0,"r"],[2,-8841,-1299,301,5.1,0,"a"],[3,-2004,-3276,338,10.4,0,"a"]]}
+{"t":959.0,"s":[[0,-9384,-1593,7,9.6,0,"a"],[1,1459,-2640,72,1.6,0,"r"],[2,-8874,-1279,300,4.6,0,"a"],[3,-2037,-3198,337,10.6,0,"a"]]}
+{"t":964.1,"s":[[0,-9377,-1517,4,9.2,0,"a"],[1,1469,-2642,73,1.4,0,"r"],[2,-8904,-1262,300,4.1,0,"a"],[3,-2071,-3119,336,10.3,0,"a"]],"tp":[[-9278,-1479,1],[-9287,-1487,1]]}
+{"t":969.1,"s":[[0,-9373,-1441,1,9.3,0,"a"],[1,1476,-2646,74,1.0,0,"r"],[2,-8936,-1244,301,4.5,0,"a"],[3,-2106,-3041,336,10.4,0,"a"]],"tp":[[-9132,-1351,1],[-9140,-1356,1]]}
+{"t":974.1,"s":[[0,-9373,-1364,359,9.3,0,"a"],[1,1483,-2650,76,1.0,0,"r"],[2,-8967,-1225,302,4.5,0,"a"],[3,-2142,-2963,335,10.5,0,"a"]],"tp":[[-8994,-1227,1]]}
+{"t":979.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":979.0,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 3.7 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":979.1,"s":[[0,-9374,-1289,359,8.9,0,"a"],[1,1492,-2653,77,1.2,0,"r"],[2,-8999,-1205,303,4.5,0,"a"],[3,-2179,-2886,334,10.3,0,"a"]]}
+{"t":984.2,"s":[[0,-9376,-1216,358,9.0,0,"a"],[1,1498,-2657,78,1.0,0,"r"],[2,-9030,-1184,303,4.7,0,"a"],[3,-2216,-2810,333,10.4,0,"a"]]}
+{"t":989.2,"s":[[0,-9378,-1144,358,8.8,0,"a"],[1,1505,-2661,80,1.2,0,"r"],[2,-9062,-1163,303,4.6,0,"a"],[3,-2255,-2734,333,10.3,0,"a"]]}
+{"t":994.2,"s":[[0,-9380,-1073,358,8.6,0,"a"],[1,1511,-2666,81,0.9,0,"r"],[2,-9094,-1142,304,4.6,0,"a"],[3,-2294,-2660,332,10.2,0,"a"]]}
+{"t":999.2,"s":[[0,-9382,-1003,358,8.1,0,"a"],[1,1522,-2668,82,1.2,0,"r"],[2,-9125,-1121,305,4.5,0,"a"],[3,-2335,-2584,331,10.0,0,"a"]]}
+{"t":1004.2,"s":[[0,-9385,-935,358,7.8,0,"a"],[1,1530,-2672,84,0.8,0,"r"],[2,-9156,-1099,306,4.2,0,"a"],[3,-2377,-2509,331,10.0,0,"a"]]}
+{"t":1009.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":1009.0,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 4.0 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":1009.3,"s":[[0,-9386,-868,358,8.2,0,"a"],[1,1538,-2676,85,0.9,0,"r"],[2,-9185,-1077,308,4.6,0,"a"],[3,-2420,-2434,330,10.5,0,"a"]]}
+{"t":1014.3,"s":[[0,-9388,-801,358,8.0,0,"a"],[1,1543,-2681,86,0.9,0,"r"],[2,-9216,-1053,308,4.8,0,"a"],[3,-2463,-2360,329,10.3,0,"a"]]}
+{"t":1019.3,"s":[[0,-9390,-733,358,8.3,0,"a"],[1,1552,-2685,88,1.1,0,"r"],[2,-9248,-1028,307,5.0,0,"a"],[3,-2508,-2287,328,10.5,0,"a"]]}
+{"t":1024.3,"s":[[0,-9392,-664,358,8.5,0,"a"],[1,1560,-2689,89,1.3,0,"r"],[2,-9282,-1004,305,5.0,0,"a"],[3,-2554,-2214,328,10.6,0,"a"]]}
+{"t":1029.4,"s":[[0,-9395,-592,357,8.8,0,"a"],[1,1564,-2695,90,1.0,0,"r"],[2,-9315,-983,301,4.8,0,"a"],[3,-2601,-2140,327,10.7,0,"a"]]}
+{"t":1034.4,"s":[[0,-9399,-521,355,8.9,0,"a"],[1,1568,-2702,91,1.3,0,"r"],[2,-9346,-966,296,4.1,0,"a"],[3,-2649,-2068,326,10.7,0,"a"]],"tp":[[-9387,-715,1]]}
+{"t":1039.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":1039.0,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 4.3 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":1039.4,"s":[[0,-9408,-450,351,8.4,0,"a"],[1,1576,-2706,92,1.4,0,"r"],[2,-9370,-955,291,2.9,0,"a"],[3,-2697,-1995,326,10.4,0,"a"]],"tp":[[-9381,-919,1]]}
+{"t":1044.5,"s":[[0,-9423,-382,345,8.4,0,"a"],[1,1587,-2710,93,1.0,0,"r"],[2,-9389,-949,286,2.2,0,"a"],[3,-2746,-1924,325,10.5,0,"a"]]}
+{"t":1049.5,"s":[[0,-9444,-317,338,8.4,0,"a"],[1,1592,-2715,95,1.1,0,"r"],[2,-9405,-945,282,1.9,0,"a"],[3,-2795,-1853,325,10.6,0,"a"]]}
+{"t":1054.5,"s":[[0,-9473,-255,331,8.3,0,"a"],[1,1595,-2722,96,1.1,0,"r"],[2,-9417,-942,280,1.5,0,"a"],[3,-2845,-1782,325,10.7,0,"a"]]}
+{"t":1059.5,"s":[[0,-9508,-199,324,8.1,0,"a"],[1,1603,-2727,97,1.1,0,"r"],[2,-9428,-941,277,1.3,0,"a"],[3,-2896,-1711,325,10.9,0,"a"]]}
+{"t":1064.5,"s":[[0,-9549,-149,317,7.9,0,"a"],[1,1591,-2737,98,3.3,0,"r"],[2,-9438,-940,275,1.3,0,"a"],[3,-2947,-1639,325,10.8,0,"a"]]}
+{"t":1069.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":1069.0,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 4.7 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":1069.5,"s":[[0,-9596,-106,309,7.8,0,"a"],[1,1583,-2745,99,1.0,0,"r"],[2,-9451,-939,273,1.5,0,"a"],[3,-2997,-1567,326,10.7,0,"a"]]}
+{"t":1074.5,"s":[[0,-9648,-69,301,7.7,0,"a"],[1,1578,-2753,100,1.3,0,"r"],[2,-9464,-938,271,1.6,0,"a"],[3,-3047,-1494,326,10.8,0,"a"]]}
+{"t":1079.5,"s":[[0,-9703,-41,294,7.6,0,"a"],[1,1569,-2762,101,2.1,0,"r"],[2,-9478,-938,269,1.8,0,"a"],[3,-3095,-1421,327,10.6,0,"a"]]}
+{"t":1084.5,"s":[[0,-9759,-21,286,7.3,0,"a"],[1,1570,-2769,102,0.9,0,"r"],[2,-9492,-938,268,1.8,0,"a"],[3,-3141,-1349,328,10.4,0,"a"]]}
+{"t":1085.5,"ev":"ai","k":"withdraw","msg":"BB Almudena (Shinano) [spain] (bb): every ship badly damaged (BB Almudena (Shinano) [spain] 53%) - the division withdraws"}
+{"t":1085.5,"ev":"ai","k":"withdraw","msg":"BB Almudena (Shinano) [spain]: withdrawing - badly damaged"}
+{"t":1089.6,"ev":"withdraw","id":2}
+{"t":1089.6,"s":[[0,-9817,-8,278,7.1,0,"a"],[1,1576,-2775,103,1.1,0,"r"],[2,-9505,-939,267,1.3,0,"r"],[3,-3187,-1276,329,10.5,0,"a"]]}
+{"t":1094.6,"s":[[0,-9875,-4,271,7.2,0,"a"],[1,1578,-2781,104,0.8,0,"r"],[2,-9516,-940,266,1.4,0,"r"],[3,-3231,-1202,329,10.6,0,"a"]]}
+{"t":1099.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":1099.0,"ev":"ai","k":"smoke","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CL Adventure (Melampus) [britain] at 5.1 km, guns 6.9 km) - leaving the guns under smoke "}
+{"t":1099.6,"s":[[0,-9932,-7,263,6.9,0,"a"],[1,1575,-2788,104,0.9,0,"r"],[2,-9528,-941,265,1.5,0,"r"],[3,-3274,-1128,330,10.2,0,"a"]]}
+{"t":1103.2,"ev":"ai","k":"target","msg":"CL Adventure (Melampus) [britain] main guns (178 mm): target BB Almudena (Shinano) [spain] (bb, dmg 0.47) instead of none [39 changes]"}
+{"t":1104.6,"s":[[0,-9986,-17,256,6.7,0,"a"],[1,1578,-2794,105,0.9,0,"r"],[2,-9539,-942,263,1.3,0,"r"],[3,-3315,-1055,331,10.4,0,"a"]]}
+{"t":1109.6,"s":[[0,-10037,-34,248,6.4,0,"a"],[1,1578,-2801,106,1.0,0,"r"],[2,-9548,-943,261,1.0,0,"r"],[3,-3357,-980,331,10.2,0,"a"]]}
+{"t":1114.6,"s":[[0,-10085,-57,240,6.5,0,"a"],[1,1576,-2808,105,0.8,0,"r"],[2,-9557,-945,259,1.0,0,"r"],[3,-3398,-905,332,10.4,0,"a"]]}
+{"t":1119.7,"s":[[0,-10129,-86,233,6.4,0,"a"],[1,1577,-2814,104,0.8,0,"r"],[2,-9565,-947,257,1.0,0,"r"],[3,-3438,-829,332,10.6,0,"a"]]}
+{"t":1124.7,"s":[[0,-10167,-119,226,6.0,0,"a"],[1,1580,-2821,103,0.8,0,"r"],[2,-9573,-949,255,1.0,0,"r"],[3,-3477,-752,333,10.5,0,"a"]]}
+{"t":1129.0,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: group plan short of hits - shadowing ahead of the target"}
+{"t":1129.7,"s":[[0,-10202,-156,220,6.3,0,"a"],[1,1586,-2826,102,0.9,0,"r"],[2,-9581,-951,253,1.0,0,"r"],[3,-3517,-675,333,10.7,0,"a"]]}
+{"t":1134.7,"s":[[0,-10233,-197,215,6.5,0,"a"],[1,1582,-2833,101,1.4,0,"r"],[2,-9589,-954,251,1.0,0,"r"],[3,-3556,-596,333,10.8,0,"a"]]}
+{"t":1139.7,"s":[[0,-10261,-241,208,6.3,0,"a"],[1,1579,-2840,101,0.8,0,"r"],[2,-9597,-957,249,1.0,0,"r"],[3,-3596,-517,333,10.8,0,"a"]]}
+{"t":1144.7,"s":[[0,-10281,-287,201,6.0,0,"a"],[1,1574,-2848,100,1.4,0,"r"],[2,-9605,-960,247,1.0,0,"r"],[3,-3636,-438,333,10.6,0,"a"]]}
+{"t":1149.7,"s":[[0,-10295,-333,193,5.8,0,"a"],[1,1567,-2855,100,1.0,0,"r"],[2,-9612,-963,245,1.0,0,"r"],[3,-3676,-361,332,10.3,0,"a"]]}
+{"t":1154.7,"s":[[0,-10303,-381,185,6.0,0,"a"],[1,1561,-2863,100,1.5,0,"r"],[2,-9619,-967,243,1.0,0,"r"],[3,-3718,-286,330,10.8,0,"a"]]}
+{"t":1159.7,"s":[[0,-10304,-428,178,5.8,0,"a"],[1,1559,-2870,100,0.8,0,"r"],[2,-9627,-971,241,1.0,0,"r"],[3,-3763,-214,326,10.4,0,"a"]]}
+{"t":1164.8,"ev":"sunk","id":1}
+{"t":1164.8,"s":[[0,-10300,-475,171,5.8,0,"a"],[1,1555,-2876,100,1.9,0,"x"],[2,-9634,-975,239,1.0,0,"r"],[3,-3810,-146,324,10.1,0,"a"]]}
+{"t":1169.8,"s":[[0,-10290,-522,166,5.8,0,"a"],[1,1561,-2877,100,0.7,0,"x"],[2,-9640,-979,237,1.0,0,"r"],[3,-3859,-82,322,9.8,0,"a"]]}
+{"t":1174.8,"s":[[0,-10278,-567,163,5.5,0,"a"],[1,1561,-2877,100,0.0,0,"x"],[2,-9647,-983,235,0.9,0,"r"],[3,-3909,-20,320,9.2,0,"a"]]}
+{"t":1178.4,"ev":"ai","k":"target","msg":"CL Prosperidad (Vicksburg) [colombia]: under fire - waiting not allowed (group plan short of hits - shadowing ahead of the target; CA Berwick (Argyll) [britain] at 6.4 km, guns 6.4 km, cannot get out) - attack on CA Berw"}
+{"t":1179.8,"s":[[0,-10263,-613,161,5.8,0,"a"],[1,1561,-2877,100,0.0,0,"x"],[2,-9654,-988,234,1.0,0,"r"],[3,-3960,41,319,9.7,0,"a"]]}
+{"t":1184.8,"s":[[0,-10248,-658,161,6.2,0,"a"],[1,1561,-2877,100,0.0,0,"x"],[2,-9660,-993,232,1.0,0,"r"],[3,-4013,99,317,10.1,0,"a"]]}
+{"t":1189.8,"s":[[0,-10233,-705,163,6.0,0,"a"],[1,1561,-2877,100,0.0,0,"x"],[2,-9666,-998,230,0.9,0,"r"],[3,-4069,158,317,10.0,0,"a"]]}
+{"t":1194.8,"s":[[0,-10218,-753,164,6.3,0,"a"],[1,1561,-2877,100,0.0,0,"x"],[2,-9672,-1003,228,1.0,0,"r"],[3,-4126,220,318,10.4,0,"a"]]}
+{"t":1199.8,"s":[[0,-10204,-804,165,6.4,0,"a"],[1,1561,-2877,100,0.0,0,"x"],[2,-9677,-1008,226,0.9,0,"r"],[3,-4181,282,319,10.0,0,"a"]]}
+{"t":1204.8,"s":[[0,-10191,-857,168,6.9,0,"a"],[1,1561,-2877,100,0.0,0,"x"],[2,-9683,-1013,225,0.9,0,"r"],[3,-4235,346,320,10.4,0,"a"]],"tp":[[-10024,-904,1],[-10025,-881,1]]}
+{"t":1209.8,"s":[[0,-10181,-914,172,7.0,0,"a"],[1,1561,-2877,100,0.0,0,"x"],[2,-9688,-1019,223,0.9,0,"r"],[3,-4289,411,321,10.2,0,"a"]],"tp":[[-9864,-1017,1],[-9843,-962,1]]}
+{"t":1214.8,"ev":"sunk","id":2}
+{"t":1214.8,"s":[[0,-10176,-971,178,7.1,0,"a"],[1,1561,-2877,101,0.0,0,"x"],[2,-9693,-1024,221,0.8,0,"x"],[3,-4344,479,321,11.0,0,"a"]],"tp":[[-9707,-1134,1]]}
+{"t":1217.3,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for colombia: enemy combat tonnage 6000 t vs own 2394 t, 1 torpedo craft vs 1 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":1217.3,"ev":"ai","k":"withdraw","msg":"CL Prosperidad (Vicksburg) [colombia] (cl): enemy force too strong and too few torpedo craft for a massed attack - withdraws (can get away: faster than every visible enemy (9.1 vs 8.6))"}
+{"t":1217.3,"ev":"ai","k":"withdraw","msg":"CL Prosperidad (Vicksburg) [colombia]: withdrawing - outmatched"}
+{"t":1219.2,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for spain: enemy combat tonnage 6000 t vs own 2394 t, 1 torpedo craft vs 1 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":1219.8,"ev":"withdraw","id":3}
+{"t":1219.8,"s":[[0,-10178,-1028,186,6.9,0,"a"],[1,1561,-2877,101,0.0,0,"x"],[2,-9694,-1025,221,0.2,0,"x"],[3,-4399,548,322,10.7,0,"r"]]}
+{"t":1224.9,"s":[[0,-10186,-1083,192,6.7,0,"a"],[1,1561,-2877,101,0.0,0,"x"],[2,-9694,-1025,221,0.0,0,"x"],[3,-4452,617,323,10.6,0,"r"]]}
+{"t":1229.9,"s":[[0,-10200,-1135,197,6.7,0,"a"],[1,1561,-2877,102,0.0,0,"x"],[2,-9694,-1025,221,0.0,0,"x"],[3,-4502,685,325,10.2,0,"r"]]}
+{"t":1234.9,"s":[[0,-10218,-1187,201,6.9,0,"a"],[1,1561,-2877,102,0.0,0,"x"],[2,-9694,-1025,221,0.0,0,"x"],[3,-4548,754,328,10.4,0,"r"]]}
+{"t":1239.9,"s":[[0,-10238,-1238,202,6.7,0,"a"],[1,1561,-2877,102,0.0,0,"x"],[2,-9694,-1026,221,0.0,0,"x"],[3,-4589,825,333,10.0,0,"r"]]}
+{"t":1244.9,"s":[[0,-10260,-1288,203,6.7,0,"a"],[1,1561,-2877,103,0.0,0,"x"],[2,-9694,-1026,221,0.0,0,"x"],[3,-4621,900,340,9.9,0,"r"]]}
+{"t":1249.9,"s":[[0,-10280,-1340,201,6.5,0,"a"],[1,1561,-2877,104,0.0,0,"x"],[2,-9695,-1026,222,0.1,0,"x"],[3,-4644,975,346,9.1,0,"r"]]}
+{"t":1254.9,"s":[[0,-10300,-1393,199,6.4,0,"a"],[1,1561,-2877,104,0.0,0,"x"],[2,-9695,-1026,222,0.1,0,"x"],[3,-4659,1050,352,8.5,0,"r"]]}
+{"t":1259.9,"s":[[0,-10316,-1448,194,6.8,0,"a"],[1,1561,-2877,105,0.0,0,"x"],[2,-9695,-1027,222,0.1,0,"x"],[3,-4666,1126,357,8.8,0,"r"]]}
+{"t":1264.9,"s":[[0,-10327,-1504,188,6.3,0,"a"],[1,1561,-2877,106,0.0,0,"x"],[2,-9696,-1027,222,0.0,0,"x"],[3,-4666,1200,2,8.2,0,"r"]]}
+{"t":1269.9,"s":[[0,-10331,-1559,181,6.7,0,"a"],[1,1561,-2877,107,0.0,0,"x"],[2,-9696,-1027,223,0.0,0,"x"],[3,-4660,1272,7,8.7,0,"r"]]}
+{"t":1274.9,"s":[[0,-10328,-1614,173,6.6,0,"a"],[1,1561,-2877,108,0.0,0,"x"],[2,-9696,-1027,223,0.0,0,"x"],[3,-4649,1342,11,8.6,0,"r"]]}
+{"t":1280.0,"s":[[0,-10318,-1667,165,6.5,0,"a"],[1,1561,-2877,110,0.0,0,"x"],[2,-9696,-1027,224,0.0,0,"x"],[3,-4633,1411,15,8.5,0,"r"]]}
+{"t":1285.0,"s":[[0,-10301,-1717,158,6.5,0,"a"],[1,1561,-2877,111,0.0,0,"x"],[2,-9696,-1027,225,0.0,0,"x"],[3,-4613,1478,18,8.8,0,"r"]]}
+{"t":1290.1,"s":[[0,-10279,-1762,150,6.1,0,"a"],[1,1561,-2877,113,0.0,0,"x"],[2,-9696,-1027,225,0.0,0,"x"],[3,-4589,1545,22,8.6,0,"r"]]}
+{"t":1295.1,"s":[[0,-10251,-1803,142,6.0,0,"a"],[1,1561,-2877,115,0.0,0,"x"],[2,-9696,-1027,226,0.0,0,"x"],[3,-4561,1611,25,8.7,0,"r"]]}
+{"t":1300.1,"s":[[0,-10218,-1840,135,5.8,0,"a"],[1,1561,-2877,117,0.0,0,"x"],[2,-9696,-1027,227,0.0,0,"x"],[3,-4529,1676,27,8.5,0,"r"]]}
+{"t":1302.8,"ev":"ai","k":"target","msg":"CA Berwick (Argyll) [britain] main guns (229 mm): target CL Prosperidad (Vicksburg) [colombia] (cl, dmg 0.00) instead of none [40 changes]"}
+{"t":1305.1,"s":[[0,-10183,-1871,127,5.7,0,"a"],[1,1561,-2877,119,0.0,0,"x"],[2,-9696,-1027,228,0.0,0,"x"],[3,-4494,1740,30,9.1,0,"r"]]}
+{"t":1310.2,"s":[[0,-10144,-1896,119,5.4,0,"a"],[1,1561,-2877,121,0.0,0,"x"],[2,-9696,-1027,229,0.0,0,"x"],[3,-4455,1806,32,9.2,0,"r"]]}
+{"t":1315.2,"s":[[0,-10103,-1915,112,5.5,0,"a"],[1,1561,-2877,124,0.0,0,"x"],[2,-9696,-1027,230,0.0,0,"x"],[3,-4413,1872,34,9.5,0,"r"]]}
+{"t":1320.3,"s":[[0,-10058,-1930,105,5.8,0,"a"],[1,1561,-2877,127,0.0,0,"x"],[2,-9696,-1027,231,0.0,0,"x"],[3,-4367,1937,36,9.6,0,"r"]]}
+{"t":1325.3,"s":[[0,-10009,-1940,98,6.1,0,"a"],[1,1561,-2877,130,0.0,0,"x"],[2,-9696,-1027,232,0.0,0,"x"],[3,-4319,2001,37,9.7,0,"r"]]}
+{"t":1330.4,"s":[[0,-9957,-1944,92,6.4,0,"a"],[1,1561,-2877,134,0.0,0,"x"],[2,-9696,-1027,233,0.0,0,"x"],[3,-4269,2065,39,9.9,0,"r"]]}
+{"t":1335.4,"s":[[0,-9904,-1943,86,6.6,0,"a"],[1,1561,-2877,137,0.0,0,"x"],[2,-9696,-1027,234,0.0,0,"x"],[3,-4217,2127,40,9.9,0,"r"]]}
+{"t":1340.4,"s":[[0,-9848,-1937,81,7.1,0,"a"],[1,1561,-2877,141,0.0,0,"x"],[2,-9696,-1027,235,0.0,0,"x"],[3,-4163,2190,42,10.4,0,"r"]]}
+{"t":1345.4,"s":[[0,-9793,-1925,76,6.5,0,"a"],[1,1561,-2877,144,0.0,0,"x"],[2,-9696,-1027,236,0.0,0,"x"],[3,-4107,2251,43,9.6,0,"r"]]}
+{"t":1350.5,"s":[[0,-9738,-1910,71,7.0,0,"a"],[1,1561,-2877,148,0.0,0,"x"],[2,-9696,-1027,237,0.0,0,"x"],[3,-4050,2312,44,10.4,0,"r"]]}
+{"t":1355.5,"s":[[0,-9686,-1889,67,6.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9696,-1027,238,0.0,0,"x"],[3,-3991,2372,45,10.2,0,"r"]]}
+{"t":1360.6,"s":[[0,-9634,-1864,62,7.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9696,-1027,239,0.0,0,"x"],[3,-3930,2432,46,11.5,0,"r"]]}
+{"t":1365.6,"s":[[0,-9585,-1835,58,7.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1027,240,0.0,0,"x"],[3,-3869,2491,47,11.2,0,"r"]]}
+{"t":1370.7,"s":[[0,-9536,-1803,54,7.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1027,241,0.0,0,"x"],[3,-3806,2550,47,10.4,0,"r"]]}
+{"t":1375.7,"s":[[0,-9487,-1766,51,5.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1027,242,0.0,0,"x"],[3,-3742,2608,48,7.7,0,"r"]]}
+{"t":1380.8,"s":[[0,-9440,-1724,48,7.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1027,243,0.0,0,"x"],[3,-3678,2665,49,10.6,0,"r"]]}
+{"t":1385.8,"s":[[0,-9394,-1680,45,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1027,244,0.0,0,"x"],[3,-3613,2721,49,10.6,0,"r"]]}
+{"t":1391.1,"s":[[0,-9346,-1629,42,6.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1026,244,0.0,0,"x"],[3,-3543,2781,50,8.6,0,"r"]]}
+{"t":1396.1,"s":[[0,-9302,-1578,39,8.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1026,245,0.0,0,"x"],[3,-3477,2836,50,10.6,0,"r"]]}
+{"t":1401.2,"s":[[0,-9261,-1525,37,8.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1026,245,0.0,0,"x"],[3,-3409,2892,51,10.5,0,"r"]]}
+{"t":1406.3,"s":[[0,-9221,-1469,35,8.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1026,245,0.0,0,"x"],[3,-3340,2947,51,10.5,0,"r"]]}
+{"t":1411.3,"s":[[0,-9183,-1413,33,8.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1026,246,0.0,0,"x"],[3,-3271,3002,52,10.7,0,"r"]]}
+{"t":1416.3,"s":[[0,-9147,-1356,31,8.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1026,246,0.0,0,"x"],[3,-3202,3055,52,10.7,0,"r"]]}
+{"t":1421.4,"s":[[0,-9112,-1295,29,8.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1026,246,0.0,0,"x"],[3,-3132,3110,53,10.6,0,"r"]]}
+{"t":1426.4,"s":[[0,-9078,-1233,28,8.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1026,245,0.0,0,"x"],[3,-3062,3163,53,10.7,0,"r"]]}
+{"t":1431.5,"s":[[0,-9045,-1170,27,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1026,245,0.0,0,"x"],[3,-2992,3216,53,10.7,0,"r"]]}
+{"t":1436.6,"s":[[0,-9013,-1103,25,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1026,244,0.0,0,"x"],[3,-2920,3270,53,10.7,0,"r"]]}
+{"t":1441.7,"s":[[0,-8982,-1036,24,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1027,243,0.0,0,"x"],[3,-2848,3323,54,10.8,0,"r"]]}
+{"t":1446.7,"s":[[0,-8953,-969,23,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1027,242,0.0,0,"x"],[3,-2777,3375,54,10.8,0,"r"]]}
+{"t":1451.7,"s":[[0,-8925,-901,22,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9697,-1027,240,0.0,0,"x"],[3,-2705,3428,54,10.7,0,"r"]]}
+{"t":1456.8,"s":[[0,-8898,-831,21,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9696,-1027,238,0.0,0,"x"],[3,-2633,3479,54,11.0,0,"r"]]}
+{"t":1461.8,"s":[[0,-8872,-762,20,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9696,-1027,235,0.0,0,"x"],[3,-2561,3531,55,10.5,0,"r"]]}
+{"t":1467.0,"s":[[0,-8846,-690,19,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9696,-1027,231,0.0,0,"x"],[3,-2486,3583,55,10.8,0,"r"]]}
+{"t":1472.0,"s":[[0,-8822,-620,19,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9696,-1027,225,0.0,0,"x"],[3,-2414,3634,55,11.0,0,"r"]]}
+{"t":1477.1,"s":[[0,-8798,-547,18,7.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9696,-1028,218,0.0,0,"x"],[3,-2340,3684,56,8.4,0,"r"]]}
+{"t":1482.2,"s":[[0,-8775,-475,17,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9695,-1028,209,0.1,0,"x"],[3,-2267,3734,56,10.2,0,"r"]]}
+{"t":1487.3,"s":[[0,-8753,-402,17,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9695,-1028,197,0.1,0,"x"],[3,-2193,3784,56,10.8,0,"r"]]}
+{"t":1492.3,"s":[[0,-8732,-329,16,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9694,-1028,183,0.1,0,"x"],[3,-2119,3833,57,10.1,0,"r"]]}
+{"t":1497.4,"s":[[0,-8711,-255,16,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,168,0.1,0,"x"],[3,-2045,3882,57,11.2,0,"r"]]}
+{"t":1502.4,"s":[[0,-8690,-182,16,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.1,0,"x"],[3,-1971,3929,57,10.7,0,"r"]]}
+{"t":1507.5,"s":[[0,-8670,-107,15,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1897,3977,58,10.4,0,"r"]]}
+{"t":1512.6,"s":[[0,-8649,-32,15,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1822,4024,58,10.5,0,"r"]]}
+{"t":1517.6,"s":[[0,-8629,42,15,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1747,4070,58,11.2,0,"r"]]}
+{"t":1522.6,"s":[[0,-8608,117,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1672,4116,59,10.8,0,"r"]]}
+{"t":1527.7,"s":[[0,-8587,193,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1596,4162,59,10.7,0,"r"]]}
+{"t":1532.8,"s":[[0,-8567,268,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1520,4207,59,10.7,0,"r"]]}
+{"t":1537.8,"s":[[0,-8546,343,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1444,4252,60,10.8,0,"r"]]}
+{"t":1542.9,"s":[[0,-8526,419,15,7.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1368,4296,60,8.2,0,"r"]]}
+{"t":1547.9,"s":[[0,-8505,494,15,10.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1291,4340,61,11.5,0,"r"]]}
+{"t":1553.0,"s":[[0,-8485,569,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1215,4382,61,10.7,0,"r"]]}
+{"t":1558.1,"s":[[0,-8464,646,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1137,4425,61,10.7,0,"r"]]}
+{"t":1563.1,"s":[[0,-8444,720,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-1060,4467,62,10.6,0,"r"]]}
+{"t":1568.1,"s":[[0,-8423,796,15,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-983,4508,62,11.1,0,"r"]]}
+{"t":1573.2,"s":[[0,-8403,871,15,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-904,4549,62,10.2,0,"r"]]}
+{"t":1578.2,"s":[[0,-8383,946,15,10.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-827,4590,63,11.4,0,"r"]]}
+{"t":1583.2,"s":[[0,-8362,1021,15,13.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-749,4629,63,14.7,0,"r"]]}
+{"t":1588.3,"s":[[0,-8342,1097,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-669,4669,64,10.7,0,"r"]]}
+{"t":1593.3,"s":[[0,-8321,1172,15,8.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-591,4707,64,9.6,0,"r"]]}
+{"t":1598.3,"s":[[0,-8301,1247,15,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-512,4746,64,10.5,0,"r"]]}
+{"t":1603.5,"s":[[0,-8280,1323,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-431,4784,65,10.8,0,"r"]]}
+{"t":1608.5,"s":[[0,-8260,1398,15,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-352,4821,65,10.4,0,"r"]]}
+{"t":1613.6,"s":[[0,-8239,1475,15,12.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-271,4858,66,14.4,0,"r"]]}
+{"t":1618.7,"s":[[0,-8218,1551,15,10.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-190,4894,66,11.7,0,"r"]]}
+{"t":1623.8,"s":[[0,-8198,1627,15,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-109,4930,66,10.2,0,"r"]]}
+{"t":1629.0,"s":[[0,-8177,1705,15,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,-24,4967,67,9.0,0,"r"]]}
+{"t":1634.1,"s":[[0,-8156,1781,15,10.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,57,5001,67,12.2,0,"r"]]}
+{"t":1639.2,"s":[[0,-8136,1856,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,139,5035,68,10.9,0,"r"]]}
+{"t":1644.4,"s":[[0,-8114,1934,15,7.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,223,5069,68,9.0,0,"r"]]}
+{"t":1649.6,"s":[[0,-8093,2012,15,5.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,307,5103,68,6.4,0,"r"]]}
+{"t":1654.8,"s":[[0,-8072,2089,15,8.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,390,5136,69,9.4,0,"r"]]}
+{"t":1659.8,"s":[[0,-8052,2164,15,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,472,5167,69,10.0,0,"r"]]}
+{"t":1664.9,"s":[[0,-8031,2241,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,556,5199,70,10.6,0,"r"]]}
+{"t":1670.0,"s":[[0,-8010,2317,15,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,640,5230,70,9.0,0,"r"]]}
+{"t":1675.2,"s":[[0,-7990,2394,15,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,724,5260,70,11.0,0,"r"]]}
+{"t":1680.3,"s":[[0,-7969,2471,15,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,809,5290,71,11.2,0,"r"]]}
+{"t":1685.4,"s":[[0,-7949,2546,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,893,5319,71,10.9,0,"r"]]}
+{"t":1690.4,"s":[[0,-7929,2621,15,15.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,976,5347,72,17.0,0,"r"]]}
+{"t":1695.6,"s":[[0,-7909,2698,15,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1061,5375,72,10.6,0,"r"]]}
+{"t":1700.6,"s":[[0,-7889,2773,15,8.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1145,5402,72,9.3,0,"r"]]}
+{"t":1705.7,"s":[[0,-7870,2849,14,10.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1228,5428,73,11.5,0,"r"]]}
+{"t":1710.7,"s":[[0,-7850,2925,14,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1313,5454,73,10.4,0,"r"]]}
+{"t":1715.8,"s":[[0,-7831,3000,14,8.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1397,5479,74,9.6,0,"r"]]}
+{"t":1721.0,"s":[[0,-7811,3079,14,11.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1485,5504,74,12.6,0,"r"]]}
+{"t":1726.0,"s":[[0,-7792,3154,14,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1569,5528,74,10.6,0,"r"]]}
+{"t":1731.2,"s":[[0,-7772,3231,14,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1655,5552,75,10.9,0,"r"]]}
+{"t":1736.2,"s":[[0,-7753,3306,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1740,5575,75,10.8,0,"r"]]}
+{"t":1741.4,"s":[[0,-7733,3384,14,10.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1827,5598,76,12.1,0,"r"]]}
+{"t":1746.4,"s":[[0,-7714,3460,14,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1913,5619,76,9.9,0,"r"]]}
+{"t":1751.5,"s":[[0,-7695,3535,14,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,1998,5640,76,10.7,0,"r"]]}
+{"t":1756.7,"s":[[0,-7675,3614,14,5.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2087,5662,77,6.4,0,"r"]]}
+{"t":1761.9,"s":[[0,-7655,3691,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2174,5682,77,10.8,0,"r"]]}
+{"t":1767.0,"s":[[0,-7635,3768,14,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2262,5702,78,10.5,0,"r"]]}
+{"t":1772.0,"s":[[0,-7616,3844,14,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2348,5720,78,11.0,0,"r"]]}
+{"t":1777.3,"s":[[0,-7596,3922,14,7.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2437,5739,78,8.7,0,"r"]]}
+{"t":1782.3,"s":[[0,-7577,3998,14,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2523,5756,79,10.5,0,"r"]]}
+{"t":1787.4,"s":[[0,-7558,4074,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2610,5773,79,10.9,0,"r"]]}
+{"t":1792.4,"s":[[0,-7539,4150,14,10.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2697,5790,80,11.7,0,"r"]]}
+{"t":1797.5,"s":[[0,-7519,4225,14,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2783,5805,80,11.0,0,"r"]]}
+{"t":1802.5,"s":[[0,-7500,4301,14,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2870,5820,80,10.2,0,"r"]]}
+{"t":1807.5,"s":[[0,-7481,4376,14,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,2956,5835,81,9.9,0,"r"]]}
+{"t":1812.7,"s":[[0,-7462,4453,14,11.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3045,5849,81,12.4,0,"r"]]}
+{"t":1817.8,"s":[[0,-7442,4530,14,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3133,5863,81,10.1,0,"r"]]}
+{"t":1823.3,"s":[[0,-7421,4613,14,5.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3228,5877,82,6.3,0,"r"]]}
+{"t":1828.4,"s":[[0,-7402,4689,14,10.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3316,5889,82,11.7,0,"r"]]}
+{"t":1833.4,"s":[[0,-7383,4764,14,7.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3403,5900,83,8.8,0,"r"]]}
+{"t":1838.5,"s":[[0,-7364,4840,14,12.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3490,5911,83,14.0,0,"r"]]}
+{"t":1843.6,"s":[[0,-7344,4917,14,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3580,5922,83,11.1,0,"r"]]}
+{"t":1848.7,"s":[[0,-7325,4993,14,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3667,5932,84,10.0,0,"r"]]}
+{"t":1853.8,"s":[[0,-7305,5070,14,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3756,5941,84,11.1,0,"r"]]}
+{"t":1858.8,"s":[[0,-7286,5145,14,10.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3844,5950,85,11.4,0,"r"]]}
+{"t":1864.1,"s":[[0,-7266,5224,14,4.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,3935,5958,85,4.8,0,"r"]]}
+{"t":1869.3,"s":[[0,-7246,5301,14,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4025,5966,85,10.1,0,"r"]]}
+{"t":1874.5,"s":[[0,-7227,5380,14,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4116,5973,86,10.5,0,"r"]]}
+{"t":1879.5,"s":[[0,-7207,5456,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4204,5979,86,10.9,0,"r"]]}
+{"t":1884.7,"s":[[0,-7188,5533,14,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4293,5985,86,11.2,0,"r"]]}
+{"t":1889.9,"s":[[0,-7168,5611,14,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4384,5991,87,10.0,0,"r"]]}
+{"t":1895.0,"s":[[0,-7148,5688,14,10.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4474,5995,87,12.0,0,"r"]]}
+{"t":1900.2,"s":[[0,-7129,5765,14,11.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4563,5999,88,12.9,0,"r"]]}
+{"t":1905.2,"s":[[0,-7110,5841,14,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4652,6003,88,11.0,0,"r"]]}
+{"t":1910.7,"s":[[0,-7089,5923,14,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4747,6006,88,11.2,0,"r"]]}
+{"t":1915.8,"s":[[0,-7070,5999,14,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4836,6008,89,10.2,0,"r"]]}
+{"t":1920.8,"s":[[0,-7050,6075,14,10.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,4924,6010,89,11.6,0,"r"]]}
+{"t":1925.9,"s":[[0,-7031,6151,14,10.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5013,6011,89,11.4,0,"r"]]}
+{"t":1931.0,"s":[[0,-7012,6227,14,11.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5102,6012,90,12.7,0,"r"]]}
+{"t":1936.3,"s":[[0,-6992,6306,14,8.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5194,6012,90,9.6,0,"r"]]}
+{"t":1941.3,"s":[[0,-6972,6382,14,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5282,6012,90,11.1,0,"r"]]}
+{"t":1946.3,"s":[[0,-6953,6457,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5370,6011,91,10.8,0,"r"]]}
+{"t":1951.6,"s":[[0,-6933,6536,14,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5462,6009,91,9.0,0,"r"]]}
+{"t":1956.8,"s":[[0,-6914,6613,14,10.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5552,6007,92,11.9,0,"r"]]}
+{"t":1961.8,"s":[[0,-6894,6690,14,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5641,6004,92,11.0,0,"r"]]}
+{"t":1967.0,"s":[[0,-6875,6767,14,10.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5731,6001,92,11.4,0,"r"]]}
+{"t":1972.0,"s":[[0,-6855,6843,14,11.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5819,5997,93,13.1,0,"r"]]}
+{"t":1977.1,"s":[[0,-6836,6918,14,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5907,5993,93,10.5,0,"r"]]}
+{"t":1982.2,"s":[[0,-6817,6995,14,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,5996,5988,93,11.1,0,"r"]]}
+{"t":1987.2,"s":[[0,-6798,7071,14,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6084,5983,94,10.1,0,"r"]]}
+{"t":1992.3,"s":[[0,-6778,7147,14,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6173,5977,94,10.6,0,"r"]]}
+{"t":1997.5,"s":[[0,-6759,7224,14,8.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6263,5971,94,9.2,0,"r"]]}
+{"t":2002.6,"s":[[0,-6739,7300,14,10.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6352,5964,95,11.7,0,"r"]]}
+{"t":2007.6,"s":[[0,-6720,7376,14,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6441,5956,95,9.9,0,"r"]]}
+{"t":2012.8,"s":[[0,-6701,7454,14,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6530,5948,95,10.7,0,"r"]]}
+{"t":2017.8,"s":[[0,-6681,7529,14,10.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6618,5940,96,11.5,0,"r"]]}
+{"t":2022.8,"s":[[0,-6662,7604,14,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6706,5931,96,11.0,0,"r"]]}
+{"t":2027.9,"s":[[0,-6643,7680,14,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6794,5922,96,10.5,0,"r"]]}
+{"t":2033.0,"s":[[0,-6624,7757,14,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6882,5911,97,10.4,0,"r"]]}
+{"t":2038.3,"s":[[0,-6604,7836,14,8.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,6974,5901,97,9.6,0,"r"]]}
+{"t":2043.4,"s":[[0,-6584,7913,14,10.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7063,5889,97,12.3,0,"r"]]}
+{"t":2048.5,"s":[[0,-6565,7989,14,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7151,5878,98,10.7,0,"r"]]}
+{"t":2053.5,"s":[[0,-6546,8064,14,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7239,5866,98,10.8,0,"r"]]}
+{"t":2058.7,"s":[[0,-6526,8142,14,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7328,5853,98,11.0,0,"r"]]}
+{"t":2063.7,"s":[[0,-6507,8217,14,15.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7415,5841,99,17.2,0,"r"]]}
+{"t":2069.0,"s":[[0,-6487,8296,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7507,5826,99,10.8,0,"r"]]}
+{"t":2074.1,"s":[[0,-6467,8373,14,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7596,5812,99,10.7,0,"r"]]}
+{"t":2079.2,"s":[[0,-6448,8450,14,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7684,5798,99,10.6,0,"r"]]}
+{"t":2084.3,"s":[[0,-6429,8526,14,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7771,5783,100,10.5,0,"r"]]}
+{"t":2089.3,"s":[[0,-6409,8601,14,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7858,5768,100,10.8,0,"r"]]}
+{"t":2094.3,"s":[[0,-6390,8676,14,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,7944,5752,100,10.7,0,"r"]]}
+{"t":2099.3,"s":[[0,-6371,8751,14,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8030,5736,101,9.8,0,"r"]]}
+{"t":2104.4,"s":[[0,-6352,8828,14,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8119,5719,101,11.0,0,"r"]]}
+{"t":2109.4,"s":[[0,-6333,8903,14,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8205,5702,101,9.9,0,"r"]]}
+{"t":2114.5,"s":[[0,-6314,8979,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8292,5684,102,10.9,0,"r"]]}
+{"t":2119.6,"s":[[0,-6294,9055,14,8.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8379,5666,102,9.6,0,"r"]]}
+{"t":2124.6,"s":[[0,-6275,9130,14,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8465,5648,102,10.6,0,"r"]]}
+{"t":2129.7,"s":[[0,-6256,9207,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8553,5629,103,10.8,0,"r"]]}
+{"t":2134.8,"s":[[0,-6236,9283,14,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8640,5609,103,10.5,0,"r"]]}
+{"t":2139.9,"s":[[0,-6217,9359,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8726,5589,103,10.8,0,"r"]]}
+{"t":2145.0,"s":[[0,-6198,9436,14,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8814,5569,103,9.1,0,"r"]]}
+{"t":2150.1,"s":[[0,-6178,9512,14,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8901,5548,104,10.8,0,"r"]]}
+{"t":2155.1,"s":[[0,-6159,9588,14,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,8987,5527,104,11.1,0,"r"]]}
+{"t":2160.1,"s":[[0,-6140,9663,14,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9072,5505,104,10.8,0,"r"]]}
+{"t":2165.2,"s":[[0,-6121,9739,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9158,5483,105,10.9,0,"r"]]}
+{"t":2170.2,"s":[[0,-6102,9814,14,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9243,5461,105,10.7,0,"r"]]}
+{"t":2175.4,"s":[[0,-6082,9891,14,10.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9330,5438,105,11.3,0,"r"]]}
+{"t":2180.6,"s":[[0,-6062,9969,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9419,5413,105,10.9,0,"r"]]}
+{"t":2185.6,"s":[[0,-6043,10045,14,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9504,5390,106,10.8,0,"r"]]}
+{"t":2190.8,"s":[[0,-6023,10122,14,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9591,5365,106,11.0,0,"r"]]}
+{"t":2196.3,"s":[[0,-6002,10206,14,5.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9685,5338,106,6.1,0,"r"]]}
+{"t":2201.5,"s":[[0,-5983,10283,14,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9771,5313,107,10.6,0,"r"]]}
+{"t":2206.6,"s":[[0,-5963,10360,14,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9859,5287,107,10.1,0,"r"]]}
+{"t":2211.7,"s":[[0,-5944,10436,14,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,9943,5261,107,10.8,0,"r"]]}
+{"t":2216.8,"s":[[0,-5926,10511,13,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10029,5234,107,9.2,0,"r"]]}
+{"t":2221.9,"s":[[0,-5909,10586,13,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10114,5207,108,10.7,0,"r"]]}
+{"t":2227.0,"s":[[0,-5893,10661,12,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10201,5180,108,11.0,0,"r"]]}
+{"t":2232.1,"s":[[0,-5877,10736,11,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10285,5152,108,10.9,0,"r"]]}
+{"t":2237.2,"s":[[0,-5863,10812,11,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10371,5124,108,10.5,0,"r"]]}
+{"t":2242.2,"s":[[0,-5849,10886,10,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10455,5096,109,10.5,0,"r"]]}
+{"t":2247.3,"s":[[0,-5835,10962,10,8.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10539,5068,109,9.6,0,"r"]]}
+{"t":2252.4,"s":[[0,-5822,11038,10,10.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10624,5038,109,11.5,0,"r"]]}
+{"t":2257.4,"s":[[0,-5809,11113,10,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10708,5009,109,10.5,0,"r"]]}
+{"t":2262.6,"s":[[0,-5796,11191,9,8.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10793,4979,110,9.8,0,"r"]]}
+{"t":2267.7,"s":[[0,-5783,11269,9,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10878,4949,110,10.6,0,"r"]]}
+{"t":2272.7,"s":[[0,-5771,11345,9,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,10961,4918,110,11.1,0,"r"]]}
+{"t":2277.7,"s":[[0,-5758,11422,9,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11044,4888,110,11.0,0,"r"]]}
+{"t":2282.9,"s":[[0,-5746,11501,9,10.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11129,4856,111,12.0,0,"r"]]}
+{"t":2288.0,"s":[[0,-5733,11579,9,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11213,4824,111,10.3,0,"r"]]}
+{"t":2293.1,"s":[[0,-5720,11657,9,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11297,4792,111,10.5,0,"r"]]}
+{"t":2298.3,"s":[[0,-5708,11736,9,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11383,4759,111,10.2,0,"r"]]}
+{"t":2303.5,"s":[[0,-5695,11815,9,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11467,4726,112,11.0,0,"r"]]}
+{"t":2308.5,"s":[[0,-5683,11891,9,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11549,4693,112,10.6,0,"r"]]}
+{"t":2313.6,"s":[[0,-5670,11970,9,14.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11633,4659,112,16.2,0,"r"]]}
+{"t":2318.7,"s":[[0,-5658,12048,9,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11716,4626,112,10.8,0,"r"]]}
+{"t":2323.8,"s":[[0,-5645,12125,9,8.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11798,4592,112,9.7,0,"r"]]}
+{"t":2328.9,"s":[[0,-5633,12204,9,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11882,4557,113,11.2,0,"r"]]}
+{"t":2334.0,"s":[[0,-5620,12281,9,8.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,11964,4522,113,9.4,0,"r"]]}
+{"t":2339.1,"s":[[0,-5608,12359,9,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12047,4487,113,10.2,0,"r"]]}
+{"t":2344.4,"s":[[0,-5595,12440,9,12.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12132,4450,113,13.7,0,"r"]]}
+{"t":2349.4,"s":[[0,-5583,12516,9,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12213,4415,114,11.0,0,"r"]]}
+{"t":2354.4,"s":[[0,-5571,12593,9,8.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12295,4379,114,9.6,0,"r"]]}
+{"t":2359.5,"s":[[0,-5558,12670,9,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12376,4343,114,11.0,0,"r"]]}
+{"t":2364.5,"s":[[0,-5546,12747,9,10.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12457,4307,114,11.8,0,"r"]]}
+{"t":2369.5,"s":[[0,-5534,12823,9,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12537,4270,115,11.2,0,"r"]]}
+{"t":2374.6,"s":[[0,-5521,12901,9,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12618,4233,115,10.7,0,"r"]]}
+{"t":2379.7,"s":[[0,-5509,12979,9,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12700,4195,115,10.8,0,"r"]]}
+{"t":2384.9,"s":[[0,-5496,13058,9,10.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12783,4157,115,11.6,0,"r"]]}
+{"t":2389.9,"s":[[0,-5484,13135,9,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12863,4119,115,10.7,0,"r"]]}
+{"t":2395.0,"s":[[0,-5471,13212,10,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,12944,4080,116,11.0,0,"r"]]}
+{"t":2400.1,"s":[[0,-5457,13288,11,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13025,4041,116,11.6,0,"r"]]}
+{"t":2405.1,"s":[[0,-5443,13362,11,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13105,4002,116,10.7,0,"r"]]}
+{"t":2410.1,"s":[[0,-5427,13436,12,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13184,3963,116,11.1,0,"r"]]}
+{"t":2415.5,"s":[[0,-5410,13514,13,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13269,3922,116,9.3,0,"r"]]}
+{"t":2420.5,"s":[[0,-5393,13588,13,8.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13349,3882,117,9.8,0,"r"]]}
+{"t":2425.7,"s":[[0,-5375,13665,14,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13431,3841,117,10.2,0,"r"]]}
+{"t":2430.8,"s":[[0,-5357,13740,14,10.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13510,3800,117,11.8,0,"r"]]}
+{"t":2435.9,"s":[[0,-5338,13816,14,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13591,3759,117,10.1,0,"r"]]}
+{"t":2441.0,"s":[[0,-5319,13892,14,10.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13671,3717,117,11.7,0,"r"]]}
+{"t":2446.1,"s":[[0,-5299,13967,14,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13750,3676,118,10.4,0,"r"]]}
+{"t":2451.1,"s":[[0,-5280,14042,14,8.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13829,3635,118,9.4,0,"r"]]}
+{"t":2456.3,"s":[[0,-5260,14121,14,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13910,3592,118,10.9,0,"r"]]}
+{"t":2461.6,"s":[[0,-5239,14199,15,6.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,13992,3548,118,7.8,0,"r"]]}
+{"t":2466.7,"s":[[0,-5220,14276,15,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14072,3505,118,10.2,0,"r"]]}
+{"t":2471.7,"s":[[0,-5200,14351,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14150,3463,119,10.9,0,"r"]]}
+{"t":2477.0,"s":[[0,-5180,14430,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14231,3418,119,10.7,0,"r"]]}
+{"t":2482.1,"s":[[0,-5160,14506,15,10.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14310,3375,119,11.9,0,"r"]]}
+{"t":2487.1,"s":[[0,-5140,14581,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14387,3331,119,10.8,0,"r"]]}
+{"t":2492.2,"s":[[0,-5120,14657,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14465,3288,119,10.9,0,"r"]]}
+{"t":2497.2,"s":[[0,-5101,14732,15,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14542,3244,120,10.5,0,"r"]]}
+{"t":2502.2,"s":[[0,-5081,14807,15,8.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14619,3201,120,9.6,0,"r"]]}
+{"t":2507.2,"s":[[0,-5061,14882,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14696,3156,120,10.9,0,"r"]]}
+{"t":2512.2,"s":[[0,-5042,14957,15,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14772,3112,120,10.6,0,"r"]]}
+{"t":2517.2,"s":[[0,-5022,15032,15,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14849,3068,120,11.1,0,"r"]]}
+{"t":2522.2,"s":[[0,-5003,15107,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,14925,3023,121,10.9,0,"r"]]}
+{"t":2527.3,"s":[[0,-4983,15182,15,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15002,2977,121,11.2,0,"r"]]}
+{"t":2532.3,"s":[[0,-4963,15257,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15078,2932,121,10.8,0,"r"]]}
+{"t":2537.3,"s":[[0,-4943,15332,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15154,2886,121,10.9,0,"r"]]}
+{"t":2542.3,"s":[[0,-4924,15407,15,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15230,2841,121,11.1,0,"r"]]}
+{"t":2547.4,"s":[[0,-4904,15483,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15306,2794,121,10.9,0,"r"]]}
+{"t":2552.4,"s":[[0,-4884,15558,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15382,2748,122,10.8,0,"r"]]}
+{"t":2557.4,"s":[[0,-4865,15633,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15457,2701,122,10.8,0,"r"]]}
+{"t":2562.4,"s":[[0,-4845,15708,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15532,2655,122,10.8,0,"r"]]}
+{"t":2567.4,"s":[[0,-4825,15783,15,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15608,2607,122,10.1,0,"r"]]}
+{"t":2572.5,"s":[[0,-4806,15858,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15683,2560,122,10.9,0,"r"]]}
+{"t":2577.5,"s":[[0,-4786,15934,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15758,2512,122,10.8,0,"r"]]}
+{"t":2582.5,"s":[[0,-4766,16009,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15832,2465,123,10.8,0,"r"]]}
+{"t":2587.5,"s":[[0,-4746,16084,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15907,2417,123,10.7,0,"r"]]}
+{"t":2592.5,"s":[[0,-4727,16159,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,15981,2369,123,10.8,0,"r"]]}
+{"t":2597.6,"s":[[0,-4707,16234,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16056,2320,123,10.8,0,"r"]]}
+{"t":2602.6,"s":[[0,-4687,16309,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16130,2272,123,10.8,0,"r"]]}
+{"t":2607.6,"s":[[0,-4668,16384,15,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16204,2223,123,10.6,0,"r"]]}
+{"t":2612.6,"s":[[0,-4648,16459,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16278,2174,124,10.8,0,"r"]]}
+{"t":2617.6,"s":[[0,-4628,16534,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16352,2124,124,10.8,0,"r"]]}
+{"t":2622.7,"s":[[0,-4609,16610,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16426,2075,124,10.8,0,"r"]]}
+{"t":2627.7,"s":[[0,-4589,16685,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16500,2025,124,10.8,0,"r"]]}
+{"t":2632.8,"s":[[0,-4569,16761,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16574,1974,124,10.8,0,"r"]]}
+{"t":2637.8,"s":[[0,-4549,16836,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16647,1924,124,10.9,0,"r"]]}
+{"t":2642.9,"s":[[0,-4530,16912,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16721,1873,125,10.7,0,"r"]]}
+{"t":2647.9,"s":[[0,-4510,16987,15,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16794,1823,125,9.1,0,"r"]]}
+{"t":2652.9,"s":[[0,-4490,17062,15,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16867,1772,125,10.4,0,"r"]]}
+{"t":2657.9,"s":[[0,-4470,17137,15,8.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,16939,1721,125,9.7,0,"r"]]}
+{"t":2663.0,"s":[[0,-4450,17214,15,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17013,1669,125,10.4,0,"r"]]}
+{"t":2668.1,"s":[[0,-4431,17289,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17086,1617,125,10.9,0,"r"]]}
+{"t":2673.1,"s":[[0,-4411,17364,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17158,1566,126,10.8,0,"r"]]}
+{"t":2678.1,"s":[[0,-4391,17440,15,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17230,1514,126,10.4,0,"r"]]}
+{"t":2683.1,"s":[[0,-4372,17514,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17302,1462,126,10.8,0,"r"]]}
+{"t":2688.2,"s":[[0,-4352,17590,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17375,1409,126,10.8,0,"r"]]}
+{"t":2690.6,"ev":"ai","k":"scatter","msg":"TR San Antonio de Padua (Santa Maria de Gracia) [spain] (tr) cannot outrun CA Berwick (Argyll) [britain] (8.6 vs own 3.7 speed units, 716 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":2690.6,"ev":"ai","k":"charge","msg":"TR San Antonio de Padua (Santa Maria de Gracia) [spain]: damaged beyond the charge limit - escapes on its own bearing (-20 deg off straight away) under smoke"}
+{"t":2690.6,"ev":"ai","k":"scatter","msg":"TR San Antonio de Padua (Santa Maria de Gracia) [spain]: transport - runs, scattering"}
+{"t":2693.2,"s":[[0,-4332,17665,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17447,1357,126,10.7,0,"r"]]}
+{"t":2698.2,"s":[[0,-4312,17740,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17518,1304,126,10.8,0,"r"]]}
+{"t":2703.2,"s":[[0,-4293,17815,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17589,1252,127,10.7,0,"r"]]}
+{"t":2708.3,"s":[[0,-4273,17891,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17661,1199,127,10.8,0,"r"]]}
+{"t":2713.3,"s":[[0,-4253,17966,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17733,1145,127,10.8,0,"r"]]}
+{"t":2718.4,"s":[[0,-4233,18042,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17804,1091,127,10.9,0,"r"]]}
+{"t":2723.4,"s":[[0,-4214,18117,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17875,1038,127,10.8,0,"r"]]}
+{"t":2728.4,"s":[[0,-4194,18192,15,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,17946,984,127,10.4,0,"r"]],"tp":[[-4050,18216,1],[-4064,18207,1]]}
+{"t":2733.5,"s":[[0,-4174,18268,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18017,930,127,11.0,0,"r"]],"tp":[[-3881,18313,1],[-3886,18306,1]]}
+{"t":2738.5,"s":[[0,-4154,18343,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18088,875,128,10.9,0,"r"]]}
+{"t":2743.6,"s":[[0,-4134,18419,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18159,820,128,10.8,0,"r"]]}
+{"t":2748.6,"s":[[0,-4115,18495,15,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18230,766,128,10.6,0,"r"]]}
+{"t":2753.7,"s":[[0,-4095,18570,15,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18300,711,128,10.1,0,"r"]]}
+{"t":2758.7,"s":[[0,-4075,18646,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18370,656,128,10.8,0,"r"]]}
+{"t":2763.8,"s":[[0,-4055,18721,15,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18440,601,128,11.1,0,"r"]]}
+{"t":2768.9,"s":[[0,-4035,18798,15,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18512,544,128,10.0,0,"r"]]}
+{"t":2773.9,"s":[[0,-4016,18873,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18581,489,129,10.9,0,"r"]]}
+{"t":2778.9,"s":[[0,-3996,18948,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18651,434,129,10.8,0,"r"]]}
+{"t":2783.9,"s":[[0,-3976,19023,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18720,378,129,10.8,0,"r"]]}
+{"t":2788.9,"s":[[0,-3957,19098,15,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18789,322,129,9.2,0,"r"]]}
+{"t":2794.0,"s":[[0,-3937,19172,15,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18858,266,129,10.8,0,"r"]]}
+{"t":2799.0,"s":[[0,-3916,19246,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18927,210,129,10.9,0,"r"]]}
+{"t":2804.0,"s":[[0,-3896,19319,16,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,18996,153,129,10.8,0,"r"]]}
+{"t":2809.1,"s":[[0,-3874,19394,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19065,97,130,10.9,0,"r"]]}
+{"t":2814.1,"s":[[0,-3853,19468,16,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19134,40,130,11.0,0,"r"]]}
+{"t":2819.1,"ev":"ai","k":"scatter","msg":"TR Iris (Santa Maria de Gracia) [spain] (tr) cannot outrun CA Berwick (Argyll) [britain] (8.6 vs own 4.9 speed units, 1836 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":2819.1,"ev":"ai","k":"charge","msg":"TR Iris (Santa Maria de Gracia) [spain]: damaged beyond the charge limit - escapes on its own bearing (-60 deg off straight away) under smoke"}
+{"t":2819.1,"ev":"ai","k":"scatter","msg":"TR Iris (Santa Maria de Gracia) [spain]: transport - runs, scattering"}
+{"t":2819.1,"s":[[0,-3831,19542,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19202,-17,130,10.8,0,"r"]]}
+{"t":2824.1,"s":[[0,-3809,19617,17,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19271,-74,130,10.8,0,"r"]]}
+{"t":2829.2,"s":[[0,-3787,19691,17,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19339,-132,130,10.8,0,"r"]]}
+{"t":2834.2,"s":[[0,-3764,19766,17,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19407,-189,130,10.8,0,"r"]]}
+{"t":2839.3,"s":[[0,-3742,19841,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19476,-247,130,10.9,0,"r"]]}
+{"t":2844.3,"s":[[0,-3721,19915,16,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19544,-305,130,10.9,0,"r"]]}
+{"t":2849.3,"s":[[0,-3699,19990,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19611,-363,131,10.8,0,"r"]]}
+{"t":2854.3,"s":[[0,-3678,20064,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19679,-421,131,10.8,0,"r"]]}
+{"t":2859.3,"s":[[0,-3657,20138,16,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19746,-479,131,11.1,0,"r"]]}
+{"t":2864.4,"s":[[0,-3635,20214,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19814,-537,131,10.7,0,"r"]]}
+{"t":2869.5,"s":[[0,-3614,20289,16,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19881,-596,131,10.9,0,"r"]]}
+{"t":2874.5,"s":[[0,-3593,20364,16,10.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,19948,-655,131,12.5,0,"r"]]}
+{"t":2879.6,"s":[[0,-3571,20440,16,10.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20016,-715,131,12.1,0,"r"]]}
+{"t":2884.6,"s":[[0,-3550,20515,16,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20083,-774,131,10.8,0,"r"]]}
+{"t":2889.7,"s":[[0,-3529,20590,16,10.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20150,-833,132,11.9,0,"r"]]}
+{"t":2894.7,"s":[[0,-3508,20664,16,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20216,-892,132,11.2,0,"r"]]}
+{"t":2899.7,"s":[[0,-3487,20739,16,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20283,-951,132,10.3,0,"r"]]}
+{"t":2904.7,"s":[[0,-3466,20814,16,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20349,-1011,132,10.9,0,"r"]]}
+{"t":2909.7,"s":[[0,-3445,20888,16,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20415,-1070,132,10.9,0,"r"]]}
+{"t":2914.8,"s":[[0,-3424,20963,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20481,-1130,132,10.8,0,"r"]]}
+{"t":2919.8,"s":[[0,-3403,21038,16,10.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20547,-1190,132,12.5,0,"r"]]}
+{"t":2924.8,"s":[[0,-3382,21113,16,11.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20612,-1250,132,12.9,0,"r"]]}
+{"t":2929.8,"s":[[0,-3362,21188,16,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20678,-1310,133,10.9,0,"r"]]}
+{"t":2934.8,"s":[[0,-3341,21263,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20743,-1371,133,11.0,0,"r"]]}
+{"t":2939.9,"s":[[0,-3320,21338,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20809,-1431,133,10.8,0,"r"]]}
+{"t":2944.9,"s":[[0,-3299,21413,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20874,-1492,133,10.9,0,"r"]]}
+{"t":2950.0,"s":[[0,-3278,21488,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,20940,-1553,133,10.8,0,"r"]]}
+{"t":2955.0,"s":[[0,-3258,21563,15,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21005,-1614,133,10.6,0,"r"]]}
+{"t":2960.0,"s":[[0,-3237,21638,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21070,-1675,133,10.8,0,"r"]]}
+{"t":2965.0,"s":[[0,-3216,21713,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21135,-1737,133,10.9,0,"r"]]}
+{"t":2970.1,"s":[[0,-3196,21788,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21199,-1798,134,10.9,0,"r"]]}
+{"t":2975.1,"s":[[0,-3175,21863,15,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21264,-1860,134,10.5,0,"r"]]}
+{"t":2980.1,"s":[[0,-3154,21938,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21328,-1921,134,11.0,0,"r"]]}
+{"t":2985.2,"s":[[0,-3134,22013,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21393,-1983,134,10.8,0,"r"]]}
+{"t":2987.9,"ev":"ai","k":"scatter","msg":"TR Larache (Santa Maria de Gracia) [spain] (tr) cannot outrun CA Berwick (Argyll) [britain] (8.6 vs own 4.9 speed units, 1680 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":2987.9,"ev":"ai","k":"charge","msg":"TR Larache (Santa Maria de Gracia) [spain]: damaged beyond the charge limit - escapes on its own bearing (0 deg off straight away) under smoke"}
+{"t":2987.9,"ev":"ai","k":"scatter","msg":"TR Larache (Santa Maria de Gracia) [spain]: transport - runs, scattering"}
+{"t":2990.2,"s":[[0,-3113,22088,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21457,-2046,134,10.9,0,"r"]]}
+{"t":2995.3,"s":[[0,-3092,22164,15,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21522,-2108,134,10.3,0,"r"]]}
+{"t":3000.3,"s":[[0,-3071,22239,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21586,-2170,134,10.8,0,"r"]]}
+{"t":3005.3,"s":[[0,-3051,22313,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21649,-2232,134,10.9,0,"r"]]}
+{"t":3010.4,"s":[[0,-3030,22389,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21713,-2295,134,10.8,0,"r"]]}
+{"t":3015.4,"s":[[0,-3009,22463,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21777,-2357,135,11.0,0,"r"]]}
+{"t":3020.4,"s":[[0,-2989,22538,15,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21840,-2420,135,11.1,0,"r"]]}
+{"t":3025.4,"s":[[0,-2968,22613,15,6.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21904,-2483,135,7.4,0,"r"]]}
+{"t":3030.5,"s":[[0,-2947,22688,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,21967,-2546,135,10.8,0,"r"]]}
+{"t":3035.5,"s":[[0,-2927,22763,15,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22030,-2609,135,11.1,0,"r"]]}
+{"t":3040.5,"s":[[0,-2906,22839,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22093,-2672,135,10.8,0,"r"]]}
+{"t":3045.6,"s":[[0,-2885,22914,15,8.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22156,-2736,135,9.3,0,"r"]]}
+{"t":3050.6,"s":[[0,-2864,22989,15,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22219,-2799,135,10.7,0,"r"]]}
+{"t":3055.7,"s":[[0,-2844,23064,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22282,-2863,135,11.0,0,"r"]]}
+{"t":3060.7,"s":[[0,-2824,23139,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22344,-2926,136,10.8,0,"r"]]}
+{"t":3065.7,"s":[[0,-2803,23214,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22407,-2990,136,11.0,0,"r"]]}
+{"t":3070.7,"s":[[0,-2783,23289,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22469,-3054,136,10.8,0,"r"]]}
+{"t":3075.7,"s":[[0,-2762,23363,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22531,-3118,136,10.8,0,"r"]]}
+{"t":3080.7,"s":[[0,-2742,23438,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22593,-3181,136,10.8,0,"r"]]}
+{"t":3085.7,"s":[[0,-2722,23513,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22654,-3246,136,11.0,0,"r"]]}
+{"t":3090.8,"s":[[0,-2701,23588,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22716,-3310,136,10.9,0,"r"]]}
+{"t":3095.8,"s":[[0,-2681,23663,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22778,-3375,136,10.9,0,"r"]]}
+{"t":3100.8,"s":[[0,-2660,23738,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22840,-3439,136,10.8,0,"r"]]}
+{"t":3105.8,"s":[[0,-2640,23813,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22901,-3504,137,10.8,0,"r"]]}
+{"t":3110.9,"s":[[0,-2620,23888,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,22962,-3568,137,10.9,0,"r"]]}
+{"t":3115.9,"s":[[0,-2599,23963,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23024,-3633,137,10.7,0,"r"]]}
+{"t":3120.9,"s":[[0,-2579,24038,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23085,-3698,137,10.9,0,"r"]]}
+{"t":3125.9,"s":[[0,-2559,24113,15,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23146,-3763,137,9.2,0,"r"]]}
+{"t":3130.9,"s":[[0,-2538,24188,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23206,-3828,137,10.8,0,"r"]]}
+{"t":3136.0,"s":[[0,-2518,24263,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23267,-3894,137,10.8,0,"r"]]}
+{"t":3141.0,"s":[[0,-2497,24338,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23328,-3959,137,10.9,0,"r"]]}
+{"t":3146.0,"s":[[0,-2477,24413,15,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23389,-4025,137,11.1,0,"r"]]}
+{"t":3151.1,"s":[[0,-2457,24489,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23450,-4091,137,10.9,0,"r"]]}
+{"t":3156.1,"s":[[0,-2436,24564,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23510,-4157,138,10.8,0,"r"]]}
+{"t":3161.1,"s":[[0,-2416,24639,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23570,-4223,138,10.9,0,"r"]]}
+{"t":3166.2,"s":[[0,-2395,24714,15,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23631,-4289,138,11.2,0,"r"]]}
+{"t":3171.2,"s":[[0,-2375,24789,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23690,-4355,138,10.9,0,"r"]]}
+{"t":3176.2,"s":[[0,-2355,24864,15,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23750,-4421,138,10.8,0,"r"]]}
+{"t":3181.3,"s":[[0,-2334,24939,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23810,-4487,138,10.9,0,"r"]]}
+{"t":3186.3,"s":[[0,-2314,25014,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23870,-4554,138,10.9,0,"r"]]}
+{"t":3191.3,"s":[[0,-2293,25090,15,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23930,-4621,138,10.9,0,"r"]]}
+{"t":3196.3,"s":[[0,-2273,25164,15,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,23989,-4687,138,11.0,0,"r"]]}
+{"t":3201.4,"s":[[0,-2253,25239,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24048,-4753,138,10.8,0,"r"]]}
+{"t":3206.4,"s":[[0,-2231,25313,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24108,-4821,138,10.9,0,"r"]]}
+{"t":3211.4,"s":[[0,-2210,25386,17,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24167,-4887,139,10.9,0,"r"]]}
+{"t":3216.4,"s":[[0,-2187,25458,17,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24226,-4954,139,11.3,0,"r"]]}
+{"t":3220.6,"ev":"ai","k":"scatter","msg":"TR Firme (Santa Maria de Gracia) [spain] (tr) cannot outrun CA Berwick (Argyll) [britain] (8.6 vs own 4.9 speed units, 1018 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":3220.6,"ev":"ai","k":"charge","msg":"TR Firme (Santa Maria de Gracia) [spain]: damaged beyond the charge limit - escapes on its own bearing (-20 deg off straight away) under smoke"}
+{"t":3220.6,"ev":"ai","k":"scatter","msg":"TR Firme (Santa Maria de Gracia) [spain]: transport - runs, scattering"}
+{"t":3221.4,"s":[[0,-2164,25530,18,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24284,-5021,139,11.4,0,"r"]]}
+{"t":3226.5,"s":[[0,-2141,25602,18,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24343,-5088,139,10.8,0,"r"]]}
+{"t":3231.5,"s":[[0,-2117,25674,18,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24402,-5155,139,10.9,0,"r"]]}
+{"t":3236.5,"s":[[0,-2093,25746,19,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24460,-5222,139,10.8,0,"r"]]}
+{"t":3241.5,"s":[[0,-2068,25820,19,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24519,-5290,139,10.9,0,"r"]]}
+{"t":3246.5,"s":[[0,-2043,25894,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24577,-5357,139,10.8,0,"r"]]}
+{"t":3251.6,"s":[[0,-2018,25967,19,7.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24636,-5425,139,9.0,0,"r"]]}
+{"t":3256.6,"s":[[0,-1993,26041,19,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24694,-5493,139,10.3,0,"r"]]}
+{"t":3261.6,"s":[[0,-1968,26114,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24752,-5560,139,10.8,0,"r"]]}
+{"t":3266.6,"s":[[0,-1943,26187,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24810,-5628,140,10.8,0,"r"]]}
+{"t":3271.6,"s":[[0,-1917,26261,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24867,-5696,140,10.8,0,"r"]]}
+{"t":3276.7,"s":[[0,-1892,26335,19,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24926,-5765,140,9.2,0,"r"]]}
+{"t":3281.8,"s":[[0,-1867,26409,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,24984,-5833,140,10.8,0,"r"]]}
+{"t":3286.8,"s":[[0,-1841,26482,19,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25041,-5902,140,10.8,0,"r"]]}
+{"t":3291.8,"s":[[0,-1817,26554,18,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25099,-5970,140,10.7,0,"r"]]}
+{"t":3296.8,"s":[[0,-1794,26627,18,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25156,-6039,140,11.6,0,"r"]]}
+{"t":3301.9,"s":[[0,-1771,26700,17,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25214,-6108,140,10.7,0,"r"]]}
+{"t":3306.9,"s":[[0,-1748,26773,17,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25271,-6176,140,10.9,0,"r"]]}
+{"t":3312.0,"s":[[0,-1726,26847,17,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25328,-6245,140,10.8,0,"r"]]}
+{"t":3317.0,"s":[[0,-1704,26921,17,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25385,-6314,140,11.2,0,"r"]]}
+{"t":3322.0,"s":[[0,-1682,26996,16,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25442,-6383,141,10.7,0,"r"]],"tp":[[-1815,27083,1],[-1811,27085,1]]}
+{"t":3327.0,"s":[[0,-1660,27070,16,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25498,-6452,141,11.0,0,"r"]],"tp":[[-1930,27245,1],[-1935,27248,1]]}
+{"t":3332.1,"s":[[0,-1638,27145,16,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25555,-6521,141,10.5,0,"r"]],"tp":[[-2050,27413,1],[-2063,27416,1]]}
+{"t":3337.1,"s":[[0,-1616,27220,16,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25612,-6591,141,11.0,0,"r"]]}
+{"t":3342.2,"s":[[0,-1595,27295,16,11.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25669,-6660,141,12.7,0,"r"]]}
+{"t":3347.2,"s":[[0,-1573,27369,16,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25725,-6729,141,11.1,0,"r"]]}
+{"t":3352.3,"s":[[0,-1551,27445,16,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25781,-6799,141,11.4,0,"r"]]}
+{"t":3357.3,"s":[[0,-1530,27520,16,10.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25838,-6869,141,11.8,0,"r"]]}
+{"t":3362.3,"s":[[0,-1508,27594,16,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25893,-6938,141,10.9,0,"r"]]}
+{"t":3367.3,"s":[[0,-1487,27669,16,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,25949,-7008,141,10.9,0,"r"]]}
+{"t":3372.4,"s":[[0,-1465,27744,16,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26005,-7078,141,10.8,0,"r"]]}
+{"t":3377.4,"s":[[0,-1444,27818,16,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26061,-7148,141,10.6,0,"r"]]}
+{"t":3382.4,"s":[[0,-1422,27892,17,11.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26116,-7218,142,12.8,0,"r"]]}
+{"t":3387.4,"s":[[0,-1399,27965,17,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26172,-7288,142,10.8,0,"r"]]}
+{"t":3392.5,"s":[[0,-1376,28037,18,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26227,-7358,142,10.9,0,"r"]]}
+{"t":3397.5,"s":[[0,-1353,28109,18,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26283,-7428,142,11.1,0,"r"]]}
+{"t":3402.6,"s":[[0,-1328,28183,18,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26339,-7499,142,10.9,0,"r"]]}
+{"t":3407.7,"s":[[0,-1304,28256,19,8.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26395,-7571,142,9.5,0,"r"]]}
+{"t":3412.7,"s":[[0,-1279,28329,19,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26450,-7641,142,10.5,0,"r"]]}
+{"t":3417.7,"s":[[0,-1254,28402,19,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26505,-7712,142,11.0,0,"r"]]}
+{"t":3422.8,"s":[[0,-1229,28476,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26560,-7783,142,10.8,0,"r"]]}
+{"t":3427.8,"s":[[0,-1204,28549,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26614,-7853,142,10.8,0,"r"]]}
+{"t":3432.8,"s":[[0,-1179,28623,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26669,-7924,142,10.8,0,"r"]]}
+{"t":3437.8,"s":[[0,-1154,28696,19,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26723,-7995,142,10.9,0,"r"]]}
+{"t":3442.9,"s":[[0,-1128,28771,19,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26778,-8066,143,10.9,0,"r"]]}
+{"t":3447.9,"s":[[0,-1103,28844,19,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26833,-8137,143,10.4,0,"r"]]}
+{"t":3453.0,"s":[[0,-1078,28918,19,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26887,-8208,143,10.9,0,"r"]]}
+{"t":3458.0,"s":[[0,-1053,28992,19,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26941,-8279,143,11.0,0,"r"]]}
+{"t":3463.1,"s":[[0,-1028,29066,19,8.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,26995,-8351,143,9.5,0,"r"]]}
+{"t":3468.1,"s":[[0,-1003,29139,19,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27049,-8422,143,11.2,0,"r"]]}
+{"t":3473.1,"s":[[0,-978,29212,19,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27103,-8493,143,10.7,0,"r"]]}
+{"t":3478.1,"s":[[0,-953,29287,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27157,-8565,143,10.8,0,"r"]]}
+{"t":3483.2,"s":[[0,-929,29360,19,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27211,-8636,143,11.0,0,"r"]]}
+{"t":3488.2,"s":[[0,-904,29434,19,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27264,-8708,143,10.9,0,"r"]]}
+{"t":3493.2,"s":[[0,-879,29507,19,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27317,-8779,143,11.1,0,"r"]]}
+{"t":3498.2,"s":[[0,-854,29581,19,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27371,-8851,143,11.0,0,"r"]]}
+{"t":3503.3,"s":[[0,-829,29655,19,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27425,-8924,143,11.0,0,"r"]]}
+{"t":3508.3,"s":[[0,-805,29729,19,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27478,-8995,144,11.2,0,"r"]]}
+{"t":3513.4,"s":[[0,-779,29804,19,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27532,-9069,144,11.1,0,"r"]],"tp":[[-747,29809,1]]}
+{"t":3518.4,"s":[[0,-755,29878,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27585,-9140,144,10.8,0,"r"]],"tp":[[-562,29882,1],[-590,29871,1]]}
+{"t":3523.5,"s":[[0,-730,29952,19,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27638,-9213,144,10.7,0,"r"]],"tp":[[-401,29946,1]]}
+{"t":3528.6,"s":[[0,-705,30026,19,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27691,-9286,144,10.9,0,"r"]]}
+{"t":3533.6,"s":[[0,-680,30100,19,10.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27744,-9358,144,11.7,0,"r"]]}
+{"t":3538.6,"s":[[0,-655,30173,19,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27796,-9430,144,10.9,0,"r"]]}
+{"t":3543.7,"s":[[0,-630,30248,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27849,-9503,144,10.8,0,"r"]]}
+{"t":3548.7,"s":[[0,-606,30321,19,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27901,-9575,144,11.2,0,"r"]]}
+{"t":3553.8,"s":[[0,-581,30396,19,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,27954,-9648,144,11.0,0,"r"]]}
+{"t":3558.8,"s":[[0,-556,30469,19,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28006,-9721,144,10.9,0,"r"]]}
+{"t":3563.8,"s":[[0,-531,30543,19,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28059,-9794,144,11.2,0,"r"]]}
+{"t":3568.9,"s":[[0,-506,30616,19,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28111,-9866,144,10.8,0,"r"]]}
+{"t":3573.9,"s":[[0,-480,30688,20,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28163,-9939,145,10.9,0,"r"]]}
+{"t":3578.9,"s":[[0,-455,30759,20,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28215,-10012,145,10.6,0,"r"]]}
+{"t":3584.0,"s":[[0,-428,30829,21,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28267,-10085,145,10.5,0,"r"]]}
+{"t":3589.0,"s":[[0,-400,30899,22,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28318,-10158,145,10.9,0,"r"]]}
+{"t":3594.1,"s":[[0,-371,30969,23,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28370,-10232,145,10.9,0,"r"]]}
+{"t":3599.1,"s":[[0,-342,31038,23,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28422,-10305,145,11.0,0,"r"]]}
+{"t":3604.2,"s":[[0,-311,31108,24,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28474,-10379,145,11.1,0,"r"]]}
+{"t":3609.2,"s":[[0,-280,31176,25,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28525,-10453,145,10.7,0,"r"]]}
+{"t":3614.3,"s":[[0,-247,31245,26,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28577,-10526,145,11.1,0,"r"]]}
+{"t":3619.3,"s":[[0,-215,31312,26,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28628,-10600,145,10.8,0,"r"]]}
+{"t":3624.3,"s":[[0,-181,31380,27,8.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28679,-10673,145,10.2,0,"r"]]}
+{"t":3629.4,"s":[[0,-147,31448,27,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28730,-10747,145,10.7,0,"r"]]}
+{"t":3634.4,"s":[[0,-112,31515,27,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28781,-10820,145,10.9,0,"r"]]}
+{"t":3639.4,"s":[[0,-76,31583,28,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28832,-10894,145,10.6,0,"r"]]}
+{"t":3644.4,"s":[[0,-40,31652,28,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28882,-10968,146,11.1,0,"r"]]}
+{"t":3649.6,"s":[[0,-3,31722,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28934,-11043,146,10.9,0,"r"]]}
+{"t":3654.6,"s":[[0,34,31791,28,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,28985,-11117,146,10.8,0,"r"]]}
+{"t":3659.7,"s":[[0,70,31860,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29035,-11191,146,10.8,0,"r"]]}
+{"t":3664.7,"s":[[0,107,31929,28,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29086,-11265,146,10.5,0,"r"]]}
+{"t":3669.7,"s":[[0,144,31997,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29136,-11339,146,10.9,0,"r"]]}
+{"t":3675.0,"s":[[0,182,32068,28,7.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29188,-11416,146,8.9,0,"r"]]}
+{"t":3680.0,"s":[[0,219,32137,28,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29238,-11491,146,10.3,0,"r"]]}
+{"t":3685.0,"s":[[0,256,32206,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29288,-11565,146,10.9,0,"r"]]}
+{"t":3690.1,"s":[[0,292,32274,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29338,-11639,146,10.9,0,"r"]]}
+{"t":3695.1,"s":[[0,327,32342,27,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29387,-11714,146,11.0,0,"r"]]}
+{"t":3700.1,"s":[[0,362,32410,27,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29437,-11788,146,11.4,0,"r"]]}
+{"t":3705.1,"s":[[0,395,32478,26,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29486,-11862,146,10.8,0,"r"]]}
+{"t":3710.2,"s":[[0,428,32547,26,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29536,-11937,146,11.0,0,"r"]]}
+{"t":3715.2,"s":[[0,462,32616,25,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29585,-12011,147,10.8,0,"r"]]}
+{"t":3720.2,"s":[[0,495,32686,25,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29634,-12086,147,10.8,0,"r"]]}
+{"t":3725.2,"s":[[0,527,32755,25,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29683,-12161,147,10.9,0,"r"]]}
+{"t":3730.3,"s":[[0,560,32826,25,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29732,-12235,147,10.9,0,"r"]]}
+{"t":3735.3,"s":[[0,593,32896,25,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29781,-12310,147,11.0,0,"r"]]}
+{"t":3740.3,"s":[[0,626,32966,25,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29830,-12385,147,10.9,0,"r"]]}
+{"t":3745.3,"s":[[0,658,33037,25,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29878,-12460,147,10.9,0,"r"]]}
+{"t":3750.4,"s":[[0,691,33108,25,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29928,-12536,147,9.2,0,"r"]]}
+{"t":3755.4,"s":[[0,724,33179,25,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,29976,-12611,147,10.6,0,"r"]]}
+{"t":3760.4,"s":[[0,757,33249,25,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30025,-12686,147,10.9,0,"r"]]}
+{"t":3765.5,"s":[[0,789,33320,25,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30073,-12761,147,10.8,0,"r"]]}
+{"t":3770.5,"s":[[0,821,33390,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30122,-12836,147,10.8,0,"r"]]}
+{"t":3775.5,"s":[[0,853,33461,24,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30170,-12912,147,10.0,0,"r"]]}
+{"t":3780.6,"s":[[0,885,33532,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30218,-12987,147,10.8,0,"r"]]}
+{"t":3785.6,"s":[[0,917,33603,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30266,-13063,148,10.9,0,"r"]]}
+{"t":3790.6,"s":[[0,949,33674,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30314,-13138,148,10.9,0,"r"]]}
+{"t":3795.6,"s":[[0,981,33745,24,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30362,-13214,148,11.3,0,"r"]]}
+{"t":3800.7,"s":[[0,1012,33816,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30410,-13289,148,10.9,0,"r"]]}
+{"t":3805.7,"s":[[0,1044,33886,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30457,-13365,148,10.9,0,"r"]]}
+{"t":3810.7,"s":[[0,1076,33957,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30505,-13441,148,10.9,0,"r"]]}
+{"t":3815.7,"s":[[0,1108,34029,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30552,-13517,148,10.9,0,"r"]]}
+{"t":3820.8,"s":[[0,1139,34099,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30600,-13592,148,10.9,0,"r"]]}
+{"t":3825.8,"s":[[0,1171,34170,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30647,-13668,148,10.8,0,"r"]]}
+{"t":3830.8,"s":[[0,1203,34242,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30694,-13744,148,10.8,0,"r"]]}
+{"t":3835.9,"s":[[0,1234,34312,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30742,-13820,148,10.9,0,"r"]]}
+{"t":3840.9,"s":[[0,1265,34383,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30789,-13896,148,10.9,0,"r"]]}
+{"t":3845.9,"s":[[0,1296,34454,24,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30835,-13972,148,10.8,0,"r"]]}
+{"t":3850.9,"s":[[0,1327,34525,23,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30882,-14048,148,10.6,0,"r"]]}
+{"t":3856.0,"s":[[0,1358,34596,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30930,-14125,148,11.0,0,"r"]]}
+{"t":3861.0,"s":[[0,1389,34668,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,30976,-14201,149,10.9,0,"r"]]}
+{"t":3866.0,"s":[[0,1420,34739,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31023,-14278,149,10.9,0,"r"]]}
+{"t":3871.0,"s":[[0,1451,34810,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31069,-14354,149,10.9,0,"r"]]}
+{"t":3876.1,"s":[[0,1481,34882,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31116,-14431,149,10.8,0,"r"]]}
+{"t":3879.5,"ev":"ai","k":"scatter","msg":"TR Santo Cristo de Burgos (Santa Maria de Gracia) [spain] (tr) cannot outrun CA Berwick (Argyll) [britain] (8.6 vs own 4.9 speed units, 1120 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":3879.5,"ev":"ai","k":"charge","msg":"TR Santo Cristo de Burgos (Santa Maria de Gracia) [spain]: damaged beyond the charge limit - escapes on its own bearing (+20 deg off straight away) under smoke"}
+{"t":3879.5,"ev":"ai","k":"scatter","msg":"TR Santo Cristo de Burgos (Santa Maria de Gracia) [spain]: transport - runs, scattering"}
+{"t":3881.1,"s":[[0,1512,34953,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31162,-14507,149,10.9,0,"r"]]}
+{"t":3886.1,"s":[[0,1543,35025,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31208,-14583,149,10.9,0,"r"]]}
+{"t":3891.1,"s":[[0,1573,35096,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31255,-14660,149,10.9,0,"r"]]}
+{"t":3896.2,"s":[[0,1604,35167,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31301,-14736,149,10.8,0,"r"]]}
+{"t":3901.2,"s":[[0,1635,35239,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31347,-14813,149,10.9,0,"r"]]}
+{"t":3906.3,"s":[[0,1666,35311,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31393,-14891,149,10.9,0,"r"]]}
+{"t":3911.3,"s":[[0,1697,35381,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31439,-14967,149,10.9,0,"r"]]}
+{"t":3916.3,"s":[[0,1728,35452,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31485,-15044,149,10.9,0,"r"]]}
+{"t":3921.3,"s":[[0,1760,35523,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31530,-15120,149,10.9,0,"r"]]}
+{"t":3926.3,"s":[[0,1791,35594,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31576,-15197,149,10.9,0,"r"]]}
+{"t":3931.3,"s":[[0,1823,35664,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31621,-15274,149,10.9,0,"r"]]}
+{"t":3936.3,"s":[[0,1854,35735,24,7.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31667,-15351,149,9.1,0,"r"]]}
+{"t":3941.3,"s":[[0,1886,35806,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31712,-15427,150,10.8,0,"r"]]}
+{"t":3946.4,"s":[[0,1917,35877,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31757,-15504,150,10.9,0,"r"]]}
+{"t":3951.4,"s":[[0,1949,35947,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31802,-15581,150,10.9,0,"r"]]}
+{"t":3956.4,"s":[[0,1980,36019,24,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31847,-15659,150,10.5,0,"r"]]}
+{"t":3961.4,"s":[[0,2012,36090,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31892,-15736,150,10.8,0,"r"]]}
+{"t":3966.5,"s":[[0,2044,36161,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31937,-15813,150,10.9,0,"r"]]}
+{"t":3971.5,"s":[[0,2076,36232,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,31982,-15891,150,10.9,0,"r"]]}
+{"t":3976.5,"s":[[0,2107,36303,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32027,-15968,150,10.9,0,"r"]]}
+{"t":3981.6,"s":[[0,2139,36374,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32072,-16046,150,11.0,0,"r"]]}
+{"t":3986.6,"s":[[0,2171,36445,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32116,-16123,150,10.9,0,"r"]]}
+{"t":3991.6,"s":[[0,2203,36516,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32161,-16201,150,10.9,0,"r"]]}
+{"t":3996.7,"s":[[0,2234,36588,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32206,-16279,150,10.8,0,"r"]]}
+{"t":4001.8,"s":[[0,2266,36659,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32251,-16357,150,10.9,0,"r"]]}
+{"t":4006.8,"s":[[0,2298,36731,24,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32295,-16436,150,10.4,0,"r"]]}
+{"t":4011.8,"s":[[0,2330,36802,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32340,-16513,150,10.9,0,"r"]]}
+{"t":4016.9,"s":[[0,2362,36873,24,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32384,-16591,150,11.0,0,"r"]]}
+{"t":4021.9,"s":[[0,2393,36944,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32428,-16669,150,10.9,0,"r"]]}
+{"t":4026.9,"s":[[0,2425,37015,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32472,-16747,151,10.9,0,"r"]]}
+{"t":4031.9,"s":[[0,2456,37086,24,8.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32516,-16824,151,9.3,0,"r"]]}
+{"t":4036.9,"s":[[0,2488,37156,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32559,-16902,151,10.9,0,"r"]]}
+{"t":4041.9,"s":[[0,2520,37227,24,11.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32603,-16980,151,12.8,0,"r"]]}
+{"t":4047.0,"s":[[0,2551,37298,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32647,-17058,151,10.9,0,"r"]]}
+{"t":4052.0,"s":[[0,2583,37369,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32690,-17136,151,10.9,0,"r"]]}
+{"t":4057.0,"s":[[0,2615,37440,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32734,-17214,151,11.0,0,"r"]]}
+{"t":4062.0,"s":[[0,2646,37511,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32777,-17292,151,10.9,0,"r"]]}
+{"t":4067.1,"s":[[0,2678,37582,24,8.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32821,-17371,151,9.6,0,"r"]]}
+{"t":4072.1,"s":[[0,2710,37653,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32864,-17449,151,11.0,0,"r"]]}
+{"t":4077.2,"s":[[0,2741,37725,24,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32908,-17528,151,10.8,0,"r"]]}
+{"t":4082.2,"s":[[0,2772,37795,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32951,-17606,151,11.0,0,"r"]]}
+{"t":4087.2,"s":[[0,2803,37866,24,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,32994,-17684,151,11.1,0,"r"]]}
+{"t":4092.2,"s":[[0,2834,37938,24,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33037,-17762,151,10.9,0,"r"]]}
+{"t":4097.2,"s":[[0,2865,38009,24,11.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33079,-17841,151,12.7,0,"r"]]}
+{"t":4102.2,"s":[[0,2896,38080,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33122,-17919,151,10.9,0,"r"]]}
+{"t":4107.3,"s":[[0,2927,38151,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33165,-17997,151,10.9,0,"r"]]}
+{"t":4112.3,"s":[[0,2958,38222,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33207,-18076,152,10.8,0,"r"]]}
+{"t":4117.3,"s":[[0,2989,38294,23,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33250,-18155,152,10.3,0,"r"]]}
+{"t":4122.3,"s":[[0,3020,38365,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33293,-18233,152,10.9,0,"r"]]}
+{"t":4127.4,"s":[[0,3051,38436,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33335,-18312,152,10.9,0,"r"]]}
+{"t":4132.4,"s":[[0,3082,38508,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33378,-18391,152,10.9,0,"r"]]}
+{"t":4137.4,"s":[[0,3113,38579,23,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33420,-18469,152,11.1,0,"r"]]}
+{"t":4142.4,"s":[[0,3143,38650,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33462,-18548,152,10.8,0,"r"]]}
+{"t":4147.4,"s":[[0,3174,38721,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33504,-18626,152,10.8,0,"r"]]}
+{"t":4152.5,"s":[[0,3205,38793,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33546,-18706,152,11.0,0,"r"]]}
+{"t":4157.5,"s":[[0,3236,38864,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33588,-18784,152,10.9,0,"r"]]}
+{"t":4162.5,"s":[[0,3267,38935,23,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33630,-18863,152,10.6,0,"r"]]}
+{"t":4167.5,"s":[[0,3298,39006,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33672,-18942,152,10.9,0,"r"]]}
+{"t":4172.5,"s":[[0,3328,39077,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33713,-19021,152,10.9,0,"r"]]}
+{"t":4177.5,"s":[[0,3359,39149,23,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33755,-19100,152,10.5,0,"r"]]}
+{"t":4182.6,"s":[[0,3390,39220,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33797,-19180,152,10.9,0,"r"]]}
+{"t":4187.7,"s":[[0,3422,39293,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33839,-19261,152,10.9,0,"r"]]}
+{"t":4192.8,"s":[[0,3453,39365,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33881,-19340,152,10.9,0,"r"]]}
+{"t":4197.8,"s":[[0,3484,39436,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33922,-19420,152,10.9,0,"r"]]}
+{"t":4202.8,"s":[[0,3515,39508,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,33964,-19499,152,10.8,0,"r"]]}
+{"t":4205.8,"ev":"ai","k":"target","msg":"player order: CA Berwick (Argyll) [britain] all guns fire at TR San Pastor (Santa Maria de Gracia) [spain] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":4206.6,"ev":"ai","k":"target","msg":"player order: CA Berwick (Argyll) [britain] - TR San Pastor (Santa Maria de Gracia) [spain] is out of the fight, the mod picks targets again"}
+{"t":4207.9,"s":[[0,3546,39579,23,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34005,-19578,153,11.1,0,"r"]]}
+{"t":4212.9,"s":[[0,3577,39651,23,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34046,-19658,153,10.9,0,"r"]]}
+{"t":4217.9,"s":[[0,3607,39722,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34088,-19737,153,10.9,0,"r"]],"tp":[[3649,39813,1]]}
+{"t":4222.9,"s":[[0,3638,39793,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34129,-19816,153,10.9,0,"r"]],"tp":[[3730,39996,1]]}
+{"t":4228.0,"s":[[0,3669,39863,25,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34170,-19896,153,10.9,0,"r"]],"tp":[[3808,40175,1]]}
+{"t":4233.0,"s":[[0,3702,39931,27,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34210,-19975,153,10.9,0,"r"]]}
+{"t":4238.0,"s":[[0,3737,39996,29,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34251,-20055,153,10.6,0,"r"]]}
+{"t":4243.0,"s":[[0,3774,40060,31,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34292,-20135,153,10.9,0,"r"]]}
+{"t":4248.1,"s":[[0,3812,40120,33,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34333,-20214,153,10.8,0,"r"]]}
+{"t":4253.1,"s":[[0,3852,40181,34,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34373,-20294,153,10.9,0,"r"]]}
+{"t":4258.1,"s":[[0,3893,40240,34,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34414,-20374,153,10.0,0,"r"]]}
+{"t":4263.2,"s":[[0,3933,40300,34,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34455,-20454,153,10.9,0,"r"]]}
+{"t":4268.2,"s":[[0,3974,40360,35,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34495,-20533,153,11.4,0,"r"]]}
+{"t":4273.2,"s":[[0,4015,40419,35,8.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34535,-20613,153,10.5,0,"r"]]}
+{"t":4278.2,"s":[[0,4057,40479,35,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34575,-20692,153,10.9,0,"r"]]}
+{"t":4283.2,"s":[[0,4100,40541,35,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34616,-20772,153,10.9,0,"r"]]}
+{"t":4288.2,"s":[[0,4143,40603,35,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34656,-20852,153,10.9,0,"r"]]}
+{"t":4293.3,"s":[[0,4188,40667,35,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34696,-20932,153,10.9,0,"r"]]}
+{"t":4298.3,"s":[[0,4232,40731,35,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34736,-21013,153,10.9,0,"r"]]}
+{"t":4303.3,"s":[[0,4277,40794,35,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34776,-21092,154,11.1,0,"r"]]}
+{"t":4308.4,"s":[[0,4321,40858,35,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34816,-21172,154,10.8,0,"r"]]}
+{"t":4313.4,"s":[[0,4366,40922,35,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34855,-21252,154,10.8,0,"r"]]}
+{"t":4318.4,"s":[[0,4410,40985,35,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34895,-21332,154,10.9,0,"r"]]}
+{"t":4323.4,"s":[[0,4455,41049,35,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34935,-21413,154,10.9,0,"r"]]}
+{"t":4328.5,"s":[[0,4500,41113,35,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,34974,-21493,154,10.9,0,"r"]]}
+{"t":4329.3,"ev":"ai","k":"scatter","msg":"TR San Pastor (Santa Maria de Gracia) [spain] (tr) cannot outrun CA Berwick (Argyll) [britain] (8.6 vs own 3.8 speed units, 533 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":4329.3,"ev":"ai","k":"charge","msg":"TR San Pastor (Santa Maria de Gracia) [spain]: damaged beyond the charge limit - escapes on its own bearing (0 deg off straight away) under smoke"}
+{"t":4329.3,"ev":"ai","k":"scatter","msg":"TR San Pastor (Santa Maria de Gracia) [spain]: transport - runs, scattering"}
+{"t":4333.5,"s":[[0,4545,41177,35,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35014,-21574,154,10.9,0,"r"]]}
+{"t":4338.6,"s":[[0,4590,41241,35,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35053,-21655,154,10.8,0,"r"]]}
+{"t":4343.6,"s":[[0,4634,41304,35,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35093,-21735,154,10.9,0,"r"]]}
+{"t":4348.6,"s":[[0,4679,41368,35,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35132,-21816,154,10.9,0,"r"]]}
+{"t":4353.6,"s":[[0,4723,41432,35,9.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35171,-21896,154,11.2,0,"r"]]}
+{"t":4358.6,"s":[[0,4768,41495,35,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35210,-21976,154,10.9,0,"r"]]}
+{"t":4363.7,"s":[[0,4812,41559,35,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35249,-22056,154,10.9,0,"r"]]}
+{"t":4368.7,"s":[[0,4857,41622,35,8.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35287,-22136,154,9.2,0,"r"]]}
+{"t":4373.7,"s":[[0,4901,41685,35,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35326,-22217,154,10.9,0,"r"]]}
+{"t":4378.7,"s":[[0,4946,41749,35,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35365,-22297,154,10.9,0,"r"]]}
+{"t":4383.8,"s":[[0,4991,41813,35,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35404,-22379,154,10.8,0,"r"]]}
+{"t":4385.5,"ev":"ai","k":"scatter","msg":"TR Almirante Valdés (Santa Maria de Gracia) [spain] (tr) cannot outrun CA Berwick (Argyll) [britain] (8.6 vs own 4.9 speed units, 1075 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":4385.5,"ev":"ai","k":"charge","msg":"TR Almirante Valdés (Santa Maria de Gracia) [spain]: damaged beyond the charge limit - escapes on its own bearing (-40 deg off straight away) under smoke"}
+{"t":4385.5,"ev":"ai","k":"scatter","msg":"TR Almirante Valdés (Santa Maria de Gracia) [spain]: transport - runs, scattering"}
+{"t":4388.8,"s":[[0,5033,41876,34,7.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35443,-22460,154,9.2,0,"r"]]}
+{"t":4393.8,"s":[[0,5074,41938,33,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35481,-22540,155,10.9,0,"r"]]}
+{"t":4398.9,"s":[[0,5115,42001,32,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35519,-22621,155,11.7,0,"r"]]}
+{"t":4403.9,"s":[[0,5155,42065,32,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35558,-22702,155,10.9,0,"r"]]}
+{"t":4408.9,"s":[[0,5194,42129,31,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35596,-22782,155,10.8,0,"r"]]}
+{"t":4413.9,"s":[[0,5232,42194,30,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35634,-22864,155,11.0,0,"r"]]}
+{"t":4418.9,"s":[[0,5270,42260,30,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35672,-22944,155,10.8,0,"r"]]}
+{"t":4424.0,"s":[[0,5308,42326,29,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35710,-23025,155,11.6,0,"r"]]}
+{"t":4429.0,"s":[[0,5345,42392,29,8.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35748,-23106,155,9.7,0,"r"]]}
+{"t":4434.0,"s":[[0,5382,42459,29,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35786,-23187,155,10.9,0,"r"]]}
+{"t":4439.0,"s":[[0,5419,42525,29,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35824,-23268,155,10.3,0,"r"]]}
+{"t":4444.2,"s":[[0,5457,42594,29,7.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35863,-23351,155,8.7,0,"r"]]}
+{"t":4449.2,"s":[[0,5494,42662,29,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35900,-23432,155,11.1,0,"r"]]}
+{"t":4454.2,"s":[[0,5531,42730,29,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35938,-23513,155,10.9,0,"r"]]}
+{"t":4459.2,"s":[[0,5568,42798,29,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,35975,-23594,155,10.9,0,"r"]]}
+{"t":4464.3,"s":[[0,5605,42867,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36013,-23675,155,10.8,0,"r"]]}
+{"t":4469.3,"s":[[0,5642,42934,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36050,-23756,155,10.8,0,"r"]]}
+{"t":4474.3,"s":[[0,5679,43003,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36088,-23838,155,10.9,0,"r"]]}
+{"t":4479.3,"s":[[0,5717,43071,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36125,-23919,155,10.9,0,"r"]]}
+{"t":4484.4,"s":[[0,5754,43140,28,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36162,-24000,155,11.3,0,"r"]]}
+{"t":4489.5,"s":[[0,5791,43209,28,8.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36200,-24083,155,9.8,0,"r"]]}
+{"t":4494.5,"s":[[0,5828,43277,28,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36237,-24164,156,10.7,0,"r"]]}
+{"t":4499.5,"s":[[0,5865,43346,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36274,-24246,156,10.8,0,"r"]]}
+{"t":4504.5,"s":[[0,5902,43414,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36311,-24327,156,10.9,0,"r"]]}
+{"t":4509.5,"s":[[0,5939,43482,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36348,-24408,156,10.9,0,"r"]]}
+{"t":4514.6,"s":[[0,5976,43551,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36385,-24490,156,10.8,0,"r"]]}
+{"t":4519.6,"s":[[0,6013,43619,28,10.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36421,-24571,156,11.6,0,"r"]]}
+{"t":4524.6,"s":[[0,6050,43688,28,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36458,-24653,156,10.7,0,"r"]]}
+{"t":4529.6,"s":[[0,6087,43756,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36495,-24734,156,10.9,0,"r"]]}
+{"t":4534.7,"s":[[0,6124,43825,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36531,-24816,156,10.9,0,"r"]]}
+{"t":4539.7,"s":[[0,6161,43893,28,9.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36568,-24898,156,11.0,0,"r"]]}
+{"t":4544.7,"s":[[0,6197,43961,28,10.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36604,-24979,156,11.9,0,"r"]]}
+{"t":4549.7,"s":[[0,6234,44029,28,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36640,-25060,156,10.7,0,"r"]]}
+{"t":4554.7,"s":[[0,6271,44097,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36676,-25142,156,10.9,0,"r"]]}
+{"t":4559.7,"s":[[0,6308,44166,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36712,-25223,156,10.8,0,"r"]]}
+{"t":4564.8,"s":[[0,6345,44234,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36749,-25305,156,10.9,0,"r"]]}
+{"t":4569.8,"s":[[0,6382,44302,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36785,-25387,156,10.8,0,"r"]]}
+{"t":4574.8,"s":[[0,6419,44371,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36821,-25469,156,10.9,0,"r"]]}
+{"t":4578.3,"ev":"ai","k":"target","msg":"player order: CA Berwick (Argyll) [britain] all guns fire at TR Santa Maria de Gracia (Santa Maria de Gracia) [spain] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":4579.8,"s":[[0,6456,44439,28,9.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36857,-25551,156,11.4,0,"r"]]}
+{"t":4581.1,"ev":"ai","k":"target","msg":"player order: CA Berwick (Argyll) [britain] - TR Santa Maria de Gracia (Santa Maria de Gracia) [spain] is out of the fight, the mod picks targets again"}
+{"t":4584.8,"s":[[0,6492,44507,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36892,-25632,156,11.0,0,"r"]]}
+{"t":4589.9,"s":[[0,6529,44576,28,9.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36928,-25715,156,11.3,0,"r"]]}
+{"t":4594.9,"s":[[0,6566,44644,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,36964,-25796,156,10.9,0,"r"]]}
+{"t":4599.9,"s":[[0,6603,44713,28,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37000,-25879,157,11.0,0,"r"]]}
+{"t":4604.9,"s":[[0,6640,44781,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37035,-25960,157,10.8,0,"r"]]}
+{"t":4610.0,"s":[[0,6677,44849,28,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37071,-26043,157,10.9,0,"r"]]}
+{"t":4615.0,"s":[[0,6713,44917,27,10.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37106,-26125,157,12.3,0,"r"]]}
+{"t":4620.0,"s":[[0,6747,44984,26,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37142,-26207,157,10.9,0,"r"]]}
+{"t":4625.1,"s":[[0,6780,45050,26,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37177,-26289,157,10.9,0,"r"]]}
+{"t":4630.1,"s":[[0,6811,45118,25,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37213,-26372,157,10.9,0,"r"]]}
+{"t":4635.1,"s":[[0,6842,45186,24,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37248,-26454,157,10.9,0,"r"]]}
+{"t":4640.1,"s":[[0,6872,45255,23,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37283,-26536,157,11.2,0,"r"]]}
+{"t":4645.2,"s":[[0,6902,45324,23,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37318,-26618,157,10.8,0,"r"]]}
+{"t":4650.2,"s":[[0,6930,45394,22,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37353,-26700,157,10.9,0,"r"]]}
+{"t":4655.2,"s":[[0,6958,45464,21,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37388,-26782,157,10.4,0,"r"]]}
+{"t":4660.2,"s":[[0,6986,45535,21,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37423,-26865,157,10.9,0,"r"]]}
+{"t":4665.3,"s":[[0,7013,45606,21,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37458,-26947,157,11.0,0,"r"]]}
+{"t":4670.3,"s":[[0,7039,45677,20,9.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37493,-27030,157,11.0,0,"r"]]}
+{"t":4675.3,"s":[[0,7066,45749,20,12.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37528,-27112,157,15.0,0,"r"]]}
+{"t":4680.4,"s":[[0,7092,45821,20,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37562,-27195,157,10.9,0,"r"]]}
+{"t":4685.4,"s":[[0,7119,45894,20,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37597,-27277,157,10.9,0,"r"]]}
+{"t":4690.4,"s":[[0,7146,45967,20,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37632,-27360,157,10.8,0,"r"]]}
+{"t":4695.5,"s":[[0,7172,46041,20,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37666,-27443,157,10.8,0,"r"]]}
+{"t":4700.6,"s":[[0,7199,46115,20,9.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37701,-27526,157,10.8,0,"r"]]}
+{"t":4705.6,"s":[[0,7224,46187,18,9.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37735,-27609,157,11.0,0,"r"]]}
+{"t":4710.6,"s":[[0,7246,46260,16,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37770,-27691,157,10.8,0,"r"]]}
+{"t":4715.6,"s":[[0,7265,46332,13,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37804,-27774,157,11.0,0,"r"]]}
+{"t":4720.6,"s":[[0,7281,46404,11,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37838,-27856,157,10.9,0,"r"]]}
+{"t":4725.7,"s":[[0,7294,46476,9,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37873,-27939,158,11.0,0,"r"]]}
+{"t":4730.7,"s":[[0,7304,46547,7,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37907,-28022,158,11.1,0,"r"]]}
+{"t":4735.7,"s":[[0,7312,46617,6,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37941,-28105,158,11.0,0,"r"]]}
+{"t":4740.8,"s":[[0,7318,46688,4,8.6,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,37975,-28187,158,10.8,0,"r"]]}
+{"t":4745.8,"s":[[0,7322,46760,3,8.4,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38009,-28269,158,10.5,0,"r"]]}
+{"t":4750.8,"s":[[0,7325,46832,1,8.8,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38043,-28352,158,10.9,0,"r"]]}
+{"t":4755.8,"s":[[0,7326,46905,0,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38077,-28435,158,11.1,0,"r"]]}
+{"t":4760.8,"s":[[0,7325,46978,359,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38111,-28518,158,10.9,0,"r"]]}
+{"t":4765.9,"s":[[0,7323,47051,358,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38145,-28601,158,10.9,0,"r"]]}
+{"t":4770.9,"s":[[0,7319,47125,357,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38179,-28683,158,10.9,0,"r"]]}
+{"t":4776.0,"s":[[0,7315,47199,356,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38213,-28767,158,11.0,0,"r"]]}
+{"t":4781.0,"s":[[0,7309,47274,355,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38247,-28850,158,11.1,0,"r"]]}
+{"t":4786.0,"s":[[0,7302,47347,354,9.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38281,-28933,158,10.9,0,"r"]]}
+{"t":4791.1,"s":[[0,7294,47422,354,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38314,-29016,158,10.9,0,"r"]]}
+{"t":4796.1,"s":[[0,7285,47497,353,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38348,-29099,158,10.9,0,"r"]]}
+{"t":4801.1,"s":[[0,7276,47571,352,9.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38382,-29182,158,10.9,0,"r"]]}
+{"t":4806.2,"s":[[0,7265,47646,351,9.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38416,-29265,158,10.9,0,"r"]]}
+{"t":4811.2,"s":[[0,7253,47719,349,8.9,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38450,-29348,158,10.9,0,"r"]]}
+{"t":4816.3,"s":[[0,7236,47789,345,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38483,-29431,158,10.8,0,"r"]]}
+{"t":4821.3,"s":[[0,7215,47857,341,8.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38517,-29514,158,10.9,0,"r"]]}
+{"t":4826.3,"s":[[0,7189,47922,337,8.5,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38550,-29597,158,10.9,0,"r"]]}
+{"t":4831.4,"s":[[0,7160,47984,333,8.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38584,-29680,158,10.9,0,"r"]]}
+{"t":4836.4,"s":[[0,7128,48043,330,15.7,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38618,-29763,158,20.9,0,"r"]]}
+{"t":4841.4,"s":[[0,7094,48100,327,7.0,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38651,-29846,158,9.6,0,"r"]]}
+{"t":4846.4,"s":[[0,7057,48154,324,8.1,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38685,-29929,158,10.9,0,"r"]]}
+{"t":4851.4,"s":[[0,7016,48207,322,8.2,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38718,-30011,158,10.9,0,"r"]]}
+{"t":4856.4,"s":[[0,6973,48260,319,8.3,0,"a"],[1,1561,-2877,150,0.0,0,"x"],[2,-9693,-1028,156,0.0,0,"x"],[3,38752,-30094,158,10.9,0,"r"]]}
+{"t":4858.2,"ev":"end"}
