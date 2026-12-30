@@ -6419,13 +6419,6 @@
         "ver":  "1.2.78-beta.1032"
     },
     {
-        "file":  "65f46f45_1904-11_20261223_232606_battle.jsonl",
-        "who":  "Anonymous tester 65f46f",
-        "title":  "1904 USA vs Russia - 3 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1030"
-    },
-    {
         "file":  "8cff4fec_1910-10_20261223_234621_battle.jsonl",
         "who":  "Anonymous tester 8cff4f",
         "title":  "1910 Japan vs China - 19 sunk",
@@ -6478,13 +6471,6 @@
         "file":  "e0389529_1904-03_20261224_002719_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1904 Ottoman Empire vs Germany - 14 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "e0389529_1903-10_20261223_232026_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1903 Ottoman Empire vs Germany - 31 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1032"
     }
