@@ -6153,20 +6153,6 @@
         "ver":  "1.2.78-beta.1032"
     },
     {
-        "file":  "17227a3a_1901-02_20261223_175155_battle.jsonl",
-        "who":  "Anonymous tester 17227a",
-        "title":  "1901 France vs USA - 2 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1031"
-    },
-    {
-        "file":  "17227a3a_1901-01_20261223_174654_battle.jsonl",
-        "who":  "Anonymous tester 17227a",
-        "title":  "1901 USA vs France - 2 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1031"
-    },
-    {
         "file":  "12a0ca2e_1932-06_20261224_093251_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1932 Germany vs France - 4 sunk",
@@ -6317,13 +6303,6 @@
         "file":  "3ed3d79a_1891-08_20261223_181928_battle.jsonl",
         "who":  "Anonymous tester 3ed3d7",
         "title":  "1891 China vs Germany - 6 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "3ed3d79a_1891-08_20261223_175256_battle.jsonl",
-        "who":  "Anonymous tester 3ed3d7",
-        "title":  "1891 Germany vs China - 25 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1032"
     },
@@ -6492,13 +6471,6 @@
         "file":  "97e46c23_1906-01_20261223_181133_battle.jsonl",
         "who":  "Anonymous tester 97e46c",
         "title":  "1906 Italy vs Austria - 5 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "97e46c23_1916-01_20261223_174713_battle.jsonl",
-        "who":  "Anonymous tester 97e46c",
-        "title":  "1916 USA vs Spain - 7 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1032"
     }
