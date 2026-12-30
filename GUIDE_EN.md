@@ -44,7 +44,8 @@ Another early tester, thunderspirit2014, singled out exactly this: the base-game
 **Battles that open at close range.** Most battles open at the game's own distance. The mod opens some campaign battles closer, as such actions were fought:
 - **Night battles** open at about 8 km (about 6 km before 1910, 12 km from 1940). Lookouts, searchlights and star shells found the enemy only a few kilometres away. Switches: F10 > Campaign AI > NightShortRange (245) and NightRangeKm (246).
 - **Ambushes** open at 10 km. An ambush is a dusk or night battle chosen by a faster side with much better scouting.
-- **AI light forces:** when the AI side has only light ships, one day battle in three opens with its nearest ship at 1.2 times its longest torpedo range (0.8 times at night). The exception is when those ships are outgunned and outranged and will withdraw at once.
+- **AI light forces:** in a campaign, when the AI side has only light ships, one battle in three opens with its nearest ship at 1.2 times its longest torpedo range (0.8 times at night), but at least 5 km away. At night it can be closer when those ships are faster and better informed than you. The exception is when they are outgunned and outranged and will withdraw at once. Custom battles and missions keep the distance chosen for them.
+- **Very close starts:** when the fleets would start less than 3 km apart, the enemy ships begin at least 5 km from yours. An ambush, or a night battle against an enemy that is both faster and better informed, stays as close as before (F10 > Campaign AI > BattleStartMinimumGap, 670).
 - **Carrier battles** open far, at about 50 km.
 
 The hour of the battle is chosen by the faster side, or by the side that made the contact (F10 > Campaign AI > BattleHourChoice, 163). If a day battle opened close outside these cases, please send MelonLoader\Latest.log; its [BattleHour] lines show which rule moved the ships.
@@ -278,8 +279,8 @@ What the 1.2.77 betas add (each with its switch in the F10 panel):
 - **Wakes** are seen farther in a calm sea and closer in a rough one.
 
 **Crews**
-- Ships at sea (patrols, sea control, escorts, invasions) gain crew training each month, up to Trained; only battle makes a crew Regular or better.
-- Each October the yearly draft costs every crew part of a level; battle-hardened crews lose less.
+- Ships at sea (sea control, trade protection, invasions) gain 0.15 of a crew level each month, up to Trained. Only battle makes a crew Regular or better.
+- Every October part of each crew goes home and recruits take their places. A crew up to Trained loses half a level, a crew of level Regular or above a quarter. Three to four months at sea make good what a trained crew lost. In port the loss is the same, and nothing is won back by sea time. More conscription makes your loss larger, less makes it smaller.
 
 **Ship design**
 - A design up to 8% over its displacement can still be built, as many ships of the period were completed overweight.
@@ -303,8 +304,9 @@ What the later 1.2.77 betas add (each with its switch in the F10 panel).
 **Army and economy**
 - **Armies follow the economy** - a great power's army is capped by what its economy can pay and equip (budget per head), not only by its population, and it is weaker the farther it fights over land from its home provinces (down to half).
 - **Army budget** - the game's hidden army budget is yours to set: a slider in the Finances window (or ArmyBudgetPct in F10), 50-200 %. A cut moves money to the navy month by month and raises growth; the army shrinks at once. A raise does the opposite, and the army grows only six months later.
-- **Garrisons** of occupied provinces are paid from the army budget, not from the naval funds. Their cost is shown next to the army budget slider and in the monthly report.
-- **Occupation is meant to be expensive.** Iron Admiral is not a game of conquering the world. Holding another nation's home provinces costs money (garrisons and administration), relations with that nation, its allies and the neighbours, and unrest at home, and the burden grows with the population and strength of what you hold - a small nation cannot hold a great power's heartland for long. Each turn you choose for every occupied province: pay for garrisons, grant a step of autonomy (after the last step the province goes back peacefully) or rule with a hard hand (no money, but unrest and risings). Expansion that pays is in colonies, not in the home provinces of other powers.
+- **Garrisons** of occupied home provinces of another great power are paid from your main treasury, not from the army budget. While you hold such provinces, the Finances window shows a slider of their own, Occupation Garrisons. Their cost is in the monthly report. Only when you switch OccupationGarrisons (F10, 497) off does the army budget pay them.
+- **Occupation is meant to be expensive.** Iron Admiral is not a game of conquering the world. Holding another nation's home provinces costs money (garrisons and administration), relations with that nation, its allies and the neighbours, and unrest at home, and the burden grows with the population and strength of what you hold - a small nation cannot hold a great power's heartland for long. You set the garrisons for all occupied provinces with one slider in the Finances window. The list of provinces there lets you grant a step of autonomy or give a province back. After the last step of autonomy the province goes back peacefully. Expansion that pays is in colonies, not in the home provinces of other powers.
+- **Risings put down.** The mod now remembers after a load how many risings you have put down in an occupied province. Each one makes the next dearer and adds more unrest, shortens the calm after it, and raises the cost of the garrison. Until now this count started at zero after every load. The same for the computer nations. With the default settings each earlier rising adds 50 percent to the money and unrest of the next one and 25 percent to the garrison, and the calm after it falls from 12 months to 6, 4 and 3.
 - **Industrial fund** - each month a share of the revenue (3 % by default, IndustryFundShare) goes to the shipbuilding industry; when it covers the next step, your largest dock grows by itself.
 - **AI help by difficulty** - the mod's help for the AI great powers (emergency appropriations, debt tolerance) grows with the difficulty level.
 - **Faster start of later campaigns** - before a start after 1890 the AI takes ready historical designs and makes one generator attempt per design (a 1910 start in about 49 minutes instead of 90).
@@ -697,5 +699,78 @@ A nation with coal and the oil-firing technology for ships can build plants that
 **Aerial torpedoes in the statistics.** Hits of aerial torpedoes go to the carrier whose aircraft dropped them, with the damage really done. The ship that was hit still shows the number of the game as damage received, so the two numbers can differ.
 
 **End year and aviation belong to one campaign.** They no longer pass from one campaign to another. A campaign from an older version that has no settings of its own saved has no end year and full aviation, for the computer nations too. To set both again, open that campaign, press F10, set AviationMode (511) and CampaignEndYear (512) before you end the turn, then save the game.
+
+**What has not been tried in the game yet** stands in the changelog line by line.
+
+## 29. Torpedo aircraft, the start of a battle, and peace (1.2.80-beta.8)
+
+**Torpedoes that cannot arrive.** Torpedo aircraft of both sides no longer drop at the usual distance when the pilot thinks that the torpedo cannot reach the ship. He holds it and flies closer. If it still cannot arrive, he goes round once to the bow of the ship, and if that does not help he takes the torpedo home. He judges by the course and speed he sees, and a green crew judges less exactly. A ship that turns away after the drop can still escape. A very fast ship that keeps her stern to the aircraft can get away without a drop, but the aircraft then stay longer under her fire. An aircraft that came home with its torpedo attacks the same ship again when you order it. Switch: 664 in F10.
+
+**Aircraft from beyond the horizon.** They appear outside the reach of the anti-aircraft fire of all enemy ships, for both sides. If there is no such place within 60 km of their target, they appear where they did before.
+
+**Aircraft and allies.** From the second campaign battle of a session on, aircraft could take ships of an ally for enemies, and enemy aircraft could overlook your allies. They now go by the ships of the battle itself. Enemy aircraft can therefore attack your allies more often.
+
+**Guns and fighters of allies.** The anti-aircraft guns of allied ships now fire at enemy aircraft, by the same rules as yours. Enemy ships do the same against the aircraft of your allies. Allied ships no longer fire at your aircraft, and yours no longer at theirs. The guns and their range are unchanged, but with allies in the battle enemy aircraft can meet more fire and yours less.
+
+Your fighters and those of your allies no longer fight each other, and allied fighters attack the fighters and bombers of the enemy. Allied aircraft no longer attack your ships, and yours no longer attack theirs, even when their nation has no ship in the battle. The carriers of an ally no longer strike for the enemy, and those of the enemy no longer for your ally. Switch: F10 669, the same as for the guns of allies.
+
+**Strikes from the carriers of allies.** In campaign battles the carriers of your allies now send strikes of their own also when the enemy has carriers, against their own enemies. Allied and enemy carriers also send up fighters against each other. To keep the battle fluent, the carriers of the enemy and of your allies share about 120 places for strike aircraft in the air, so with large carriers on both sides the waves of the enemy are smaller and come later than before. The same limit holds for your allies. A carrier sends up at most three patrols in a battle, and the enemy now spends them on the strikes of your ally too, so you can meet fighters earlier, or none later. The number and size of your own strikes stay as they are. Switch: F10 672, which works only with 669.
+
+**Shared anti-aircraft fire.** A ship divides her anti-aircraft fire only among the enemy aircraft within reach. Until now friendly aircraft near her took a share of it too, even those on the deck of a carrier. This holds for all sides. Losses of aircraft can therefore rise for both sides, yours too, when aircraft friendly to the firing ship are near her. Switch: F10 671.
+
+**Aircraft of an ally on the screen.** Aircraft of an ally are no longer reported and labelled as enemy. They have reports of their own and a blue label.
+
+**Very close starts.** Campaign battles no longer start with the enemy right beside you. When the fleets would start less than 3 km apart, the enemy ships begin at least 5 km from yours. An ambush stays as close as before, and so does a night battle against an enemy that is both faster and better informed. If no free place is found for all of them, nobody is moved. Switch: F10 670.
+
+**Where a battle begins.** In custom battles and missions a force of light enemy ships keeps the distance chosen for the battle. In a campaign one such battle in three still opens closer. In campaign battles with an ally the distance is measured to the enemy and not to the ally. Allied fleets that start within 7 km of each other take up one formation together, and it is yours if you are among them. A battle loaded from a save leaves every ship where she was saved.
+
+**Main guns and close torpedo craft.** Main guns without a class priority choose the greatest gun threat. A torpedo craft within 5 km, or within 30 percent of the range of the guns if that is more, can now take their place, by the same rule as for the guns of the computer. If you click a class priority or give a target yourself, that stays.
+
+**Who sank her.** The list of the latest sinkings names the attacker who did the most damage in all and the weapon that did most of it. Mines and bombs count. An attacker who is not known is shown as an unknown ship.
+
+**Peace.** When the same proposal comes again in the same month, it gets the answer you already gave. This works with the game set to English. If you agree to a peace that the game does not allow yet, a message tells you. The war goes on, and the peace can come at the end of a later turn, but it can still fail. When the peace would also end your wars with allies of that state, the window names them. Those wars go on as long as the main war does.
+
+**Battles far away.** One of your forces at sea no longer gets a battle against another force at sea that is much too far away to be reached in one turn. When the game gives a battle no place and the two forces meet across the left or right edge of the map, the battle lies at the defending force.
+
+**Naval treaty and requests to build ships.** The question about the treaty comes only when you have not answered in this campaign, and the yearly offer only when you stand outside. The message Naval treaty comes only for a ship that breaks a treaty that binds you. Requests of other nations to build ships in your yards start fresh with every save you load.
+
+**Foreign parts in the designer.** Erased designs that still stand in the place of the designer are moved out of the way when you open it. This should help against foreign parts in an empty hull and guns stuck in captured ships. If you still see one, please send a problem report.
+
+**Wakes of enemies.** An enemy ship out of your sight leaves no new wake on the water, so a wake no longer shows you where she goes. What she left before fades as usual. When you see her, now or later, her wake is drawn from there on.
+
+**Labels and strips in battle.** Labels of aircraft keep off the panels at the left. The labels and battle panels of the mod disappear when the picture goes dark at the end of a battle. The strip of a selected squadron or submarine stands above the order bar of the game.
+
+**How far a torpedo runs.** Torpedoes of ships, aircraft and submarines run exactly the range of their setting. Until now they ran about 10 percent further on average, at most 21 percent. A shot near the end of the range will miss more often, for both sides.
+
+**Two sliders in the Finances window.** Naval Share moves the share of the navy in the state budget by -20 to +40 points from the value of the game. Conscription goes from -10 to +10 points and changes the crew intake and the loss of experience in October. Both start at 0, change nothing until you move them, and belong to one campaign. A larger share or more conscription costs growth and adds unrest every month: at most 0.8 percentage points of growth a year and 2.0 unrest a month for the share, 0.2 and 0.5 for conscription. Less gives a little growth back. The computer nations have neither the gain nor the cost. The numbers are assumptions and have not been played. Switches: F10 471 and 473. Both, and 507, are switched on once for everybody with this version.
+
+**Allies and cut-off provinces.** An ally without a land way of its own no longer brings troops into a province that is cut off, or into an offensive out of it. Cut off means: no port, not a home province, and no neighbour province held by its owner or an ally. An ally can still help when it holds a province next to the cut-off one or next to the province under attack, itself or through an ally of its own other than the owner of the cut-off province. The rule is the same for you and the computer nations. Switch: F10 507.
+
+**Ships ordered abroad.** An order whose ship is not found no longer counts as scrapped by the builder. It ends, what was paid is returned and relations stay as they are. If it is not certain that the data of the mod belong to the save, nothing is paid and the order waits. If the ship is still missing after you save and load again, the order can end without the money. A message then names it. A ship that the builder really scraps still costs 20 points of relations.
+
+**Ports after a battle.** A ship that was to go to a port closed to her nation is put into the port of her own nation that lies nearest to it.
+
+**Orders to fire at a point (Fleet Operations, off by default).** They should now also work from the second campaign battle of a session on. Until now ships could hold their fire there. If such an order cannot be carried out, the panel tells you.
+
+**The data of your campaign.** The data that Iron Admiral keeps for a campaign are now matched with the ships in your save, and the data that fit best are used. A campaign should no longer start without its data, or with data from another campaign or a much older time. A message tells you when no data are found and what starts anew, when the data are of another time, or when the file in the save slot was not used. That file is kept. Campaigns that were already saved with wrong or empty data are not repaired. Older data may still lie in the folder IronAdmiral_backups, next to your saves. The save of the game itself is not changed. If the message about data of another time comes, please check your trade orders, peace terms and fleet orders.
+
+**Battleships of the computer.** They choose their range by the enemy ship with the largest guns that can reach them, no longer by the nearest cruiser. Those that keep to their safe range no longer turn back for a second torpedo charge a moment later.
+
+**Aircraft in the hangar.** Aircraft lost in the hangar also count for the rest of a custom battle, and aircraft in the air are no longer lost there. A carrier is therefore safer while her aircraft are away.
+
+**Torpedoes held.** When your ship holds her torpedoes because a friendly ship is in the way, a line above the order bar says so. They come back by themselves when the way is clear.
+
+**Funnels and masts.** A destroyed funnel or mast leaves its foot on the deck. The upper part falls only until it meets a tower or a gun.
+
+**Sonar.** A ship that the game puts in another place no longer counts as very fast. Until now that could make her sonar deaf astern.
+
+**New graphics.** Each part has its own switch in F10, tab Ministry of Pretty Pictures. The cost in frames has not been measured. If a large battle gets slower, switch off 678 first and then the others one by one. They work only in battle.
+
+- VisualSmaa (680): The edges of masts, rigging and hulls are smoother. The graphics card does it, in place of the smoothing of the game (#406). Very thin lines can still be broken, and shimmer in motion stays.
+- VisualWakeBatch (673): The wake of a ship lasts longer, opens behind the stern and breaks into patches as it gets old. The hulls of ships near the camera have a line of foam at the water. An enemy you do not see leaves no wake. With more than 64 ships in sight the wakes of before are drawn.
+- VisualCombatLook (674): Smoke of black powder and of funnels is denser, smoke of smokeless powder is thinner. Fires and explosions are brighter, and guns and fires give more light at night. This is only the picture, damage and sight are not changed.
+- VisualFoamMap (676): Whitecaps leave foam on the water. It drifts with the wind and fades, thick foam fast and thin foam slowly.
+- VisualShipReflect (678): Ships within 900 m of the camera are mirrored in the sea. From high above there is no mirror picture. Smoke and fires are not in it. Of the new graphics this one costs the most, 2 to 3 ms of the processor at each update. Switch it off first if battles get slower.
+- VisualWaterHullLook (679): The hulls have a higher and darker wet belt above the water, clearer plates and rivets, more rust and duller dry paint. The mirror picture in the sea is calmer.
 
 **What has not been tried in the game yet** stands in the changelog line by line.

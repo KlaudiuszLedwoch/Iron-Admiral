@@ -1,4 +1,4 @@
-1.2.80-beta.7
-DIP_GG_Fixes 1.11.2377
-2026-12-30 15:04
-Search for a port, sinking ships, aerial torpedoes
+1.2.80-beta.8
+DIP_GG_Fixes 1.11.2378
+2026-12-30 19:59
+New graphics, torpedoes, battles with allies, data of a campaign
