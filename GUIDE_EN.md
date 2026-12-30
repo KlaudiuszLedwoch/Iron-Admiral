@@ -770,7 +770,19 @@ Your fighters and those of your allies no longer fight each other, and allied fi
 - VisualWakeBatch (673): The wake of a ship lasts longer, opens behind the stern and breaks into patches as it gets old. The hulls of ships near the camera have a line of foam at the water. An enemy you do not see leaves no wake. With more than 64 ships in sight the wakes of before are drawn.
 - VisualCombatLook (674): Smoke of black powder and of funnels is denser, smoke of smokeless powder is thinner. Fires and explosions are brighter, and guns and fires give more light at night. This is only the picture, damage and sight are not changed.
 - VisualFoamMap (676): Whitecaps leave foam on the water. It drifts with the wind and fades, thick foam fast and thin foam slowly.
-- VisualShipReflect (678): Ships within 900 m of the camera are mirrored in the sea. From high above there is no mirror picture. Smoke and fires are not in it. Of the new graphics this one costs the most, 2 to 3 ms of the processor at each update. Switch it off first if battles get slower.
+- VisualShipReflect (678): Ships within 900 m of the camera are mirrored in the sea, in a heavy battle only those within 700 m. From high above there is no mirror picture. Smoke and fires are not in it. Of the new graphics this one costs the most, 2 to 3 ms of the processor at each update. Switch it off first if battles get slower.
 - VisualWaterHullLook (679): The hulls have a higher and darker wet belt above the water, clearer plates and rivets, more rust and duller dry paint. The mirror picture in the sea is calmer.
+
+**What has not been tried in the game yet** stands in the changelog line by line.
+
+## 30. The picture in large battles (1.2.80-beta.9)
+
+**Mirrored ships.** When the mirror (F10 678) costs too much, it is first drawn less often and with fewer details, then only for ships within 700 m of the camera. It goes off for the battle only when it is still far too slow.
+
+**Water on the upper works.** Water breaks on superstructures and turrets only when the sea comes up to about the deck (F10 447).
+
+**Automatic picture steps.** When the frame rate falls much further after foam, wakes and mirror turned out not to be the cause, the steps (F10 328) try the effects of the mod again, one step after the other. What helps stays off until the frame rate recovers.
+
+**Targets of your own submarine.** The ships that the periscope sees should now be drawn. They disappear again when the boat goes deep, unless somebody else on your side sees them.
 
 **What has not been tried in the game yet** stands in the changelog line by line.
