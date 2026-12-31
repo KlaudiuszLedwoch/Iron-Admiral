@@ -6538,13 +6538,6 @@
         "ver":  "1.2.79-beta.2"
     },
     {
-        "file":  "b37536ad_1950-10_20261224_102807_battle.jsonl",
-        "who":  "Anonymous tester b37536",
-        "title":  "1950 Germany vs Ottoman Empire - 2 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.79-beta.2"
-    },
-    {
         "file":  "c9521cd3_1897-03_20261224_125022_battle.jsonl",
         "who":  "Anonymous tester c9521c",
         "title":  "1897 Russia vs Italy - 2 sunk",
@@ -6651,13 +6644,6 @@
     },
     {
         "file":  "12a0ca2e_1932-09_20261224_104102_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1932 Germany vs Russia - 5 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "12a0ca2e_1932-09_20261224_103237_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1932 Germany vs Russia - 5 sunk",
         "date":  "2026-12-24",
