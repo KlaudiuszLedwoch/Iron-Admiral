@@ -6391,13 +6391,6 @@
         "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
     },
     {
-        "file":  "537afd9f_1931-05_20261224_163701_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1931 Germany vs USA - 6 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "2a61d676_1902-04_20261224_182226_battle.jsonl",
         "who":  "Anonymous tester 2a61d6",
         "title":  "1902 Spain vs USA - 4 sunk",
@@ -6506,20 +6499,6 @@
         "file":  "4f704432_1894-08_20261224_232143_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1894 Russia vs Japan - 2 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78.2"
-    },
-    {
-        "file":  "4f704432_1893-03_20261224_164418_battle.jsonl",
-        "who":  "Anonymous tester 4f7044",
-        "title":  "1893 Russia vs Japan - 3 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78.2"
-    },
-    {
-        "file":  "4f704432_1893-03_20261224_163620_battle.jsonl",
-        "who":  "Anonymous tester 4f7044",
-        "title":  "1893 Japan vs Russia - 1 sunk",
         "date":  "2026-12-24",
         "ver":  "1.2.78.2"
     }
