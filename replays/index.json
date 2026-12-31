@@ -6090,13 +6090,6 @@
         "ver":  "1.2.79-beta.4"
     },
     {
-        "file":  "752d8c1b_1898-11_20261225_001944_battle.jsonl",
-        "who":  "Anonymous tester 752d8c",
-        "title":  "1898 Britain vs USA - 2 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.6"
-    },
-    {
         "file":  "4f704432_1895-04_20261225_013958_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1895 Russia vs Japan - 9 sunk",
@@ -6123,19 +6116,5 @@
         "title":  "1895 Russia vs Japan - 9 sunk",
         "date":  "2026-12-24",
         "ver":  "1.2.79-beta.4"
-    },
-    {
-        "file":  "4f704432_1895-02_20261225_002414_battle.jsonl",
-        "who":  "Anonymous tester 4f7044",
-        "title":  "1895 Russia vs Japan - 9 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78.2"
-    },
-    {
-        "file":  "4f704432_1895-01_20261225_001726_battle.jsonl",
-        "who":  "Anonymous tester 4f7044",
-        "title":  "1895 Russia vs Japan - 2 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78.2"
     }
 ]
