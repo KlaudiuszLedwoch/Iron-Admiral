@@ -6181,13 +6181,6 @@
         "ver":  "1.2.79-beta.6"
     },
     {
-        "file":  "17227a3a_1902-03_20261224_120614_battle.jsonl",
-        "who":  "MrBuzzsaw",
-        "title":  "1902 France vs USA - 40 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.79-beta.5"
-    },
-    {
         "file":  "3ed3d79a_1890-11_20261224_210231_battle.jsonl",
         "who":  "Anonymous tester 3ed3d7",
         "title":  "1890 Britain vs Germany - 5 sunk",
@@ -6496,13 +6489,6 @@
         "ver":  "1.2.78.2"
     },
     {
-        "file":  "537afd9f_1930-11_20261224_122408_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1930 Germany vs USA - 10 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "bb82a7c1_1960-01_20261224_132925_battle.jsonl",
         "who":  "Anonymous tester bb82a7",
         "title":  "1960 Germany vs Japan - 4 sunk",
@@ -6606,12 +6592,5 @@
         "title":  "1932 Germany vs Russia - 1 sunk",
         "date":  "2026-12-24",
         "ver":  "1.2.78.2"
-    },
-    {
-        "file":  "12a0ca2e_1932-11_20261224_120002_battle.jsonl",
-        "who":  "Anonymous tester 12a0ca",
-        "title":  "1932 Germany vs China - 32 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1032"
     }
 ]
