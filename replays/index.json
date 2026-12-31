@@ -6146,13 +6146,6 @@
         "ver":  "1.2.79-beta.6"
     },
     {
-        "file":  "7a3d6cbf_1891-08_20261224_164611_battle.jsonl",
-        "who":  "Anonymous tester 7a3d6c",
-        "title":  "1891 Japan vs China - 17 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.6"
-    },
-    {
         "file":  "2c76859a_1893-03_20261225_014304_battle.jsonl",
         "who":  "Anonymous tester 2c7685",
         "title":  "1893 Portugal vs Spain - 10 sunk",
@@ -6188,13 +6181,6 @@
         "ver":  "1.2.79-beta.6"
     },
     {
-        "file":  "0b3f22ae_1945-01_20261224_174328_battle.jsonl",
-        "who":  "Anonymous tester 0b3f22",
-        "title":  "1945 USA vs Japan - 4 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
         "file":  "752d8c1b_1898-11_20261225_000058_battle.jsonl",
         "who":  "Anonymous tester 752d8c",
         "title":  "1898 Britain vs USA - 1 sunk",
@@ -6214,20 +6200,6 @@
         "title":  "1891 Germany vs Russia - 2 sunk",
         "date":  "2026-12-24",
         "ver":  "1.2.79-beta.3"
-    },
-    {
-        "file":  "7705db8d_1907-03_20261224_173726_battle.jsonl",
-        "who":  "Anonymous tester 7705db",
-        "title":  "1907 Germany vs China - 2 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.79-beta.6"
-    },
-    {
-        "file":  "d2f3d2fe_1899-01_20261224_172108_battle.jsonl",
-        "who":  "Anonymous tester d2f3d2",
-        "title":  "1899 Spain vs Italy - 12 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.79-beta.6"
     },
     {
         "file":  "3ed3d79a_1891-02_20261224_223827_battle.jsonl",
@@ -6328,46 +6300,11 @@
         "ver":  "1.2.78-beta.1032"
     },
     {
-        "file":  "2c76859a_1892-06_20261224_175735_battle.jsonl",
-        "who":  "Anonymous tester 2c7685",
-        "title":  "1892 Spain vs Portugal - 4 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.79-beta.4"
-    },
-    {
-        "file":  "537afd9f_1931-12_20261224_174314_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1931 Britain vs Germany - 1 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
-        "file":  "537afd9f_1931-12_20261224_173902_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1931 Britain vs Germany - 1 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
-        "file":  "537afd9f_1931-12_20261224_172340_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1931 Germany vs USA - 6 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "7f800f80_1935-10_20261224_200658_battle.jsonl",
         "who":  "Anonymous tester 7f800f",
         "title":  "1935 Russia vs Ottoman Empire - 7 sunk",
         "date":  "2026-12-24",
         "ver":  "1.2.78-beta.1025"
-    },
-    {
-        "file":  "537afd9f_1931-11_20261224_170729_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1931 Germany vs USA - 2 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1003"
     },
     {
         "file":  "2a61d676_1902-06_20261224_190647_battle.jsonl",
@@ -6405,23 +6342,9 @@
         "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
     },
     {
-        "file":  "7d379b68_1901-01_20261224_171205_battle.jsonl",
-        "who":  "Anonymous tester 7d379b",
-        "title":  "1901 France vs Italy - 2 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1031"
-    },
-    {
         "file":  "2a61d676_1902-03_20261224_181844_battle.jsonl",
         "who":  "Anonymous tester 2a61d6",
         "title":  "1902 Spain vs USA - 3 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
-    },
-    {
-        "file":  "2a61d676_1902-03_20261224_181107_battle.jsonl",
-        "who":  "Anonymous tester 2a61d6",
-        "title":  "1902 Spain vs USA - 2 sunk",
         "date":  "2026-12-24",
         "ver":  "1.2.78-beta.1022 (Faster carrier air patrol logic)"
     },
