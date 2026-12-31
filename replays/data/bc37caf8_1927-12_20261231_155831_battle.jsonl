@@ -1,0 +1,53 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"DD Zhongshan (Tangshan (Jul. 1923)) [china]","type":"dd","nation":"china","player":true,"tons":1538},{"id":1,"name":"DD Zadornyi (Tangshan (Jul. 1923)) [russia]","type":"dd","nation":"russia","player":false,"tons":1538}]}
+{"t":0.0,"s":[[0,-9497,-8606,79,0.0,0,"a"],[1,-707,15503,155,0.0,0,"a"]]}
+{"t":5.0,"s":[[0,-3368,8002,79,13.8,0,"a"],[1,-675,15429,159,13.8,0,"a"]]}
+{"t":22.5,"ev":"ai","k":"target","msg":"[SideCheck] DD Zhongshan (Tangshan (Jul. 1923)) [china] enemies (127 mm): the game's own target TR Orlan (Orlan) [russia] is on her port - OPPOSITE (so far 0 match, 1 opposite)"}
+{"t":22.5,"ev":"ai","k":"target","msg":"[SideCheck] DD Zhongshan (Tangshan (Jul. 1923)) [china] enemies (76 mm): the game's own target TR Orlan (Orlan) [russia] is on her port - OPPOSITE (so far 0 match, 2 opposite)"}
+{"t":22.5,"s":[[0,-2950,8425,34,1.8,0,"a"],[1,-765,14878,198,1.6,0,"a"]]}
+{"t":27.5,"s":[[0,-2878,8589,22,5.5,0,"a"],[1,-832,14729,205,5.0,0,"a"]]}
+{"t":33.5,"s":[[0,-2826,8797,9,10.9,0,"a"],[1,-932,14539,209,10.9,0,"a"]]}
+{"t":40.5,"s":[[0,-2813,9043,1,7.1,0,"a"],[1,-1054,14304,205,7.7,0,"a"]]}
+{"t":45.6,"s":[[0,-2811,9224,1,33.2,0,"a"],[1,-1120,14127,198,34.6,0,"a"]]}
+{"t":53.1,"s":[[0,-2792,9498,4,19.5,0,"a"],[1,-1210,13856,200,20.1,0,"a"]]}
+{"t":58.6,"s":[[0,-2781,9709,3,13.3,0,"a"],[1,-1285,13657,201,13.4,0,"a"]]}
+{"t":65.1,"s":[[0,-2767,9962,3,23.9,0,"a"],[1,-1372,13420,199,23.9,0,"a"]]}
+{"t":72.1,"s":[[0,-2752,10236,3,13.3,0,"a"],[1,-1412,13157,185,13.2,0,"a"]]}
+{"t":77.6,"s":[[0,-2740,10452,3,31.9,0,"a"],[1,-1400,12952,173,30.3,0,"a"]]}
+{"t":84.6,"s":[[0,-2725,10727,3,9.0,0,"a"],[1,-1338,12700,164,8.5,0,"a"]]}
+{"t":85.1,"ev":"ai","k":"target","msg":"DD Zhongshan (Tangshan (Jul. 1923)) [china]: torpedo shot possible again (was: DD Zadornyi (Tangshan (Jul. 1923)) [russia] is a small target at 2936 m (launch from 2500 m))"}
+{"t":85.1,"ev":"ai","k":"target","msg":"DD Zhongshan (Tangshan (Jul. 1923)) [china] main guns (127 mm): target DD Zadornyi (Tangshan (Jul. 1923)) [russia] (dd, dmg 0,00) instead of TR Orlan (Orlan) [russia] [1 changes]"}
+{"t":85.1,"ev":"ai","k":"target","msg":"DD Zhongshan (Tangshan (Jul. 1923)) [china] secondary guns (76 mm): target DD Zadornyi (Tangshan (Jul. 1923)) [russia] (dd, dmg 0,00) instead of TR Orlan (Orlan) [russia] [2 changes]"}
+{"t":85.6,"ev":"ai","k":"target","msg":"[SideCheck] DD Zadornyi (Tangshan (Jul. 1923)) [russia] enemies (127 mm): the game's own target DD Zhongshan (Tangshan (Jul. 1923)) [china] is on her starboard - matches (so far 1 match, 2 opposite)"}
+{"t":85.6,"ev":"ai","k":"target","msg":"[SideCheck] DD Zadornyi (Tangshan (Jul. 1923)) [russia] enemies (76 mm): the game's own target DD Zhongshan (Tangshan (Jul. 1923)) [china] is on her starboard - matches (so far 2 match, 2 opposite)"}
+{"t":89.7,"s":[[0,-2714,10923,3,23.6,0,"a"],[1,-1284,12516,164,23.1,0,"a"]]}
+{"t":94.7,"s":[[0,-2704,11119,3,24.0,0,"a"],[1,-1236,12332,168,23.2,0,"a"]]}
+{"t":96.3,"ev":"ai","k":"target","msg":"player order: DD Zhongshan (Tangshan (Jul. 1923)) [china] all guns fire at DD Zadornyi (Tangshan (Jul. 1923)) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":99.7,"s":[[0,-2693,11316,3,24.4,0,"a"],[1,-1209,12145,174,23.4,0,"a"]]}
+{"t":104.7,"s":[[0,-2682,11511,3,23.9,0,"a"],[1,-1195,11959,177,22.7,0,"a"]]}
+{"t":109.7,"s":[[0,-2672,11706,3,23.7,0,"a"],[1,-1190,11774,180,22.5,0,"a"]]}
+{"t":114.8,"s":[[0,-2661,11901,3,24.0,0,"a"],[1,-1197,11590,184,22.6,0,"a"]]}
+{"t":119.8,"s":[[0,-2643,12093,8,23.0,0,"a"],[1,-1218,11410,190,21.6,0,"a"]]}
+{"t":124.8,"s":[[0,-2602,12279,17,22.9,8,"a"],[1,-1262,11237,199,21.5,0,"a"]],"tp":[[-2592,12041,1],[-2583,12050,1],[-2599,12044,1]]}
+{"t":129.8,"s":[[0,-2531,12456,26,22.7,8,"a"],[1,-1333,11075,210,21.2,0,"a"]],"tp":[[-2510,11768,1],[-2484,11792,1],[-2528,11786,1],[-1316,11129,0],[-1319,11128,0],[-1313,11131,0]]}
+{"t":134.9,"s":[[0,-2436,12621,33,23.3,8,"a"],[1,-1438,10931,222,21.7,0,"a"]],"tp":[[-2429,11496,1],[-2384,11534,1],[-2457,11527,1],[-1316,11425,0],[-1363,11436,0],[-1323,11427,0],[-1355,11381,0],[-1374,11384,0],[-1352,11382,0],[-1329,11405,0]]}
+{"t":139.9,"s":[[0,-2324,12772,40,18.9,8,"a"],[1,-1570,10817,236,17.6,0,"a"]],"tp":[[-2347,11223,1],[-2285,11276,1],[-2386,11268,1],[-1300,11720,0],[-1408,11744,0],[-1333,11723,0],[-1382,11676,0],[-1423,11682,0],[-1376,11678,0],[-1326,11722,0]]}
+{"t":144.9,"s":[[0,-2193,12902,52,22.5,8,"a"],[1,-1723,10735,247,21.2,0,"a"]],"tp":[[-2266,10953,1],[-2186,11021,1],[-2315,11012,1],[-1281,12011,0],[-1452,12050,0],[-1343,12016,0],[-1409,11968,0],[-1474,11976,0],[-1399,11970,0],[-1323,12037,0]]}
+{"t":150.0,"s":[[0,-2035,12996,66,22.4,8,"a"],[1,-1884,10676,252,20.7,0,"a"]],"tp":[[-2184,10681,1],[-2086,10763,1],[-2244,10753,1],[-1497,12358,0],[-1353,12312,0],[-1436,12262,0],[-1525,12274,0],[-1423,12266,0],[-1320,12354,0]]}
+{"t":152.6,"ev":"ai","k":"target","msg":"player order: DD Zhongshan (Tangshan (Jul. 1923)) [china] - DD Zadornyi (Tangshan (Jul. 1923)) [russia] is out of the fight, the mod picks targets again"}
+{"t":152.6,"ev":"ai","k":"target","msg":"[SideCheck] DD Zhongshan (Tangshan (Jul. 1923)) [china] enemies (127 mm): the game's own target TR Pronzitelnyy (Orlan) [russia] is on her starboard - matches (so far 3 match, 2 opposite)"}
+{"t":152.6,"ev":"ai","k":"target","msg":"[SideCheck] DD Zhongshan (Tangshan (Jul. 1923)) [china] enemies (76 mm): the game's own target TR Pronzitelnyy (Orlan) [russia] is on her starboard - matches (so far 4 match, 2 opposite)"}
+{"t":154.5,"ev":"ai","k":"target","msg":"DD Zhongshan (Tangshan (Jul. 1923)) [china] secondary guns (76 mm): target TR Orlan (Orlan) [russia] (tr, dmg 0,00) instead of TR Pronzitelnyy (Orlan) [russia] [3 changes]"}
+{"t":155.0,"ev":"sunk","id":1}
+{"t":155.0,"s":[[0,-1864,13052,77,21.7,33,"a"],[1,-2007,10636,252,15.3,37,"x"]],"tp":[[-2103,10411,1],[-1988,10508,1],[-2174,10497,1],[-1541,12663,0],[-1363,12605,0],[-1463,12554,0],[-1575,12569,0],[-1447,12558,0],[-1317,12668,0]]}
+{"t":156.9,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for russia: enemy combat tonnage 1538 t vs own 0 t, 0 torpedo craft vs 0 targets (needed 3 per target at night) - too few to get through, ships faster than the enemy withdraw"}
+{"t":156.9,"ev":"ai","k":"withdraw","msg":"TR Orlan (Orlan) [russia] (tr): enemy force too strong and too few torpedo craft for a massed attack - withdraws (can get away: faster than every visible enemy (6,1 vs 1,9))"}
+{"t":156.9,"ev":"ai","k":"withdraw","msg":"TR Orlan (Orlan) [russia]: withdrawing - outmatched"}
+{"t":158.3,"ev":"ai","k":"target","msg":"player order: DD Zhongshan (Tangshan (Jul. 1923)) [china] all guns fire at TR Pronzitelnyy (Orlan) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":158.5,"ev":"ai","k":"target","msg":"player order: DD Zhongshan (Tangshan (Jul. 1923)) [china] - TR Pronzitelnyy (Orlan) [russia] is out of the fight, the mod picks targets again"}
+{"t":158.9,"ev":"ai","k":"target","msg":"player order: DD Zhongshan (Tangshan (Jul. 1923)) [china] all guns fire at TR Pronzitelnyy (Orlan) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":160.0,"s":[[0,-1691,13070,92,21.4,33,"a"],[1,-2051,10622,252,5.7,37,"x"]],"tp":[[-2022,10141,1],[-1889,10253,1],[-2104,10241,1],[-1585,12968,0],[-1373,12897,0],[-1490,12846,0],[-1626,12864,0],[-1471,12851,0],[-1313,12982,0]]}
+{"t":160.6,"ev":"ai","k":"target","msg":"player order: DD Zhongshan (Tangshan (Jul. 1923)) [china] - TR Pronzitelnyy (Orlan) [russia] is out of the fight, the mod picks targets again"}
+{"t":165.0,"ev":"sunk","id":0}
+{"t":165.0,"s":[[0,-1563,13060,95,12.6,33,"x"],[1,-2065,10618,252,1.7,37,"x"]],"tp":[[-1940,9871,1],[-1791,9998,1],[-2034,9985,1],[-1383,13190,0],[-1517,13137,0],[-1676,13159,0],[-1494,13144,0],[-1310,13296,0]]}
+{"t":170.1,"s":[[0,-1517,13055,95,4.3,33,"x"],[1,-2067,10617,252,0.3,37,"x"]],"tp":[[-1858,9596,1],[-1690,9737,1],[-1962,9724,1],[-1393,13489,0],[-1728,13459,0],[-1518,13442,0],[-1307,13617,0]]}
+{"t":172.5,"ev":"end"}
