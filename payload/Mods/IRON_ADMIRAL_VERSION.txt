@@ -1,4 +1,4 @@
-1.2.79
-DIP_GG_Fixes 1.11.2341
-2026-12-28 13:42
-Repairs since beta.31: ships that convert into a carrier, a message when a sh...
+1.2.79.1
+DIP_GG_Fixes 1.11.2380
+2026-12-31 06:51
+Stable fix: data of a campaign, joined wars
