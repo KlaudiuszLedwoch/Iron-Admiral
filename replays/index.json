@@ -6433,13 +6433,6 @@
         "ver":  "1.2.78-beta.1032"
     },
     {
-        "file":  "65f46f45_1905-04_20261224_015553_battle.jsonl",
-        "who":  "Anonymous tester 65f46f",
-        "title":  "1905 Russia vs USA - 39 sunk",
-        "date":  "2026-12-24",
-        "ver":  "1.2.78-beta.1030"
-    },
-    {
         "file":  "12a0ca2e_1932-08_20261224_100525_battle.jsonl",
         "who":  "Anonymous tester 12a0ca",
         "title":  "1932 Germany vs France - 1 sunk",
@@ -6492,13 +6485,6 @@
         "file":  "e0389529_1905-01_20261224_020916_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1905 Ottoman Empire vs Germany - 1 sunk",
-        "date":  "2026-12-23",
-        "ver":  "1.2.78-beta.1032"
-    },
-    {
-        "file":  "e0389529_1904-10_20261224_015718_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1904 Germany vs Ottoman Empire - 1 sunk",
         "date":  "2026-12-23",
         "ver":  "1.2.78-beta.1032"
     }
