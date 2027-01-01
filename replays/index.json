@@ -5922,20 +5922,6 @@
         "ver":  "1.2.79-beta.14"
     },
     {
-        "file":  "88df318b_1922-02_20261225_230020_battle.jsonl",
-        "who":  "Anonymous tester 88df31",
-        "title":  "1922 Britain vs China - 2 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.5"
-    },
-    {
-        "file":  "bcaa29f3_1893-10_20261225_225900_battle.jsonl",
-        "who":  "Anonymous tester bcaa29",
-        "title":  "1893 USA vs Britain - 2 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
         "file":  "c9521cd3_1907-08_20261226_133113_battle.jsonl",
         "who":  "Anonymous tester c9521c",
         "title":  "1907 France vs Italy - 1 sunk",
@@ -6062,27 +6048,6 @@
         "ver":  "1.2.79-beta.13"
     },
     {
-        "file":  "3ed3d79a_1892-10_20261225_231623_battle.jsonl",
-        "who":  "Anonymous tester 3ed3d7",
-        "title":  "1892 Germany vs Russia - 1 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.13"
-    },
-    {
-        "file":  "3ed3d79a_1892-10_20261225_231126_battle.jsonl",
-        "who":  "Anonymous tester 3ed3d7",
-        "title":  "1892 Germany vs Netherlands - 2 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.13"
-    },
-    {
-        "file":  "d30995bb_1913-09_20261225_225758_battle.jsonl",
-        "who":  "Anonymous tester d30995",
-        "title":  "1913 Germany vs Russia - 3 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
         "file":  "4f704432_1892-07_20261226_084050_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1892 Russia vs Japan - 2 sunk",
@@ -6170,13 +6135,6 @@
         "file":  "e0389529_1907-05_20261225_232613_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1907 Ottoman Empire vs Germany - 2 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.10"
-    },
-    {
-        "file":  "e0389529_1907-04_20261225_231937_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1907 Ottoman Empire vs Germany - 1 sunk",
         "date":  "2026-12-25",
         "ver":  "1.2.79-beta.10"
     }
