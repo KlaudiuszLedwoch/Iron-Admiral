@@ -239,6 +239,7 @@ What the current beta adds to the campaign (each with its switch in the F10 pane
 
 - **Naval aviation budget** - a slider in the Finances window; the number of aircraft follows the money month by month and decides the size of carrier and shore strikes and the air reconnaissance. See [Naval aviation](Naval-aviation).
 - **Technology level against the others** - the research screen shows your place among the great powers ("2/12, 420 tech.") instead of "Very Advanced" for everyone.
+- **Research priorities share one pool** - a technology with a priority moves faster, and all others move slower at the same time, so their dates change when you set or take back a priority. The blue flasks under Free Priorities are the priorities you have not given out yet.
 - **A new war starts at zero** - war score left over from the previous war with the same enemy no longer counts (#205); the monthly treasury report explains where unrest came from.
 - **Ships repair slowly at sea** (experimental, off by default) - 3% a turn, at most half of the damage taken.
 - **Statistics** - in the designer: the design ranking (wins, losses, ships sunk by each design), the list of ships sunk with their names, and the service record of each ship.
@@ -562,7 +563,7 @@ The years are only a guide. What counts is what your nation has researched: if y
 
 A tougher submarine design makes the radii smaller. The panel shows how many charges are left. A ship that has none left keeps the contact but no longer attacks, and hands the hunt to a ship that still has some. Every battle starts with a full stock. All this is the same for you and for the computer. With the switch off, an attack is a roll of the dice from up to 1500 m away, without a limit of charges and without anything to see.
 
-**The bar of flotation.** Since 1.2.79-beta.18 the bar shows how much of her own reserve of buoyancy a ship has left. The limit depends on her freeboard and draught: she sinks when the water inside reaches between 45% and 94% of her displacement. Counterflooded water counts too. A ship with a wrecked structure can still have flotation left, because the closed citadel keeps her afloat. Her crew gives her up after 10 minutes at the latest. A destroyer or torpedo boat crippled by a single shell can stay afloat with an empty bar for up to 5 minutes.
+**The bar of flotation.** Since 1.2.79-beta.18 the bar shows how much of her own reserve of buoyancy a ship has left. The limit depends on her freeboard and draught: she sinks when the water inside reaches between 45% and 94% of her displacement. Counterflooded water counts too. A ship with a wrecked structure can still have flotation left, because the closed citadel keeps her afloat. A larger ship kept afloat in this way sinks 3 minutes after half of her lower sections are flooded, and her crew gives her up after 10 minutes at the latest. Destroyers and torpedo boats sink at once when their structure is down to 0%. A destroyer or torpedo boat crippled by a single shell can stay afloat with an empty bar for up to 5 minutes.
 
 **Leaving the naval treaty.** A refusal or a withdrawal stays in force until you sign yourself: in the yearly offer of January or with the switch NavalTreatySign. The switch goes off by itself when it has no use.
 

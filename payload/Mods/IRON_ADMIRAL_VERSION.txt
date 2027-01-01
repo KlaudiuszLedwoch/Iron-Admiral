@@ -1,4 +1,4 @@
-1.2.80-beta.10
-DIP_GG_Fixes 1.11.2382
-2027-01-01 09:44
-Large battles, orders in large fleets, DirectX 12 as an experiment
+1.2.80-beta.11
+DIP_GG_Fixes 1.11.2387
+2027-01-01 18:59
+Wrecks, carriers out of action, large battles, campaign battle results
