@@ -1,0 +1,155 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Prut (Prut) [russia]","type":"cl","nation":"russia","player":false,"tons":3383},{"id":1,"name":"CL Kuban (Lübeck) [russia]","type":"cl","nation":"russia","player":false,"tons":2454},{"id":2,"name":"CA Pittsburgh (<i>San Francisco Mod.1897</i>) [usa]","type":"ca","nation":"usa","player":true,"tons":6000},{"id":3,"name":"CA Leyte Gulf (<i>San Francisco Mod.1897</i>) [usa]","type":"ca","nation":"usa","player":true,"tons":6000},{"id":4,"name":"CA Frankfurt (<i>San Francisco Mod.1897</i>) [usa]","type":"ca","nation":"usa","player":true,"tons":6000}]}
+{"t":0.0,"s":[[0,8579,7916,233,0.0,0,"a"],[1,8208,7576,227,0.0,0,"a"],[2,-6460,-5777,48,0.0,0,"a"],[3,-6784,-6070,43,0.0,0,"a"],[4,-7083,-6388,38,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for russia: enemy combat tonnage 18000 t vs own 5837 t, 2 torpedo craft vs 3 targets (needed 4 per target by day) - too few to get through, ships faster than the enemy withdraw"}
+{"t":0.0,"ev":"ai","k":"target","msg":"CL Kuban (Lübeck) [russia]: no visible capital target"}
+{"t":5.0,"s":[[0,-2457,-2132,231,11.0,0,"a"],[1,-2788,-2446,226,5.5,0,"a"],[2,-6433,-5753,48,4.6,0,"a"],[3,-6762,-6047,45,3.7,0,"a"],[4,-7063,-6364,40,3.7,0,"a"]]}
+{"t":10.3,"s":[[0,-2525,-2193,226,19.3,0,"a"],[1,-2831,-2489,225,13.6,0,"a"],[2,-6397,-5720,48,10.8,0,"a"],[3,-6734,-6021,49,8.3,0,"a"],[4,-7043,-6341,44,6.6,0,"a"]]}
+{"t":12.7,"ev":"ai","k":"withdraw","msg":"CL Kuban (Lübeck) [russia] (cl): enemy force too strong and too few torpedo craft for a massed attack - withdraws (can get away: faster than every visible enemy (10.2 vs 9.1))"}
+{"t":12.7,"ev":"ai","k":"withdraw","msg":"CL Kuban (Lübeck) [russia]: withdrawing - outmatched"}
+{"t":15.3,"ev":"withdraw","id":0}
+{"t":15.3,"ev":"withdraw","id":1}
+{"t":15.3,"s":[[0,-2581,-2252,223,1.5,0,"r"],[1,-2883,-2544,223,1.4,0,"r"],[2,-6358,-5685,48,1.0,0,"a"],[3,-6702,-5995,51,0.8,0,"a"],[4,-7019,-6318,46,0.6,0,"a"]]}
+{"t":16.8,"ev":"ai","k":"smoke","msg":"CL Kuban (Lübeck) [russia]: 1 ship(s) lay a smoke screen"}
+{"t":20.7,"s":[[0,-2640,-2314,224,10.4,0,"r"],[1,-2942,-2612,218,11.0,0,"r"],[2,-6312,-5644,48,7.6,0,"a"],[3,-6664,-5964,51,6.0,0,"a"],[4,-6991,-6291,46,4.8,0,"a"]]}
+{"t":25.7,"s":[[0,-2694,-2368,225,11.3,0,"r"],[1,-2991,-2682,212,12.9,0,"r"],[2,-6266,-5602,48,9.5,0,"a"],[3,-6627,-5932,48,7.5,0,"a"],[4,-6964,-6264,45,6.0,0,"a"]]}
+{"t":27.0,"ev":"ai","k":"target","msg":"player order: CA Pittsburgh (San Francisco Mod.1897) [usa] all guns fire at CL Kuban (Lübeck) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":27.0,"ev":"ai","k":"target","msg":"player order: CA Leyte Gulf (San Francisco Mod.1897) [usa] all guns fire at CL Kuban (Lübeck) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":27.0,"ev":"ai","k":"target","msg":"player order: CA Frankfurt (San Francisco Mod.1897) [usa] all guns fire at CL Kuban (Lübeck) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":27.0,"ev":"ai","k":"target","msg":"player order: CA Pittsburgh (San Francisco Mod.1897) [usa] all guns fire at CL Kuban (Lübeck) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":27.0,"ev":"ai","k":"target","msg":"player order: CA Leyte Gulf (San Francisco Mod.1897) [usa] all guns fire at CL Kuban (Lübeck) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":27.0,"ev":"ai","k":"target","msg":"player order: CA Frankfurt (San Francisco Mod.1897) [usa] all guns fire at CL Kuban (Lübeck) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":35.0,"s":[[0,-2771,-2465,215,2.6,0,"r"],[1,-3037,-2812,194,2.9,0,"r"],[2,-6172,-5527,53,2.4,0,"a"],[3,-6556,-5869,49,1.9,0,"a"],[4,-6909,-6212,47,1.5,0,"a"]]}
+{"t":38.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Kuban (Lübeck) [russia] enemies (178 mm): the game's own target CA Pittsburgh (San Francisco Mod.1897) [usa] is on her starboard - matches (so far 1 match, 0 opposite)"}
+{"t":38.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Kuban (Lübeck) [russia] enemies (102 mm): the game's own target CA Pittsburgh (San Francisco Mod.1897) [usa] is on her starboard - matches (so far 2 match, 0 opposite)"}
+{"t":40.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Prut (Prut) [russia] enemies (76 mm): the game's own target CA Pittsburgh (San Francisco Mod.1897) [usa] is on her starboard - matches (so far 3 match, 0 opposite)"}
+{"t":40.1,"s":[[0,-2808,-2523,211,8.6,0,"r"],[1,-3047,-2886,183,9.3,0,"r"],[2,-6114,-5488,58,8.8,0,"a"],[3,-6513,-5833,49,7.1,0,"a"],[4,-6877,-6181,46,5.7,0,"a"]]}
+{"t":45.4,"s":[[0,-2842,-2583,210,9.3,0,"r"],[1,-3043,-2961,172,10.1,0,"r"],[2,-6052,-5452,62,9.7,0,"a"],[3,-6470,-5796,50,7.8,0,"a"],[4,-6843,-6150,46,6.2,0,"a"]]}
+{"t":50.5,"s":[[0,-2873,-2641,206,6.3,0,"r"],[1,-3026,-3030,161,6.8,0,"r"],[2,-5989,-5422,66,6.7,0,"a"],[3,-6427,-5761,52,5.3,0,"a"],[4,-6811,-6119,47,4.3,0,"a"]]}
+{"t":55.5,"s":[[0,-2898,-2699,201,8.0,0,"r"],[1,-2998,-3092,152,8.6,0,"r"],[2,-5925,-5396,70,9.0,0,"a"],[3,-6382,-5727,54,7.2,0,"a"],[4,-6779,-6089,47,5.7,0,"a"]]}
+{"t":60.6,"s":[[0,-2918,-2756,199,7.1,0,"r"],[1,-2965,-3145,145,7.4,0,"r"],[2,-5858,-5374,73,8.5,0,"a"],[3,-6337,-5694,55,6.8,0,"a"],[4,-6745,-6059,48,5.4,0,"a"]]}
+{"t":65.7,"s":[[0,-2935,-2809,196,4.7,0,"r"],[1,-2927,-3192,138,5.1,0,"r"],[2,-5790,-5355,77,6.0,0,"a"],[3,-6289,-5663,58,4.8,0,"a"],[4,-6711,-6029,49,3.8,0,"a"]]}
+{"t":70.7,"s":[[0,-2947,-2861,189,5.7,0,"r"],[1,-2879,-3238,129,7.0,0,"r"],[2,-5722,-5342,82,7.3,0,"a"],[3,-6242,-5634,60,5.9,0,"a"],[4,-6678,-6000,50,4.7,0,"a"]]}
+{"t":71.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Prut (Prut) [russia] enemies (102 mm): the game's own target CA Pittsburgh (San Francisco Mod.1897) [usa] is on her starboard - matches (so far 4 match, 0 opposite)"}
+{"t":73.5,"ev":"ai","k":"withdraw","msg":"CL Prut (Prut) [russia] (cl): enemy force too strong and too few torpedo craft for a massed attack - withdraws (can get away: faster than every visible enemy (10.7 vs 9.1))"}
+{"t":73.5,"ev":"ai","k":"withdraw","msg":"CL Prut (Prut) [russia]: withdrawing - outmatched"}
+{"t":76.3,"s":[[0,-2951,-2918,182,5.4,0,"r"],[1,-2820,-3278,120,6.8,0,"r"],[2,-5645,-5335,87,7.4,0,"a"],[3,-6188,-5605,63,5.8,0,"a"],[4,-6640,-5969,51,4.7,0,"a"]]}
+{"t":77.9,"ev":"ai","k":"charge","msg":"CL Kuban (Lübeck) [russia]: charge on CA Leyte Gulf (San Francisco Mod.1897) [usa] not started - 4090 m beyond start distance 2969 m at 3.8 vs 9.1 (under half its speed) - fighting with guns"}
+{"t":77.9,"ev":"ai","k":"smoke","msg":"CL Prut (Prut) [russia]: 1 ship(s) lay a smoke screen"}
+{"t":81.5,"s":[[0,-2949,-3003,176,19.3,0,"r"],[1,-2762,-3307,115,13.2,0,"a"],[2,-5572,-5336,92,14.9,0,"a"],[3,-6135,-5580,66,11.9,0,"a"],[4,-6603,-5940,52,9.6,0,"a"]]}
+{"t":86.5,"s":[[0,-2933,-3094,166,10.5,0,"r"],[1,-2705,-3330,112,6.9,0,"a"],[2,-5504,-5342,97,7.8,0,"a"],[3,-6084,-5559,68,6.2,0,"a"],[4,-6568,-5913,53,5.0,0,"a"]]}
+{"t":91.8,"s":[[0,-2899,-3183,153,11.1,0,"r"],[1,-2647,-3353,112,7.2,0,"a"],[2,-5431,-5355,102,8.6,0,"a"],[3,-6029,-5539,72,6.9,0,"a"],[4,-6530,-5886,55,5.5,0,"a"]]}
+{"t":96.9,"s":[[0,-2855,-3251,142,6.8,0,"r"],[1,-2599,-3373,114,4.3,17,"a"],[2,-5367,-5371,106,5.6,0,"a"],[3,-5978,-5524,75,4.4,0,"a"],[4,-6495,-5862,56,3.5,0,"a"]]}
+{"t":101.9,"s":[[0,-2795,-3313,130,11.1,0,"r"],[1,-2552,-3396,118,6.6,17,"a"],[2,-5297,-5393,109,9.7,0,"a"],[3,-5921,-5510,78,7.8,0,"a"],[4,-6456,-5836,58,6.2,0,"a"]]}
+{"t":103.1,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 25.3, (tff) 9.3, (ftf) 6.4, (fft) 10.7, moving 16.7; target 9.1"}
+{"t":103.1,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Leyte Gulf (San Francisco Mod.1897) [usa] (ca) at 3814 m, torpedo range 717 m, start distance 3002 m"}
+{"t":103.1,"ev":"ai","k":"target","msg":"CL Prut (Prut) [russia]: sector port bow of CA Leyte Gulf (San Francisco Mod.1897) [usa] (division 1 on this target)"}
+{"t":106.9,"s":[[0,-2726,-3360,120,10.2,0,"a"],[1,-2512,-3421,126,5.5,17,"a"],[2,-5227,-5418,110,9.3,0,"a"],[3,-5862,-5499,81,7.4,0,"a"],[4,-6415,-5811,60,6.0,0,"a"]]}
+{"t":111.1,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 25.3, (tff) 9.3, (ftf) 6.4, (fft) 10.7, moving 16.3; target 9.1"}
+{"t":111.1,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Leyte Gulf (San Francisco Mod.1897) [usa] (ca) at 3784 m, torpedo range 717 m, start distance 3002 m"}
+{"t":111.1,"ev":"ai","k":"target","msg":"CL Prut (Prut) [russia]: torpedo run-in to a bow launch station (0.5 km from CA Leyte Gulf (San Francisco Mod.1897) [usa]), own speed 8.6 vs target 12.1, 196 s to the launch point"}
+{"t":111.9,"s":[[0,-2653,-3396,112,10.1,0,"a"],[1,-2480,-3447,134,4.9,17,"a"],[2,-5154,-5444,110,9.5,0,"a"],[3,-5801,-5491,84,7.6,0,"a"],[4,-6372,-5787,62,6.1,0,"a"]]}
+{"t":116.9,"s":[[0,-2576,-3423,107,9.8,0,"a"],[1,-2455,-3474,139,4.4,17,"a"],[2,-5080,-5470,109,9.5,0,"a"],[3,-5739,-5487,87,7.6,0,"a"],[4,-6327,-5764,64,6.1,0,"a"]]}
+{"t":117.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Kuban (Lübeck) [russia] enemies (76 mm): the game's own target CA Pittsburgh (San Francisco Mod.1897) [usa] is on her starboard - matches (so far 5 match, 0 opposite)"}
+{"t":119.1,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 25.3, (tff) 9.3, (ftf) 6.4, (fft) 10.7, moving 16.1; target 9.1"}
+{"t":119.1,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Leyte Gulf (San Francisco Mod.1897) [usa] (ca) at 3775 m, torpedo range 717 m, start distance 3002 m"}
+{"t":121.9,"s":[[0,-2506,-3447,110,8.6,0,"a"],[1,-2425,-3503,167,5.3,17,"a"],[2,-5005,-5495,108,9.8,0,"a"],[3,-5675,-5485,90,7.8,0,"a"],[4,-6281,-5742,66,6.3,0,"a"]]}
+{"t":127.0,"s":[[0,-2446,-3471,109,7.9,0,"a"],[1,-2407,-3540,217,5.0,37,"a"],[2,-4927,-5520,108,10.1,0,"a"],[3,-5610,-5486,92,8.0,0,"a"],[4,-6233,-5722,68,6.4,0,"a"]]}
+{"t":127.1,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 25.3, (tff) 9.3, (ftf) 6.4, (fft) 10.7, moving 16.0; target 9.1"}
+{"t":127.1,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Leyte Gulf (San Francisco Mod.1897) [usa] (ca) at 3751 m, torpedo range 717 m, start distance 3002 m"}
+{"t":132.0,"s":[[0,-2369,-3491,102,9.8,0,"a"],[1,-2425,-3564,221,3.5,37,"a"],[2,-4848,-5545,107,10.2,0,"a"],[3,-5543,-5489,94,8.1,0,"a"],[4,-6184,-5703,70,6.5,0,"a"]]}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Pittsburgh (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Leyte Gulf (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Frankfurt (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Pittsburgh (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Leyte Gulf (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Frankfurt (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Pittsburgh (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Leyte Gulf (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Frankfurt (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Pittsburgh (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Leyte Gulf (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":134.3,"ev":"ai","k":"target","msg":"player order: CA Frankfurt (San Francisco Mod.1897) [usa] all guns fire at CL Prut (Prut) [russia] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":135.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 25.3, (tff) 9.3, (ftf) 6.4, (fft) 10.7, moving 15.9; target 9.1"}
+{"t":135.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Leyte Gulf (San Francisco Mod.1897) [usa] (ca) at 3754 m, torpedo range 717 m, start distance 3002 m"}
+{"t":137.0,"s":[[0,-2291,-3503,96,11.8,0,"a"],[1,-2443,-3585,220,4.0,37,"a"],[2,-4768,-5570,107,12.5,0,"a"],[3,-5477,-5494,95,10.0,0,"a"],[4,-6133,-5686,73,8.0,0,"a"]]}
+{"t":139.2,"ev":"ai","k":"charge","msg":"CL Kuban (Lübeck) [russia]: charge on CA Frankfurt (San Francisco Mod.1897) [usa] not started - 4213 m beyond start distance 2969 m at 1.2 vs 9.1 (under half its speed) - fighting with guns"}
+{"t":142.1,"ev":"sunk","id":1}
+{"t":142.1,"s":[[0,-2211,-3509,93,7.8,0,"a"],[1,-2459,-3605,218,2.6,37,"x"],[2,-4686,-5595,107,8.5,0,"a"],[3,-5409,-5501,97,6.8,0,"a"],[4,-6080,-5671,75,5.4,0,"a"]]}
+{"t":143.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":143.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 25.3, (tff) 9.3, (ftf) 6.4, (fft) 10.7, moving 15.9; target 9.1"}
+{"t":143.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4435 m, torpedo range 717 m, start distance 3002 m"}
+{"t":147.1,"s":[[0,-2131,-3509,87,8.6,0,"a"],[1,-2467,-3615,218,1.6,37,"x"],[2,-4603,-5621,107,9.5,0,"a"],[3,-5340,-5510,98,7.6,0,"a"],[4,-6026,-5657,77,6.1,0,"a"]]}
+{"t":151.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 25.3, (tff) 9.3, (ftf) 6.4, (fft) 10.7, moving 15.8; target 9.1"}
+{"t":151.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4463 m, torpedo range 717 m, start distance 3002 m"}
+{"t":152.1,"s":[[0,-2053,-3501,83,9.7,0,"a"],[1,-2468,-3617,218,0.2,37,"x"],[2,-4519,-5646,107,10.8,0,"a"],[3,-5271,-5520,99,8.6,0,"a"],[4,-5972,-5645,79,6.9,0,"a"]]}
+{"t":157.1,"s":[[0,-1975,-3490,81,9.6,0,"a"],[1,-2468,-3617,217,0.0,100,"x"],[2,-4435,-5671,105,10.6,0,"a"],[3,-5201,-5532,100,8.5,0,"a"],[4,-5916,-5635,81,6.8,0,"a"]]}
+{"t":159.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 6.4, (ttt) 25.3, (tff) 9.3, (ftf) 6.4, (fft) 10.7, moving 15.8; target 9.1"}
+{"t":159.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4497 m, torpedo range 717 m, start distance 3002 m"}
+{"t":162.4,"s":[[0,-1891,-3476,82,5.9,0,"a"],[1,-2468,-3617,217,0.0,100,"x"],[2,-4344,-5692,102,6.6,0,"a"],[3,-5127,-5545,100,5.2,0,"a"],[4,-5857,-5626,83,4.2,0,"a"]]}
+{"t":167.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: charge on CA Frankfurt (San Francisco Mod.1897) [usa] not feasible (4533 m, start distance 3002 m, speed 6.2 vs 9.1) - fighting with guns"}
+{"t":167.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: charge not feasible - guns"}
+{"t":167.4,"s":[[0,-1814,-3463,85,9.6,0,"a"],[1,-2468,-3617,217,0.0,100,"x"],[2,-4258,-5708,99,10.6,0,"a"],[3,-5059,-5557,101,8.4,0,"a"],[4,-5802,-5620,84,6.8,0,"a"]]}
+{"t":172.4,"s":[[0,-1736,-3457,91,9.5,0,"a"],[1,-2468,-3617,217,0.0,100,"x"],[2,-4173,-5719,96,10.5,0,"a"],[3,-4991,-5570,101,8.4,0,"a"],[4,-5747,-5615,86,6.7,0,"a"]]}
+{"t":175.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 8.7, (ttt) 25.3, (tff) 16.2, (ftf) 8.7, (fft) 10.7, moving 15.5; target 9.1"}
+{"t":175.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4564 m, torpedo range 717 m, goes in at once"}
+{"t":175.2,"ev":"ai","k":"target","msg":"CL Prut (Prut) [russia]: torpedo run-in to a bow launch station (0.3 km from CA Frankfurt (San Francisco Mod.1897) [usa]), own speed 10.6 vs target 11.1, 175 s to the launch point"}
+{"t":177.4,"s":[[0,-1659,-3463,100,9.5,0,"a"],[1,-2468,-3617,217,0.0,100,"x"],[2,-4088,-5727,94,10.5,0,"a"],[3,-4924,-5582,100,8.4,0,"a"],[4,-5692,-5612,87,6.7,0,"a"]]}
+{"t":182.4,"s":[[0,-1584,-3482,111,9.5,0,"a"],[1,-2468,-3617,217,0.0,100,"x"],[2,-4003,-5732,92,10.5,0,"a"],[3,-4857,-5594,100,8.4,0,"a"],[4,-5638,-5609,88,6.7,0,"a"]]}
+{"t":183.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 8.6, (ttt) 25.3, (tff) 15.6, (ftf) 8.6, (fft) 10.7, moving 15.4; target 9.1"}
+{"t":183.2,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4579 m, torpedo range 717 m, goes in at once"}
+{"t":187.4,"s":[[0,-1514,-3513,121,9.4,2,"a"],[1,-2468,-3617,217,0.0,100,"x"],[2,-3918,-5733,90,10.4,0,"a"],[3,-4790,-5605,99,8.3,0,"a"],[4,-5583,-5608,89,6.6,0,"a"]]}
+{"t":191.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 8.4, (ttt) 25.3, (tff) 14.7, (ftf) 8.4, (fft) 10.7, moving 15.1; target 9.1"}
+{"t":191.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4569 m, torpedo range 717 m, goes in at once"}
+{"t":191.3,"ev":"ai","k":"smoke","msg":"CL Prut (Prut) [russia]: hit during the approach to CA Frankfurt (San Francisco Mod.1897) [usa] at 4569 m (division damage 0.00 -> 0.02) - smoke"}
+{"t":192.5,"s":[[0,-1451,-3555,129,9.1,2,"a"],[1,-2468,-3617,217,0.0,100,"x"],[2,-3833,-5733,89,10.2,0,"a"],[3,-4722,-5616,98,8.3,0,"a"],[4,-5529,-5607,90,6.7,0,"a"]]}
+{"t":197.5,"s":[[0,-1394,-3603,135,9.2,2,"a"],[1,-2468,-3617,216,0.0,100,"x"],[2,-3749,-5730,87,10.5,0,"a"],[3,-4654,-5625,98,8.6,0,"a"],[4,-5474,-5608,91,6.9,0,"a"]]}
+{"t":199.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 8.4, (ttt) 25.3, (tff) 14.6, (ftf) 8.4, (fft) 10.7, moving 14.5; target 9.1"}
+{"t":199.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4537 m, torpedo range 717 m, goes in at once"}
+{"t":202.5,"s":[[0,-1344,-3656,141,8.8,2,"a"],[1,-2468,-3617,216,0.0,100,"x"],[2,-3664,-5725,87,10.5,0,"a"],[3,-4585,-5634,97,8.6,0,"a"],[4,-5418,-5609,91,6.9,0,"a"]]}
+{"t":207.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 8.4, (ttt) 25.3, (tff) 14.6, (ftf) 8.4, (fft) 10.7, moving 13.3; target 9.1"}
+{"t":207.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4486 m, torpedo range 717 m, goes in at once"}
+{"t":207.5,"s":[[0,-1301,-3709,145,7.6,2,"a"],[1,-2468,-3617,216,0.0,100,"x"],[2,-3578,-5721,88,9.6,0,"a"],[3,-4515,-5642,96,7.9,0,"a"],[4,-5361,-5610,92,6.3,0,"a"]]}
+{"t":212.5,"s":[[0,-1264,-3761,150,7.7,2,"a"],[1,-2468,-3617,215,0.0,100,"x"],[2,-3495,-5720,90,10.2,0,"a"],[3,-4444,-5649,95,8.9,0,"a"],[4,-5304,-5612,92,7.1,0,"a"]]}
+{"t":215.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":215.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 8.0, (ttt) 25.3, (tff) 13.3, (ftf) 8.0, (fft) 10.7, moving 13.3; target 9.1"}
+{"t":215.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4420 m, torpedo range 717 m, goes in at once"}
+{"t":217.5,"s":[[0,-1227,-3816,153,7.8,4,"a"],[1,-2468,-3617,215,0.0,100,"x"],[2,-3412,-5722,92,9.9,0,"a"],[3,-4371,-5656,95,8.8,0,"a"],[4,-5246,-5614,92,7.0,0,"a"]]}
+{"t":222.6,"s":[[0,-1195,-3867,157,7.2,4,"a"],[1,-2468,-3617,215,0.0,100,"x"],[2,-3328,-5726,93,10.3,0,"a"],[3,-4295,-5662,94,9.4,0,"a"],[4,-5185,-5617,93,7.5,0,"a"]]}
+{"t":223.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 7.7, (ttt) 25.3, (tff) 12.2, (ftf) 7.7, (fft) 10.7, moving 11.5; target 9.1"}
+{"t":223.3,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4350 m, torpedo range 717 m, goes in at once"}
+{"t":227.6,"s":[[0,-1170,-3918,159,5.7,4,"a"],[1,-2468,-3617,214,0.0,100,"x"],[2,-3244,-5732,95,8.9,0,"a"],[3,-4218,-5668,94,8.2,0,"a"],[4,-5123,-5620,93,6.5,0,"a"]]}
+{"t":231.5,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 6.9, (ttt) 25.3, (tff) 10.3, (ftf) 6.9, (fft) 10.7, moving 10.3; target 9.1"}
+{"t":231.5,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4263 m, torpedo range 717 m, goes in at once"}
+{"t":232.6,"s":[[0,-1149,-3965,161,6.2,4,"a"],[1,-2468,-3617,213,0.0,100,"x"],[2,-3159,-5740,96,10.5,0,"a"],[3,-4138,-5674,94,9.9,0,"a"],[4,-5059,-5623,93,8.0,0,"a"]]}
+{"t":237.6,"s":[[0,-1130,-4011,162,6.1,4,"a"],[1,-2468,-3617,213,0.0,100,"x"],[2,-3073,-5750,97,10.6,0,"a"],[3,-4057,-5679,94,10.1,0,"a"],[4,-4992,-5627,93,8.3,0,"a"]]}
+{"t":239.5,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 6.5, (ttt) 25.3, (tff) 9.3, (ftf) 6.5, (fft) 10.7, moving 9.1; target 9.1"}
+{"t":239.5,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4163 m, torpedo range 717 m, goes in at once"}
+{"t":239.5,"ev":"ai","k":"target","msg":"CL Prut (Prut) [russia]: torpedo run-in to a bow launch station (0.6 km from CA Frankfurt (San Francisco Mod.1897) [usa]), own speed 9.1 vs target 12.8, 202 s to the launch point"}
+{"t":242.6,"s":[[0,-1114,-4053,164,5.3,4,"a"],[1,-2468,-3617,212,0.0,100,"x"],[2,-2987,-5761,98,10.5,0,"a"],[3,-3973,-5685,94,10.2,0,"a"],[4,-4925,-5630,93,8.2,0,"a"]]}
+{"t":247.5,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: group losses 50% since the charge began - launch at 0.6 km (86% of 0.7 km)"}
+{"t":247.5,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 5.9, (ttt) 25.3, (tff) 8.5, (ftf) 5.9, (fft) 10.7, moving 8.6; target 9.1"}
+{"t":247.5,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 4060 m, torpedo range 717 m, goes in at once"}
+{"t":247.6,"s":[[0,-1100,-4094,164,5.2,13,"a"],[1,-2468,-3617,212,0.0,100,"x"],[2,-2901,-5773,99,10.5,0,"a"],[3,-3889,-5692,94,10.3,0,"a"],[4,-4854,-5634,93,8.7,0,"a"]]}
+{"t":252.6,"s":[[0,-1086,-4132,166,3.3,13,"a"],[1,-2468,-3617,211,0.0,100,"x"],[2,-2815,-5787,99,7.4,0,"a"],[3,-3803,-5698,94,7.4,0,"a"],[4,-4781,-5639,93,6.2,0,"a"]]}
+{"t":255.5,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 5.1, (ttt) 25.3, (tff) 7.1, (ftf) 5.1, (fft) 10.7, moving 7.0; target 9.1"}
+{"t":255.5,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 3952 m, torpedo range 717 m, goes in at once"}
+{"t":257.6,"s":[[0,-1073,-4165,165,4.2,13,"a"],[1,-2468,-3617,210,0.0,100,"x"],[2,-2730,-5802,101,10.3,0,"a"],[3,-3717,-5705,95,10.3,0,"a"],[4,-4706,-5643,93,9.3,0,"a"]]}
+{"t":262.7,"s":[[0,-1061,-4195,167,4.0,13,"a"],[1,-2468,-3617,210,0.0,100,"x"],[2,-2649,-5821,106,10.1,0,"a"],[3,-3634,-5712,95,10.1,0,"a"],[4,-4627,-5648,93,9.7,0,"a"]]}
+{"t":263.6,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: speed check at the charge - SpeedMax(fff) 4.6, (ttt) 25.3, (tff) 6.3, (ftf) 4.6, (fft) 10.7, moving 6.1; target 9.1"}
+{"t":263.6,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia] (cl) charges CA Frankfurt (San Francisco Mod.1897) [usa] (ca) at 3838 m, torpedo range 717 m, goes in at once"}
+{"t":267.7,"s":[[0,-1049,-4223,165,3.4,13,"a"],[1,-2468,-3617,210,0.0,100,"x"],[2,-2572,-5846,110,9.8,0,"a"],[3,-3552,-5720,96,9.8,0,"a"],[4,-4547,-5652,94,9.8,0,"a"]]}
+{"t":271.6,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: charge on CA Frankfurt (San Francisco Mod.1897) [usa] not started - 3726 m beyond start distance 3002 m at 2.6 vs 9.1 (under half its speed) - fighting with guns"}
+{"t":272.7,"s":[[0,-1037,-4244,162,2.7,13,"a"],[1,-2468,-3617,209,0.0,100,"x"],[2,-2498,-5876,114,9.6,0,"a"],[3,-3474,-5728,96,9.6,0,"a"],[4,-4467,-5657,94,9.6,0,"a"]]}
+{"t":275.6,"ev":"ai","k":"charge","msg":"CL Prut (Prut) [russia]: damaged beyond the charge limit - escapes on its own bearing (0 deg off straight away) under smoke"}
+{"t":275.6,"ev":"ai","k":"smoke","msg":"CL Prut (Prut) [russia]: too damaged - escaping under smoke"}
+{"t":277.7,"s":[[0,-1028,-4260,161,2.0,50,"a"],[1,-2468,-3617,209,0.0,100,"x"],[2,-2429,-5911,118,9.4,0,"a"],[3,-3397,-5737,97,9.5,0,"a"],[4,-4390,-5662,94,9.5,0,"a"]]}
+{"t":279.6,"ev":"ai","k":"withdraw","msg":"CL Prut (Prut) [russia] (cl): the attack has failed and the enemy is stronger - withdraws while the lighter ships cover it"}
+{"t":279.6,"ev":"ai","k":"withdraw","msg":"CL Prut (Prut) [russia]: withdrawing under cover"}
+{"t":282.8,"ev":"withdraw","id":0}
+{"t":282.8,"s":[[0,-1019,-4272,160,1.6,50,"r"],[1,-2468,-3617,209,0.0,100,"x"],[2,-2363,-5949,122,9.2,0,"a"],[3,-3320,-5748,98,9.2,0,"a"],[4,-4313,-5668,94,9.3,0,"a"]]}
+{"t":286.5,"ev":"ai","k":"target","msg":"player order: CA Leyte Gulf (San Francisco Mod.1897) [usa] - CL Prut (Prut) [russia] is out of the fight, the mod picks targets again"}
+{"t":286.7,"ev":"ai","k":"target","msg":"player order: CA Frankfurt (San Francisco Mod.1897) [usa] - CL Prut (Prut) [russia] is out of the fight, the mod picks targets again"}
+{"t":287.0,"ev":"ai","k":"target","msg":"player order: CA Pittsburgh (San Francisco Mod.1897) [usa] - CL Prut (Prut) [russia] is out of the fight, the mod picks targets again"}
+{"t":287.8,"ev":"sunk","id":0}
+{"t":287.8,"s":[[0,-1013,-4281,160,1.0,50,"x"],[1,-2468,-3617,209,0.0,100,"x"],[2,-2300,-5990,125,9.3,0,"a"],[3,-3246,-5760,100,9.3,0,"a"],[4,-4238,-5673,94,9.3,0,"a"]]}
+{"t":290.7,"ev":"end"}
