@@ -5978,13 +5978,6 @@
         "ver":  "1.2.79-beta.14"
     },
     {
-        "file":  "7a3d6cbf_1894-09_20261225_180801_battle.jsonl",
-        "who":  "Anonymous tester 7a3d6c",
-        "title":  "1894 Japan vs China - 30 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
         "file":  "969801a7_1920-01_20261225_211002_battle.jsonl",
         "who":  "Anonymous tester 969801",
         "title":  "1920 Japan vs Italy - 3 sunk",
@@ -6039,13 +6032,6 @@
         "title":  "1907 China vs Germany - 7 sunk",
         "date":  "2026-12-26",
         "ver":  "1.2.79-beta.7"
-    },
-    {
-        "file":  "6c80bc81_1906-04_20261225_183749_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1906 Austria vs Russia - 1 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.78-beta.1032"
     },
     {
         "file":  "7705db8d_1907-08_20261225_190238_battle.jsonl",
@@ -6279,20 +6265,6 @@
         "ver":  "1.2.78-beta.1003"
     },
     {
-        "file":  "537afd9f_1935-06_20261225_183840_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1935 Germany vs Russia - 3 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
-        "file":  "537afd9f_1935-06_20261225_182738_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1935 Russia vs Germany - 2 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.78-beta.1003"
-    },
-    {
         "file":  "0223e177_1930-10_20261225_191537_battle.jsonl",
         "who":  "Anonymous tester 0223e1",
         "title":  "1930 Japan vs China - 1 sunk",
@@ -6305,27 +6277,6 @@
         "title":  "1921 China vs Russia - 5 sunk",
         "date":  "2026-12-25",
         "ver":  "1.2.79-beta.9"
-    },
-    {
-        "file":  "0223e177_1930-08_20261225_182839_battle.jsonl",
-        "who":  "Anonymous tester 0223e1",
-        "title":  "1930 Japan vs China - 1 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.4"
-    },
-    {
-        "file":  "0223e177_1930-07_20261225_181102_battle.jsonl",
-        "who":  "Anonymous tester 0223e1",
-        "title":  "1930 Japan vs China - 1 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.4"
-    },
-    {
-        "file":  "0223e177_1930-05_20261225_174745_battle.jsonl",
-        "who":  "Anonymous tester 0223e1",
-        "title":  "1930 China vs Japan - 3 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.4"
     },
     {
         "file":  "e0389529_1908-02_20261226_031201_battle.jsonl",
