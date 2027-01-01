@@ -6097,20 +6097,6 @@
         "ver":  "1.2.79-beta.14"
     },
     {
-        "file":  "2fd97fe9_1903-12_20261225_134420_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1903 USA vs Britain - 1 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "2fd97fe9_1903-11_20261225_133758_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1903 Britain vs USA - 33 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
         "file":  "0223e177_1931-01_20261225_201427_battle.jsonl",
         "who":  "Anonymous tester 0223e1",
         "title":  "1931 Japan vs China - 1 sunk",
@@ -6298,13 +6284,6 @@
         "title":  "1920 China vs USA - 1 sunk",
         "date":  "2026-12-25",
         "ver":  "1.2.79-beta.9"
-    },
-    {
-        "file":  "537afd9f_1934-12_20261225_140244_battle.jsonl",
-        "who":  "VonTrinkzuviel",
-        "title":  "1934 Russia vs Germany - 2 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.78-beta.1003"
     },
     {
         "file":  "3ed3d79a_1892-03_20261225_144422_battle.jsonl",
