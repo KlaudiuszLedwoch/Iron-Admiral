@@ -1,5 +1,12 @@
 [
     {
+        "file":  "b2aa7f4a_1917-07_20270101_105634_battle.jsonl",
+        "who":  "Ice Guy",
+        "title":  "1917 Germany vs Russia - 1 sunk",
+        "date":  "2027-01-01",
+        "ver":  "1.2.80-beta.9"
+    },
+    {
         "file":  "5f66a65d_1946-03_20270101_181247_battle.jsonl",
         "who":  "Anonymous tester 5f66a6",
         "title":  "1946 Germany vs Russia - 2 sunk",
