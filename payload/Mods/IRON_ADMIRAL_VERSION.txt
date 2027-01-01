@@ -1,4 +1,4 @@
-1.2.80-beta.11
-DIP_GG_Fixes 1.11.2387
-2027-01-01 18:59
-Wrecks, carriers out of action, large battles, campaign battle results
+1.2.80-beta.12
+DIP_GG_Fixes 1.11.2390
+2027-01-01 22:52
+Shorter loading, saved battles, campaign battle results, a shorter log
