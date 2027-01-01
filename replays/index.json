@@ -5880,13 +5880,6 @@
         "ver":  "1.2.79-beta.13"
     },
     {
-        "file":  "2a92ae0f_1937-08_20261225_113850_battle.jsonl",
-        "who":  "Anonymous tester 2a92ae",
-        "title":  "1937 Japan vs Italy - 17 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
         "file":  "4f704432_1892-07_20261226_084050_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1892 Russia vs Japan - 2 sunk",
@@ -6347,13 +6340,6 @@
         "title":  "1907 Ottoman Empire vs Germany - 6 sunk",
         "date":  "2026-12-25",
         "ver":  "1.2.79-beta.10"
-    },
-    {
-        "file":  "3ed3d79a_1891-08_20261225_113927_battle.jsonl",
-        "who":  "Anonymous tester 3ed3d7",
-        "title":  "1891 Germany vs France - 1 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.5"
     },
     {
         "file":  "44ac4b9e_1908-06_20261225_160530_battle.jsonl",
