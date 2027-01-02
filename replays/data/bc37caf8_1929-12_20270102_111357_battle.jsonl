@@ -1,0 +1,85 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CL Fuheng (Zhucheng (Aug. 1923)) [china]","type":"cl","nation":"china","player":true,"tons":7237},{"id":1,"name":"CL Liaoning (Zigong (Jul. 1923)) [china]","type":"cl","nation":"china","player":true,"tons":6281},{"id":2,"name":"CL CL-2296 (Zhuhai (Aug. 1923)) [china]","type":"cl","nation":"china","player":true,"tons":5282},{"id":3,"name":"CL Memphis (Oklahoma) [usa]","type":"cl","nation":"usa","player":false,"tons":7314},{"id":4,"name":"CL Mobile (Oklahoma) [usa]","type":"cl","nation":"usa","player":false,"tons":7314}]}
+{"t":0.0,"s":[[0,8344,-10019,313,0.0,0,"a"],[1,7941,-9641,313,0.0,0,"a"],[2,7510,-9271,311,0.0,0,"a"],[3,-5403,13376,170,0.0,0,"a"],[4,-5492,13911,167,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for usa: enemy combat tonnage 18800 t vs own 14629 t, 2 torpedo craft vs 0 targets (needed 4 per target by day)"}
+{"t":5.0,"s":[[0,206,5332,313,11.7,0,"a"],[1,-1140,6088,312,11.7,0,"a"],[2,-1590,6498,311,13.2,0,"a"],[3,-5372,13259,168,12.5,0,"a"],[4,-5491,13865,169,10.0,0,"a"]]}
+{"t":10.0,"s":[[0,136,5397,313,11.5,0,"a"],[1,-1211,6152,312,11.4,0,"a"],[2,-1671,6569,312,12.9,0,"a"],[3,-5350,13160,167,12.1,0,"a"],[4,-5475,13786,169,9.7,0,"a"]]}
+{"t":12.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Fuheng (Zhucheng (Aug. 1923)) [china] enemies (127 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 13 match, 3 opposite)"}
+{"t":12.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Fuheng (Zhucheng (Aug. 1923)) [china] enemies (102 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 14 match, 3 opposite)"}
+{"t":12.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Fuheng (Zhucheng (Aug. 1923)) [china] enemies (76 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 15 match, 3 opposite)"}
+{"t":12.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Fuheng (Zhucheng (Aug. 1923)) [china] enemies (76 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 16 match, 3 opposite)"}
+{"t":12.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Fuheng (Zhucheng (Aug. 1923)) [china] enemies (51 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 17 match, 3 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Memphis (Oklahoma) [usa] enemies (178 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - OPPOSITE (so far 17 match, 4 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Memphis (Oklahoma) [usa] enemies (102 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - OPPOSITE (so far 17 match, 5 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Memphis (Oklahoma) [usa] enemies (51 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - OPPOSITE (so far 17 match, 6 opposite)"}
+{"t":13.9,"ev":"ai","k":"target","msg":"[SideCheck] CL Memphis (Oklahoma) [usa] enemies (76 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - OPPOSITE (so far 17 match, 7 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Mobile (Oklahoma) [usa] enemies (178 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - OPPOSITE (so far 17 match, 8 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Mobile (Oklahoma) [usa] enemies (102 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - OPPOSITE (so far 17 match, 9 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Mobile (Oklahoma) [usa] enemies (51 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - OPPOSITE (so far 17 match, 10 opposite)"}
+{"t":14.0,"ev":"ai","k":"target","msg":"[SideCheck] CL Mobile (Oklahoma) [usa] enemies (76 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - OPPOSITE (so far 17 match, 11 opposite)"}
+{"t":14.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Liaoning (Zigong (Jul. 1923)) [china] enemies (152 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 18 match, 11 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL CL-2296 (Zhuhai (Aug. 1923)) [china] enemies (152 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 19 match, 11 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL CL-2296 (Zhuhai (Aug. 1923)) [china] enemies (51 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 20 match, 11 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL CL-2296 (Zhuhai (Aug. 1923)) [china] enemies (76 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 21 match, 11 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL CL-2296 (Zhuhai (Aug. 1923)) [china] enemies (76 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 22 match, 11 opposite)"}
+{"t":14.3,"ev":"ai","k":"target","msg":"[SideCheck] CL CL-2296 (Zhuhai (Aug. 1923)) [china] enemies (51 mm): the game's own target CL Memphis (Oklahoma) [usa] is on her starboard - matches (so far 23 match, 11 opposite)"}
+{"t":15.0,"s":[[0,65,5462,313,11.0,0,"a"],[1,-1280,6215,312,10.6,0,"a"],[2,-1750,6642,313,12.3,0,"a"],[3,-5326,13064,165,11.3,0,"a"],[4,-5460,13708,168,9.0,0,"a"]]}
+{"t":20.1,"s":[[0,-5,5527,313,13.3,0,"a"],[1,-1347,6276,312,12.8,0,"a"],[2,-1828,6716,313,15.1,0,"a"],[3,-5300,12970,164,13.6,0,"a"],[4,-5444,13632,168,10.9,0,"a"]]}
+{"t":25.1,"s":[[0,-73,5592,315,12.4,0,"a"],[1,-1414,6337,313,11.9,0,"a"],[2,-1908,6791,313,14.5,0,"a"],[3,-5271,12877,163,12.9,0,"a"],[4,-5427,13555,167,10.3,0,"a"]]}
+{"t":30.2,"s":[[0,-138,5658,317,11.1,0,"a"],[1,-1479,6397,313,10.6,0,"a"],[2,-1989,6863,308,13.2,0,"a"],[3,-5242,12784,162,11.8,0,"a"],[4,-5410,13480,167,9.4,0,"a"]]}
+{"t":35.2,"s":[[0,-198,5724,318,11.0,0,"a"],[1,-1543,6455,312,10.7,0,"a"],[2,-2078,6925,303,13.4,0,"a"],[3,-5210,12692,161,12.1,0,"a"],[4,-5391,13404,166,9.7,0,"a"]]}
+{"t":40.2,"s":[[0,-256,5791,320,11.0,0,"a"],[1,-1608,6512,311,10.7,0,"a"],[2,-2169,6984,303,13.4,0,"a"],[3,-5179,12599,161,12.2,0,"a"],[4,-5372,13327,165,9.7,0,"a"]]}
+{"t":45.2,"s":[[0,-313,5860,321,10.9,0,"a"],[1,-1674,6568,310,10.5,0,"a"],[2,-2257,7045,305,13.2,0,"a"],[3,-5149,12506,163,11.9,0,"a"],[4,-5352,13252,165,9.5,0,"a"]]}
+{"t":50.2,"s":[[0,-368,5931,323,10.8,0,"a"],[1,-1741,6623,309,10.4,0,"a"],[2,-2346,7107,305,12.9,0,"a"],[3,-5122,12414,164,11.3,0,"a"],[4,-5331,13176,164,9.6,0,"a"]]}
+{"t":54.7,"ev":"ai","k":"target","msg":"CL Fuheng (Zhucheng (Aug. 1923)) [china] secondary guns (102 mm): target CL Mobile (Oklahoma) [usa] (cl, dmg 0,00) instead of CL Memphis (Oklahoma) [usa] [3 changes]"}
+{"t":54.7,"ev":"ai","k":"target","msg":"CL Fuheng (Zhucheng (Aug. 1923)) [china] secondary guns (76 mm): target CL Mobile (Oklahoma) [usa] (cl, dmg 0,00) instead of CL Memphis (Oklahoma) [usa] [4 changes]"}
+{"t":54.7,"ev":"ai","k":"target","msg":"CL Fuheng (Zhucheng (Aug. 1923)) [china] secondary guns (76 mm): target CL Mobile (Oklahoma) [usa] (cl, dmg 0,00) instead of CL Memphis (Oklahoma) [usa] [5 changes]"}
+{"t":54.7,"ev":"ai","k":"target","msg":"CL Fuheng (Zhucheng (Aug. 1923)) [china] secondary guns (51 mm): target CL Mobile (Oklahoma) [usa] (cl, dmg 0,00) instead of CL Memphis (Oklahoma) [usa] [6 changes]"}
+{"t":55.2,"s":[[0,-422,6004,324,11.2,0,"a"],[1,-1808,6677,309,10.7,0,"a"],[2,-2434,7170,305,13.4,0,"a"],[3,-5097,12325,164,11.5,0,"a"],[4,-5306,13094,162,10.8,0,"a"]]}
+{"t":60.3,"s":[[0,-474,6078,325,11.1,0,"a"],[1,-1876,6730,308,10.5,0,"a"],[2,-2522,7232,305,13.2,0,"a"],[3,-5072,12238,163,10.9,2,"a"],[4,-5277,13007,161,11.4,0,"a"]]}
+{"t":65.3,"ev":"withdraw","id":3}
+{"t":65.3,"s":[[0,-525,6154,326,9.5,0,"a"],[1,-1944,6784,308,9.0,0,"a"],[2,-2611,7295,305,11.3,0,"a"],[3,-5045,12154,160,9.1,2,"r"],[4,-5245,12918,159,9.9,0,"a"]]}
+{"t":70.3,"s":[[0,-575,6231,327,11.0,0,"a"],[1,-2013,6836,307,10.4,0,"a"],[2,-2699,7357,305,12.9,0,"a"],[3,-5014,12075,157,10.0,2,"a"],[4,-5211,12829,159,11.4,0,"a"]]}
+{"t":75.3,"s":[[0,-625,6309,328,11.0,0,"a"],[1,-2082,6889,307,10.4,0,"a"],[2,-2788,7419,305,13.0,0,"a"],[3,-4982,12000,156,9.8,2,"a"],[4,-5177,12739,160,11.4,0,"a"]]}
+{"t":80.4,"s":[[0,-674,6388,329,11.0,0,"a"],[1,-2152,6942,307,10.4,0,"a"],[2,-2876,7482,305,12.7,0,"a"],[3,-4949,11927,155,9.4,2,"a"],[4,-5145,12650,160,11.3,0,"a"]]}
+{"t":84.3,"ev":"ai","k":"target","msg":"CL Memphis (Oklahoma) [usa] secondary guns (102 mm): target CL Liaoning (Zigong (Jul. 1923)) [china] (cl, dmg 0,00) instead of CL CL-2296 (Zhuhai (Aug. 1923)) [china] [7 changes]"}
+{"t":84.3,"ev":"ai","k":"target","msg":"CL Memphis (Oklahoma) [usa] secondary guns (51 mm): target CL Liaoning (Zigong (Jul. 1923)) [china] (cl, dmg 0,00) instead of CL CL-2296 (Zhuhai (Aug. 1923)) [china] [8 changes]"}
+{"t":84.3,"ev":"ai","k":"target","msg":"CL Memphis (Oklahoma) [usa] secondary guns (76 mm): target CL Liaoning (Zigong (Jul. 1923)) [china] (cl, dmg 0,00) instead of CL CL-2296 (Zhuhai (Aug. 1923)) [china] [9 changes]"}
+{"t":85.4,"s":[[0,-722,6469,329,11.5,0,"a"],[1,-2222,6995,307,10.8,0,"a"],[2,-2964,7544,305,13.2,0,"a"],[3,-4917,11855,156,9.6,2,"a"],[4,-5114,12559,162,11.6,0,"a"]]}
+{"t":88.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Memphis (Oklahoma) [usa] enemiesLeftSide (102 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - matches (so far 24 match, 11 opposite)"}
+{"t":88.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Memphis (Oklahoma) [usa] enemiesLeftSide (51 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - matches (so far 25 match, 11 opposite)"}
+{"t":88.7,"ev":"ai","k":"target","msg":"[SideCheck] CL Memphis (Oklahoma) [usa] enemiesLeftSide (76 mm): the game's own target CL CL-2296 (Zhuhai (Aug. 1923)) [china] is on her port - matches (so far 26 match, 11 opposite)"}
+{"t":90.4,"s":[[0,-771,6550,329,13.9,0,"a"],[1,-2296,7049,307,13.5,0,"a"],[2,-3053,7606,305,15.8,0,"a"],[3,-4887,11784,157,11.0,8,"a"],[4,-5087,12470,165,13.6,0,"a"]]}
+{"t":95.4,"s":[[0,-819,6633,330,11.6,0,"a"],[1,-2371,7105,306,11.4,0,"a"],[2,-3141,7669,305,13.2,0,"a"],[3,-4861,11715,159,8.9,8,"a"],[4,-5065,12381,167,11.0,0,"a"]],"tp":[[-3099,7674,1],[-3104,7673,1]]}
+{"t":100.4,"s":[[0,-867,6715,330,11.7,0,"a"],[1,-2446,7160,306,11.3,0,"a"],[2,-3229,7731,305,13.2,0,"a"],[3,-4836,11648,159,8.6,8,"a"],[4,-5046,12293,169,11.0,0,"a"]],"tp":[[-3173,7874,1],[-3202,7873,1]]}
+{"t":105.5,"s":[[0,-915,6798,330,11.5,0,"a"],[1,-2521,7215,306,11.2,0,"a"],[2,-3318,7794,305,13.0,0,"a"],[3,-4812,11584,159,8.1,8,"a"],[4,-5029,12204,170,10.9,0,"a"]],"tp":[[-3239,8079,1],[-3302,8074,1]]}
+{"t":109.3,"ev":"ai","k":"target","msg":"CL Memphis (Oklahoma) [usa] secondary guns (102 mm): target CL Liaoning (Zigong (Jul. 1923)) [china] (cl, dmg 0,00) instead of CL CL-2296 (Zhuhai (Aug. 1923)) [china] [10 changes]"}
+{"t":109.3,"ev":"ai","k":"target","msg":"CL Memphis (Oklahoma) [usa] secondary guns (51 mm): target CL Liaoning (Zigong (Jul. 1923)) [china] (cl, dmg 0,00) instead of CL CL-2296 (Zhuhai (Aug. 1923)) [china] [11 changes]"}
+{"t":109.3,"ev":"ai","k":"target","msg":"CL Memphis (Oklahoma) [usa] secondary guns (76 mm): target CL Liaoning (Zigong (Jul. 1923)) [china] (cl, dmg 0,00) instead of CL CL-2296 (Zhuhai (Aug. 1923)) [china] [12 changes]"}
+{"t":110.5,"s":[[0,-964,6883,330,10.8,0,"a"],[1,-2598,7272,306,10.6,0,"a"],[2,-3407,7857,305,12.1,0,"a"],[3,-4788,11520,159,7.4,8,"a"],[4,-5013,12111,170,10.5,0,"a"]],"tp":[[-3303,8284,1],[-3402,8275,1]]}
+{"t":115.6,"s":[[0,-1012,6966,330,12.7,0,"a"],[1,-2675,7328,306,12.6,0,"a"],[2,-3495,7919,305,14.3,0,"a"],[3,-4764,11461,158,8.4,8,"a"],[4,-4996,12018,170,12.6,0,"a"]],"tp":[[-3367,8490,1],[-3501,8477,1]]}
+{"t":120.6,"ev":"ai","k":"withdraw","msg":"CL Memphis (Oklahoma) [usa] (cl): every ship badly damaged (CL Memphis (Oklahoma) [usa] 56%) - the division withdraws"}
+{"t":120.6,"ev":"ai","k":"withdraw","msg":"CL Memphis (Oklahoma) [usa]: withdrawing - badly damaged"}
+{"t":120.6,"ev":"ai","k":"smoke","msg":"CL Memphis (Oklahoma) [usa]: 1 ship(s) lay a smoke screen"}
+{"t":120.6,"ev":"withdraw","id":3}
+{"t":120.6,"s":[[0,-1060,7050,330,11.7,0,"a"],[1,-2753,7384,306,11.7,0,"a"],[2,-3584,7981,305,13.2,0,"a"],[3,-4740,11404,158,7.5,44,"r"],[4,-4980,11923,171,11.7,0,"a"]],"tp":[[-3431,8694,1],[-3600,8676,1]]}
+{"t":125.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Fuheng (Zhucheng (Aug. 1923)) [china] enemiesLeftSide (102 mm): the game's own target CL Mobile (Oklahoma) [usa] is on her port - matches (so far 27 match, 11 opposite)"}
+{"t":125.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Fuheng (Zhucheng (Aug. 1923)) [china] enemiesLeftSide (76 mm): the game's own target CL Mobile (Oklahoma) [usa] is on her port - matches (so far 28 match, 11 opposite)"}
+{"t":125.4,"ev":"ai","k":"target","msg":"[SideCheck] CL Fuheng (Zhucheng (Aug. 1923)) [china] enemiesLeftSide (76 mm): the game's own target CL Mobile (Oklahoma) [usa] is on her port - matches (so far 29 match, 11 opposite)"}
+{"t":125.6,"ev":"ai","k":"massattack","msg":"massed torpedo attack off for usa: enemy combat tonnage 18800 t vs own 7314 t, 1 torpedo craft vs 0 targets (needed 3 per target at night) - too few to get through, ships faster than the enemy withdraw"}
+{"t":125.6,"ev":"ai","k":"scatter","msg":"usa: lost 50% of its force without an answer - 1 division(s) scatter on separate bearings"}
+{"t":125.6,"ev":"ai","k":"scatter","msg":"CL Mobile (Oklahoma) [usa]: scattering - heavy losses without an answer"}
+{"t":125.6,"ev":"sunk","id":3}
+{"t":125.6,"s":[[0,-1107,7134,330,11.9,0,"a"],[1,-2831,7441,306,11.9,0,"a"],[2,-3672,8044,305,13.4,0,"a"],[3,-4719,11356,157,5.8,44,"x"],[4,-4965,11828,171,11.9,0,"a"]],"tp":[[-3494,8897,1],[-3698,8876,1]]}
+{"t":130.6,"ev":"ai","k":"smoke","msg":"CL Mobile (Oklahoma) [usa]: 1 ship(s) lay a smoke screen"}
+{"t":130.6,"s":[[0,-1155,7218,330,11.7,0,"a"],[1,-2909,7498,306,11.7,0,"a"],[2,-3761,8106,305,13.2,0,"a"],[3,-4711,11336,157,2.7,44,"x"],[4,-4953,11733,174,11.6,0,"a"]],"tp":[[-3558,9103,1],[-3798,9077,1]]}
+{"t":135.6,"s":[[0,-1203,7302,330,11.9,0,"a"],[1,-2988,7554,306,12.0,0,"a"],[2,-3849,8169,305,13.4,0,"a"],[3,-4709,11331,157,0.6,44,"x"],[4,-4945,11641,177,11.4,0,"a"]],"tp":[[-3621,9307,1],[-3896,9277,1]]}
+{"t":140.7,"s":[[0,-1250,7385,330,11.7,0,"a"],[1,-3066,7611,306,11.8,0,"a"],[2,-3937,8231,305,13.2,0,"a"],[3,-4709,11331,157,0.0,44,"x"],[4,-4944,11550,181,11.0,0,"a"]],"tp":[[-3685,9513,1],[-3996,9478,1]]}
+{"t":145.7,"s":[[0,-1298,7470,331,11.7,0,"a"],[1,-3146,7668,306,11.9,0,"a"],[2,-4026,8294,305,13.2,0,"a"],[3,-4709,11331,157,0.0,44,"x"],[4,-4947,11460,183,10.7,0,"a"]],"tp":[[-3749,9716,1],[-4095,9677,1]]}
+{"t":150.7,"s":[[0,-1345,7554,331,11.9,0,"a"],[1,-3226,7725,306,12.2,0,"a"],[2,-4114,8356,305,13.4,0,"a"],[3,-4709,11331,157,0.0,64,"x"],[4,-4954,11373,185,10.8,5,"a"]],"tp":[[-3813,9922,1],[-4194,9879,1]]}
+{"t":155.7,"s":[[0,-1393,7638,331,11.7,0,"a"],[1,-3306,7782,306,12.0,0,"a"],[2,-4203,8418,305,13.2,0,"a"],[3,-4709,11331,157,0.0,64,"x"],[4,-4963,11287,186,10.5,5,"a"]],"tp":[[-3876,10126,1],[-4293,10078,1]]}
+{"t":160.7,"s":[[0,-1440,7721,331,11.4,0,"a"],[1,-3386,7839,305,11.4,0,"a"],[2,-4289,8479,305,12.3,0,"a"],[3,-4709,11331,157,0.0,64,"x"],[4,-4974,11203,187,9.9,5,"a"]],"tp":[[-3939,10329,1],[-4391,10278,1]]}
+{"t":165.9,"s":[[0,-1488,7807,331,11.7,0,"a"],[1,-3466,7897,305,11.9,0,"a"],[2,-4372,8538,305,11.8,0,"a"],[3,-4709,11331,157,0.0,64,"x"],[4,-4987,11120,188,10.0,5,"a"]],"tp":[[-4004,10539,1],[-4493,10483,1]]}
+{"t":170.9,"ev":"sunk","id":4}
+{"t":170.9,"s":[[0,-1536,7891,331,11.9,0,"a"],[1,-3546,7953,305,12.2,0,"a"],[2,-4447,8591,305,11.1,0,"a"],[3,-4709,11331,157,0.0,64,"x"],[4,-5000,11047,189,8.3,5,"x"]],"tp":[[-4068,10743,1],[-4591,10682,1]]}
+{"t":175.9,"s":[[0,-1583,7975,331,11.6,0,"a"],[1,-3627,8011,305,11.8,0,"a"],[2,-4516,8640,305,9.9,0,"a"],[3,-4709,11331,157,0.0,64,"x"],[4,-5005,11016,189,3.7,5,"x"]],"tp":[[-4132,10949,1],[-4691,10884,1]]}
+{"t":178.8,"ev":"end"}
