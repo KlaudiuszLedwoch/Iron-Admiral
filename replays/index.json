@@ -6027,13 +6027,6 @@
         "ver":  "1.2.79-beta.14"
     },
     {
-        "file":  "17227a3a_1906-02_20261226_105926_battle.jsonl",
-        "who":  "MrBuzzsaw",
-        "title":  "1906 France vs USA - 56 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.16"
-    },
-    {
         "file":  "2c76859a_1902-03_20261226_190824_battle.jsonl",
         "who":  "Anonymous tester 2c7685",
         "title":  "1902 Italy vs Spain - 9 sunk",
@@ -6296,13 +6289,6 @@
         "file":  "4f704432_1892-07_20261226_111853_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1892 Portugal vs Germany - 1 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "4f704432_1892-01_20261226_105627_battle.jsonl",
-        "who":  "Anonymous tester 4f7044",
-        "title":  "1892 Germany vs Portugal - 1 sunk",
         "date":  "2026-12-26",
         "ver":  "1.2.79-beta.14"
     }
