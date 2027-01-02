@@ -1,0 +1,288 @@
+{"ev":"start","ver":"1.11.1701","ships":[{"id":0,"name":"CA Normandy (Detroit (Mar. 1913)) [usa]","type":"ca","nation":"usa","player":true,"tons":12581},{"id":1,"name":"CL João Roby (Trenton (Sep. 1898)) [portugal]","type":"cl","nation":"portugal","player":false,"tons":4002},{"id":2,"name":"CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal]","type":"cl","nation":"portugal","player":false,"tons":4002},{"id":3,"name":"CL Oríon (Trenton (Sep. 1898)) [portugal]","type":"cl","nation":"portugal","player":false,"tons":4002}]}
+{"t":0.0,"s":[[0,11434,-3213,255,0.0,0,"a"],[1,704,11150,224,0.0,0,"a"],[2,1059,11517,226,0.0,0,"a"],[3,1427,11870,222,0.0,0,"a"]]}
+{"t":0.0,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":1.8,"ev":"ai","k":"target","msg":"[SideCheck] TR Cávado (António Enes) [portugal] enemies (76 mm): the game's own target CA Normandy (Detroit (Mar. 1913)) [usa] is on her port - OPPOSITE (so far 2 match, 3 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] TR António Enes (António Enes) [portugal] enemies (76 mm): the game's own target CA Normandy (Detroit (Mar. 1913)) [usa] is on her port - OPPOSITE (so far 2 match, 4 opposite)"}
+{"t":2.0,"ev":"ai","k":"target","msg":"[SideCheck] TR Mozambique (António Enes) [portugal] enemies (76 mm): the game's own target CA Normandy (Detroit (Mar. 1913)) [usa] is on her port - OPPOSITE (so far 2 match, 5 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] CL João Roby (Trenton (Sep. 1898)) [portugal] enemies (152 mm): the game's own target CA Normandy (Detroit (Mar. 1913)) [usa] is on her port - OPPOSITE (so far 2 match, 6 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] CL João Roby (Trenton (Sep. 1898)) [portugal] enemies (76 mm): the game's own target CA Normandy (Detroit (Mar. 1913)) [usa] is on her port - OPPOSITE (so far 2 match, 7 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal] enemies (152 mm): the game's own target CA Normandy (Detroit (Mar. 1913)) [usa] is on her port - OPPOSITE (so far 2 match, 8 opposite)"}
+{"t":2.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Oríon (Trenton (Sep. 1898)) [portugal] enemies (152 mm): the game's own target CA Normandy (Detroit (Mar. 1913)) [usa] is on her port - OPPOSITE (so far 2 match, 9 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (229 mm): the game's own target TR António Enes (António Enes) [portugal] is on her starboard - matches (so far 3 match, 9 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target TR Mozambique (António Enes) [portugal] is on her starboard - matches (so far 4 match, 9 opposite)"}
+{"t":2.2,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] secondary guns (102 mm): target TR Cávado (António Enes) [portugal] (tr, dmg 0.00) instead of TR Mozambique (António Enes) [portugal] [1 changes]"}
+{"t":5.0,"s":[[0,5687,4869,255,6.3,0,"a"],[1,611,11045,223,6.8,0,"a"],[2,1034,11482,224,5.4,0,"a"],[3,1455,11916,224,4.4,0,"a"]]}
+{"t":9.1,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for portugal: enemy combat tonnage 12581 t vs own 12006 t, 3 torpedo craft vs 1 targets (needed 3 per target at night)"}
+{"t":9.1,"ev":"ai","k":"massattack","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal] (cl): massed torpedo attack - charges CA Normandy (Detroit (Mar. 1913)) [usa] from 7970 m (torpedoes 952 m, night); alone it would not get through, part of the attack will"}
+{"t":9.1,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: speed check at the charge - SpeedMax(fff) 10.1, (ttt) 22.4, (tff) 22.4, (ftf) 10.1, (fft) 10.1, moving 12.7; target 9.5"}
+{"t":9.1,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal] (cl) charges CA Normandy (Detroit (Mar. 1913)) [usa] (ca) at 7970 m, torpedo range 952 m, massed attack"}
+{"t":9.1,"ev":"ai","k":"target","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: sector starboard bow of CA Normandy (Detroit (Mar. 1913)) [usa] (division 1 on this target)"}
+{"t":10.4,"s":[[0,5628,4853,255,8.8,0,"a"],[1,563,10993,222,10.6,0,"a"],[2,997,11444,224,8.0,0,"a"],[3,1426,11887,224,6.0,0,"a"]]}
+{"t":13.8,"ev":"ai","k":"smoke","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: 1 ship(s) lay a smoke screen"}
+{"t":13.8,"ev":"ai","k":"target","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: torpedo run-in to the nearest launch point (0.6 km from CA Normandy (Detroit (Mar. 1913)) [usa]), own speed 12.6 vs target 11.9, 623 s to the launch point"}
+{"t":16.1,"s":[[0,5562,4835,255,8.1,0,"a"],[1,508,10927,218,10.2,0,"a"],[2,950,11394,223,8.1,0,"a"],[3,1388,11848,224,6.5,0,"a"]]}
+{"t":17.1,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] main guns (229 mm): target CL João Roby (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of TR António Enes (António Enes) [portugal] [2 changes]"}
+{"t":17.1,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] secondary guns (102 mm): target CL João Roby (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of TR Cávado (António Enes) [portugal] [3 changes]"}
+{"t":17.1,"ev":"ai","k":"target","msg":"[SideCheck] CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal] enemies (76 mm): the game's own target CA Normandy (Detroit (Mar. 1913)) [usa] is on her port - OPPOSITE (so far 4 match, 10 opposite)"}
+{"t":21.7,"s":[[0,5488,4814,255,9.0,0,"a"],[1,463,10862,213,9.3,0,"a"],[2,906,11347,223,7.6,0,"a"],[3,1352,11810,224,6.2,0,"a"]]}
+{"t":27.2,"s":[[0,5413,4794,255,9.3,0,"a"],[1,425,10798,209,8.8,0,"a"],[2,866,11303,222,7.1,0,"a"],[3,1319,11775,224,5.7,0,"a"]]}
+{"t":30.9,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":32.7,"s":[[0,5334,4772,255,7.0,0,"a"],[1,394,10734,203,6.1,0,"a"],[2,828,11259,220,5.0,0,"a"],[3,1286,11741,224,4.0,0,"a"]]}
+{"t":36.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target TR Cávado (António Enes) [portugal] is on her starboard - matches (so far 5 match, 10 opposite)"}
+{"t":37.8,"s":[[0,5264,4753,255,7.1,0,"a"],[1,374,10678,198,5.9,0,"a"],[2,797,11221,219,4.8,0,"a"],[3,1259,11713,223,3.9,0,"a"]]}
+{"t":43.6,"s":[[0,5185,4731,255,10.7,0,"a"],[1,358,10614,191,8.5,0,"a"],[2,765,11179,216,6.7,0,"a"],[3,1230,11681,223,5.4,0,"a"]]}
+{"t":47.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (229 mm): the game's own target TR Cávado (António Enes) [portugal] is on her starboard - matches (so far 6 match, 10 opposite)"}
+{"t":47.6,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] main guns (229 mm): target CL Oríon (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of TR Cávado (António Enes) [portugal] [4 changes]"}
+{"t":47.6,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] secondary guns (102 mm): target CL Oríon (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of TR Cávado (António Enes) [portugal] [5 changes]"}
+{"t":47.6,"ev":"ai","k":"target","msg":"[SideCheck] CL Oríon (Trenton (Sep. 1898)) [portugal] enemies (76 mm): the game's own target CA Normandy (Detroit (Mar. 1913)) [usa] is on her port - OPPOSITE (so far 6 match, 11 opposite)"}
+{"t":49.1,"s":[[0,5111,4710,255,9.3,0,"a"],[1,348,10552,187,7.7,0,"a"],[2,737,11138,214,6.1,0,"a"],[3,1203,11652,222,4.9,0,"a"]]}
+{"t":55.4,"s":[[0,5028,4688,255,6.9,0,"a"],[1,341,10475,184,6.3,0,"a"],[2,704,11087,211,4.9,0,"a"],[3,1171,11616,222,3.9,0,"a"]]}
+{"t":61.3,"s":[[0,4952,4667,255,7.8,0,"a"],[1,336,10395,183,8.0,0,"a"],[2,672,11033,209,6.4,0,"a"],[3,1138,11579,221,5.0,0,"a"]]}
+{"t":61.9,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":66.6,"s":[[0,4886,4648,255,8.8,0,"a"],[1,332,10322,183,9.5,0,"a"],[2,645,10981,207,7.6,0,"a"],[3,1108,11543,220,6.1,0,"a"]]}
+{"t":67.5,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target TR Cávado (António Enes) [portugal] is on her starboard - matches (so far 7 match, 11 opposite)"}
+{"t":71.8,"s":[[0,4821,4630,255,7.1,0,"a"],[1,328,10248,183,7.8,0,"a"],[2,620,10927,204,6.3,0,"a"],[3,1078,11506,219,5.0,0,"a"]]}
+{"t":75.7,"ev":"ai","k":"target","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: torpedo run-in to the nearest launch point (0.6 km from CA Normandy (Detroit (Mar. 1913)) [usa]), own speed 13.5 vs target 12.9, 527 s to the launch point"}
+{"t":77.3,"s":[[0,4755,4612,255,8.4,0,"a"],[1,325,10172,182,9.2,0,"a"],[2,596,10870,202,7.4,0,"a"],[3,1047,11468,218,5.9,0,"a"]]}
+{"t":77.9,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (229 mm): the game's own target TR Cávado (António Enes) [portugal] is on her starboard - matches (so far 8 match, 11 opposite)"}
+{"t":77.9,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] main guns (229 mm): target CL João Roby (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of TR Cávado (António Enes) [portugal] [6 changes]"}
+{"t":77.9,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] secondary guns (102 mm): target CL João Roby (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of TR Cávado (António Enes) [portugal] [7 changes]"}
+{"t":82.7,"s":[[0,4691,4594,255,6.3,0,"a"],[1,324,10102,180,6.6,0,"a"],[2,575,10817,200,5.3,0,"a"],[3,1020,11431,216,4.3,0,"a"]]}
+{"t":88.4,"s":[[0,4623,4576,255,8.2,0,"a"],[1,326,10033,176,7.9,0,"a"],[2,557,10765,198,6.4,0,"a"],[3,993,11394,215,5.2,0,"a"]]}
+{"t":93.1,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":93.7,"s":[[0,4559,4558,255,10.5,0,"a"],[1,331,9971,174,9.8,0,"a"],[2,542,10717,197,7.8,0,"a"],[3,971,11362,214,6.3,0,"a"]]}
+{"t":98.2,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] main guns (229 mm): target CL Oríon (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of TR Cávado (António Enes) [portugal] [8 changes]"}
+{"t":98.2,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target TR Cávado (António Enes) [portugal] is on her starboard - matches (so far 9 match, 11 opposite)"}
+{"t":98.2,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] secondary guns (102 mm): target CL Oríon (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of TR Cávado (António Enes) [portugal] [9 changes]"}
+{"t":98.8,"s":[[0,4499,4541,255,7.0,0,"a"],[1,338,9913,173,6.6,0,"a"],[2,530,10672,195,5.2,0,"a"],[3,950,11330,213,4.2,0,"a"]]}
+{"t":104.6,"s":[[0,4429,4522,255,7.6,0,"a"],[1,346,9845,173,7.2,0,"a"],[2,516,10619,193,5.8,0,"a"],[3,926,11294,212,4.6,0,"a"]]}
+{"t":110.1,"s":[[0,4366,4506,257,5.1,0,"a"],[1,353,9777,175,5.2,0,"a"],[2,505,10567,192,4.1,0,"a"],[3,904,11257,211,3.3,0,"a"]]}
+{"t":115.6,"s":[[0,4304,4494,261,6.6,0,"a"],[1,358,9709,177,7.3,0,"a"],[2,494,10513,190,5.8,0,"a"],[3,882,11219,210,4.7,0,"a"]]}
+{"t":118.1,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target CL João Roby (Trenton (Sep. 1898)) [portugal] is on her starboard - matches (so far 10 match, 11 opposite)"}
+{"t":121.0,"s":[[0,4247,4488,265,6.1,0,"a"],[1,360,9643,179,7.2,0,"a"],[2,485,10461,189,5.7,0,"a"],[3,862,11182,208,4.6,0,"a"]]}
+{"t":124.3,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":126.1,"s":[[0,4194,4485,269,5.3,0,"a"],[1,360,9578,181,6.5,0,"a"],[2,477,10410,189,5.2,0,"a"],[3,843,11146,207,4.2,0,"a"]]}
+{"t":127.7,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target CL João Roby (Trenton (Sep. 1898)) [portugal] is on her starboard - matches (so far 11 match, 11 opposite)"}
+{"t":131.6,"s":[[0,4140,4487,273,8.3,0,"a"],[1,358,9508,182,10.9,0,"a"],[2,469,10355,188,8.6,0,"a"],[3,823,11106,206,6.9,0,"a"]]}
+{"t":137.6,"ev":"ai","k":"target","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: torpedo run-in to the nearest launch point (0.6 km from CA Normandy (Detroit (Mar. 1913)) [usa]), own speed 10.6 vs target 10.1, 393 s to the launch point"}
+{"t":137.6,"s":[[0,4081,4492,276,5.2,0,"a"],[1,356,9428,181,6.9,0,"a"],[2,461,10292,187,5.6,0,"a"],[3,801,11060,205,4.4,0,"a"]]}
+{"t":143.8,"s":[[0,4017,4501,279,4.6,0,"a"],[1,357,9349,178,5.7,0,"a"],[2,453,10227,187,4.6,0,"a"],[3,780,11012,203,3.7,0,"a"]]}
+{"t":149.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target CL João Roby (Trenton (Sep. 1898)) [portugal] is on her starboard - matches (so far 12 match, 11 opposite)"}
+{"t":149.0,"s":[[0,3963,4511,282,7.6,0,"a"],[1,362,9289,174,8.2,0,"a"],[2,447,10179,186,6.7,0,"a"],[3,764,10975,202,5.5,0,"a"]]}
+{"t":154.2,"s":[[0,3909,4524,284,5.4,0,"a"],[1,370,9233,171,5.5,0,"a"],[2,443,10133,185,4.4,0,"a"],[3,751,10941,202,3.5,0,"a"]]}
+{"t":157.0,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":159.1,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] main guns (229 mm): target CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of none [10 changes]"}
+{"t":159.1,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] secondary guns (102 mm): target CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of none [11 changes]"}
+{"t":159.9,"s":[[0,3849,4540,286,5.3,0,"a"],[1,383,9169,167,5.6,0,"a"],[2,438,10082,185,4.5,0,"a"],[3,736,10903,201,3.5,0,"a"]]}
+{"t":165.8,"s":[[0,3787,4559,288,5.5,0,"a"],[1,399,9103,165,5.8,0,"a"],[2,435,10027,183,4.6,0,"a"],[3,721,10862,200,3.7,0,"a"]]}
+{"t":168.6,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target TR Cávado (António Enes) [portugal] is on her starboard - matches (so far 13 match, 11 opposite)"}
+{"t":168.6,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] secondary guns (102 mm): target CL João Roby (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.00) instead of TR Cávado (António Enes) [portugal] [12 changes]"}
+{"t":171.5,"s":[[0,3726,4581,290,8.6,0,"a"],[1,417,9033,166,9.6,0,"a"],[2,432,9971,182,7.6,0,"a"],[3,706,10820,199,6.0,0,"a"]]}
+{"t":177.4,"s":[[0,3664,4604,292,6.9,0,"a"],[1,434,8961,168,7.8,0,"a"],[2,430,9912,181,6.2,0,"a"],[3,691,10775,198,5.0,0,"a"]]}
+{"t":182.8,"s":[[0,3607,4628,293,7.3,0,"a"],[1,445,8896,172,7.7,0,"a"],[2,429,9858,180,6.2,0,"a"],[3,679,10734,197,5.1,0,"a"]]}
+{"t":188.0,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":188.0,"s":[[0,3552,4652,294,9.0,0,"a"],[1,450,8836,177,8.8,0,"a"],[2,429,9810,180,7.2,0,"a"],[3,667,10696,196,5.9,0,"a"]]}
+{"t":191.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target CL João Roby (Trenton (Sep. 1898)) [portugal] is on her starboard - matches (so far 14 match, 11 opposite)"}
+{"t":193.3,"s":[[0,3496,4678,295,9.1,0,"a"],[1,450,8780,183,8.4,0,"a"],[2,430,9764,179,6.8,0,"a"],[3,657,10660,195,5.5,0,"a"]]}
+{"t":199.2,"s":[[0,3433,4708,296,6.2,0,"a"],[1,443,8719,190,5.3,0,"a"],[2,430,9715,179,4.3,0,"a"],[3,647,10622,194,3.5,0,"a"]]}
+{"t":200.8,"ev":"ai","k":"target","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: torpedo run-in to a bow launch station (0.6 km from CA Normandy (Detroit (Mar. 1913)) [usa]), own speed 12.3 vs target 11.7, 196 s to the launch point"}
+{"t":203.4,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemiesLeftSide (102 mm): the game's own target CL João Roby (Trenton (Sep. 1898)) [portugal] is on her starboard - OPPOSITE (so far 14 match, 12 opposite)"}
+{"t":205.2,"s":[[0,3370,4739,296,9.2,0,"a"],[1,429,8664,196,7.3,0,"a"],[2,431,9669,179,5.8,0,"a"],[3,638,10586,194,4.7,0,"a"]]}
+{"t":210.6,"s":[[0,3312,4768,296,7.0,0,"a"],[1,412,8613,200,5.9,0,"a"],[2,431,9626,180,4.8,0,"a"],[3,631,10553,193,3.8,0,"a"]]}
+{"t":215.8,"s":[[0,3257,4793,295,7.2,0,"a"],[1,392,8562,202,6.5,0,"a"],[2,431,9583,180,5.1,0,"a"],[3,623,10520,193,4.0,0,"a"]]}
+{"t":218.1,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":221.3,"s":[[0,3198,4820,294,7.2,0,"a"],[1,369,8505,202,7.0,0,"a"],[2,430,9534,181,5.5,0,"a"],[3,615,10482,192,4.4,0,"a"]]}
+{"t":227.5,"s":[[0,3130,4849,293,7.5,0,"a"],[1,343,8441,202,6.9,0,"a"],[2,428,9478,182,5.7,0,"a"],[3,606,10438,191,4.6,0,"a"]]}
+{"t":232.8,"s":[[0,3071,4874,293,8.9,0,"a"],[1,324,8391,201,7.5,0,"a"],[2,426,9435,183,6.2,0,"a"],[3,599,10403,191,5.0,0,"a"]]}
+{"t":238.2,"s":[[0,3010,4899,292,12.9,0,"a"],[1,306,8346,202,9.4,0,"a"],[2,423,9387,184,9.5,0,"a"],[3,592,10367,191,7.3,0,"a"]]}
+{"t":244.2,"s":[[0,2944,4924,290,6.1,0,"a"],[1,287,8303,206,4.0,4,"a"],[2,418,9325,185,5.4,0,"a"],[3,583,10320,190,4.2,0,"a"]]}
+{"t":246.4,"ev":"ai","k":"smoke","msg":"CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal]: hit during the approach to CA Normandy (Detroit (Mar. 1913)) [usa] at 5048 m (division damage 0.00 -> 0.01) - smoke"}
+{"t":250.0,"s":[[0,2881,4947,289,7.8,0,"a"],[1,265,8266,214,5.0,4,"a"],[2,412,9261,186,7.7,0,"a"],[3,575,10270,190,6.0,0,"a"]]}
+{"t":251.2,"ev":"ai","k":"charge","msg":"CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":256.2,"s":[[0,2812,4970,289,8.2,0,"a"],[1,232,8228,225,5.7,4,"a"],[2,403,9184,187,8.9,0,"a"],[3,564,10210,190,7.0,0,"a"]]}
+{"t":261.7,"s":[[0,2751,4992,290,5.1,0,"a"],[1,198,8201,236,3.5,4,"a"],[2,394,9112,188,5.8,0,"a"],[3,555,10153,189,4.6,0,"a"]]}
+{"t":265.0,"ev":"ai","k":"target","msg":"CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal]: torpedo run-in to a bow launch station (0.6 km from CA Normandy (Detroit (Mar. 1913)) [usa]), own speed 12.3 vs target 11.7, 218 s to the launch point"}
+{"t":267.5,"s":[[0,2688,5016,291,5.1,0,"a"],[1,158,8180,246,3.4,4,"a"],[2,383,9036,188,5.8,0,"a"],[3,545,10092,189,4.6,0,"a"]]}
+{"t":273.2,"s":[[0,2627,5041,293,7.1,0,"a"],[1,115,8167,257,4.8,4,"a"],[2,372,8958,188,8.4,0,"a"],[3,535,10031,189,6.7,0,"a"]]}
+{"t":278.3,"s":[[0,2571,5065,293,7.4,0,"a"],[1,76,8162,267,4.9,8,"a"],[2,363,8889,188,8.6,0,"a"],[3,527,9975,189,6.9,0,"a"]]}
+{"t":283.0,"ev":"ai","k":"charge","msg":"CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":283.9,"s":[[0,2511,5091,294,6.8,0,"a"],[1,33,8164,277,4.4,8,"a"],[2,353,8815,188,7.8,0,"a"],[3,517,9916,189,6.2,0,"a"]]}
+{"t":289.6,"s":[[0,2449,5120,295,7.3,0,"a"],[1,-9,8174,288,4.6,8,"a"],[2,341,8737,188,8.3,0,"a"],[3,508,9854,189,6.7,0,"a"]]}
+{"t":295.5,"s":[[0,2385,5150,296,8.3,0,"a"],[1,-49,8192,298,5.2,8,"a"],[2,331,8657,187,9.3,0,"a"],[3,498,9791,189,7.5,0,"a"]]}
+{"t":301.6,"s":[[0,2319,5182,296,6.5,0,"a"],[1,-86,8217,308,3.9,8,"a"],[2,322,8578,186,7.1,0,"a"],[3,488,9722,189,6.1,0,"a"]]}
+{"t":307.4,"s":[[0,2255,5213,296,6.8,0,"a"],[1,-117,8247,317,4.1,11,"a"],[2,315,8503,185,7.2,0,"a"],[3,478,9657,188,6.2,0,"a"]]}
+{"t":312.6,"s":[[0,2197,5242,296,7.1,0,"a"],[1,-142,8277,324,4.2,11,"a"],[2,309,8435,185,7.5,0,"a"],[3,470,9599,188,6.4,0,"a"]]}
+{"t":314.6,"ev":"ai","k":"charge","msg":"CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":318.4,"s":[[0,2133,5274,296,6.7,0,"a"],[1,-164,8313,331,4.0,11,"a"],[2,302,8356,185,7.4,0,"a"],[3,460,9529,188,6.7,0,"a"]]}
+{"t":323.9,"s":[[0,2071,5304,296,7.6,0,"a"],[1,-182,8350,337,4.5,11,"a"],[2,296,8280,185,8.3,0,"a"],[3,450,9460,188,7.7,0,"a"]]}
+{"t":328.0,"ev":"ai","k":"target","msg":"CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal]: torpedo run-in to a bow launch station (0.6 km from CA Normandy (Detroit (Mar. 1913)) [usa]), own speed 13.0 vs target 12.3, 126 s to the launch point"}
+{"t":329.0,"s":[[0,2015,5332,296,11.5,0,"a"],[1,-194,8386,343,6.9,11,"a"],[2,290,8212,185,12.6,0,"a"],[3,441,9395,188,12.1,0,"a"]]}
+{"t":334.7,"s":[[0,1954,5361,295,7.5,0,"a"],[1,-204,8426,349,4.7,11,"a"],[2,285,8138,183,8.3,0,"a"],[3,431,9321,188,8.3,0,"a"]]}
+{"t":340.1,"s":[[0,1897,5386,293,8.3,0,"a"],[1,-209,8466,354,5.4,12,"a"],[2,281,8067,182,9.6,0,"a"],[3,422,9252,187,9.5,0,"a"]]}
+{"t":345.8,"ev":"ai","k":"charge","msg":"CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":345.8,"s":[[0,1839,5408,290,6.0,0,"a"],[1,-211,8506,360,3.8,12,"a"],[2,279,7991,182,7.3,0,"a"],[3,413,9177,187,7.0,0,"a"]]}
+{"t":351.2,"s":[[0,1783,5427,287,6.9,0,"a"],[1,-209,8543,5,4.5,12,"a"],[2,275,7919,183,8.6,0,"a"],[3,404,9106,187,8.6,0,"a"]]}
+{"t":356.9,"s":[[0,1724,5444,285,7.2,0,"a"],[1,-203,8583,11,4.6,12,"a"],[2,270,7843,184,8.8,0,"a"],[3,395,9030,187,8.9,0,"a"]]}
+{"t":362.6,"s":[[0,1664,5458,283,5.6,0,"a"],[1,-193,8620,17,3.5,12,"a"],[2,263,7773,187,6.4,0,"a"],[3,386,8957,188,6.7,0,"a"]]}
+{"t":363.7,"ev":"ai","k":"target","msg":"player order: CA Normandy (Detroit (Mar. 1913)) [usa] all guns fire at CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":367.9,"s":[[0,1605,5470,281,2.1,0,"a"],[1,-180,8654,23,1.2,16,"a"],[2,252,7709,192,2.2,0,"a"],[3,375,8890,190,2.3,0,"a"]]}
+{"t":373.1,"s":[[0,1546,5482,282,8.0,0,"a"],[1,-165,8684,29,4.5,16,"a"],[2,234,7651,201,7.9,0,"a"],[3,363,8826,191,8.4,0,"a"]]}
+{"t":377.4,"ev":"ai","k":"charge","msg":"CL Oríon (Trenton (Sep. 1898)) [portugal]: group losses 0% since the charge began - launch at 0.7 km (75% of 1.0 km)"}
+{"t":378.6,"s":[[0,1484,5496,283,7.5,0,"a"],[1,-145,8714,36,4.2,16,"a"],[2,206,7596,211,7.1,0,"a"],[3,348,8759,193,8.2,0,"a"]]}
+{"t":383.6,"s":[[0,1426,5510,284,7.0,0,"a"],[1,-124,8739,43,3.8,16,"a"],[2,175,7554,221,6.0,0,"a"],[3,333,8697,195,7.5,0,"a"]]}
+{"t":388.7,"s":[[0,1368,5525,285,7.4,0,"a"],[1,-101,8761,50,4.0,16,"a"],[2,139,7520,231,6.0,0,"a"],[3,315,8635,197,7.8,0,"a"]]}
+{"t":389.5,"ev":"ai","k":"target","msg":"CL Oríon (Trenton (Sep. 1898)) [portugal]: torpedo run-in to a bow launch station (0.6 km from CA Normandy (Detroit (Mar. 1913)) [usa]), own speed 12.4 vs target 11.8, 216 s to the launch point"}
+{"t":391.0,"ev":"ai","k":"target","msg":"player order: CA Normandy (Detroit (Mar. 1913)) [usa] - CL Gonçalves Zarco (Trenton (Sep. 1898)) [portugal] is out of the fight, the mod picks targets again"}
+{"t":391.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (229 mm): the game's own target CL Oríon (Trenton (Sep. 1898)) [portugal] is on her starboard - matches (so far 15 match, 12 opposite)"}
+{"t":391.0,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] main guns (229 mm): target CL João Roby (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.16) instead of CL Oríon (Trenton (Sep. 1898)) [portugal] [13 changes]"}
+{"t":391.0,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target CL Oríon (Trenton (Sep. 1898)) [portugal] is on her starboard - matches (so far 16 match, 12 opposite)"}
+{"t":391.0,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] secondary guns (102 mm): target CL João Roby (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.16) instead of CL Oríon (Trenton (Sep. 1898)) [portugal] [14 changes]"}
+{"t":391.0,"ev":"ai","k":"target","msg":"CA Normandy (Detroit (Mar. 1913)) [usa] secondary guns (102 mm): target CL João Roby (Trenton (Sep. 1898)) [portugal] (cl, dmg 0.16) instead of CL Oríon (Trenton (Sep. 1898)) [portugal] [15 changes]"}
+{"t":392.9,"ev":"ai","k":"target","msg":"player order: CA Normandy (Detroit (Mar. 1913)) [usa] all guns fire at CL Oríon (Trenton (Sep. 1898)) [portugal] - the mod's target selection leaves them alone until the target is sunk or surrenders"}
+{"t":393.7,"ev":"sunk","id":2}
+{"t":393.7,"s":[[0,1310,5540,285,7.8,0,"a"],[1,-76,8781,57,4.2,16,"a"],[2,115,7503,234,2.9,0,"x"],[3,297,8577,199,7.7,0,"a"]]}
+{"t":400.1,"s":[[0,1237,5560,286,8.1,0,"a"],[1,-40,8799,67,4.3,20,"a"],[2,112,7501,234,0.3,47,"x"],[3,270,8507,202,8.1,0,"a"]]}
+{"t":405.9,"s":[[0,1169,5580,286,10.2,0,"a"],[1,-5,8810,76,5.3,20,"a"],[2,112,7501,234,0.0,47,"x"],[3,242,8443,205,10.1,0,"a"]]}
+{"t":411.5,"ev":"ai","k":"charge","msg":"CL Oríon (Trenton (Sep. 1898)) [portugal]: group losses 33% since the charge began - launch at 0.8 km (80% of 1.0 km)"}
+{"t":411.5,"s":[[0,1103,5600,287,10.3,0,"a"],[1,30,8815,85,5.3,20,"a"],[2,112,7501,234,0.0,47,"x"],[3,211,8383,208,10.1,0,"a"]]}
+{"t":416.8,"s":[[0,1041,5619,287,8.8,0,"a"],[1,64,8815,94,4.5,20,"a"],[2,112,7501,234,0.0,47,"x"],[3,183,8329,208,8.1,0,"a"]]}
+{"t":422.8,"s":[[0,971,5640,287,6.7,0,"a"],[1,98,8809,104,3.0,20,"a"],[2,112,7501,234,0.0,47,"x"],[3,153,8271,208,5.9,0,"a"]]}
+{"t":428.2,"s":[[0,907,5659,287,6.4,0,"a"],[1,118,8802,111,2.0,20,"a"],[2,112,7501,234,0.0,47,"x"],[3,125,8221,211,5.4,0,"a"]]}
+{"t":433.6,"s":[[0,843,5679,287,5.9,0,"a"],[1,141,8792,117,2.1,20,"a"],[2,112,7501,234,0.0,47,"x"],[3,94,8176,217,4.9,0,"a"]]}
+{"t":439.1,"s":[[0,778,5699,287,5.5,0,"a"],[1,163,8779,123,2.1,20,"a"],[2,112,7501,233,0.0,47,"x"],[3,59,8138,226,4.1,0,"a"]]}
+{"t":444.7,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 33% since the charge began - launch at 0.8 km (80% of 1.0 km)"}
+{"t":444.7,"s":[[0,711,5719,287,7.2,0,"a"],[1,185,8762,130,2.8,20,"a"],[2,112,7501,233,0.0,47,"x"],[3,21,8109,237,4.9,0,"a"]]}
+{"t":449.6,"ev":"ai","k":"target","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: torpedo run-in to the nearest launch point (0.7 km from CA Normandy (Detroit (Mar. 1913)) [usa]), own speed 7.5 vs target 12.4, 1200 s to the launch point"}
+{"t":450.8,"s":[[0,639,5741,287,9.8,0,"a"],[1,206,8742,136,3.9,20,"a"],[2,112,7501,233,0.0,47,"x"],[3,-24,8088,249,6.3,0,"a"]]}
+{"t":456.2,"s":[[0,576,5761,287,10.4,0,"a"],[1,224,8722,141,4.3,20,"a"],[2,112,7501,232,0.0,47,"x"],[3,-60,8079,260,5.7,0,"a"]]}
+{"t":461.4,"s":[[0,514,5780,287,10.4,0,"a"],[1,240,8699,146,4.5,19,"a"],[2,112,7501,231,0.0,47,"x"],[3,-91,8076,270,4.8,0,"a"]]}
+{"t":466.6,"s":[[0,453,5799,287,7.2,0,"a"],[1,255,8675,150,3.1,19,"a"],[2,112,7501,231,0.0,47,"x"],[3,-119,8079,280,3.3,0,"a"]]}
+{"t":471.8,"s":[[0,391,5818,287,8.0,0,"a"],[1,268,8649,155,3.6,19,"a"],[2,112,7501,230,0.0,47,"x"],[3,-143,8086,290,3.2,0,"a"]]}
+{"t":476.1,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 33% since the charge began - launch at 0.8 km (80% of 1.0 km)"}
+{"t":477.1,"s":[[0,328,5837,287,12.1,0,"a"],[1,280,8620,159,5.8,19,"a"],[2,112,7501,229,0.0,47,"x"],[3,-168,8099,301,5.0,0,"a"]]}
+{"t":483.7,"s":[[0,251,5861,287,5.5,0,"a"],[1,292,8582,164,2.7,19,"a"],[2,112,7501,228,0.0,47,"x"],[3,-195,8120,313,2.4,0,"a"]]}
+{"t":489.6,"s":[[0,180,5883,287,6.8,0,"a"],[1,301,8546,168,3.4,12,"a"],[2,112,7501,226,0.0,47,"x"],[3,-215,8145,325,3.0,0,"a"]]}
+{"t":494.8,"s":[[0,120,5901,287,9.2,0,"a"],[1,306,8514,172,4.7,12,"a"],[2,112,7501,225,0.0,47,"x"],[3,-230,8172,335,4.7,0,"a"]]}
+{"t":500.0,"s":[[0,57,5921,287,10.4,0,"a"],[1,310,8480,175,5.4,12,"a"],[2,112,7501,223,0.0,47,"x"],[3,-244,8212,344,6.8,0,"a"]]}
+{"t":505.4,"s":[[0,-6,5940,287,10.7,0,"a"],[1,311,8446,179,5.6,12,"a"],[2,112,7501,221,0.0,47,"x"],[3,-251,8256,354,7.3,0,"a"]]}
+{"t":506.9,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 33% since the charge began - launch at 0.8 km (80% of 1.0 km)"}
+{"t":511.5,"ev":"ai","k":"target","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: torpedo run-in to the nearest launch point (0.7 km from CA Normandy (Detroit (Mar. 1913)) [usa]), own speed 8.2 vs target 12.4, 1200 s to the launch point"}
+{"t":511.5,"s":[[0,-78,5962,287,8.8,0,"a"],[1,311,8406,183,4.6,12,"a"],[2,112,7501,218,0.0,47,"x"],[3,-251,8313,5,6.6,0,"a"]]}
+{"t":517.5,"s":[[0,-149,5984,287,9.1,0,"a"],[1,307,8368,186,4.9,12,"a"],[2,112,7501,216,0.0,47,"x"],[3,-241,8365,15,6.3,0,"a"]]}
+{"t":522.7,"s":[[0,-210,6004,288,5.8,0,"a"],[1,302,8333,189,3.1,12,"a"],[2,112,7501,213,0.0,47,"x"],[3,-223,8410,24,4.4,0,"a"]]}
+{"t":528.1,"s":[[0,-269,6026,292,10.4,0,"a"],[1,296,8299,192,5.9,12,"a"],[2,112,7501,210,0.0,47,"x"],[3,-200,8450,34,7.7,0,"a"]]}
+{"t":533.2,"s":[[0,-320,6048,295,5.0,0,"a"],[1,288,8265,194,3.0,12,"a"],[2,112,7501,207,0.0,47,"x"],[3,-174,8482,42,3.6,0,"a"]]}
+{"t":538.6,"s":[[0,-371,6073,298,8.6,0,"a"],[1,278,8229,196,5.5,12,"a"],[2,112,7501,203,0.0,47,"x"],[3,-143,8509,52,6.5,0,"a"]]}
+{"t":539.8,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 33% since the charge began - launch at 0.8 km (80% of 1.0 km)"}
+{"t":545.2,"s":[[0,-432,6108,301,4.3,0,"a"],[1,265,8186,199,2.7,12,"a"],[2,112,7501,198,0.0,47,"x"],[3,-99,8536,63,3.1,0,"a"]]}
+{"t":550.3,"s":[[0,-478,6136,303,6.6,0,"a"],[1,253,8153,200,4.2,12,"a"],[2,112,7501,194,0.0,47,"x"],[3,-65,8550,72,4.3,0,"a"]]}
+{"t":555.7,"s":[[0,-526,6169,305,6.2,0,"a"],[1,239,8119,203,3.8,12,"a"],[2,112,7501,190,0.0,47,"x"],[3,-30,8558,80,3.8,0,"a"]]}
+{"t":561.6,"s":[[0,-579,6207,307,7.9,0,"a"],[1,223,8083,206,4.9,12,"a"],[2,112,7501,185,0.0,47,"x"],[3,7,8560,90,4.4,0,"a"]]}
+{"t":567.0,"s":[[0,-627,6244,308,6.5,0,"a"],[1,206,8051,209,3.9,12,"a"],[2,112,7501,180,0.0,47,"x"],[3,34,8558,98,2.8,0,"a"]]}
+{"t":572.6,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 33% since the charge began - launch at 0.8 km (80% of 1.0 km)"}
+{"t":572.6,"ev":"ai","k":"target","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: torpedo run-in to the nearest launch point (0.7 km from CA Normandy (Detroit (Mar. 1913)) [usa]), own speed 7.4 vs target 11.2, 1119 s to the launch point"}
+{"t":572.6,"s":[[0,-676,6284,310,6.9,0,"a"],[1,186,8017,211,4.2,12,"a"],[2,112,7501,175,0.0,47,"x"],[3,57,8553,107,2.5,0,"a"]]}
+{"t":578.2,"s":[[0,-724,6325,311,7.3,0,"a"],[1,166,7988,216,4.2,12,"a"],[2,112,7501,170,0.0,47,"x"],[3,74,8546,114,2.1,0,"a"]]}
+{"t":583.9,"ev":"sunk","id":3}
+{"t":583.9,"s":[[0,-773,6369,312,5.3,0,"a"],[1,145,7961,220,2.6,4,"a"],[2,112,7501,165,0.0,47,"x"],[3,74,8546,114,0.1,68,"x"]]}
+{"t":586.5,"ev":"ai","k":"target","msg":"player order: CA Normandy (Detroit (Mar. 1913)) [usa] - CL Oríon (Trenton (Sep. 1898)) [portugal] is out of the fight, the mod picks targets again"}
+{"t":586.5,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (229 mm): the game's own target CL João Roby (Trenton (Sep. 1898)) [portugal] is on her starboard - matches (so far 17 match, 12 opposite)"}
+{"t":586.5,"ev":"ai","k":"target","msg":"[SideCheck] CA Normandy (Detroit (Mar. 1913)) [usa] enemies (102 mm): the game's own target CL João Roby (Trenton (Sep. 1898)) [portugal] is on her starboard - matches (so far 18 match, 12 opposite)"}
+{"t":590.2,"s":[[0,-826,6419,313,6.6,0,"a"],[1,118,7932,224,3.6,4,"a"],[2,112,7501,160,0.0,47,"x"],[3,74,8546,114,0.0,68,"x"]]}
+{"t":595.9,"s":[[0,-873,6464,314,5.4,0,"a"],[1,91,7905,227,3.2,4,"a"],[2,112,7501,156,0.0,47,"x"],[3,74,8546,114,0.0,68,"x"]]}
+{"t":600.9,"s":[[0,-915,6506,315,7.0,0,"a"],[1,65,7882,229,4.1,4,"a"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,114,0.0,68,"x"]]}
+{"t":605.5,"ev":"ai","k":"charge","msg":"CL João Roby (Trenton (Sep. 1898)) [portugal]: group losses 67% since the charge began - launch at 0.9 km (90% of 1.0 km)"}
+{"t":607.3,"s":[[0,-968,6560,316,5.8,0,"a"],[1,31,7855,233,3.3,4,"a"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,114,0.0,68,"x"]]}
+{"t":613.7,"s":[[0,-1021,6615,316,2.9,0,"a"],[1,-0,7833,236,1.5,13,"a"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,114,0.0,68,"x"]]}
+{"t":620.3,"s":[[0,-1076,6673,317,6.4,0,"a"],[1,-25,7818,240,2.2,13,"a"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,115,0.0,68,"x"]]}
+{"t":625.9,"s":[[0,-1122,6723,317,6.7,0,"a"],[1,-45,7808,243,2.2,13,"a"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,115,0.0,68,"x"]]}
+{"t":631.5,"s":[[0,-1169,6773,317,14.9,0,"a"],[1,-62,7799,246,3.9,13,"a"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,115,0.0,68,"x"]]}
+{"t":636.9,"ev":"sunk","id":1}
+{"t":636.9,"s":[[0,-1214,6821,317,3.3,0,"a"],[1,-67,7797,247,1.0,13,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,115,0.0,68,"x"]]}
+{"t":639.6,"ev":"ai","k":"massattack","msg":"massed torpedo attack ON for portugal: enemy combat tonnage 12581 t vs own 0 t, 0 torpedo craft vs 0 targets (needed 3 per target at night) - too few to get through, ships faster than the enemy withdraw"}
+{"t":642.2,"s":[[0,-1258,6868,317,7.9,0,"a"],[1,-67,7797,247,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,115,0.0,68,"x"]]}
+{"t":647.4,"s":[[0,-1301,6915,317,11.9,0,"a"],[1,-67,7797,247,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,115,0.0,68,"x"]]}
+{"t":652.9,"s":[[0,-1347,6964,317,7.1,0,"a"],[1,-67,7797,247,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,116,0.0,68,"x"]]}
+{"t":658.3,"s":[[0,-1392,7013,317,7.5,0,"a"],[1,-67,7797,247,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,116,0.0,68,"x"]]}
+{"t":663.4,"s":[[0,-1435,7059,317,8.4,0,"a"],[1,-67,7797,247,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,117,0.0,68,"x"]]}
+{"t":668.9,"s":[[0,-1480,7108,317,6.6,0,"a"],[1,-67,7797,247,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,117,0.0,68,"x"]]}
+{"t":674.3,"s":[[0,-1525,7156,317,6.1,0,"a"],[1,-67,7797,247,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,118,0.0,68,"x"]]}
+{"t":679.6,"s":[[0,-1569,7204,317,8.9,0,"a"],[1,-67,7797,246,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,118,0.0,68,"x"]]}
+{"t":685.0,"s":[[0,-1614,7253,317,5.3,0,"a"],[1,-67,7797,246,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,119,0.0,68,"x"]]}
+{"t":690.3,"ev":"ai","k":"scatter","msg":"TR Mozambique (António Enes) [portugal] (tr) cannot outrun CA Normandy (Detroit (Mar. 1913)) [usa] (7.7 vs own 3.2 speed units, 2435 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":690.3,"ev":"ai","k":"charge","msg":"TR Mozambique (António Enes) [portugal]: damaged beyond the charge limit - escapes on its own bearing (0 deg off straight away) under smoke"}
+{"t":690.3,"ev":"ai","k":"scatter","msg":"TR Mozambique (António Enes) [portugal]: transport - runs, scattering"}
+{"t":690.3,"s":[[0,-1658,7300,317,8.1,0,"a"],[1,-67,7797,245,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,120,0.0,68,"x"]]}
+{"t":695.8,"s":[[0,-1704,7350,317,7.8,0,"a"],[1,-67,7797,245,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,121,0.0,68,"x"]]}
+{"t":701.1,"s":[[0,-1748,7397,317,7.2,0,"a"],[1,-67,7797,244,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,121,0.0,68,"x"]]}
+{"t":706.6,"s":[[0,-1794,7446,317,6.9,0,"a"],[1,-67,7797,243,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,122,0.0,68,"x"]]}
+{"t":711.7,"s":[[0,-1837,7493,317,6.6,0,"a"],[1,-67,7797,243,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,124,0.0,68,"x"]]}
+{"t":716.8,"s":[[0,-1879,7538,317,7.8,0,"a"],[1,-67,7797,242,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,125,0.0,68,"x"]]}
+{"t":722.2,"s":[[0,-1923,7586,318,8.3,0,"a"],[1,-67,7797,240,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,126,0.0,68,"x"]]}
+{"t":728.3,"s":[[0,-1969,7639,319,7.4,0,"a"],[1,-67,7797,239,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,128,0.0,68,"x"]]}
+{"t":733.7,"s":[[0,-2008,7686,321,5.8,0,"a"],[1,-67,7797,237,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,129,0.0,68,"x"]]}
+{"t":739.4,"s":[[0,-2049,7737,322,6.6,0,"a"],[1,-67,7797,235,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,131,0.0,68,"x"]]}
+{"t":744.5,"s":[[0,-2085,7784,323,9.4,0,"a"],[1,-67,7797,233,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,133,0.0,68,"x"]]}
+{"t":749.7,"s":[[0,-2121,7832,324,7.1,0,"a"],[1,-67,7797,231,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,135,0.0,68,"x"]]}
+{"t":755.2,"s":[[0,-2158,7884,325,7.2,0,"a"],[1,-67,7797,228,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,138,0.0,68,"x"]]}
+{"t":761.1,"s":[[0,-2198,7941,325,7.5,0,"a"],[1,-67,7797,225,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,141,0.0,68,"x"]]}
+{"t":766.5,"s":[[0,-2234,7994,326,7.0,0,"a"],[1,-67,7797,221,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,144,0.0,68,"x"]]}
+{"t":771.5,"s":[[0,-2268,8044,326,9.0,0,"a"],[1,-67,7797,218,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,147,0.0,68,"x"]]}
+{"t":776.7,"s":[[0,-2302,8096,326,6.1,0,"a"],[1,-67,7797,213,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,150,0.0,68,"x"]]}
+{"t":782.2,"s":[[0,-2339,8152,327,9.2,0,"a"],[1,-67,7797,209,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,155,0.0,68,"x"]]}
+{"t":787.4,"s":[[0,-2374,8205,327,7.5,0,"a"],[1,-67,7797,204,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":792.7,"s":[[0,-2410,8260,327,7.5,0,"a"],[1,-67,7797,198,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":798.4,"ev":"ai","k":"scatter","msg":"TR Cávado (António Enes) [portugal] (tr) cannot outrun CA Normandy (Detroit (Mar. 1913)) [usa] (7.7 vs own 2.8 speed units, 3179 m) - a transport does not fight: runs on its own bearing, scattering"}
+{"t":798.4,"ev":"ai","k":"charge","msg":"TR Cávado (António Enes) [portugal]: damaged beyond the charge limit - escapes on its own bearing (-60 deg off straight away) under smoke"}
+{"t":798.4,"ev":"ai","k":"scatter","msg":"TR Cávado (António Enes) [portugal]: transport - runs, scattering"}
+{"t":798.4,"s":[[0,-2448,8318,327,7.2,0,"a"],[1,-67,7797,192,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":804.1,"s":[[0,-2486,8375,326,6.1,0,"a"],[1,-67,7797,185,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":809.7,"s":[[0,-2524,8431,326,7.6,0,"a"],[1,-67,7797,178,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":815.3,"s":[[0,-2562,8487,326,7.4,0,"a"],[1,-67,7797,171,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":821.0,"s":[[0,-2601,8545,326,6.0,0,"a"],[1,-67,7797,163,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":826.0,"s":[[0,-2636,8596,326,6.3,0,"a"],[1,-67,7797,157,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":831.5,"s":[[0,-2674,8651,326,7.1,0,"a"],[1,-67,7797,150,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":836.5,"s":[[0,-2709,8702,326,7.5,0,"a"],[1,-67,7797,144,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":841.8,"s":[[0,-2745,8755,326,7.1,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":846.9,"s":[[0,-2780,8806,325,8.0,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":852.1,"s":[[0,-2817,8859,325,7.2,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":857.2,"s":[[0,-2852,8910,325,6.0,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":862.5,"s":[[0,-2889,8963,325,7.0,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":867.6,"s":[[0,-2924,9015,325,7.0,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":872.8,"s":[[0,-2961,9068,325,7.5,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":878.0,"s":[[0,-2997,9120,325,6.5,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":883.1,"s":[[0,-3032,9171,325,7.1,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":888.3,"s":[[0,-3068,9224,325,6.7,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":893.6,"s":[[0,-3105,9277,325,6.6,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":898.9,"s":[[0,-3141,9330,325,6.7,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":904.1,"s":[[0,-3177,9382,325,2.9,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":909.6,"s":[[0,-3216,9438,325,6.0,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":914.8,"s":[[0,-3252,9490,325,7.5,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":920.0,"s":[[0,-3288,9543,325,9.8,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":925.1,"s":[[0,-3323,9594,325,7.0,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":930.4,"s":[[0,-3360,9647,325,8.4,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":935.7,"s":[[0,-3397,9701,325,8.0,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":940.9,"s":[[0,-3433,9753,325,6.1,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":945.9,"s":[[0,-3468,9804,325,7.1,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":951.1,"s":[[0,-3504,9856,325,6.1,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":956.3,"s":[[0,-3540,9908,325,10.6,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":961.4,"s":[[0,-3575,9959,325,7.5,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":966.4,"s":[[0,-3610,10011,325,8.0,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":971.7,"s":[[0,-3647,10064,325,7.5,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":977.1,"s":[[0,-3684,10118,325,8.0,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":982.2,"s":[[0,-3719,10169,325,7.0,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":987.7,"s":[[0,-3758,10225,325,7.8,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":992.8,"s":[[0,-3793,10276,325,7.9,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":998.1,"s":[[0,-3830,10329,325,6.7,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1003.2,"s":[[0,-3865,10380,325,6.1,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1008.5,"s":[[0,-3902,10434,325,6.8,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1013.6,"s":[[0,-3938,10486,325,6.7,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1018.9,"s":[[0,-3974,10539,325,6.7,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1024.1,"s":[[0,-4010,10592,325,9.7,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1029.6,"s":[[0,-4048,10647,325,6.1,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1034.7,"s":[[0,-4084,10698,325,6.7,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1040.1,"s":[[0,-4121,10753,325,6.7,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1045.4,"s":[[0,-4158,10806,325,6.4,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1050.7,"s":[[0,-4194,10859,325,6.7,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1056.1,"s":[[0,-4232,10913,325,7.5,0,"a"],[1,-67,7797,139,0.0,55,"x"],[2,112,7501,155,0.0,47,"x"],[3,74,8546,159,0.0,68,"x"]]}
+{"t":1060.0,"ev":"end"}
