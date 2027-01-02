@@ -5964,13 +5964,6 @@
         "ver":  "1.2.79-beta.14"
     },
     {
-        "file":  "6c80bc81_1907-08_20261226_164103_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1907 Austria vs Britain - 5 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.16"
-    },
-    {
         "file":  "752d8c1b_1899-10_20261226_220243_battle.jsonl",
         "who":  "Anonymous tester 752d8c",
         "title":  "1899 USA vs Britain - 3 sunk",
@@ -5983,13 +5976,6 @@
         "title":  "1931 Germany vs Britain - 2 sunk",
         "date":  "2026-12-26",
         "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "6c80bc81_1907-08_20261226_155229_battle.jsonl",
-        "who":  "LauncesMechanist",
-        "title":  "1907 Austria vs Britain - 40 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.16"
     },
     {
         "file":  "0223e177_1941-06_20261226_232555_battle.jsonl",
@@ -6006,25 +5992,11 @@
         "ver":  "1.2.79-beta.16"
     },
     {
-        "file":  "7705db8d_1908-01_20261226_160620_battle.jsonl",
-        "who":  "Anonymous tester 7705db",
-        "title":  "1908 Germany vs Denmark - 63 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
         "file":  "2c76859a_1903-07_20261226_210154_battle.jsonl",
         "who":  "Anonymous tester 2c7685",
         "title":  "1903 Spain vs USA - 21 sunk",
         "date":  "2026-12-26",
         "ver":  "1.2.79-beta.16"
-    },
-    {
-        "file":  "7705db8d_1908-01_20261226_154922_battle.jsonl",
-        "who":  "Anonymous tester 7705db",
-        "title":  "1908 Germany vs Denmark - 40 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
     },
     {
         "file":  "5b32118e_1949-12_20261226_214452_battle.jsonl",
@@ -6254,13 +6226,6 @@
         "file":  "e0389529_1891-01_20261226_175654_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1891 Austria vs France - 1 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "4f704432_1893-12_20261226_162231_battle.jsonl",
-        "who":  "Anonymous tester 4f7044",
-        "title":  "1893 Japan vs Portugal - 4 sunk",
         "date":  "2026-12-26",
         "ver":  "1.2.79-beta.14"
     }
