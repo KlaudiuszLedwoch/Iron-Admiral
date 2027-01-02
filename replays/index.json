@@ -1,5 +1,12 @@
 [
     {
+        "file":  "0b3f22ae_1905-02_20270102_000756_battle.jsonl",
+        "who":  "Anonymous tester 0b3f22",
+        "title":  "1905 USA vs Russia - 22 sunk",
+        "date":  "2027-01-02",
+        "ver":  "1.2.80-beta.11"
+    },
+    {
         "file":  "d2f3d2fe_1912-01_20270101_232904_battle.jsonl",
         "who":  "Anonymous tester d2f3d2",
         "title":  "1912 Britain vs Germany - 7 sunk",
