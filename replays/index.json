@@ -5936,20 +5936,6 @@
         "ver":  "1.2.79-beta.14"
     },
     {
-        "file":  "f6c126e0_1921-10_20261226_013751_battle.jsonl",
-        "who":  "Anonymous tester f6c126",
-        "title":  "1921 Japan vs China - 3 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "f6c126e0_1921-10_20261226_012938_battle.jsonl",
-        "who":  "Anonymous tester f6c126",
-        "title":  "1921 Japan vs China - 3 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
         "file":  "4f704432_1895-02_20261226_182409_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1895 Japan vs France - 2 sunk",
@@ -5962,13 +5948,6 @@
         "title":  "1910 Austria vs Britain - 1 sunk",
         "date":  "2026-12-26",
         "ver":  "1.2.78-beta.709"
-    },
-    {
-        "file":  "f6c126e0_1921-09_20261226_011613_battle.jsonl",
-        "who":  "Anonymous tester f6c126",
-        "title":  "1921 Japan vs China - 1 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
     },
     {
         "file":  "e0389529_1891-01_20261226_175654_battle.jsonl",
@@ -6121,41 +6100,6 @@
         "file":  "4f704432_1891-09_20261226_070456_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1891 Russia vs Japan - 3 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "c9521cd3_1906-05_20261226_031201_battle.jsonl",
-        "who":  "Anonymous tester c9521c",
-        "title":  "1906 Netherlands vs Italy - 22 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "e0389529_1908-02_20261226_031201_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1908 China vs Ottoman Empire - 11 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "e0389529_1908-01_20261226_024433_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1908 Ottoman Empire vs China - 26 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "e0389529_1908-01_20261226_022012_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1908 China vs Ottoman Empire - 14 sunk",
-        "date":  "2026-12-25",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "e0389529_1908-01_20261226_013641_battle.jsonl",
-        "who":  "Anonymous tester e03895",
-        "title":  "1908 China vs Ottoman Empire - 24 sunk",
         "date":  "2026-12-25",
         "ver":  "1.2.79-beta.14"
     }
