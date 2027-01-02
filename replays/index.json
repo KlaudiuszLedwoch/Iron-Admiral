@@ -5943,27 +5943,6 @@
         "ver":  "1.2.79-beta.15"
     },
     {
-        "file":  "7a3d6cbf_1895-06_20261226_152243_battle.jsonl",
-        "who":  "Anonymous tester 7a3d6c",
-        "title":  "1895 China vs Japan - 1 sunk",
-        "date":  "2026-12-27",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "7a3d6cbf_1895-05_20261226_144109_battle.jsonl",
-        "who":  "Anonymous tester 7a3d6c",
-        "title":  "1895 Japan vs China - 9 sunk",
-        "date":  "2026-12-27",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "2fd97fe9_1909-08_20261226_151929_battle.jsonl",
-        "who":  "Anonymous tester 2fd97f",
-        "title":  "1909 USA vs Japan - 2 sunk",
-        "date":  "2026-12-27",
-        "ver":  "1.2.79-beta.16"
-    },
-    {
         "file":  "7eb91c71_1931-09_20261226_175133_battle.jsonl",
         "who":  "Anonymous tester 7eb91c",
         "title":  "1931 Germany vs Britain - 4 sunk",
@@ -6251,13 +6230,6 @@
         "ver":  "1.2.79-beta.14"
     },
     {
-        "file":  "c9521cd3_1908-07_20261226_150716_battle.jsonl",
-        "who":  "Anonymous tester c9521c",
-        "title":  "1908 Italy vs Austria - 47 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
         "file":  "4f704432_1895-02_20261226_182409_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1895 Japan vs France - 2 sunk",
@@ -6265,37 +6237,9 @@
         "ver":  "1.2.79-beta.14"
     },
     {
-        "file":  "a889328d_1910-01_20261226_151853_battle.jsonl",
-        "who":  "Anonymous tester a88932",
-        "title":  "1910 Austria vs Britain - 1 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.78-beta.709"
-    },
-    {
         "file":  "e0389529_1891-01_20261226_175654_battle.jsonl",
         "who":  "Anonymous tester e03895",
         "title":  "1891 Austria vs France - 1 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "c9521cd3_1908-06_20261226_145618_battle.jsonl",
-        "who":  "Anonymous tester c9521c",
-        "title":  "1908 France vs Italy - 2 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "a889328d_1958-01_20261226_144706_battle.jsonl",
-        "who":  "Anonymous tester a88932",
-        "title":  "1958 Austria vs Japan - 1 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.78-beta.709"
-    },
-    {
-        "file":  "c9521cd3_1908-05_20261226_144308_battle.jsonl",
-        "who":  "Anonymous tester c9521c",
-        "title":  "1908 France vs Italy - 2 sunk",
         "date":  "2026-12-26",
         "ver":  "1.2.79-beta.14"
     },
