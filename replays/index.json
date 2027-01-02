@@ -1,5 +1,12 @@
 [
     {
+        "file":  "12a0ca2e_1938-09_20270102_120925_battle.jsonl",
+        "who":  "Anonymous tester 12a0ca",
+        "title":  "1938 Germany vs USA - 1 sunk",
+        "date":  "2027-01-02",
+        "ver":  "1.2.80-beta.10"
+    },
+    {
         "file":  "709a5d71_1908-02_20270101_192912_battle.jsonl",
         "who":  "Anonymous tester 709a5d",
         "title":  "1908 China vs Japan - 4 sunk",
