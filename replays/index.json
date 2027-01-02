@@ -6006,13 +6006,6 @@
         "ver":  "1.2.79-beta.16"
     },
     {
-        "file":  "7eb91c71_1931-08_20261226_172638_battle.jsonl",
-        "who":  "Anonymous tester 7eb91c",
-        "title":  "1931 Germany vs Britain - 2 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
         "file":  "0223e177_1941-06_20261226_232555_battle.jsonl",
         "who":  "Anonymous tester 0223e1",
         "title":  "1941 Japan vs USA - 1 sunk",
@@ -6226,13 +6219,6 @@
         "file":  "4f704432_1896-04_20261226_193746_battle.jsonl",
         "who":  "Anonymous tester 4f7044",
         "title":  "1896 Japan vs France - 39 sunk",
-        "date":  "2026-12-26",
-        "ver":  "1.2.79-beta.14"
-    },
-    {
-        "file":  "c9521cd3_1908-08_20261226_172813_battle.jsonl",
-        "who":  "Anonymous tester c9521c",
-        "title":  "1908 Austria vs Italy - 3 sunk",
         "date":  "2026-12-26",
         "ver":  "1.2.79-beta.14"
     },
